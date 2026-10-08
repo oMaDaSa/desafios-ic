@@ -1,0 +1,7 @@
+{
+  "original": "confirm_adamw_warmup_cosine_s17",
+  "replica": "replica_tratada_s17",
+  "exact_all_curve_values": true,
+  "log_rows": 121,
+  "mae": 0.5308592319488525
+}

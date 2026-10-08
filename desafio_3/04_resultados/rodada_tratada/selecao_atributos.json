@@ -1,0 +1,244 @@
+{
+  "results": [
+    {
+      "name": "base",
+      "numeric": [],
+      "credits": [],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 43,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.5485048294067383,
+        0.5689882636070251,
+        0.5685029625892639
+      ],
+      "mean": 0.5619986852010092,
+      "std": 0.011688540859187363,
+      "folder": "melhoria_dados/variantes/base",
+      "run_ids": [
+        "base_s17",
+        "base_s29",
+        "base_s43"
+      ]
+    },
+    {
+      "name": "duracao",
+      "numeric": [
+        "runtime"
+      ],
+      "credits": [],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 45,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.5309258699417114,
+        0.5320062041282654,
+        0.5335565209388733
+      ],
+      "mean": 0.5321628650029501,
+      "std": 0.0013223041024892493,
+      "folder": "melhoria_dados/variantes/duracao",
+      "run_ids": [
+        "duracao_s17",
+        "duracao_s29",
+        "duracao_s43"
+      ]
+    },
+    {
+      "name": "producao",
+      "numeric": [
+        "runtime",
+        "budget"
+      ],
+      "credits": [],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 47,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.5303387641906738,
+        0.5334936380386353,
+        0.5297232866287231
+      ],
+      "mean": 0.5311852296193441,
+      "std": 0.002022687625415004,
+      "folder": "melhoria_dados/variantes/producao",
+      "run_ids": [
+        "producao_s17",
+        "producao_s29",
+        "producao_s43"
+      ]
+    },
+    {
+      "name": "estudios",
+      "numeric": [
+        "runtime"
+      ],
+      "credits": [
+        "production_companies"
+      ],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 111,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.543720543384552,
+        0.5399559736251831,
+        0.5432634353637695
+      ],
+      "mean": 0.5423133174578348,
+      "std": 0.00205427344690816,
+      "folder": "melhoria_dados/variantes/estudios",
+      "run_ids": [
+        "estudios_s17",
+        "estudios_s29",
+        "estudios_s43"
+      ]
+    },
+    {
+      "name": "diretores",
+      "numeric": [
+        "runtime"
+      ],
+      "credits": [
+        "director"
+      ],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 111,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.5295092463493347,
+        0.5345003008842468,
+        0.5360509157180786
+      ],
+      "mean": 0.5333534876505533,
+      "std": 0.0034182956246090455,
+      "folder": "melhoria_dados/variantes/diretores",
+      "run_ids": [
+        "diretores_s17",
+        "diretores_s29",
+        "diretores_s43"
+      ]
+    },
+    {
+      "name": "elenco",
+      "numeric": [
+        "runtime"
+      ],
+      "credits": [
+        "cast"
+      ],
+      "train_votes": 10,
+      "window": "2021_2022",
+      "n_features": 175,
+      "n_train": 35527,
+      "n_val": 1274,
+      "values": [
+        0.5240873694419861,
+        0.5452151298522949,
+        0.5305569171905518
+      ],
+      "mean": 0.533286472161611,
+      "std": 0.010825128994329754,
+      "folder": "melhoria_dados/variantes/elenco",
+      "run_ids": [
+        "elenco_s17",
+        "elenco_s29",
+        "elenco_s43"
+      ]
+    },
+    {
+      "name": "votos50_treino",
+      "numeric": [
+        "runtime"
+      ],
+      "credits": [],
+      "train_votes": 50,
+      "window": "2021_2022",
+      "n_features": 39,
+      "n_train": 19491,
+      "n_val": 1274,
+      "values": [
+        0.5419397354125977,
+        0.5293089747428894,
+        0.5420237183570862
+      ],
+      "mean": 0.5377574761708578,
+      "std": 0.007316737358107683,
+      "folder": "melhoria_dados/variantes/votos50_treino",
+      "run_ids": [
+        "votos50_treino_s17",
+        "votos50_treino_s29",
+        "votos50_treino_s43"
+      ]
+    }
+  ],
+  "selected": {
+    "name": "duracao",
+    "numeric": [
+      "runtime"
+    ],
+    "credits": [],
+    "train_votes": 10,
+    "window": "2021_2022",
+    "n_features": 45,
+    "n_train": 35527,
+    "n_val": 1274,
+    "values": [
+      0.5309258699417114,
+      0.5320062041282654,
+      0.5335565209388733
+    ],
+    "mean": 0.5321628650029501,
+    "std": 0.0013223041024892493,
+    "folder": "melhoria_dados/variantes/duracao",
+    "run_ids": [
+      "duracao_s17",
+      "duracao_s29",
+      "duracao_s43"
+    ]
+  },
+  "numeric_selected": {
+    "name": "duracao",
+    "numeric": [
+      "runtime"
+    ],
+    "credits": [],
+    "train_votes": 10,
+    "window": "2021_2022",
+    "n_features": 45,
+    "n_train": 35527,
+    "n_val": 1274,
+    "values": [
+      0.5309258699417114,
+      0.5320062041282654,
+      0.5335565209388733
+    ],
+    "mean": 0.5321628650029501,
+    "std": 0.0013223041024892493,
+    "folder": "melhoria_dados/variantes/duracao",
+    "run_ids": [
+      "duracao_s17",
+      "duracao_s29",
+      "duracao_s43"
+    ]
+  },
+  "gain_vs_base": {
+    "mean": 0.029835820198059082,
+    "std": 0.010663438059908447,
+    "values": [
+      0.017578959465026855,
+      0.036982059478759766,
+      0.034946441650390625
+    ]
+  },
+  "test_not_evaluated": true
+}

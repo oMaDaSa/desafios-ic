@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+872585,tt15398776,Oppenheimer,Oppenheimer,2023-07-19,54.2142,8.023,12486,"[18, 36]",en,100000000,952000000,181,"Syncopy, Universal Pictures, Atlas Entertainment, Breakheart Films, Peters Creek Entertainment"
+569094,tt9362722,Spider-Man: Across the Spider-Verse,Spider-Man: Across the Spider-Verse,2023-05-31,47.3043,8.35,9249,"[16, 28, 12, 878]",en,100000000,690897910,140,"Columbia Pictures, Sony Pictures Animation, Lord Miller, Pascal Pictures, Arad Productions, Marvel Entertainment"
+447365,tt6791350,Guardians of the Galaxy Vol. 3,Guardians of the Galaxy Vol. 3,2023-05-03,42.2623,7.933,8817,"[878, 12, 28]",en,250000000,845550000,150,"Marvel Studios, Kevin Feige Productions"
+976912,tt13452544,Graphic Desires,Graphic Desires,2023-08-31,36.5747,6.921,151,"[53, 80]",en,0,0,90,"Paranoid Android Films, Proportion Productions, Mutiny Pictures, APL Film"
+385687,tt5433140,Fast X,Fast X,2023-05-17,35.1441,6.981,6493,"[28, 80, 53]",en,340000000,704709660,142,"Universal Pictures, Original Film, One Race, Perfect Storm Entertainment"
+346698,tt1517268,Barbie,Barbie,2023-07-19,33.6689,6.909,11562,"[35, 12, 14]",en,145000000,1447138421,114,"LuckyChap Entertainment, Heyday Films, NB/GG Pictures, Mattel, Warner Bros. Pictures"
+1010581,tt21909764,My Fault,Culpa mía,2023-06-08,33.0979,7.7,4190,"[18, 10749, 53]",es,0,0,116,"Pokeepsie Films, Amazon MGM Studios"
+502356,tt6718170,The Super Mario Bros. Movie,The Super Mario Bros. Movie,2023-04-05,32.7452,7.594,11130,"[10751, 35, 12, 14, 16]",en,100000000,1360879735,93,"Universal Pictures, Illumination, Nintendo"
+603692,tt10366206,John Wick: Chapter 4,John Wick: Chapter 4,2023-03-21,32.1291,7.712,8290,"[28, 53, 80]",en,100000000,447316405,170,"Thunder Road, 87Eleven, Studio Babelsberg, Lionsgate"
+466420,tt5537002,Killers of the Flower Moon,Killers of the Flower Moon,2023-10-18,28.2498,7.391,4331,"[80, 36, 18]",en,200000000,158722599,206,"Apple Studios, Imperative Entertainment, Sikelia Productions, Appian Way"
+572802,tt9663764,Aquaman and the Lost Kingdom,Aquaman and the Lost Kingdom,2023-12-20,26.9353,6.502,3661,"[28, 12, 14]",en,205000000,440181226,124,"Warner Bros. Pictures, The Safran Company, Atomic Monster, DC Films, Domain Entertainment"
+298618,tt0439572,The Flash,The Flash,2023-06-13,28.1684,6.607,5254,"[28, 878, 12]",en,220000000,271333313,144,"Warner Bros. Pictures, Double Dream, The Disco Factory, DC Films"
+934433,tt17663992,Scream VI,Scream VI,2023-03-08,26.4465,6.9,3322,"[27, 53, 80]",en,33000000,169063850,123,"Radio Silence, Project X Entertainment, Spyglass Media Group, Paramount Pictures"
+926393,tt17024450,The Equalizer 3,The Equalizer 3,2023-08-30,24.8992,7.296,3904,"[28, 53, 80]",en,70000000,191067560,109,"Columbia Pictures, Eagle Pictures, Escape Artists, ZHIV Productions"
+940551,tt6495056,Migration,Migration,2023-12-06,24.0184,7.4,2320,"[10751, 35, 12, 16]",en,72000000,298776052,83,"Universal Pictures, Illumination"
+667538,tt5090568,Transformers: Rise of the Beasts,Transformers: Rise of the Beasts,2023-06-06,23.5172,7.164,5423,"[878, 12, 28]",en,195000000,441381193,127,"Skydance Media, Paramount Pictures, di Bonaventura Pictures, Bay Films, New Republic Pictures, DeSanto/Murphy Productions, Hasbro"
+614479,tt13405778,Insidious: The Red Door,Insidious: The Red Door,2023-07-05,23.4045,6.529,2107,"[27, 53]",en,16000000,189090647,107,"Blumhouse Productions, Stage 6 Films, Screen Gems"
+940721,tt23289160,Godzilla Minus One,ゴジラ-1.0,2023-11-03,22.2301,7.601,3416,"[878, 27, 28]",ja,15000000,113676322,125,"TOHO, TOHO Studios, Robot Communications"
+695721,tt10545296,The Hunger Games: The Ballad of Songbirds & Snakes,The Hunger Games: The Ballad of Songbirds & Snakes,2023-11-15,21.9207,6.954,3673,"[878, 28]",en,100000000,337371917,157,"Lionsgate, Color Force, about:blank, Studio Babelsberg"
+893723,tt15837338,PAW Patrol: The Mighty Movie,PAW Patrol: The Mighty Movie,2023-09-21,21.7486,6.937,594,"[12, 16, 35, 10751, 878]",en,30000000,202231360,88,"Nickelodeon Movies, Spin Master, Paramount Pictures"
+615656,tt9224104,Meg 2: The Trench,Meg 2: The Trench,2023-08-02,21.7349,6.362,4109,"[28, 878, 27]",en,129000000,398500317,116,"Apelles Entertainment, Warner Bros. Pictures, di Bonaventura Pictures, CMC Pictures, Onaroll Productions, DF Pictures"
+447277,tt5971474,The Little Mermaid,The Little Mermaid,2023-05-18,21.4912,6.252,3410,"[12, 10751, 14, 10749]",en,297000000,569626289,135,"Walt Disney Pictures, Lucamar Productions, Marc Platt Productions"
+609681,tt10676048,The Marvels,The Marvels,2023-11-08,21.4156,5.913,3638,"[878, 12, 28]",en,274800000,206136825,105,"Marvel Studios, Kevin Feige Productions"
+713704,tt13345606,Evil Dead Rise,Evil Dead Rise,2023-04-12,21.1448,6.965,3986,"[27, 53]",en,15000000,147256372,96,"Pacific Renaissance Pictures, Wild Atlantic Pictures, New Line Cinema, Renaissance Pictures"
+575264,tt9603212,Mission: Impossible - Dead Reckoning Part One,Mission: Impossible - Dead Reckoning Part One,2023-07-08,20.4359,7.501,5363,"[28, 12, 53]",en,220000000,571125435,164,"Paramount Pictures, Skydance Media, TC Productions"
+508883,tt6587046,The Boy and the Heron,君たちはどう生きるか,2023-07-14,20.3872,7.383,2807,"[16, 14, 18]",ja,50000000,294200000,124,Studio Ghibli
+335977,tt1462764,Indiana Jones and the Dial of Destiny,Indiana Jones and the Dial of Destiny,2023-06-25,19.9749,6.496,4351,"[12, 28]",en,294700000,383963057,155,Lucasfilm Ltd.
+792307,tt14230458,Poor Things,Poor Things,2023-12-07,19.3625,7.631,5741,"[878, 10749, 35]",en,35000000,117607117,141,"Searchlight Pictures, Film4 Productions, TSG Entertainment, Element Pictures, Limp, Fruit Tree"
+976573,tt15789038,Elemental,Elemental,2023-06-14,19.3458,7.593,5542,"[16, 35, 10751, 10749]",en,200000000,496444308,102,Pixar
+640146,tt10954600,Ant-Man and the Wasp: Quantumania,Ant-Man and the Wasp: Quantumania,2023-02-15,19.2193,6.216,6091,"[28, 12, 878]",en,200000000,476071180,125,"Marvel Studios, Kevin Feige Productions"
+670292,tt11858890,The Creator,The Creator,2023-09-27,18.8693,7.025,4170,"[878, 28, 12]",en,80000000,104272136,134,"New Regency Pictures, Entertainment One, Regency Enterprises, Bad Dreams"
+787699,tt6166392,Wonka,Wonka,2023-12-06,18.6694,7.036,4553,"[35, 10751, 14]",en,125000000,634502312,117,"Warner Bros. Pictures, Village Roadshow Pictures, The Roald Dahl Story Company, Heyday Films, Domain Entertainment"
+1047041,tt27521477,Detective Conan: Black Iron Submarine,名探偵コナン 黒鉄の魚影（サブマリン）,2023-04-14,18.6409,7.047,148,"[16, 28, 80, 9648]",ja,0,106771806,110,"TMS Entertainment, Shogakukan, Yomiuri Telecasting Corporation, Nippon Television Network Corporation, Shogakukan-Shueisha Productions, TOHO"
+365620,tt3758542,Ferrari,Ferrari,2023-12-14,18.5401,6.362,1305,"[36, 18]",en,95000000,39220516,131,"STXfilms, Forward Pass, Storyteller Productions, Ketchup Entertainment, Esme Grace Media, Cecchi Gori USA, Red Sea Fund, Iervolino & Lady Bacardi Entertainment, Red Sea International Film Festival"
+980489,tt4495098,Gran Turismo,Gran Turismo,2023-08-09,18.3715,7.696,3570,"[12, 18, 28]",en,60000000,121700000,135,"PlayStation Productions, 2.0 Entertainment, Columbia Pictures"
+507089,tt4589218,Five Nights at Freddy's,Five Nights at Freddy's,2023-10-25,18.2837,7.277,5186,"[27, 53]",en,20000000,297242145,110,"Blumhouse Productions, Scott Cawthon Productions"
+493529,tt2906216,Dungeons & Dragons: Honor Among Thieves,Dungeons & Dragons: Honor Among Thieves,2023-03-23,17.7863,7.359,4919,"[12, 14, 35]",en,151000000,208200000,134,"Entertainment One, Paramount Pictures"
+697843,tt12263384,Extraction 2,Extraction 2,2023-06-09,17.5634,7.387,3050,"[28, 53, 80]",en,65000000,0,122,"AGBO, TGIM Films, Wild State"
+1008042,tt10638522,Talk to Me,Talk to Me,2023-07-26,17.4433,7.14,3957,[27],en,4500000,91959188,95,"Causeway Films, Screen Australia, South Australian Film Corporation, Bankside Films, Head Gear Films, Metrol Technology"
+882569,tt4873118,Guy Ritchie's The Covenant,Guy Ritchie's The Covenant,2023-04-19,16.9571,7.719,3349,"[10752, 28, 53]",en,55000000,21948551,123,"STXfilms, Toff Guy Films"
+496450,tt10364034,"Miraculous: Ladybug & Cat Noir, The Movie",Miraculous - le film,2023-07-05,16.569,7.624,983,"[16, 14, 28, 10749, 10751]",fr,86000000,40208268,105,"The Awakening Production, SND, Fantawild, Zag Animation Studios, ON Animation Studios"
+1029575,tt16431870,The Family Plan,The Family Plan,2023-12-14,16.4108,7.219,1983,"[28, 35, 12]",en,0,0,118,"Municipal Pictures, Skydance Media"
+930094,tt10172266,"Red, White & Royal Blue","Red, White & Royal Blue",2023-07-27,16.3331,7.932,1626,"[35, 10749]",en,20000000,0,118,"Amazon Studios, Berlanti Productions"
+666277,tt13238346,Past Lives,Past Lives,2023-06-02,16.1773,7.698,2458,"[18, 10749]",en,12000000,28126646,106,"A24, Killer Films, 2AM, CJ ENM"
+915935,tt17009710,Anatomy of a Fall,Anatomie d'une chute,2023-08-23,16.1173,7.5,3473,"[53, 9648, 80]",fr,6600000,36000000,151,"Les Films de Pierre, Les Films Pelléas, France 2 Cinéma, Auvergne-Rhône-Alpes Cinéma"
+1231767,,Exchange Wife 2,교환아내 2,2023-02-03,15.7487,6.0,1,"[10749, 18]",ko,0,0,89,
+1025802,tt26389817,Drifter,Drifter,2023-11-02,15.5738,5.2,13,[18],de,0,0,79,"Jost Hering Filmproduktion, Salzgeber & Co. Medien, Milieufilm"
+968051,tt10160976,The Nun II,The Nun II,2023-09-06,15.4492,6.628,2578,[27],en,38500000,269670590,110,"New Line Cinema, Atomic Monster, The Safran Company"
+299054,tt3291150,Expend4bles,Expend4bles,2023-09-15,15.4111,6.039,1963,"[28, 12, 53]",en,100000000,37917985,103,"Millennium Media, Campbell Grobman Films, Lionsgate, Nu Boyana Film Studios, Templeton Media, Davis Films, Media Capital Technologies"
+945729,tt22687790,A Haunting in Venice,A Haunting in Venice,2023-09-13,15.2993,6.562,2951,"[9648, 53, 80]",en,60000000,121400000,104,"20th Century Studios, Scott Free Productions, Genre Films, Agatha Christie, Mark Gordon Pictures"
+614930,tt8589698,Teenage Mutant Ninja Turtles: Mutant Mayhem,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023-07-31,15.1559,7.221,1668,"[16, 35, 28, 878]",en,75000000,180513586,100,"Paramount Pictures, Nickelodeon Movies, Point Grey Pictures, Cinesite Animation, Mikros Animation"
+976893,tt27503384,Perfect Days,PERFECT DAYS,2023-11-10,15.1084,7.821,2052,[18],ja,14000000,24094016,124,"Master Mind, Wenders Images"
+951491,tt21807222,Saw X,Saw X,2023-09-27,14.9592,7.151,2473,"[27, 9648]",en,13000000,125319714,118,"Twisted Pictures, Serendipity Productions, Galaxy 8 Entertainment"
+565770,tt9362930,Blue Beetle,Blue Beetle,2023-08-16,14.7052,6.62,3261,"[28, 878, 12]",en,104000000,130788072,128,"Warner Bros. Pictures, The Safran Company, DC Films"
+739405,tt7985704,Operation Fortune: Ruse de Guerre,Operation Fortune: Ruse de Guerre,2023-01-04,14.4196,6.5,2059,"[28, 35, 53, 12]",en,50000000,48983306,114,"Miramax, STXfilms, Toff Guy Films"
+753342,tt13287846,Napoleon,Napoleon,2023-11-22,14.4089,6.3,3261,"[36, 10752, 18]",en,165000000,222435664,158,"Apple Studios, Scott Free Productions"
+420808,tt5635026,Peter Pan & Wendy,Peter Pan & Wendy,2023-04-20,14.1406,5.4,783,"[10751, 14, 28, 12]",en,0,0,106,"Walt Disney Pictures, Whitaker Entertainment"
+804150,tt14209916,Cocaine Bear,Cocaine Bear,2023-02-22,13.8992,5.986,2529,"[53, 35, 80]",en,32500000,88314672,95,"Universal Pictures, Brownstone Productions, Lord Miller, Jurassic Party"
+532408,tt3427252,The Boogeyman,The Boogeyman,2023-05-31,13.7727,6.383,1166,[27],en,35000000,82344833,99,"21 Laps Entertainment, 20th Century Studios"
+840430,tt14849194,The Holdovers,The Holdovers,2023-10-27,13.6979,7.645,2665,"[18, 35]",en,13000000,42513270,133,"Miramax, Gran Via Productions"
+1072790,tt26047818,Anyone but You,Anyone but You,2023-12-21,13.6194,6.752,3220,"[10749, 35]",en,25000000,214891370,103,"Olive Bridge Entertainment, Roth-Kirschenbaum Films, SK Global Entertainment, Columbia Pictures"
+700391,tt12261776,65,65,2023-03-02,13.2295,5.955,2965,"[28, 12, 878]",en,45000000,60730568,92,"Raimi Productions, Beck/Woods, Bron Studios, Columbia Pictures, TSG Entertainment"
+594767,tt10151854,Shazam! Fury of the Gods,Shazam! Fury of the Gods,2023-03-15,13.1905,6.39,3783,"[35, 28, 14]",en,110000000,134221819,130,"The Safran Company, New Line Cinema, DC Films"
+1050035,tt23736044,Monster,怪物,2023-06-02,13.1856,7.934,957,"[9648, 53, 18]",ja,0,0,125,"TOHO, Fuji Television Network, AOI Pro., BUN-BUKU, GAGA Corporation"
+792293,tt13957560,Dumb Money,Dumb Money,2023-09-15,13.1637,6.683,856,"[36, 35, 18]",en,30000000,20703794,105,"Black Bear Pictures, Ryder Picture Company, Winklevoss Pictures"
+884605,tt15671028,No Hard Feelings,No Hard Feelings,2023-06-15,13.1367,6.671,4037,"[35, 10749]",en,45000000,83000000,103,"Excellent Cadaver, OPE Partners, Columbia Pictures, Saks Picture Company"
+747188,tt14230388,Asteroid City,Asteroid City,2023-06-08,12.7386,6.462,2617,"[35, 18]",en,25000000,53857743,105,"Indian Paintbrush, American Empirical Pictures, Studio Babelsberg"
+800158,tt1136617,The Killer,The Killer,2023-10-25,12.5047,6.581,2990,"[80, 53]",en,175000000,362113,118,Netflix
+796185,tt12672536,The Three Musketeers: D'Artagnan,Les Trois Mousquetaires : D'Artagnan,2023-04-05,12.4332,6.905,1461,"[12, 28, 18, 36]",fr,27500000,31843086,121,"Pathé, Chapter 2, M6 Films, Constantin Film, ZDF, uMedia, DeAPlaneta"
+1022796,tt11304740,Wish,Wish,2023-11-13,12.0496,6.22,1833,"[16, 10751, 14, 12]",en,175000000,254997360,95,Walt Disney Animation Studios
+839369,tt13651794,May December,May December,2023-11-16,11.794,6.566,1083,[18],en,20000000,4232370,117,"Gloria Sanchez Productions, Killer Films, MountainA, Taylor & Dodge, Project Infinity"
+850165,tt21064584,The Iron Claw,The Iron Claw,2023-12-21,11.7003,7.518,1344,"[18, 36]",en,15900000,40130232,133,"House Productions, BBC Film, A24, Access Entertainment"
+1078023,tt26748976,The King of Snipers,狙击之王：暗杀,2023-01-24,11.4965,5.5,12,"[28, 80, 35, 10752]",zh,0,0,98,
+1040148,tt27155038,"Ruby Gillman, Teenage Kraken","Ruby Gillman, Teenage Kraken",2023-06-28,11.488,7.134,1140,"[16, 10751, 14, 35]",en,70000000,46247409,92,DreamWorks Animation
+842675,tt13539646,The Wandering Earth II,流浪地球2,2023-01-22,11.4228,7.312,758,"[878, 28, 12]",zh,73800000,665000000,174,"Guo Fan Culture and Media, G!Film Studio, DF Pictures, China Film Group Corporation"
+520758,tt8337264,Chicken Run: Dawn of the Nugget,Chicken Run: Dawn of the Nugget,2023-12-08,11.3433,6.944,942,"[10751, 16, 12, 35]",en,0,0,101,Aardman
+616747,tt1695843,Haunted Mansion,Haunted Mansion,2023-07-26,11.3184,6.437,1271,"[35, 18, 14]",en,157800000,117449790,123,"Walt Disney Pictures, Rideback"
+868759,tt15326988,Ghosted,Ghosted,2023-04-18,11.1724,6.869,2271,"[28, 35, 10749]",en,40000000,0,117,Skydance Media
+901362,tt14362112,Trolls Band Together,Trolls Band Together,2023-10-12,11.0806,7.2,1031,"[16, 10751, 10402, 14, 35, 12]",en,95000000,210231405,91,DreamWorks Animation
+848326,tt14998742,Rebel Moon - Part One: A Child of Fire,Rebel Moon - Part One: A Child of Fire,2023-12-15,11.046,6.219,2693,"[878, 28, 12]",en,83000000,0,134,"The Stone Quarry, Grand Electric"
+1076364,tt26736061,Carl's Date,Carl's Date,2023-06-15,11.036,7.438,463,"[16, 10751, 35, 10749]",en,0,0,9,Pixar
+912908,tt15153532,Strays,Strays,2023-08-17,10.9166,7.188,1046,"[35, 12]",en,46000000,32000000,93,"Universal Pictures, Lord Miller, Picturestart, Rabbit Hole Productions"
+709631,tt9100018,Cobweb,Cobweb,2023-07-19,10.8206,6.442,1139,[27],en,13000000,10091821,88,"Point Grey Pictures, Vertigo Entertainment, Lionsgate, Media Capital Technologies"
+677179,tt11145118,Creed III,Creed III,2023-03-01,10.7762,7.086,2973,"[18, 28]",en,75000000,275300000,116,"Metro-Goldwyn-Mayer, Proximity Media, Outlier Society, Winkler Films"
+758323,tt13375076,The Pope's Exorcist,The Pope's Exorcist,2023-04-05,10.6057,6.91,3272,"[27, 53]",en,18000000,76987621,103,"Screen Gems, 2.0 Entertainment, Loyola Productions"
+823482,tt21942866,Dream Scenario,Dream Scenario,2023-11-10,10.4632,6.652,1441,"[35, 14]",en,10000000,14114415,102,"A24, Square Peg, Saturn Films"
+927107,tt2016303,The Bricklayer,The Bricklayer,2023-12-14,10.3735,5.8,411,"[28, 53]",en,23900000,899683,110,"Eclectic Pictures, Millennium Media"
+726209,tt12747748,Leave the World Behind,Leave the World Behind,2023-11-22,10.371,6.375,3415,"[18, 9648, 53]",en,0,0,140,"Esmail Corp, Red Om Films, Higher Ground"
+964980,tt16419074,Air,Air,2023-04-05,10.3335,7.274,2436,"[18, 36]",en,80000000,90100000,112,"Amazon Studios, Skydance Sports, Mandalay Pictures, Artists Equity, Vinik Productions, Puji Films"
+1099639,,The Temptation of the Mature 50s Mother-in-law,50대 묵은지 장모님의 유혹,2023-02-03,10.2617,7.4,7,"[10749, 18]",ko,0,0,74,
+1083862,tt26674627,Resident Evil: Death Island,バイオハザード：デスアイランド,2023-06-22,10.2016,7.264,1140,"[28, 16, 878, 27]",ja,0,53929,91,"Capcom, Quebico, Sony Pictures, Sammy, Robot Communications, KADOKAWA, TMS Entertainment"
+980026,tt20561198,The Promised Land,Bastarden,2023-10-05,10.0539,7.66,637,"[28, 18, 36]",da,8500000,2246680,127,"Zentropa International Berlin, Zentropa International Sweden, Zentropa Entertainments"
+646389,tt5884796,Plane,Plane,2023-01-11,9.9393,6.9,2746,"[28, 12, 53]",en,25000000,74515586,107,"MadRiver Pictures, di Bonaventura Pictures, G-BASE, Olive Hill Media, Riverstone Pictures"
+649609,tt11358390,Renfield,Renfield,2023-04-07,9.9206,6.436,2236,"[35, 14, 27]",en,65000000,26493921,93,"Skybound Entertainment, Universal Pictures, Giant Wildcat"
+678512,tt7599146,Sound of Freedom,Sound of Freedom,2023-07-03,9.7848,8.0,2836,"[28, 18]",en,14500000,250600000,131,Santa Fe Films
+798286,tt13521006,Beau Is Afraid,Beau Is Afraid,2023-04-14,9.6943,6.745,1403,"[35, 12, 14]",en,35000000,12337378,179,"A24, Square Peg, IPR.VC, Access Entertainment"
+820525,tt15334488,After Everything,After Everything,2023-09-13,9.402,6.892,1020,"[10749, 18]",en,14000000,10644463,93,"Voltage Pictures, Wattpad"
+856289,tt6979756,Creation of the Gods I: Kingdom of Storms,封神第一部：朝歌风云,2023-07-15,9.3034,7.091,501,"[28, 14, 10752]",zh,85000000,369081777,148,"Beijing Culture 北京京西文化, Century Changshengtian Film, Tencent Penguin Pictures, Maoyan Entertainment, Huaxia Film Distribution"
+1071215,tt1448754,Thanksgiving,Thanksgiving,2023-11-16,9.2708,6.464,1651,"[27, 9648]",en,15000000,46553280,106,"Electromagnetic Productions, Dragonfly Entertainment, Spyglass Media Group"
+877703,tt15486810,Teen Wolf: The Movie,Teen Wolf: The Movie,2023-01-18,9.1182,7.449,991,"[28, 14, 10770]",en,15000000,0,140,"MTV Entertainment Studios, MGM Television, First Cause, Capital Arts Entertainment"
+812225,tt22868844,Black Clover: Sword of the Wizard King,映画 ブラッククローバー 魔法帝の剣,2023-06-16,8.9169,8.071,418,"[16, 14, 28, 12]",ja,0,0,113,"Pierrot, Bandai Namco Entertainment, MBS, TV Tokyo, avex pictures, Shueisha"
+955555,tt21364552,The Roundup: No Way Out,범죄도시 3,2023-05-31,10.5231,7.245,572,"[28, 80, 53]",ko,0,83410298,105,"Big Punch Pictures, Hong Film, BA Entertainment"
+1173558,tt26787296,Burning Betrayal,O Lado Bom de Ser Traída,2023-10-25,10.099,6.273,256,"[18, 9648, 10749]",pt,0,0,99,Glaz Entretenimento
+722149,tt3155298,Luther: The Fallen Sun,Luther: The Fallen Sun,2023-02-24,10.4937,6.631,1158,"[80, 9648, 53]",en,0,0,129,"Chernin Entertainment, BBC Film"
+1135873,,GGS - Ganteng-Ganteng Sange,GGS - Ganteng-Ganteng Sange,2023-05-28,8.7439,6.1,7,"[18, 10749]",id,0,0,28,Kelas Bintang
+536437,tt8080204,Hypnotic,Hypnotic,2023-05-11,9.5749,6.191,1557,"[9648, 878, 53]",en,70000000,16014123,93,"Studio 8, Solstice Studios, Ingenious Media, Double R Productions"
+1075175,tt22890246,How to Have Sex,How to Have Sex,2023-11-02,9.826,6.219,537,[18],en,0,1216642,91,"Film4 Productions, mk2 Films, Metrol Technology, uMedia, Wild Swim Films, Heretic, Head Gear Films"
+816904,tt23177868,Mummies,Momias,2023-01-05,10.155,6.929,517,"[16, 12, 14, 10751]",es,12000000,53400000,88,"Warner Bros. Entertainment España, 4 Cats Pictures, Moomios Movie AIE, Anangu Grup, C.O.R.E. Feature Animation, Atresmedia"
+906126,tt16277242,Society of the Snow,La sociedad de la nieve,2023-12-15,10.4098,7.968,3624,"[18, 36]",es,65500000,1281,143,"El Arriero Films, Misión de Audaces Films, Netflix"
+930564,tt17351924,Saltburn,Saltburn,2023-11-16,10.3309,6.936,3115,"[18, 35, 53]",en,20000000,21013738,131,"LuckyChap Entertainment, MRC, Lie Still"
+872906,tt15354916,Jawan,जवान,2023-09-07,8.6798,7.04,352,"[28, 53]",hi,31736340,136675088,169,Red Chillies Entertainment
+848187,tt12964320,Role Play,Role Play,2023-12-14,8.8917,5.992,666,"[28, 35, 10749]",en,0,0,101,"StudioCanal, The Picture Company, Studio Babelsberg, StudioCanal"
+1001811,tt21103300,My Big Fat Greek Wedding 3,My Big Fat Greek Wedding 3,2023-09-07,10.1386,5.918,239,"[35, 10749]",en,0,34900000,92,"Playtone, Gold Circle Entertainment, Artistic Films, Focus Features"
+724209,tt13603966,Heart of Stone,Heart of Stone,2023-08-09,8.5103,6.692,1971,"[28, 80, 53]",en,0,0,122,"Skydance Media, Pilot Wave Motion Pictures, Mockingbird Pictures"
+974931,tt11426232,Totally Killer,Totally Killer,2023-09-28,8.6021,6.792,1172,"[27, 35, 878]",en,0,0,104,"Blumhouse Television, Divide / Conquer, Amazon MGM Studios, Fierce Baby Productions"
+717930,tt5761544,Kandahar,Kandahar,2023-05-25,9.0226,6.781,1310,"[28, 53, 10752]",en,30000000,9400000,119,"Thunder Road, G-BASE, MBC Studios, Capstone Pictures"
+807172,tt12921446,The Exorcist: Believer,The Exorcist: Believer,2023-10-04,8.9292,5.8,1327,[27],en,30000000,136998069,111,"Universal Pictures, Blumhouse Productions, Morgan Creek Entertainment, Rough House Pictures"
+936653,tt13462360,Nina & Emma,Nina & Emma,2023-04-12,6.7161,3.5,2,[18],es,0,0,90,Ipsilon Films
+990140,tt22488024,Sakra,天龍八部之喬峰傳,2023-01-16,8.9424,6.5,204,"[28, 12]",cn,0,159959,130,"Wishart Media, Super Bullet Pictures 超级子弹影业"
+994108,tt21192142,All of Us Strangers,All of Us Strangers,2023-12-22,10.0269,7.394,1087,"[10749, 18, 14]",en,5000000,14864960,105,"Film4 Productions, Blueprint Pictures, Searchlight Pictures, TSG Entertainment"
+1205110,,ANNA ASTI. Path of the Phoenix,ANNA ASTI. Путь Феникса,2023-10-20,8.3521,0.0,0,[99],ru,0,0,46,"ON Media, KION"
+838240,tt13429870,Robot Dreams,Robot Dreams,2023-12-06,8.3447,8.0,845,"[16, 18, 35, 878]",es,5300000,4656348,102,"Arcadia Motion Pictures, LokizFilms, Noodles Production, Les films du Worso"
+467244,tt7160372,The Zone of Interest,The Zone of Interest,2023-12-15,8.3443,7.012,2745,"[18, 36, 10752]",en,15000000,52631884,105,"JW Films, Extreme Emotions, Access Entertainment, A24, Film4 Productions"
+1145758,tt21253186,Birder,Birder,2023-08-11,8.3009,4.833,9,"[53, 18]",en,0,0,87,Murgen Croaker Productions
+881164,tt2560078,Boston Strangler,Boston Strangler,2023-03-16,8.2982,6.63,875,"[80, 9648, 53]",en,0,0,113,"20th Century Studios, LuckyChap Entertainment, Langley Park Productions, Scott Free Productions"
+820609,tt14509110,No One Will Save You,No One Will Save You,2023-09-21,8.2809,6.718,1600,"[27, 878]",en,22800000,0,93,"20th Century Studios, Star Thrower Entertainment"
+631842,tt15679400,Knock at the Cabin,Knock at the Cabin,2023-02-01,8.1895,6.242,3200,"[27, 9648, 53]",en,20000000,54700000,100,"Blinding Edge Pictures, FilmNation Entertainment, Wishmore, Universal Pictures"
+1022964,tt21328106,Candy Cane Lane,Candy Cane Lane,2023-11-29,7.9974,5.975,514,"[35, 14, 10751]",en,0,0,117,"Imagine Entertainment, Eddie Murphy Productions, Amazon MGM Studios, Big Indie Pictures"
+921636,tt11274492,The Out-Laws,The Out-Laws,2023-07-07,7.9763,5.984,847,"[10749, 28, 35]",en,0,0,95,Happy Madison Productions
+837335,tt14561712,La Chimera,La chimera,2023-10-12,7.9692,7.307,626,"[18, 14, 35]",it,0,4933288,131,"Tempesta, RAI Cinema, Ad Vitam Production, Amka Films, ARTE France Cinéma, RSI, TRT 12 PUNTO"
+812037,tt14550346,Last Summer,L'Été dernier,2023-09-13,7.9405,6.1,256,[18],fr,0,1022551,104,SBS Productions
+758336,tt10276482,Love Again,Love Again,2023-05-04,7.9249,6.726,498,"[10749, 18, 35]",en,9000000,10000000,104,"Screen Gems, Thunder Road, 2.0 Entertainment"
+457332,tt6879446,Hidden Strike,Hidden Strike,2023-07-06,7.9051,6.882,1100,"[28, 35, 53, 12]",en,80000000,0,103,"Talent International Media, XYZ Films, 长春电影制片厂, Huaxia Film Distribution, Flame Pictures Company, Epitome Capital, Sparkle Roll Media, Tencent Pictures"
+932430,tt17321230,Prom Pact,Prom Pact,2023-03-30,7.8872,7.229,194,"[35, 10749, 10770]",en,0,0,98,"The Detective Agency, Rotten Eggs Productions, Bowen and Sons, Bear Claw Productions, Disney Branded Television"
+763165,tt5648882,The Burial,The Burial,2023-10-06,7.8667,7.083,648,"[18, 36]",en,32500000,0,126,"Double Nickel Entertainment, Bobby Shriver Productions, Foxxhole Productions, Maven Screen Media, Amazon MGM Studios, Big Indie Pictures"
+605886,tt10275534,To Catch a Killer,To Catch a Killer,2023-04-06,7.8267,6.84,1375,"[53, 80, 18]",en,0,3138750,119,"FilmNation Entertainment, RainMaker Films"
+944401,tt17009348,Dogman,Dogman,2023-09-27,7.7987,7.829,1454,"[28, 18, 80]",fr,21000000,4082217,115,"EuropaCorp, LBP, TF1 Films Production, Mediamax Films, Kinology"
+558915,tt1200263,The Color Purple,The Color Purple,2023-12-25,7.7707,6.964,377,[18],en,90000000,68919191,141,"Warner Bros. Pictures, Harpo Films, Amblin Entertainment, Scott Sanders Productions, Quincy Jones Productions, Domain Entertainment"
+1086268,tt20601934,Three,Тrоје,2023-03-01,7.7633,6.5,2,[18],sr,0,0,97,"Apollon, TS Media, Pink Media Group"
+760774,tt13097932,One Life,One Life,2023-12-21,7.7294,7.779,991,"[36, 18]",en,0,51437352,109,"See-Saw Films, BBC Film, Lipsync Productions, MBK Productions, Cross City Films"
+638974,tt15255288,Murder Mystery 2,Murder Mystery 2,2023-03-28,7.7118,6.358,2034,"[35, 9648, 80, 28, 12]",en,0,0,91,"Happy Madison Productions, Echo Films, Vinson Films, Endgame Entertainment, Denver & Delilah Productions"
+906221,tt16280138,Magic Mike's Last Dance,Magic Mike's Last Dance,2023-02-09,7.6837,6.378,610,"[35, 18, 10749]",en,45000000,52000000,112,"Warner Bros. Pictures, Nick Wechsler Productions, Free Association"
+948713,tt15767808,The Last Kingdom: Seven Kings Must Die,The Last Kingdom: Seven Kings Must Die,2023-04-14,7.6327,7.23,886,"[28, 12, 10752]",en,0,0,111,Carnival Films
+621587,tt10767052,Next Goal Wins,Next Goal Wins,2023-11-16,7.6036,6.438,613,"[35, 18]",en,14000000,18062279,104,"The Imaginarium, Searchlight Pictures, TSG Entertainment, Garrett Basch Productions, Defender Films, Archer's Mark"
+897087,tt15744298,Freelance,Freelance,2023-10-05,7.5765,6.396,1204,"[28, 35]",en,40000000,9112817,108,"Endurance Media, AGC Studios, Sentient Entertainment, Signature Films, Wideangle Films, Lipsync Productions"
+915523,tt12024308,Wildflower,Wildflower,2023-03-17,7.5636,7.351,131,"[35, 18]",en,0,0,105,"Entertainment One, Hunting Lane Films, Limelight, Morning Moon Productions"
+626332,tt8105234,Flamin' Hot,Flamin' Hot,2023-03-11,7.5387,7.953,865,"[18, 36]",en,0,0,99,"Franklin Entertainment, Searchlight Pictures"
+798362,tt8002382,The Marsh King's Daughter,The Marsh King's Daughter,2023-09-28,7.5333,6.4,423,"[53, 80, 9648]",en,0,0,109,"Black Bear Pictures, Anonymous Content, STXfilms"
+744857,tt16300962,When Evil Lurks,Cuando acecha la maldad,2023-10-05,7.5253,7.164,1547,"[27, 53]",es,0,2090252,100,"Machaco Films, La Puerta Roja, Aramos Cine, Shudder, Cine Argentino, INCAA"
+667216,tt10365998,Infinity Pool,Infinity Pool,2023-01-27,7.5096,6.036,1109,"[27, 878, 53]",en,4500000,5078400,118,"Topic Studios, Elevation Pictures, Film Forge Productions, Hero Squared, Celluloid Dreams, NEON, Téléfilm Canada, Eurimages"
+1337716,,Unification of Japan Gaiden: Yamazaki Ichimon 7 — The Little Romances of the Yamazaki,日本統一外伝 山崎一門７ 小さな恋のヤマザキ,2023-04-25,7.4958,0.0,0,"[28, 80, 18]",ja,0,0,76,Rights Cube
+1062807,tt26684398,SPY x FAMILY CODE: White,劇場版 SPY×FAMILY CODE: White,2023-12-22,7.4266,7.217,681,"[16, 35, 12, 28]",ja,5000000,59629242,110,"WIT STUDIO, CloverWorks, TOHO, Shueisha, TV Tokyo, Shogakukan-Shueisha Productions"
+937249,tt18083578,57 Seconds,57 Seconds,2023-09-29,7.3962,6.164,714,"[53, 878, 28]",en,0,0,99,"Curmudgeon Films, The Avenue Entertainment, R.U. Robot Studios, Highland Film Group, Revelations Entertainment"
+891699,tt15799866,Silent Night,Silent Night,2023-11-30,7.3566,6.142,983,"[28, 53, 80, 18]",en,0,0,104,"Thunder Road, Capstone Group, A Better Tomorrow Films, Lionsgate"
+768362,tt10855768,Missing,Missing,2023-01-19,7.3566,7.386,1340,"[18, 9648, 53]",en,7000000,48767848,111,"Stage 6 Films, Search Party, Bazelevs, Screen Gems"
+762430,tt6906292,Retribution,Retribution,2023-08-23,7.3142,6.504,1416,"[53, 28, 12]",en,20000000,18685751,91,"The Picture Company, Ombra Films, StudioCanal, TF1 Films Production, Studio Babelsberg"
+945937,tt6722400,Fast Charlie,Fast Charlie,2023-12-08,7.2814,6.236,337,"[28, 80, 18]",en,20000000,0,90,"Ashland Hill Media Finance, Daniel Grodnik Productions, Mitchell Welch Productions, Thomasville Pictures, Equitable Media, Streamline Global, Boomtown Media Partners"
+635910,tt1001520,The Last Voyage of the Demeter,The Last Voyage of the Demeter,2023-08-09,7.1994,6.729,2032,"[27, 14]",en,45000000,21600000,119,"Phoenix Pictures, DreamWorks Pictures, Reliance Entertainment, Studio Babelsberg, StoryWorks Productions, Wise Owl Media"
+958006,tt11908172,The Kill Room,The Kill Room,2023-09-14,7.194,5.9,308,"[35, 80]",en,50000000,476375,98,"Yale Productions, Idiot Savant Pictures, Such Content, SuperNova Capital, BK Studios, BondIt Media Capital, Head Gear Films, Metrol Technology, Great Escape, Complex Corp, Sucheta Dreamworks, Slated"
+1020006,tt22041854,Priscilla,Priscilla,2023-10-27,7.187,6.694,1140,"[18, 10749]",en,20000000,30140906,113,"The Apartment Pictures, American Zoetrope"
+1139087,tt28035641,Once Upon a Studio,Once Upon a Studio,2023-09-24,7.8978,8.256,450,"[16, 10751, 14, 18, 35]",en,0,0,9,"Walt Disney Animation Studios, Walt Disney Pictures"
+923939,tt16968450,The Wonderful Story of Henry Sugar,The Wonderful Story of Henry Sugar,2023-09-20,8.4375,7.264,1496,"[14, 12, 18]",en,4000000,0,39,"American Empirical Pictures, Indian Paintbrush"
+643215,tt11210390,Asterix & Obelix: The Middle Kingdom,Astérix & Obélix : L'Empire du Milieu,2023-02-01,9.2082,4.823,1204,"[10751, 35, 12, 14]",fr,72000000,46497678,111,"Les Éditions Albert René, Les Enfants Terribles, Pathé, Trésor Films, Artémis Productions, White and Yellow Films, TF1 Films Production"
+988402,tt24216998,Humanist Vampire Seeking Consenting Suicidal Person,Vampire humaniste cherche suicidaire consentant,2023-10-13,7.6228,7.432,417,"[35, 14, 27]",fr,3000000,97578,91,"Art et essai, h264"
+1016121,tt2316548,Beautiful Disaster,Beautiful Disaster,2023-04-04,8.4116,6.641,916,"[10749, 18, 35]",en,25000000,6850036,96,Voltage Pictures
+1016084,tt21867434,BlackBerry,BlackBerry,2023-02-13,7.8775,7.174,976,"[35, 18, 36]",en,5000000,2600000,120,"Zapruder Films, Rhombus Media, XYZ Films, IPR.VC, Canada Media Fund | Fonds des médias du Canada"
+910571,tt16304446,Fair Play,Fair Play,2023-09-28,7.48,6.357,662,"[18, 53, 10749]",en,0,0,113,"Star Thrower Entertainment, T-Street, MRC"
+1199399,tt30292181,Ecstasis,Ekstāze,2023-12-01,6.9919,2.5,4,"[18, 10749, 35]",lv,0,0,121,Centaur Films
+1049638,tt15893750,Rye Lane,Rye Lane,2023-03-17,7.9953,6.998,264,"[35, 10749]",en,0,1600000,82,"Searchlight Pictures, BBC Film, BFI, DJ Films, Turnover Films"
+455476,tt6528290,Knights of the Zodiac,Knights of the Zodiac,2023-04-27,7.9746,6.285,1334,"[14, 28, 878]",en,60000000,7000000,112,"Stage 6 Films, Toei Animation"
+726759,tt12758060,Tetris,Tetris,2023-03-15,7.2254,7.7,2024,"[53, 36, 18]",en,0,0,118,"Marv, AI Film, Unigram, Cloudy Productions"
+814776,tt17527468,Bottoms,Bottoms,2023-08-25,7.8145,6.751,921,[35],en,11300000,12976079,91,"Brownstone Productions, Orion Pictures"
+1089791,tt26763353,The Trace of Your Lips,La huella de unos labios,2023-06-17,7.4382,4.667,12,"[18, 10749]",es,0,0,81,Mil Nubes-Cine
+832502,tt8637498,The Monkey King,The Monkey King,2023-07-30,7.6886,6.492,366,"[16, 14, 12, 10751, 35]",en,0,0,92,Netflix
+1141868,,Tante Siska,Tante Siska,2023-06-02,6.58,3.0,1,"[18, 10749]",hi,0,0,0,Kelas Bintang
+986070,tt20916568,The Wrath of Becky,The Wrath of Becky,2023-05-26,7.9401,6.463,564,"[28, 27, 53]",en,199507,207118,83,"Post Film, BoulderLight Pictures, Media Finance Capital, RainMaker Films, Yale Productions"
+552688,tt6968614,The Mother,The Mother,2023-05-04,6.9878,6.611,1472,"[28, 53]",en,0,0,115,"Vertigo Entertainment, Nuyorican Productions, Marc Evans Productions"
+1002185,tt21940010,A Million Miles Away,A Million Miles Away,2023-09-08,8.1092,7.632,553,"[18, 36]",en,0,0,122,"Select Films, Redrum, Amazon MGM Studios"
+1201676,tt23856732,Rioja: The Land of a Thousand Wines,"Rioja, la tierra de los mil vinos",2023-11-10,6.8234,8.0,1,[99],es,0,0,96,"Morena Films, Gobierno de La Rioja, La Rioja Film Commission"
+961268,tt26350277,Ballerina,발레리나,2023-10-06,6.952,7.026,741,"[28, 53]",ko,0,0,93,Climax Studios
+926008,tt17007120,The Beanie Bubble,The Beanie Bubble,2023-07-21,6.8044,6.402,164,"[35, 18]",en,0,0,110,"Imagine Entertainment, Apple Studios"
+1081400,tt26569323,The Mill,The Mill,2023-10-09,6.7914,5.752,103,"[878, 27]",en,0,0,106,"20th Digital Studio, Altar Rock Pictures, Death Ground, WTP Pictures, RELevent Productions"
+798021,tt14227048,Family Switch,Family Switch,2023-11-30,6.7864,6.363,822,"[35, 14, 10751]",en,0,0,106,"Linden Entertainment, Grey Matter Productions, Wonderland Sound and Vision"
+779816,tt11068094,White Bird,White Bird,2023-10-25,6.7085,7.845,248,"[18, 10752]",en,20000000,8799528,121,"Participant, Mandeville Films, 2DUX², Kingdom Story Company, Lionsgate, Media Capital Technologies"
+996154,tt15895490,Black Lotus,Black Lotus,2023-04-12,6.6913,6.471,205,"[28, 80, 9648, 53]",en,0,0,93,"Capstone Pictures, Interstellar Pictures, Tom de Mol Productions"
+1128712,,Blue Flower,Neelo Phool,2023-03-14,6.6713,0.0,0,[],ne,0,0,40,
+1075794,tt5755238,Leo,Leo,2023-11-17,6.6665,7.3,1400,"[16, 35, 10751]",en,0,0,102,"Happy Madison Productions, Animal Logic"
+1186957,tt9900816,The Velveteen Rabbit,The Velveteen Rabbit,2023-11-21,6.6355,6.87,77,"[16, 10751, 14]",en,0,0,44,Magic Light Pictures
+1049443,,Dead Flies,Dead Flies,2023-03-25,6.6101,0.0,0,[18],pt,0,0,0,
+943134,tt16606592,The Animal Kingdom,Le Règne animal,2023-10-04,6.5884,6.943,970,"[12, 18, 878]",fr,15200000,9138503,127,"StudioCanal, Nord-Ouest Films, France 2 Cinéma, Artémis Productions, Shelter Prod"
+912916,tt11951276,The Other Zoey,The Other Zoey,2023-10-19,6.5761,6.962,506,"[10749, 18, 35]",en,0,168000,91,"GulfStream Pictures, Wattpad"
+961323,tt19500164,Nimona,Nimona,2023-06-23,6.5404,7.854,1495,"[16, 10751, 14, 12, 878, 28]",en,0,0,99,"Annapurna Pictures, DNEG"
+890771,tt10279472,The Black Demon,The Black Demon,2023-04-26,6.5373,5.889,729,"[53, 27]",en,0,0,101,"Mucho Mas Media, Silk Mass, The Avenue Entertainment, Highland Film Group"
+1058699,tt19853258,STILL: A Michael J. Fox Movie,STILL: A Michael J. Fox Movie,2023-01-20,6.4896,7.785,253,[99],en,0,0,95,Concordia Studio
+852096,tt7798604,We Have a Ghost,We Have a Ghost,2023-02-24,6.4687,6.428,717,"[27, 35]",en,0,0,127,Temple Hill Entertainment
+1189884,,Hölderlin’s Echo,Hölderlins Echo,2023-10-19,6.4592,0.0,0,"[99, 16]",de,0,0,89,Meyer & Rall Animation Oberndorf
+1065412,,Cold & Sara,Cold & Sara,2023-01-20,6.4567,0.0,0,[18],en,0,0,11,Cascadia Films
+790459,tt13968674,Fingernails,Fingernails,2023-10-27,6.4367,5.927,234,"[10749, 878, 18]",en,0,0,113,"Dirty Films, FilmNation Entertainment"
+939335,tt17663876,Muzzle,Muzzle,2023-09-29,6.418,6.496,371,"[28, 53, 10770]",en,0,7807,100,"Highland Film Group, Broken Open Pictures, Slow Burn, Studio507, Bonfire Legend"
+809787,tt13923456,Mafia Mamma,Mafia Mamma,2023-04-13,6.3342,6.077,331,"[35, 80, 28]",en,41000000,3900000,101,"Idea(L), Vocab Films, New Sparta Films, Ingenious Media, Lipsync Productions, Cornerstone Films"
+1196656,tt30012687,Sugar Baby,Sugar Baby,2023-11-24,6.3191,5.2,10,[10749],tl,0,0,114,Vivamax
+866463,tt13274016,Reptile,Reptile,2023-09-29,6.3163,6.7,1282,"[80, 9648, 53, 18]",en,0,0,136,Black Label Media
+929569,tt16023442,World's Best,World's Best,2023-06-23,6.3149,6.25,22,"[10402, 10751, 35]",en,0,0,101,Walt Disney Pictures
+1153470,tt27989255,The Last Spark of Hope,W nich cała nadzieja,2023-11-24,6.3105,5.889,81,"[18, 878]",pl,0,0,88,K&K Film Selekt
+878361,tt12226632,Big George Foreman,Big George Foreman,2023-04-27,6.2946,7.631,385,"[36, 18]",en,32000000,3800000,129,"Mandalay Pictures, Affirm Films"
+1181678,tt27391124,¿Quieres ser mi hijo?,¿Quieres ser mi hijo?,2023-09-21,6.2661,8.451,371,"[35, 10749]",en,0,0,100,MarVista Entertainment
+1059811,tt25471950,Flora and Son,Flora and Son,2023-09-21,6.2496,6.916,237,"[10402, 35, 18]",en,0,0,97,"Likely Story, FilmNation Entertainment, Fifth Season, Distressed Films, Treasure Entertainment"
+1058694,tt14570440,Radical,Radical,2023-10-19,6.1909,8.338,514,[18],es,10000000,21761164,125,"3Pas Studios, Epic, The Lift, ViX"
+736769,tt9873892,They Cloned Tyrone,They Cloned Tyrone,2023-06-14,6.1861,6.558,808,"[35, 878, 9648]",en,47000000,0,122,"MACRO, Made With Love Media"
+1056177,tt19246408,The Nightingale of Bursa,Bursa Bülbülü,2023-01-13,6.1727,6.538,52,"[35, 10402]",tr,0,0,121,BKM
+897160,tt22505214,Brave Citizen,용감한 시민,2023-10-25,6.171,7.569,167,"[28, 18, 35]",ko,0,2116112,112,"Studio N, Oscar 10 Studio, Vol Media"
+1123093,tt29033964,Diary of a Wimpy Kid Christmas: Cabin Fever,Diary of a Wimpy Kid Christmas: Cabin Fever,2023-12-07,6.1118,6.7,106,"[16, 35, 10751]",en,0,0,64,"Walt Disney Pictures, Bardel Entertainment"
+1151534,tt15789472,Nowhere,Nowhere,2023-09-29,6.4645,7.3,1621,"[53, 18]",es,0,0,108,Rock & Ruz
+900379,tt26440619,Afire,Roter Himmel,2023-04-20,6.0806,6.757,268,"[18, 10749, 35]",de,0,2147526,103,"Schramm Film, ZDF, ARTE"
+964960,tt19760052,The Taste of Things,La Passion de Dodin Bouffant,2023-11-08,6.0735,7.086,417,"[10749, 18]",fr,6500000,5970753,135,"Curiosa Films, France 2 Cinéma, uMedia, Gaumont"
+937746,tt14225838,Io Capitano,Io capitano,2023-09-07,6.0502,7.774,851,"[12, 18]",it,13272819,0,121,"Archimede, RAI Cinema, Tarantula, Pathé, Logical Content Ventures"
+1089654,tt27922374,Chang'an,长安三万里,2023-07-02,6.0212,7.642,67,"[16, 36]",zh,0,252520750,168,Light Chaser Animation Studios
+912480,tt22207786,Red Rooms,Les Chambres rouges,2023-08-11,6.0001,7.102,536,"[53, 80]",fr,0,147552,118,Némésis Films
+1118741,,Fallen Aliens,Fallen Aliens,2023-05-03,5.9892,0.0,0,[],tl,0,0,18,"Sinesibol, Reyalidad Films, Dogdog Productions, Recto Pictures"
+808396,tt14270702,God Is a Bullet,God Is a Bullet,2023-06-22,5.9629,6.251,299,"[53, 28, 80, 27]",en,0,0,155,"Patriot Pictures, Itaca Films, Lost Winds Entertainment, XYZ Films"
+1231914,,Female Workers: Romance at Work 3,여직원들 : 직장 연애사 3,2023-11-25,6.3973,4.0,1,[10749],ko,0,0,62,
+987917,tt18394190,Old Dads,Old Dads,2023-10-20,6.6554,6.193,491,[35],en,0,0,102,"All Things Comedy, Miramax, All of Us Productions"
+864168,tt15268244,Joy Ride,Joy Ride,2023-06-22,6.4542,6.516,509,[35],en,20000000,15800000,94,"Lionsgate, Point Grey Pictures, Red Mysterious Hippo"
+942922,tt18079362,80 for Brady,80 for Brady,2023-02-03,6.6085,6.179,201,"[35, 18]",en,28000000,29637811,98,"199 Productions, Watch This Ready, Fifth Season, Tempesta Films"
+1139377,tt25434396,The Spider's Web,La Telaraña,2023-04-27,5.039,0.0,0,"[80, 18, 53]",es,0,0,14,The Why Not Collective
+972230,tt20879602,Maybe I Do,Maybe I Do,2023-01-27,6.5758,5.457,289,"[35, 10749, 18]",en,7500000,4393504,95,"Fifth Season, Vincent Newman Entertainment"
+1232221,,Mother-in-law in Love With Son-in-law 4,사위 사랑은 장모 4,2023-12-26,6.9283,4.0,1,[10749],ko,0,0,71,
+845111,tt12672620,The Three Musketeers: Milady,Les Trois Mousquetaires : Milady,2023-12-13,6.6788,6.376,864,"[12, 28, 18]",fr,39000000,21730766,115,"Pathé, M6 Films, Constantin Film, ZDF, DeAPlaneta, uMedia, Chapter 2"
+1076487,tt16527824,Warhorse One,Warhorse One,2023-06-30,6.0331,7.22,345,"[28, 10752, 18]",en,0,0,125,Operator Films (US)
+1155770,tt28486633,The Pigeon Tunnel,The Pigeon Tunnel,2023-10-20,6.9651,6.705,39,[99],en,0,0,92,"The Ink Factory, Fourth Floor Productions, Storyteller Productions, Jago Films, 127 Wall, The Ink Factory"
+1192548,tt27558577,Hannah Waddingham: Home for Christmas,Hannah Waddingham: Home for Christmas,2023-11-21,6.664,6.119,21,[10402],en,0,0,44,"Done+Dusted, Done+Dusted"
+717980,tt12573454,Sharper,Sharper,2023-02-10,6.2779,6.852,721,"[80, 53]",en,0,0,115,"A24, Picturestart, fortysixty, G&T Productions"
+1056360,tt23561236,American Fiction,American Fiction,2023-11-10,6.7082,7.249,1435,"[35, 18]",en,16000000,22483370,117,"MRC, T-Street, 3 Arts Entertainment, Almost Infinite"
+919207,tt22507524,12.12: The Day,서울의 봄,2023-11-22,6.0325,7.581,154,"[18, 53, 28, 10752, 36, 80]",ko,0,0,142,Hive Media Corp
+781732,tt13751694,Animal,Animal,2023-12-01,6.6164,6.14,210,"[28, 80, 18]",hi,13000000,108300000,201,"T-Series, Bhadrakali Pictures, ST Film"
+844417,tt6722802,Marlowe,Marlowe,2023-02-15,6.0673,5.72,448,[80],en,20000000,6262663,109,"Parallel Films, H2L Media Group, Nickel City Pictures, StoryBoard Media, Davis Films, Aperture Media Partners, Elipsis Capital, Jeff Rice Films, The Foley Lab, Fís Éireann/Screen Ireland, Parallel Film Productions"
+845659,tt12965390,Perfect Addiction,Perfect Addiction,2023-02-16,5.9383,6.779,341,"[18, 10749]",en,0,143705,97,"Constantin Film, JB Pictures, Spark Productions"
+862968,tt15257160,Pain Hustlers,Pain Hustlers,2023-10-20,6.6937,6.636,821,[18],en,0,0,122,"Grey Matter Productions, Wychwood Media"
+459003,tt6685538,Mavka: The Forest Song,Мавка: Лісова пісня,2023-03-02,5.4649,7.165,862,"[16, 12, 10751, 14]",uk,5000000,17974964,99,"Animagrad Animation Studio, 3Beep, FILM.UA Group, Ukrainian State Film Agency, B-Water Animation Studios"
+1027073,tt15782690,In the Land of Saints and Sinners,In the Land of Saints and Sinners,2023-10-06,5.5737,6.437,646,"[28, 53, 80]",en,0,0,106,"Facing East Entertainment, Jumpy Cow Pictures, Merlin Films, Prodigal Films, Bleiberg Entertainment, Saga Film, Davis Films"
+968868,tt39318020,Pretty Guardian Sailor Moon Cosmos the Movie Part 1,劇場版 美少女戦士セーラームーンCosmos 前編,2023-06-09,5.4658,7.372,74,"[16, 28, 12, 14, 10749]",ja,0,0,80,"Toei Animation, Studio Deen, Toei Company, Kodansha, King Records, Bandai"
+1160164,tt28814949,TAYLOR SWIFT | THE ERAS TOUR,TAYLOR SWIFT | THE ERAS TOUR,2023-10-13,5.4573,8.17,537,[10402],en,15000000,261656269,169,"Taylor Swift Productions, Silent House Productions"
+1115447,tt18377528,Isósceles,Isósceles,2023-03-03,5.4522,8.2,5,[18],es,0,0,0,"Antídoto Films, La Dalia Films, Persons Films, Producciones La Cochera, Producciones Monas, Sierra Gador"
+1139979,tt28094412,The Wonderful World of Mickey Mouse: Steamboat Silly,The Wonderful World of Mickey Mouse: Steamboat Silly,2023-07-28,5.4159,6.917,42,"[16, 35, 10751]",en,0,0,9,Disney Television Animation
+830764,tt14145436,Pet Sematary: Bloodlines,Pet Sematary: Bloodlines,2023-09-23,5.3943,5.559,444,[27],en,0,0,87,"Paramount Players, di Bonaventura Pictures"
+1134055,tt13039008,Kill Shot,Kill Shot,2023-08-15,5.3794,8.0,227,[28],en,0,0,93,"Pixium Film Group, Speed Merchant Productions, Convoke Media"
+1064024,tt24870072,Locked In,Locked In,2023-11-01,5.3774,5.237,308,[53],en,0,0,96,"Neon Films, Gaumont"
+734002,tt10651230,The Peasants,Chłopi,2023-10-13,5.3755,7.5,170,"[16, 36, 18]",pl,7475000,10064347,115,"Breakthru Films, ArtShot, DigitalKraft, CANAL+ Polska, Narodowe Centrum Kultury, Mazowiecki Instytut Kultury, SKP Ślusarek Kubiak Pieczyk"
+736790,tt14923260,Chupa,Chupa,2023-04-07,5.3606,6.28,384,"[12, 14, 10751]",en,0,0,98,"26th Street Pictures, Pimienta Films"
+1154598,tt28477867,LEGO Marvel Avengers: Code Red,LEGO Marvel Avengers: Code Red,2023-10-26,5.3528,6.5,164,"[16, 28, 10751]",en,0,0,48,"Atomic Cartoons, Marvel Studios, The LEGO Group"
+586810,tt26915336,Mars Express,Mars Express,2023-11-22,5.3241,7.467,586,"[16, 878, 53]",fr,7900000,1455713,89,"Gébéka Films, Je suis bien content, Les Productions de la Plume, Amopix, France 3 Cinéma, Everybody on Deck, ev.l prod, Shine Conseils"
+1046032,tt28863512,The Bad Guys: A Very Bad Holiday,The Bad Guys: A Very Bad Holiday,2023-11-29,5.3156,6.503,178,"[16, 35, 10751, 28]",en,0,0,26,DreamWorks Animation Television
+988078,tt21245882,Through My Window: Across the Sea,A través del mar,2023-06-23,5.3121,6.579,982,"[10749, 18, 35]",es,0,0,110,Nostromo Pictures
+931260,,Drifting Clouds,Nubes pasajeras,2023-04-06,5.3096,0.0,0,[10749],es,0,0,15,
+862552,tt13141250,The Ritual Killer,The Ritual Killer,2023-03-09,5.3058,5.819,379,"[9648, 53, 28, 18]",en,7000000,0,92,"Wonderfilm Media, Black Diamond Films"
+931102,tt15430628,Ride On,龙马精神,2023-04-07,5.2903,7.152,428,"[28, 35, 18]",zh,0,36232675,126,"Alibaba Pictures Group, Hairun Pictures Company, Fosun Pictures, Hengdian Entertainment, Golden Network Asia, China Film Group Corporation"
+1172676,tt28912885,Poison,Poison,2023-09-29,5.2654,6.846,637,"[35, 18, 53]",en,0,0,17,"American Empirical Pictures, Indian Paintbrush"
+1116355,,Just fine,Helt grei,2023-04-24,5.2569,0.0,0,[],no,0,0,3,
+1150394,tt28283972,La Leyenda de los Chaneques,La Leyenda de los Chaneques,2023-07-14,5.2495,8.353,272,"[16, 35, 10751, 27]",es,1100000,0,89,Ánima Estudios
+703451,tt12823454,Your Place or Mine,Your Place or Mine,2023-02-10,5.2449,6.251,890,"[10749, 35]",en,0,0,109,"Hello Sunshine, Aggregate Films, Lean Machine"
+1072371,tt15428940,Jules,Jules,2023-08-10,5.2301,7.109,415,"[35, 878, 18]",en,0,2000000,87,"Big Beach, ADI, Inner Child Productions"
+1143319,tt28182736,Puppy Love,Puppy Love,2023-08-22,5.2199,7.003,367,"[35, 10749]",en,0,0,106,"BuzzFeed Studios, Lionsgate"
+829051,tt8373206,About My Father,About My Father,2023-05-25,5.2199,6.048,438,[35],en,29100000,18167819,90,"Lionsgate, Depth of Field, Media Capital Technologies"
+958196,tt14781036,Inside,Inside,2023-03-09,5.2168,5.669,554,"[53, 18]",en,0,170000,106,"A Private View, Heretic, Schiwago Film, MMC Movies, BNP Paribas Fortis, ERT"
+800787,tt14153080,A Good Person,A Good Person,2023-03-23,5.2046,7.007,459,[18],en,0,3101256,128,"Killer Films, Elevation Pictures"
+1065460,,To Fall,Fallen,2023-01-20,5.1948,2.0,1,[16],en,0,0,14,
+1136736,tt27989067,Lust Stories 2,Lust Stories 2,2023-06-29,5.1942,5.6,61,"[18, 10749]",hi,0,0,132,"RSVP Movies, Flying Unicorn Entertainment"
+1034055,tt21810762,The Jungle Bunch: Operation Meltdown,Les As de la jungle 2 : Opération tour du monde,2023-08-16,5.1921,7.019,26,"[16, 12, 35, 10751]",fr,0,8870834,89,"TAT Productions, SND, M6 Films, France 3 Cinéma"
+1077280,tt27116016,Die Hart,Die Hart,2023-02-22,5.1911,5.912,532,"[35, 28, 53]",en,0,0,84,HartBeat Productions
+1052752,tt7979692,Repeater,Repeater,2023-04-04,5.1829,4.2,6,"[28, 53]",en,0,0,106,
+1200451,tt28612478,American Santa,American Santa,2023-06-16,5.1491,0.0,0,[99],en,0,0,24,Loop Filmworks
+960251,tt2542852,Downtown Owl,Downtown Owl,2023-06-08,5.1396,5.452,52,"[35, 18]",en,0,0,88,"TPC, Lucky 13 Productions, LSG Productions, Esme Grace Media, Kill Claudio Productions"
+1060497,tt18337836,Imam,إمام Pemimpin,2023-03-02,5.1388,0.0,0,"[80, 18, 53]",ms,0,0,0,Alkahfi Pictures Sdn Bhd
+723347,tt12579470,Robots,Robots,2023-04-26,5.1369,5.5,266,"[35, 878, 10749, 14]",en,0,0,93,"Company Films, Robots Filmproduktion, Road Film, RocketScience, Elevated Films"
+878375,tt13929998,On a Wing and a Prayer,On a Wing and a Prayer,2023-03-28,5.1247,5.9,133,[18],en,18000000,0,102,"Metro-Goldwyn-Mayer, LightWorkers Media, Autumn Bailey Entertainment"
+1134929,,Verwässerte Spuren,Verwässerte Spuren,2023-05-07,4.7376,0.0,0,[80],de,0,0,0,
+1057491,tt23806182,Naughty,Непослушная,2023-02-14,5.0978,6.3,114,[18],ru,0,0,109,"SSB Films, Okko"
+866413,tt14826022,You People,You People,2023-01-20,5.0942,5.603,812,"[10749, 35]",en,0,0,117,"Khalabo Ink Society, Misher Films, Strong Baby Productions"
+1165487,tt28663201,Marvel Studios Assembled: The Making of the Guardians of the Galaxy Vol. 3,Marvel Studios Assembled: The Making of the Guardians of the Galaxy Vol. 3,2023-09-12,5.0846,6.389,18,[99],en,0,0,58,Marvel Studios
+940241,tt16496386,97 Minutes,97 Minutes,2023-06-09,5.0748,4.7,108,"[28, 53, 18, 10770]",en,7000000,0,93,"Black Hangar Studios, Black Lab, Buffalo 8 Productions, Lighthouse Pictures, Media Finance Capital, ORWO Family, Orwo Studios (US)"
+1105272,tt28862062,The Fall,Krytis,2023-03-24,5.0445,0.0,0,[],lt,0,0,22,
+1101410,tt22208480,My Apologies,Özür Dilerim,2023-04-14,5.0432,4.8,20,[35],tr,0,0,110,25 Film
+845783,tt14030816,Baghead,Baghead,2023-12-28,4.998,6.51,566,[27],en,0,6691851,95,"The Picture Company, Studio Babelsberg, StudioCanal UK, StudioCanal"
+933419,tt15339570,Champions,Champions,2023-03-09,4.9951,6.698,519,"[35, 18]",en,0,9263009,124,"Gold Circle Films, Focus Features"
+887870,tt15737898,Blue Giant,BLUE GIANT,2023-02-17,4.9927,7.802,101,"[16, 18, 10402]",ja,0,0,120,"NUT, TOHO"
+676581,tt12254200,The Island,Insula,2023-06-07,4.988,6.5,4,"[16, 18, 10402]",ro,0,0,85,"Aparte Film, Take Five, Komadoli Studio, Special Touch Studios, Amopix, Minds Meet"
+858408,tt15334430,Dog Gone,Dog Gone,2023-01-12,4.9706,6.226,206,"[10751, 12, 18]",en,0,0,95,"Blackjack Films, Story Ink"
+889675,tt15768848,The Pod Generation,The Pod Generation,2023-08-11,4.965,5.993,274,"[878, 35, 10749]",en,0,0,110,"Quad Productions, SCOPE Pictures, BeTV, Proximus, RTBF, Echo Studio, Benuts, Aden Film, Multiversx, Magical Thinking Pictures, mk2 Films"
+1025491,tt20420628,Freud's Last Session,Freud's Last Session,2023-12-22,4.9521,6.6,192,[18],en,10000000,1697993,109,"WestEnd Films, CAA Media Finance, 14 Sunset, LB Entertainment, Last Session Productions, Traveling Picture Show Company, M.Y.R.A. Entertainment, Subotica, Fís Éireann/Screen Ireland"
+1075536,tt26734145,Suki,Suki,2023-02-24,4.9297,4.6,12,[18],tl,0,0,111,"Viva Films, Vivamax"
+1021337,tt21929372,Ready Cash,Ready Cash,2023-01-01,4.9132,0.0,0,[],en,0,0,0,
+986054,tt21232992,Theater Camp,Theater Camp,2023-07-13,4.9062,6.465,217,[35],en,5000000,4400000,93,"Gloria Sanchez Productions, Topic Studios, Picturestart"
+964592,tt8209702,Sleep,잠,2023-09-06,4.8999,6.721,262,"[27, 9648, 53]",ko,0,11033636,94,"Lewis Pictures, Lotte Entertainment, BY4M Studio"
+676727,tt5822848,The Inventor,The Inventor,2023-09-15,4.8835,6.417,30,"[16, 18, 10751, 36]",en,10000000,2037563,92,"Foliascope, Leo & King, Curiosity Studio, Aerial Contrivance Workshop, SIE Films, Blue Fox Entertainment, Former Prodigy Media, Slated, Leveller Media, Tip-Top Productions, Carte Blanche, Moo Studios, Curiosity Rights, The Exchange"
+1144202,,Ayam Kampus,Ayam Kampus,2023-06-10,4.876,0.0,0,"[18, 10749]",io,0,0,0,"Kelas Bintang, Karya Bintang Bersama"
+913673,tt14537248,Nefarious,Nefarious,2023-04-14,4.874,6.727,538,"[27, 18]",en,3000000,5400000,98,"Believe Entertainment, Soli Deo Gloria Releasing"
+647250,tt11040844,The Machine,The Machine,2023-05-25,4.8518,5.762,225,"[35, 28, 80]",en,0,0,112,"Shaken, Not Stirred Productions, Balkanic Media, Legendary Pictures, Uh Hundred Percent, Levity Productions, Screen Gems"
+739986,tt2353868,True Spirit,True Spirit,2023-01-26,4.8336,7.0,272,"[12, 18, 36]",en,0,0,109,"Martin Chase Productions, Resonate Entertainment, Sunstar Entertainment"
+1063879,tt26744289,Infested,Vermines,2023-12-27,4.8278,6.5,624,"[27, 53]",fr,0,2110014,106,"My Box Films, Tandem, France Télévisions, Impact Film, Cinécap 6, Cinéaxe 5, Cofimage 34, SG Image 2022, Indéfilms 12"
+869612,tt15342244,Master Gardener,Master Gardener,2023-05-19,4.8197,6.01,353,"[18, 80, 9648, 53]",en,4100000,1506008,111,"Kojo Studios, Ottocento Films, Flickstar, Northern Lights"
+1163258,tt23849204,12th Fail,12वीं फेल,2023-08-11,6.0962,7.921,272,[18],hi,2400000,37231,146,"Vidhu Vinod Chopra Productions, Zee Studios"
+620705,tt5264838,Crater,Crater,2023-05-12,6.0641,6.584,302,"[878, 28, 12, 10751]",en,0,0,104,"Walt Disney Pictures, 21 Laps Entertainment"
+805320,tt14400246,Bird Box Barcelona,Bird Box Barcelona,2023-07-14,4.9713,5.916,877,"[27, 878, 53]",es,19800000,0,112,"Nostromo Pictures, Chris Morgan Productions, Dylan Clark Productions"
+942199,tt13130024,Simulant,Simulant,2023-03-29,5.0752,5.928,265,"[878, 53]",en,0,53095,95,"Wango Films, Myriad Pictures, Particular Crowd, Mongrel Media, TPC"
+968870,tt28284638,Pretty Guardian Sailor Moon Cosmos the Movie Part 2,劇場版 美少女戦士セーラームーンCosmos 後編,2023-06-30,4.7845,7.956,57,"[16, 12, 14, 10749]",ja,0,524551,80,"Toei Animation, Studio Deen, Toei Company, Kodansha, King Records, Bandai"
+823452,tt1856080,The Boys in the Boat,The Boys in the Boat,2023-12-25,5.4744,7.238,381,"[18, 36]",en,40000000,54401583,123,"Smokehouse Pictures, Spyglass Media Group, Amazon MGM Studios"
+1026227,tt21800162,There's Still Tomorrow,C'è ancora domani,2023-10-26,5.2351,8.066,1560,"[18, 35, 36]",it,9000000,50121593,118,"Wildside, Vision Distribution"
+1075519,tt15829724,The Locksmith,The Locksmith,2023-02-03,4.8373,5.868,110,"[53, 9648, 28, 80, 18]",en,0,0,91,"Chicken Soup for the Soul Entertainment, Screen Media Films, Arclight Films"
+999644,tt21276878,You Are So Not Invited to My Bat Mitzvah,You Are So Not Invited to My Bat Mitzvah,2023-08-18,5.5734,6.476,541,"[35, 18]",en,0,0,103,"Happy Madison Productions, Alloy Entertainment"
+1046090,tt29319990,"The Pig, the Snake and the Pigeon",周處除三害,2023-10-06,5.2534,7.307,282,"[80, 18, 53]",zh,0,91608950,134,An Attitude Production
+886921,tt27651767,Leader: Amie Bangladesh,Leader - আমিই বাংলাদেশ,2023-04-20,4.1895,0.0,0,[28],bn,0,0,0,Bengal Multimedia Ltd
+326316,tt2071590,Spinning Gold,Spinning Gold,2023-03-31,5.0586,5.45,50,"[10402, 18]",en,27000000,66284,137,"Hero Entertainment Group, The Boardwalk Entertainment Company, Blue Rider Pictures, Atlantic Films, Bay Point Media, Capstone Pictures, Hero Partners, Howling Wolf Productions"
+862557,tt8051894,The Hill,The Hill,2023-08-18,5.3961,7.639,321,"[36, 18]",en,0,7600000,121,"RainMaker Films, Reserve Entertainment, Vitamin A Films, Rescue Dog Productions"
+787781,tt13405810,Quiz Lady,Quiz Lady,2023-09-09,5.2583,6.693,335,[35],en,0,0,100,"20th Century Studios, Artists First, Gloria Sanchez Productions"
+936059,tt16491414,The Naughty Nine,The Naughty Nine,2023-11-09,5.5796,6.3,94,"[10751, 12, 35, 10770, 80]",en,32000000,0,83,"Poutine Productions, Disney Branded Television"
+866346,tt14827638,The Retirement Plan,The Retirement Plan,2023-08-24,5.8759,5.81,348,"[28, 35, 80]",en,0,0,103,"Darius Films, Productivity Media, Falling Forward Films, Saturn Films"
+957314,tt21979910,The Passenger,The Passenger,2023-08-04,5.1009,6.471,223,"[18, 53]",en,0,0,98,Blumhouse Productions
+838082,,Dano Lunático,Dano Lunático,2023-03-07,4.0857,0.0,0,[18],pt,1500,200,8,Pear Production
+964819,tt13149356,99 Moons,99 Moons,2023-04-27,4.6181,4.8,40,[18],de,0,0,110,"SRG SSR, SRF, Zodiac Pictures"
+984249,tt14670094,Ruthless,Ruthless,2023-12-14,4.787,6.4,149,"[28, 53]",en,0,0,93,Premiere Entertainment Group
+1096369,tt26520932,Wild Life,Wild Life,2023-04-14,5.5731,7.133,15,[99],en,0,0,93,"National Geographic, Little Monster Films, National Geographic Documentary Films"
+1103825,tt12519802,War of the Worlds: The Attack,War of the Worlds: The Attack,2023-04-21,5.1924,4.917,212,"[878, 9648, 53]",en,0,0,87,"Doorbell Productions, Lola's Productions, Seeon, Elite Filmes"
+1003580,tt22769820,Legion of Super-Heroes,Legion of Super-Heroes,2023-02-07,5.712,6.373,229,"[16, 878, 28]",en,0,0,84,"Warner Bros. Animation, DC"
+296271,tt9663168,The Devil Conspiracy,The Devil Conspiracy,2023-01-13,4.6221,6.439,491,"[27, 14, 878, 53]",en,0,0,111,"Czech Anglo Pictures, Third Day Production, MBM3 Films"
+1121116,tt27658815,"Maggie Simpson in ""Rogue Not Quite One""","Maggie Simpson in ""Rogue Not Quite One""",2023-05-03,5.7286,5.7,72,"[16, 10751, 878, 35]",en,0,0,5,"Gracie Films, 20th Television Animation"
+800301,tt13430858,What's Love Got to Do with It?,What's Love Got to Do with It?,2023-01-26,5.2301,6.085,247,"[10749, 35]",en,0,10898395,109,"Working Title, Instinct Productions, StudioCanal"
+1010928,tt21638298,Wingwomen,Voleuses,2023-11-01,4.9728,6.126,526,"[28, 35, 18]",fr,0,0,114,Gaumont
+1087040,tt26739529,Money Shot: The Pornhub Story,Money Shot: The Pornhub Story,2023-03-15,5.027,5.733,369,[99],en,0,0,95,Jigsaw Productions
+1370756,,Sekar,Sekar,2023-10-27,4.3628,8.5,2,[18],id,115,0,5,"Sinemarolas, Jingga Films"
+985617,tt24068064,Reality,Reality,2023-06-02,4.8403,6.418,631,"[18, 53]",en,0,0,83,"In The Cut Films, Fit Via Vi, Seaview Productions, Cinereach, Burn These Words Films, Tanbark Pictures, 2 SQ FT"
+1236814,,Swapping Workshop for Middle-aged Couples,중년부부 스와핑 워크샵,2023-04-21,4.6112,9.0,1,[10749],ko,0,0,69,
+1081662,tt17202164,Appendage,Appendage,2023-03-11,5.9111,5.672,186,[27],en,0,0,94,"Fever Dream Studios, 20th Digital Studio"
+1169401,,Spiegel,Spiegel,2023-09-23,3.7829,0.0,0,[99],nl,0,0,25,Interakt Productions
+830896,tt11820950,The Portable Door,The Portable Door,2023-03-23,5.1991,6.505,293,"[14, 12, 35]",en,0,0,116,"The Jim Henson Company, Story Bridge Films, MEP Capital, Stan"
+1027159,tt22192398,LUPIN THE 3rd vs. CAT'S EYE,ルパン三世VSキャッツ・アイ,2023-04-20,5.0896,6.161,56,"[16, 28, 12, 35, 80]",ja,0,0,92,TMS Entertainment
+1124194,,Unlatched,Entreaberta,2023-06-12,3.9795,0.0,0,"[18, 10749]",pt,10,0,6,
+979097,tt19864828,Memory,Memory,2023-12-22,5.5752,7.034,223,[18],en,0,313000,104,"Teorema, MUBI, Case Study Films, Screen Capital"
+1017066,tt21249656,Heaven in Hell,Heaven in Hell,2023-02-10,4.6651,6.572,90,"[18, 10749]",pl,0,2318915,119,"Ekipa, Monolith Films, Dreamsound"
+1211979,tt30253936,If You Are the One 3,非诚勿扰3,2023-12-30,2.9136,5.05,20,"[35, 10749, 878]",zh,0,0,119,
+977223,tt18257464,Polite Society,Polite Society,2023-04-27,4.7838,6.3,236,"[35, 28, 18]",en,0,0,104,Working Title
+1085103,tt17219484,Clock,Clock,2023-03-28,4.5315,5.597,279,"[27, 53]",en,0,0,92,20th Digital Studio
+1565636,,あの夏の美少女 猫宮あすか,あの夏の美少女 猫宮あすか,2023-07-25,4.5272,0.0,0,[],ja,0,0,120,Air Control
+523607,tt5535276,Maestro,Maestro,2023-11-22,4.5045,6.236,877,"[18, 10749, 10402]",en,80000000,300000,129,"Amblin Entertainment, Fred Berner Films, Sikelia Productions, Lea Pictures"
+986843,tt18072882,Northern Comfort,Northern Comfort,2023-08-09,4.5017,5.4,75,[35],is,0,186419,97,"Netop Films, One Two Films, Good Chaos, Film4 Productions, ZDF, ARTE, ARTE, RÚV"
+1125076,,Waterlogged,Waterlogged,2023-03-04,4.4982,0.0,0,[18],en,550,0,19,Mumble Town Studio
+1127734,tt23905768,The Tree,Treet,2023-06-07,4.4967,0.0,0,[35],no,0,0,14,Tagline
+1128604,tt27865284,Snoopy Presents: One-of-a-Kind Marcie,Snoopy Presents: One-of-a-Kind Marcie,2023-08-17,4.483,7.986,37,"[16, 10751, 35]",en,0,0,39,"WildBrain Studios, Charles M. Schulz Creative Associates"
+872954,tt8593824,The Old Way,The Old Way,2023-01-06,4.4789,5.75,306,"[28, 18, 37]",en,0,0,95,"Intercut Capital, Saturn Films, Tri-Fold Pictures, EchoWolf Productions, Capstone Studios"
+939338,tt22360682,Epic Tails,Pattie et la colère de Poséidon,2023-01-25,4.4737,6.801,136,"[16, 12, 14, 10751, 35]",fr,0,4834952,95,"TAT Productions, Apollo Films, France 3 Cinéma, France Télévisions, Canal+, CNC, Sacem, Kinology"
+675531,tt9204328,Dark Harvest,Dark Harvest,2023-10-11,4.4666,6.015,329,"[27, 14, 53]",en,0,0,96,"Matt Tolmach Productions, Metro-Goldwyn-Mayer"
+729854,tt13086266,Concrete Utopia,콘크리트 유토피아,2023-08-09,4.4639,6.861,318,"[53, 28]",ko,0,28900000,130,"Climax Studios, BH Entertainment"
+555285,tt9185206,"Are You There God? It's Me, Margaret.","Are You There God? It's Me, Margaret.",2023-03-29,4.4528,7.146,539,"[35, 18]",en,30000000,21800000,106,"Gracie Films, Lionsgate"
+998022,tt26612950,The Teachers' Lounge,Das Lehrerzimmer,2023-05-04,4.4498,7.224,758,[18],de,0,0,98,"if... Productions, ZDF, ARTE"
+982932,tt11069220,Shrapnel,Shrapnel,2023-07-28,4.412,5.628,82,"[28, 53, 18]",en,0,0,89,Premiere Entertainment Group
+1413038,,Wet Nights,Noches Húmedas,2023-11-20,4.4081,0.0,0,[27],es,0,0,3,
+1751753,,Schwedens Krone,Schwedens Krone,2023-01-04,4.407,0.0,0,[],en,0,0,43,"ZDF, Broadview TV"
+864692,tt12844910,Pathaan,पठान,2023-01-25,4.4062,6.388,276,"[28, 12, 53]",hi,30270000,127180000,146,"Yash Raj Films, Pathaan Productions, Palma Pictures, FPS Productions, NSA Picture, ODU Movies"
+776098,tt13650494,Chang Can Dunk,Chang Can Dunk,2023-03-09,4.389,6.688,88,"[10751, 35, 18]",en,0,0,108,"Hillman Grad Productions, Makeready, Walt Disney Pictures, Rotten Eggs Productions"
+1134433,tt29609422,Death Whisperer,ธี่หยด,2023-10-25,4.3869,7.414,243,"[27, 53]",th,0,15150000,121,"Minds@Work, M Studio"
+944194,tt14124080,The Great Escaper,The Great Escaper,2023-10-06,4.3856,6.663,178,"[36, 18, 10752]",en,0,0,96,"Ecosse Films, Filmgate Films, Ingenious Media, Film i Väst, Pathé, BBC Film"
+849869,tt16900880,Kill Boksoon,길복순,2023-02-18,4.3709,6.892,573,"[28, 18, 53, 80]",ko,0,0,137,See Át Film
+720557,tt18411490,Tiger 3,टाइगर 3,2023-11-11,4.3676,5.64,68,"[28, 12, 53]",hi,36000000,49000000,150,"Yash Raj Films, First Step Productions, Etalon-Film, FPS Productions, SK-Film"
+636173,tt13814704,Dream,드림,2023-04-26,4.3566,6.932,133,"[35, 18]",ko,0,3890008,127,"October Cinema, No Brake Film, Plus M Entertainment, Blue Danube Films"
+1109534,tt13566172,The Dive,The Dive,2023-08-24,4.3523,6.3,243,"[53, 12]",en,0,5914,91,"Augenschein Filmproduktion, Falkun Films, Logical Pictures, MFG-Film, Protagonist Pictures, ZDF, Logical Content Ventures"
+869641,tt15351980,Vacation Friends 2,Vacation Friends 2,2023-08-24,4.3519,6.288,314,[35],en,0,0,106,"20th Century Studios, Broken Road Productions"
+632065,tt8005118,House Party,House Party,2023-01-12,4.3409,5.592,125,[35],en,0,0,100,New Line Cinema
+980078,tt19623240,Winnie the Pooh: Blood and Honey,Winnie the Pooh: Blood and Honey,2023-01-26,4.3399,4.92,1612,[27],en,100000,7717044,84,"Jagged Edge Productions, ITN Distribution"
+800279,tt13849558,Corner Office,Corner Office,2023-08-04,4.3311,6.521,166,"[35, 9648, 18]",en,0,0,102,"Anonymous Content, Goldenlight Films, Tilt9 Entertainment, Space Pilot Media"
+790493,tt13978520,Spy Kids: Armageddon,Spy Kids: Armageddon,2023-09-22,4.3255,5.93,186,"[10751, 35, 12, 878]",en,0,0,94,"Skydance Media, Spyglass Media Group, Double R Productions"
+823395,tt3917710,The Baker,The Baker,2023-07-27,4.3244,6.292,125,"[28, 18, 80]",en,0,0,100,"Productivity Media, Darius Films"
+1234000,,Daughter-in-law Who Cheated On Her Father-in-law,시아버지를 농락한 며느리,2023-02-03,4.3231,3.0,2,[18],ko,0,0,75,
+1015303,tt14013772,Elevator Game,Elevator Game,2023-07-12,4.3048,4.93,207,[27],en,0,302271,94,"Fearworks, Buffalo Gal Pictures, MFM, Metrol Technology, Head Gear Films"
+664341,tt5198890,Eileen,Eileen,2023-12-01,4.2934,5.761,423,"[53, 80]",en,16000000,1560142,98,"Likely Story, Film4 Productions, Omniscient Films, Fifth Season"
+1001884,tt5608166,Dashing Through the Snow,Dashing Through the Snow,2023-11-16,4.2837,6.026,135,"[14, 10751, 35]",en,0,0,91,"Will Packer Productions, Smart Entertainment, Walt Disney Pictures"
+1035806,tt22394702,Detective Knight: Independence,Detective Knight: Independence,2023-01-20,4.2775,5.297,197,"[28, 80, 53]",en,2000000,36171,92,"Arcana Studio, 308 Enterprises, BondIt Media Capital, Buffalo 8"
+1059264,tt20221460,The Inseparables,The Inseparables,2023-09-01,4.2699,6.55,60,"[16, 12, 35, 10751]",en,0,311198,89,"nWave Pictures, Octopolis, A Contracorriente Films"
+1760407,tt27752134,Rigor Mortis,Rigor Mortis,2023-05-13,4.2664,0.0,0,[27],en,0,0,0,Dome Video Productions
+921452,tt17277414,Jeanne du Barry,Jeanne du Barry,2023-05-16,4.2622,6.891,719,"[18, 36, 10749]",fr,22400000,13000000,117,"Why Not Productions, La Petite Reine, Impala Productions, Les Films de Batna, IN.2 FILM, Les Films du Fleuve, France 2 Cinéma, France 3 Cinéma, Red Sea Fund, World Vision Films, Okko"
+1565634,,猫カフェ 猫宮あすか,猫カフェ 猫宮あすか,2023-01-24,4.259,0.0,0,[],ja,0,0,110,Air Control
+1003579,tt24223450,Batman: The Doom That Came to Gotham,Batman: The Doom That Came to Gotham,2023-03-10,4.2566,6.7,273,"[16, 14, 28, 9648]",en,0,0,86,"Warner Bros. Animation, DC"
+1108211,tt17507018,Lost in the Stars,消失的她,2023-06-22,4.2534,6.46,112,"[9648, 80, 53]",zh,9500000,334039200,122,"Tao Piao Piao 淘票票, As One Production"
+842945,tt10559102,Supercell,Supercell,2023-03-17,4.2486,5.661,292,"[28, 18]",en,0,0,100,"Thomasville Pictures, Highland Film Group, Saban Films, Short Porch Pictures, Streamline Global, Bay Point Media, Volition Media Partners"
+859235,tt15140278,Coup de chance,Coup de chance,2023-09-15,4.2449,6.196,453,"[10749, 18]",fr,12000000,7837847,96,"Gravier Productions, Perdido Productions, Dippermouth, Petite Fleur Productions"
+949229,tt15654328,Leo,லியோ,2023-10-18,4.2446,6.899,148,"[28, 80, 53]",ta,42219285,71772785,163,"Seven Screen Studios, The Route"
+1135869,,Salome,Kelas Bintang - Salome,2023-05-13,4.2433,10.0,2,"[18, 10749]",xx,0,0,59,"Kelas Bintang, Karya Bintang Bersama"
+1070514,tt20672534,Zom 100: Bucket List of the Dead,ゾン100～ゾンビになるまでにしたい100のこと～,2023-08-03,4.2398,6.526,642,"[35, 27]",ja,0,0,129,"Robot Communications, Plus One Entertainment"
+959092,tt19319352,Mayhem!,Farang,2023-06-28,4.2389,6.704,233,"[28, 80, 53]",fr,4920000,1500000,99,"France 2 Cinéma, Same Player, The Ink Connection, Two suns production, WTFilms, StudioCanal, Ciné+, SofiTVCiné 9, Canal+, France Télévisions, Indéfilms 11, Palatine Étoile 20, CNC, ANGOA"
+830721,tt12712604,The Miracle Club,The Miracle Club,2023-07-14,4.2168,6.299,152,"[35, 18]",en,0,6800000,90,"Zephyr Films, City Films, Ingenious Media, ShinAwiL, Embankment Films"
+975043,tt3468380,Which Brings Me to You,Which Brings Me to You,2023-12-08,4.2045,6.275,224,"[10749, 35, 18]",en,0,0,98,"BCDF Pictures, Anonymous Content, Mister Smith Entertainment, TPC"
+994143,tt21307994,Skinamarink,Skinamarink,2023-01-13,4.2033,5.315,402,[27],en,15000,2131183,100,"ERO Picture Company, BayView Entertainment"
+516806,tt5153956,Last Sentinel,Last Sentinel,2023-03-17,4.1986,5.327,252,"[878, 53]",en,0,0,112,"Allfilm, Sentinel Entertainment, Kick Film, CrossDay Productions, Stigma Films, Tallifornia, Head Gear Films, Altitude Film Entertainment, BR, ARTE"
+852445,tt17569526,Acid,Acide,2023-09-20,4.1933,5.678,349,"[18, 878, 14]",fr,0,0,100,"Pathé, Bonne Pioche, uMedia"
+1072799,tt14592044,Down Low,Down Low,2023-03-11,4.1894,5.267,60,[35],en,0,0,95,"FilmNation Entertainment, Sui Generis Pictures, Stage 6 Films"
+880100,tt12830948,Fear,Fear,2023-01-27,4.1729,5.017,121,"[27, 18]",en,0,2100000,98,Hidden Empire Film Group
+1122634,tt15944018,Once Upon a Crime,赤ずきん、旅の途中で死体と出会う。,2023-09-13,4.1611,6.292,159,"[14, 35, 80]",ja,0,0,105,"CREDEUS, TV Asahi"
+1029880,tt6318608,Nightwatch: Demons Are Forever,Nattevagten: Dæmoner går i arv,2023-12-14,4.1508,6.228,101,"[27, 53, 9648]",da,4300000,104266,113,Nordisk Film Denmark
+1103856,tt27551883,Sex Games,Sex Games,2023-04-28,4.1491,4.792,12,[18],tl,0,0,96,Vivamax
+958263,tt26258204,Believer 2,독전 2,2023-10-05,4.135,6.7,116,"[53, 28, 80]",ko,0,0,116,"Yong Film, CJ ENM Studios, Superfiction, CJ Entertainment"
+977506,tt20330434,The Crime Is Mine,Mon crime,2023-02-24,4.1348,6.463,480,"[80, 35, 9648, 18]",fr,13700000,10436638,103,"FOZ, Gaumont, Playtime, Mandarin & Compagnie, SCOPE Pictures, France 2 Cinéma"
+1006462,tt15670222,The Flood,The Flood,2023-07-14,4.1265,6.089,292,"[28, 9648, 53, 27]",en,2,25,93,"Hillin Entertainment, Ashland Hill Media Finance, BGG Capital, Red Phoenix Productions, The Video Store, Benetone Films"
+503417,tt6689014,She Came to Me,She Came to Me,2023-10-06,4.1227,6.059,187,"[10749, 35, 18]",en,0,0,102,"Round Films, Killer Films, Somewhere Pictures, AI Film"
+1155980,tt28476234,Inner Child,Inner Child,2023-07-21,4.1147,0.0,0,[27],en,500,0,3,Blairopic Films
+1722826,tt32515609,Smoke & Mirrors,Smoke & Mirrors,2023-07-07,4.1071,0.0,0,[28],en,0,0,8,Bus Stop Films
+500104,tt9428746,Aristotle and Dante Discover the Secrets of the Universe,Aristotle and Dante Discover the Secrets of the Universe,2023-09-08,4.0931,7.5,60,"[10749, 18]",en,0,0,97,"3Pas Studios, Big Swing Productions, Limelight"
+1140066,tt21308888,Paradise,Paradise,2023-06-24,4.0897,6.511,741,"[878, 53]",de,0,0,117,NEUESUPER
+1094266,tt27441525,The Pope: Answers,Amén: Francisco responde,2023-04-05,4.087,7.477,65,[99],es,0,0,83,Producciones del Barrio
+1008102,tt8417168,Rally Road Racers,Rally Road Racers,2023-05-12,4.0857,6.4,50,"[16, 10751, 35]",en,0,2900000,93,"Vanguard Animation, Kintop Pictures, Riverstone Pictures, ReDefine, Virtuso Productions, Lipsync Productions, REP Productions 6 Ltd."
+353577,tt2183014,Love at First Sight,Love at First Sight,2023-09-15,4.0853,7.247,724,"[10749, 18]",en,0,0,91,ACE Pictures Entertainment
+1121070,,Supermarket Affairs,Supermarket Affairs,2023-02-05,4.0779,0.0,0,"[18, 35]",en,0,0,16,
+1152836,,Twin Waste,Twin Waste,2023-07-15,4.0774,0.0,0,[27],en,0,0,6,
+792614,tt18224752,Mr. Blake at Your Service!,Complètement Cramé !,2023-11-01,4.0736,6.443,114,"[35, 18, 10749]",fr,6700000,2726128,100,"Superprod, Bidibul Productions, Film Fund Luxembourg, CNC"
+872976,tt22474136,Digimon Adventure 02: The Beginning,デジモンアドベンチャー02 THE BEGINNING,2023-04-01,4.071,7.05,50,"[16, 12, 14, 878]",ja,0,1531234,87,"Toei Animation, Yumeta Company"
+1057001,tt27534328,The Childe,귀공자,2023-06-21,4.0596,7.162,201,"[28, 53, 18]",ko,0,0,118,"Next Entertainment World, Goldmoon Film, Studio & New"
+994118,,Under Control,Sous contrôle,2023-09-20,4.0576,0.0,0,[18],fr,0,0,104,Lux Fugit Film
+983044,tt27724113,The Arctic Convoy,Konvoi,2023-12-25,4.0535,6.961,165,"[10752, 18]",no,6600000,3637940,109,Fantefilm
+1260952,,Kronos,Kronos,2023-06-14,4.0513,0.0,0,[],pt,0,0,6,
+842544,tt14873054,Transfusion,Transfusion,2023-01-05,4.0509,6.033,270,"[80, 28, 18]",en,0,95000,105,"Deeper Water Films, Madman Entertainment, Altitude Media, Ingenious Media, Stan, Altitude Media Group, Buff Dubs"
+970284,tt3715152,Shooting Stars,Shooting Stars,2023-06-02,4.0471,7.79,174,[18],en,25000000,0,116,"Universal Pictures, Tangerine Pictures, Cold Front Productions, The SpringHill Company"
+821890,tt14472156,Paint,Paint,2023-04-06,4.0464,5.288,158,"[35, 18, 10749]",en,0,811467,96,"Silver Lining Entertainment, Blue Creek Pictures, IFC FIlms, Balcony 9 Productions"
+899579,tt16127696,There's Something Wrong with the Children,There's Something Wrong with the Children,2023-01-17,4.0443,5.694,252,"[27, 9648]",en,0,0,92,Blumhouse Television
+1036619,tt19887550,Good Grief,Good Grief,2023-12-29,4.042,6.194,160,"[35, 18]",en,0,0,101,"Not a Real Production Company, SISTER"
+1120628,tt20256412,Hard Feelings,Hammerharte Jungs,2023-05-24,4.029,5.816,187,[35],de,0,0,103,Rat Pack Filmproduktion
+1064835,tt25010142,The Seven Deadly Sins: Grudge of Edinburgh Part 2,七つの大罪 怨嗟のエジンバラ 後編,2023-08-08,4.026,7.216,245,"[28, 12, 14, 16]",ja,0,0,55,"Marvy Jack, Alfred Imageworks"
+1060698,,The Hook,The Hook,2023-02-22,4.023,0.0,0,"[35, 18, 10770]",it,3000,0,20,
+1081620,tt18228142,The Weapon,The Weapon,2023-02-17,4.0186,4.989,45,[28],en,0,0,85,Grindstone Entertainment Group
+1052433,tt29031019,Love Reset,30일,2023-10-03,4.0185,7.441,94,"[10749, 35]",ko,6000000,18416734,119,"Mindmark, Woollim"
+1145291,tt26758292,The Forbidden Play,禁じられた遊び,2023-09-08,4.0112,5.538,39,"[27, 53]",ja,0,0,110,"Toei Company, TBS Sparkle, DUB, TBS, J Storm, MBS, CBC, TC Entertainment, RKB Mainichi Broadcasting Corporation, jeki, Discovery Next, Hokkaido Broadcasting, Yami, Discover 21"
+1197093,tt28637416,Conditional Desire,Conditional Desire,2023-10-20,4.0034,0.0,0,[18],ar,0,0,15,
+960292,tt23741080,My Sole Desire,À mon seul désir,2023-04-05,3.9993,6.565,116,"[10749, 18]",fr,0,0,119,Apsara Films
+876969,tt7720142,Assassin Club,Assassin Club,2023-02-24,3.9983,5.991,214,"[28, 12, 53]",en,0,188292,113,"Film Bridge International, The Motus Studios"
+917007,tt4896168,Bed Rest,Bed Rest,2023-02-10,3.9971,6.2,277,[27],en,0,0,90,"STXfilms, Project X Entertainment, BondIt Media Capital"
+982271,tt20768712,Book Club: The Next Chapter,Book Club: The Next Chapter,2023-05-11,3.9958,6.289,228,"[35, 10749]",en,20000000,27849137,108,"Makeready, Fifth Season, Apartment Story, Focus Features, Universal Pictures"
+975902,tt22688572,Boudica,Boudica,2023-10-26,3.9862,5.791,194,"[28, 10752]",en,0,0,101,"Bleiberg Entertainment, Saban Films"
+1139033,tt31614083,Goodbye Python,Goodbye Python,2023-07-06,3.9855,0.0,0,[],en,0,0,9,
+1075259,,The Circlemakers,The Circlemakers,2023-11-11,3.967,0.0,0,[99],en,0,0,8,
+1059126,tt24131660,Bring Him to Me,Bring Him to Me,2023-11-02,3.9438,5.747,83,"[80, 28, 53]",en,0,0,96,Sparke Films
+1076446,tt26229120,Kodama,Kodama,2023-03-11,3.9406,4.75,4,"[28, 14]",en,0,0,15,
+1220318,tt11246550,Planet Gliese,Planet Gliese,2023-12-23,3.9314,0.0,0,[878],en,0,0,90,
+983883,tt22742964,Marry My Dead Body,關於我和鬼變成家人的那件事,2023-02-10,3.9309,7.1,225,"[35, 28, 27]",zh,1874400,15410325,129,"Calendar Studios, Bole Film, Vie Vision Pictures, Third Man Entertainment, CMC Entertainment, Eastern Broadcasting, GrX Studio, Central Motion Picture Corporation"
+1172675,tt28912758,The Swan,The Swan,2023-09-27,3.9307,6.776,584,[18],en,0,0,17,"American Empirical Pictures, Indian Paintbrush"
+1143643,,Entre Silêncios,Entre Silêncios,2023-06-29,2.9215,0.0,0,[18],pt,0,0,0,Escola Superior de Teatro e Cinema
+828899,tt14636170,Metalocalypse: Army of the Doomstar,Metalocalypse: Army of the Doomstar,2023-08-22,4.0999,6.593,70,"[16, 35, 10402]",en,0,0,83,"Williams Street, Titmouse"
+895549,tt5302918,NYAD,NYAD,2023-10-18,4.2944,7.077,576,"[18, 36]",en,0,0,120,"Black Bear Pictures, Mad Chance, SPG3 Entertainment, Zurich Avenue"
+1107872,tt19724192,Mother's Day,Dzień Matki,2023-05-24,4.3935,5.82,256,"[53, 28]",pl,0,0,94,Akson Studio
+961718,tt27714278,Medellin,Medellin,2023-06-01,4.6399,5.626,230,"[28, 35]",fr,0,0,104,"Mandarin Production, Autodidakte"
+1220574,,La Desbandá,La Desbandá,2023-02-08,3.4209,0.0,0,"[10749, 10752, 18]",es,600,0,0,Photos Jaro
+1576118,tt33372477,Straw,Straw,2023-10-31,3.3091,10.0,1,[],en,20000,0,11,Archaic Film
+1152354,tt27564494,Za Palycha!,За Палыча!,2023-07-27,3.5731,7.7,7,"[10752, 35]",ru,0,0,90,"Viking-ST, Russia 1, Cinema Foundation of Russia"
+1145612,tt22264336,Fate/strange Fake -Whispers of Dawn-,Fate/strange Fake -Whispers of Dawn-,2023-07-02,4.3773,7.488,40,"[16, 28, 14, 18]",ja,0,0,56,"A-1 Pictures, Aniplex, TYPE-MOON, KADOKAWA, INSPION EDGE"
+844409,tt14097206,The Unlikely Pilgrimage of Harold Fry,The Unlikely Pilgrimage of Harold Fry,2023-04-27,3.7903,6.636,166,[18],en,0,0,108,"Embankment Films, Free Range Films, Rose Pine Productions"
+881935,tt15169774,Doctor Bakshi,Doctor Bakshi,2023-01-27,3.4865,0.0,0,[],bn,0,0,0,SMV Studios [in}
+1200283,tt29900718,Artemis - The Lost Temple,"Artémis, le temple perdu",2023-11-05,2.9735,9.3,3,"[99, 36]",fr,0,0,0,"Climage, ARTE GEIE, RTS"
+1069732,,Eva Schatz - Unter Vätern,Eva Schatz - Unter Vätern,2023-09-29,3.9341,0.0,0,[35],de,0,0,0,
+870358,tt15352516,Merry Little Batman,Merry Little Batman,2023-12-08,3.9994,6.637,183,"[16, 28, 10751, 35]",en,0,0,97,"Warner Bros. Animation, DC"
+1133853,,The Sledge,Ein Vorschlag,2023-01-30,3.9937,0.0,0,[35],de,50,0,8,
+746524,tt13280054,Blood,Blood,2023-01-12,3.5027,6.356,257,"[27, 9648, 53]",en,0,0,108,"H2L Media Group, Rhea Films, Hercules Film Fund, 1821 Pictures, Thundersnow Pictures"
+1140692,tt15665274,The Channel,The Channel,2023-07-14,3.8677,6.191,76,"[28, 18, 53, 80]",en,0,0,101,"Frenzy Media, Appalachian Film, Denton Film"
+1003581,tt27687527,Justice League: Warworld,Justice League: Warworld,2023-07-25,4.1781,6.731,310,"[16, 28, 878, 12]",en,0,0,90,"Warner Bros. Animation, DC"
+1067820,tt18556326,Awareness,Awareness,2023-03-16,3.996,6.037,246,"[878, 9648, 53, 28]",es,0,0,112,Federation Spain
+965791,tt21352380,A Difficult Year,Une année difficile,2023-10-18,4.2478,5.923,338,[35],fr,13000000,7004555,120,"Quad Films, Quad & Ten Cinema, Gaumont, TF1 Films Production"
+1146302,tt28254460,Sly,Sly,2023-09-16,3.8369,7.213,242,[99],en,0,0,97,"Balboa Productions, Zanker Delcanto Productions, Critical Content"
+714675,tt12531856,The American,The American,2023-11-02,3.8357,6.828,99,[18],en,0,324522,110,"Ingenious Media, New Zealand Film Commission, Anonymous Content, Be Hope Films, Four Knights Film, Madants, Grupa Moderator Studio Filmowe"
+1458084,,Proto VR,Proto VR,2023-05-03,3.835,0.0,0,[],it,0,0,0,Gold Productions
+1093994,tt23037488,One Ranger,One Ranger,2023-05-05,3.8267,6.344,135,"[28, 53]",en,0,0,95,"BondIt Media Capital, Renegade Entertainment"
+1138749,tt21853596,The Island,The Island,2023-07-21,3.8061,6.266,128,"[28, 80, 53]",en,0,39773,93,MSR Media SKN
+995012,tt19637278,The Tutor,The Tutor,2023-03-24,3.8058,6.049,142,"[9648, 53, 28]",en,0,0,92,"Vertical, TPC, Fortitude International, AZA Films, Carte Blanche, Guns at Dawn"
+1100795,tt27145269,Mr. Monk's Last Case: A Monk Movie,Mr. Monk's Last Case: A Monk Movie,2023-12-08,3.8048,6.839,261,"[35, 80, 9648, 10770]",en,0,0,97,"UCP, Mandeville Films, Andy Breckman Productions"
+845387,tt14935892,maboroshi,アリスとテレスのまぼろし工場,2023-09-15,3.8037,7.201,139,"[16, 18, 10749, 14]",ja,0,1700000,112,"MAPPA, Warner Bros. Japan, dentsu, KADOKAWA, Cygames, Bushiroad, movic, LEGS, NatureLab, Mainichi Shimbun, Lawson"
+1274509,tt28546720,Salon Spitz,Salon Spitz,2023-09-27,3.8019,5.0,1,"[35, 18]",de,0,0,9,"Filmakademie Baden-Württemberg, SWR, ARTE, La Fémis"
+1171541,tt28487871,Sniper: G.R.I.T. - Global Response & Intelligence Team,Sniper: G.R.I.T. - Global Response & Intelligence Team,2023-05-01,3.8002,6.471,190,"[28, 53]",en,0,0,92,"Destination Films, Minutehand Pictures"
+753091,tt27688034,The Moon,더 문,2023-08-02,3.7982,6.518,219,"[18, 12, 878]",ko,20000000,92718,129,"Blaad Studios, CJ ENM Studios, NaruN, Cinema Plus, Dexter Studios, CJ Entertainment"
+1127361,tt27798047,Marvel Studios Assembled: The Making of Ant-Man and the Wasp: Quantumania,Marvel Studios Assembled: The Making of Ant-Man and the Wasp: Quantumania,2023-07-19,3.7976,6.342,19,[99],en,0,0,50,Marvel Studios
+1020662,tt18071320,Inside Man,Inside Man,2023-08-11,3.7956,6.086,82,"[80, 53, 18]",en,0,0,87,"2B Films, Wild7 Films"
+269509,tt2403439,The Canterville Ghost,The Canterville Ghost,2023-09-22,3.7903,6.6,62,"[16, 35, 10751, 14, 10770]",en,10000000,3902737,89,"Arc Productions, Melmoth Films, Sprout Pictures, D’Arblay Films, Dorado Media and Capital, Align, Space Age Films, Toonz Media Group"
+899445,tt14865406,Deep Fear,Deep Fear,2023-10-18,3.7885,5.247,225,"[27, 53, 28, 9648]",en,0,0,84,"Brilliant Pictures, Lipsync Productions, Dark Shark Film, Richmond Pictures"
+553147,tt9013340,Fool's Paradise,Fool's Paradise,2023-05-12,3.787,4.65,113,[35],en,3000000,885712,98,"Wrigley Pictures, Armory Films, Saks Picture Company"
+1139819,tt21087084,Happy Ending,Happy Ending,2023-09-01,3.7774,5.73,89,"[10749, 35]",nl,0,0,93,Topkapi Films
+1058974,,Goodbye Words,Jäähyväiset sanoille,2023-01-25,3.7772,0.0,0,[99],fi,0,0,22,ELO Film School Finland
+828898,tt14636186,The Venture Bros.: Radiant Is the Blood of the Baboon Heart,The Venture Bros.: Radiant Is the Blood of the Baboon Heart,2023-07-21,3.7756,7.3,96,"[16, 28, 12, 878]",en,0,0,84,"Williams Street, Astro Base GO!, Titmouse"
+507532,tt7991508,Finestkind,Finestkind,2023-09-08,3.7722,6.851,354,"[80, 18, 53]",en,0,0,126,"Krasnoff / Foster Entertainment, 101 Studios, Bosque Ranch Productions"
+1085165,tt26687586,Moon Trace,Moon Trace,2023-03-23,3.7632,0.0,0,[18],en,2000,0,13,The Rebels Productions
+989473,tt11773810,Invitation to a Murder,Invitation to a Murder,2023-05-05,3.7608,5.6,197,"[9648, 53, 10770]",en,0,0,93,"ACE entertainment, Ari Entertainment, Grindstone Entertainment Group"
+1732100,,Four Walls,Four Walls,2023-02-17,3.7605,0.0,0,[],tn,0,0,56,
+772515,tt11718516,Huesera: The Bone Woman,Huesera,2023-02-10,3.7598,5.89,388,"[27, 9648, 18]",es,0,0,97,"Disruptiva Films, Machete Producciones, Maligno Gorehouse, Terminal, Eficine, Fondo para la Producción Cinematográfica de Calidad, Instituto Mexicano de Cinematografía"
+956262,tt4460800,The Kitchen,The Kitchen,2023-10-15,3.7548,4.812,197,"[878, 53, 18, 12, 35]",en,0,0,109,"DMC Film, 59%, Film4 Productions, Factory Fifteen"
+1195813,,The Nest,El Nido,2023-10-20,3.7386,0.0,0,[18],es,0,0,20,Planeta Nueve
+870518,tt15364972,Sanctuary,Sanctuary,2023-03-02,3.7376,6.1,268,"[18, 53]",en,0,581423,96,"Rumble Films, Charades, Hype Studios, Mosaic Films"
+1231924,,Purpose of the MZ Sisters,MZ 자매의 목적,2023-08-15,3.7304,5.0,1,[10749],ko,0,0,64,
+1109852,,The Museum,The Museum,2023-04-29,3.7301,10.0,1,[35],en,100,0,13,FruitBird Films
+1619759,,Better People,Better People,2023-05-25,3.7254,0.0,0,[35],en,5,0,10,
+1254032,,FELIX,FÉLIX,2023-10-20,3.7254,0.0,0,[],es,0,0,3,UPAEP
+992774,tt23220110,Cuatro,Cuatro,2023-03-31,3.7114,4.0,6,[18],tl,0,0,95,AQ Prime
+1147032,tt28265926,Skip Recap,Skip Recap,2023-07-02,3.7105,0.0,0,[99],en,0,0,18,
+507250,tt8019518,Dead Shot,Dead Shot,2023-08-18,3.7073,5.4,81,"[28, 53]",en,0,0,92,"Upper Street, Piecrust Productions, RocketScience, Stylopic, Highland Midgie Production, Lipsync Productions, Sky Cinema"
+1069193,tt27502426,Four Daughters,Les Filles d'Olfa,2023-07-05,3.7069,7.398,113,"[99, 18]",fr,0,861000,108,"Tanit Films, Cinétéléfilms, Twenty Twenty Vision Filmproduktion, Red Sea Fund, ZDF/Arte, jour2fête"
+800089,tt14181816,Maggie Moore(s),Maggie Moore(s),2023-06-16,3.7069,5.8,186,"[9648, 35]",en,0,0,99,"Vincent Newman Entertainment, Shoestring Pictures, Indy Entertainment"
+843843,tt14904622,Suddenly,Soudain seuls,2023-12-06,3.7048,6.35,190,"[53, 18, 12]",fr,22800000,1418682,114,"Trésor Films, StudioCanal, Truenorth, Artémis Productions"
+1120853,tt22818308,A Short Story About Love,El querer,2023-10-09,3.6951,5.0,1,[],es,0,0,18,
+1010420,tt21430324,Intensive Care,Здоровый человек,2023-03-02,3.6948,5.75,4,[18],ru,0,0,102,"1-2-3 Production, MC² Production, Ministry of Culture of the Russian Federation, Okko"
+1030587,tt21223380,Doraemon the Movie: Nobita's Sky Utopia,映画ドラえもん のび太と空の理想郷,2023-03-03,3.6925,7.1,48,"[16, 10751, 12, 878, 14]",ja,0,37475850,107,"Shin-Ei Animation, TOHO, Fujiko Productions, Shogakukan, TV Asahi, ADK Emotions, Shogakukan-Shueisha Productions"
+1071815,tt9362492,Restore Point,Bod obnovy,2023-09-09,3.6893,6.127,158,"[878, 80, 53]",cs,2000000,821731,114,"DNA Production, Film Kolektiv, Film Produkcja, Mali Budo, Česká televize"
+1761072,,Yên Concert,Yên Concert,2023-05-24,3.6855,0.0,0,[10402],vi,0,0,0,"Lirico Ent., Zeit Media, Double U"
+1186555,tt28932019,Tenement,Apartman Boşluğu,2023-09-19,3.6824,7.0,4,[18],tr,26,0,20,COMD
+1119173,tt15282148,A Beautiful Life,A Beautiful Life,2023-06-01,3.6816,6.9,274,"[18, 10402, 10749]",da,0,0,99,"SF Studios, Rocket Road Pictures"
+1109715,tt27447330,The Jewel Thief,The Jewel Thief,2023-07-13,3.6788,5.9,37,"[99, 80]",en,0,0,100,"Submarine Entertainment, Transient Pictures, JewelLabs Pictures"
+1198071,,Pepita Petanca,Pepita Petanca,2023-11-01,3.6771,0.0,0,"[35, 10751, 14]",es,0,0,5,Limite
+1024127,tt14057604,King of Killers,King of Killers,2023-09-01,3.6769,6.254,189,"[28, 53]",en,0,0,91,
+979275,tt20424130,Mob Land,Mob Land,2023-08-04,3.6769,5.536,98,"[28, 80, 53]",en,0,0,111,"308 Enterprises, TPC, BondIt Media Capital, Grandave Capital"
+1185458,,El rodeo,El rodeo,2023-05-19,3.6717,0.0,0,[35],en,0,0,2,
+1194011,,Little Hollywood,Little Hollywood,2023-10-20,3.6713,0.0,0,[],en,0,0,6,
+1192825,tt28889780,Marvel Studios Assembled: The Making of Loki Season 2,Marvel Studios Assembled: The Making of Loki Season 2,2023-11-22,3.6624,7.7,22,[99],en,0,0,58,Marvel Studios
+846961,tt14770620,One True Loves,One True Loves,2023-04-07,3.6598,6.148,118,"[10749, 35, 18]",en,0,37820,100,"Volition Media Partners, Gosdom Entertainment, Blue Rider Pictures, Thomasville Pictures, SquareOne Productions, Oops Doughnuts Productions, Storybook Entertainment, El Ride Productions, I Think Productions, Streamline Global, Highland Film Group, R.U. Robot Studios, BuzzFeed Studios, The Avenue Entertainment, Yogurt Time Pictures, Tetrad Studios"
+1226610,tt25178268,Cash & Carry,Cash & Carry,2023-02-02,3.6565,0.0,0,"[18, 80]",en,0,0,239,Mak-Vee Productions
+1133356,tt29379311,Mad Dash,Mad Dash,2023-07-02,3.6547,10.0,1,[35],en,0,0,13,"PhebMedia, Ball State University"
+1111110,,The Parrot,El loro,2023-04-26,3.653,3.5,2,[18],es,0,0,11,Universidad del Cine
+980996,tt14913282,I Like Movies,I Like Movies,2023-03-10,3.6514,6.964,84,"[35, 18]",en,0,0,99,VHS Forever
+1059372,tt21986198,Dear David,Dear David,2023-02-09,3.6484,6.148,44,"[18, 10749, 14]",id,0,0,118,Palari Films
+667717,tt25434854,Deep Sea,深海,2023-01-22,3.6456,7.0,155,"[16, 12, 18, 14, 9648]",zh,28700000,136090000,112,"October Media, Horgos Coloroom Pictures, Enlight Pictures"
+920125,tt6436620,White Men Can't Jump,White Men Can't Jump,2023-05-11,3.6445,6.386,312,"[35, 18]",en,0,0,101,"20th Century Studios, Khalabo Ink Society, Mortal Media"
+1089473,,Scar,Cicatriz,2023-03-15,3.6419,0.0,0,"[18, 53]",pt,0,0,0,"Volta&Meia, Colônia Filmes"
+870324,tt15177210,Lifelines,Lifelines,2023-01-21,3.635,0.0,0,[10749],en,300,0,23,Biola University
+1306874,,El Túnel,El Túnel,2023-10-23,3.6341,0.0,0,"[14, 27]",es,0,0,9,
+958279,tt17679584,The Blue Caftan,أزرق القفطان,2023-02-10,3.6315,7.224,192,"[18, 10749]",ar,0,0,122,"Les Films du Nouveau Monde, Ali'n Productions, Velvet Films, Snowglobe, BeTV, VOO, RTBF"
+1203097,tt30151592,Ganti-Ganti,Ganti-Ganti,2023-12-01,3.6302,4.6,10,"[10749, 18, 53]",tl,0,0,92,Vivamax
+1234884,tt27170427,Rickshaw,Rickshaw,2023-03-01,3.6245,6.0,3,"[18, 9648, 53]",en,0,0,8,"Atmosphere Films, The London Film School"
+1072873,tt26084136,Being Mary Tyler Moore,Being Mary Tyler Moore,2023-03-13,3.6228,6.729,24,[99],en,0,0,119,"HBO Documentary Films, Fifth Season, Hillman Grad Productions, Good Trouble Studios, Martin Chase Productions, The Mission Entertainment"
+1030987,tt21991654,Sympathy for the Devil,Sympathy for the Devil,2023-07-20,3.6202,5.928,352,"[53, 28]",en,0,0,90,"Hammerstone Studios, Capstone Global, Signature Films, Saturn Films"
+1093661,,Passaggio,Passaggio,2023-02-11,3.6194,0.0,0,[18],en,10000,0,14,
+956920,tt23060796,There's Something in the Barn,There's Something in the Barn,2023-11-02,3.6161,6.137,227,"[27, 35, 14]",en,0,1295585,100,"Don Films, 74 Entertainment, Charades"
+1167494,,The Fiti,El Fiti,2023-08-15,3.6148,0.0,0,"[35, 14]",en,1500,700,17,TECNICATURA EN AUDIOVISUALES UTU
+1024773,tt15683734,It Lives Inside,It Lives Inside,2023-09-06,3.6125,5.683,298,"[27, 9648]",en,0,4800000,99,"NEON, QC Entertainment, Brightlight Pictures"
+955531,tt19175696,Sister Death,Hermana Muerte,2023-10-05,3.6119,6.022,381,"[18, 27]",es,0,0,91,El Estudio
+986280,tt21027780,Fallen Leaves,Kuolleet lehdet,2023-09-14,3.6068,7.11,768,"[10749, 18, 35]",fi,1480000,12400000,81,"Sputnik, Bufo, Pandora Film"
+1081730,,Gallery of Hearts,Galeri Hati,2023-06-10,3.6059,0.0,0,"[10749, 18]",id,0,0,0,Mondiblanc Film Workshop
+1128847,,Sohib,Sohib,2023-04-15,3.6047,0.0,0,[27],id,0,0,0,Aura Acting Class
+776835,tt2560092,The Magician's Elephant,The Magician's Elephant,2023-03-10,3.5986,6.779,235,"[16, 12, 10751, 14, 35]",en,0,0,99,"Animal Logic, Pistor Productions, Netflix"
+1199447,tt30023697,Timeless Heroes: Indiana Jones and Harrison Ford,Timeless Heroes: Indiana Jones and Harrison Ford,2023-12-01,3.5963,7.667,30,[99],en,0,0,90,Lucasfilm Ltd.
+1020394,tt28199975,The Squad: Home Run,Antigang : La Relève,2023-08-25,3.5954,6.15,150,"[28, 53, 80, 18]",fr,0,0,93,"Empreinte Cinéma, SND"
+1122932,tt14960612,See You on Venus,See You on Venus,2023-07-20,3.5929,7.024,231,"[10749, 18]",en,0,0,95,"Pitt Street Productions, Voltage Pictures"
+1156125,tt28490044,Evil Does Not Exist,悪は存在しない,2023-12-06,3.588,6.813,316,[18],ja,0,0,106,"Neopa, Fictive"
+719256,tt10098448,Jesus Revolution,Jesus Revolution,2023-02-23,4.0592,6.924,191,"[18, 36]",en,15000000,52300000,120,"Lionsgate, Kingdom Story Company, A Walsh Works Production"
+860278,tt15210256,Stephen Curry: Underrated,Stephen Curry: Underrated,2023-07-21,4.0071,7.486,108,[99],en,0,0,110,"A24, Unanimous Media, Proximity Media, NBA Entertainment"
+944152,tt18353064,Chokehold,Boğa Boğa,2023-04-21,4.0816,5.582,73,"[53, 18]",tr,0,0,112,Ay Yapım
+818721,tt21950462,Visions,Visions,2023-09-06,3.9552,5.8,179,"[53, 9648, 18]",fr,8980000,0,123,"24 25 Films, France 2 Cinéma, SND, Orange Studio, Canal+"
+1233728,,Seven-day Swapping,7일간의 스와핑,2023-05-23,3.672,0.0,0,[10749],ko,0,0,84,
+1274563,tt28670274,Trypophobic Possession,Trypophobic Possession,2023-01-01,3.5598,8.0,1,[27],en,0,0,30,Goredrome Pictures
+1116488,tt10075766,The Shepherd,The Shepherd,2023-08-10,3.8861,6.935,130,"[18, 14, 28]",en,0,0,39,"Argo Films, BKStudios, Esperanto Filmoj"
+1019444,tt21431644,Zombie Town,Zombie Town,2023-09-01,3.8012,4.326,46,"[27, 35]",en,0,0,93,"Trimuse Entertainment Inc., Toonz Media Group, Lookout Entertainment, Viva Pictures, Now Entertainment Group"
+1132618,,Et maintenant?,Et maintenant?,2023-06-10,3.0312,7.0,1,[99],fr,0,0,16,Naïa Productions
+1443803,,Locked In,Locked In,2023-12-07,3.4027,0.0,0,[],en,0,0,9,
+1109505,,Musheraw(ሙሽራው),Musheraw,2023-03-31,3.0803,0.0,0,[35],am,0,0,95,"Ghion Film Production, Eliana Film Production"
+1087205,tt24486184,Big Boys,Big Boys,2023-09-11,3.5135,6.2,18,"[18, 35]",en,0,0,89,"Perfect Dog Pictures, The Film Collaborative"
+976830,tt20452218,The Deep Dark,Gueules noires,2023-11-15,3.4815,5.769,182,"[12, 27, 18]",fr,0,0,103,"Full Time Studio, Marcel Films"
+740441,tt26160190,Unlocked,스마트폰을 떨어뜨렸을 뿐인데,2023-02-17,3.4579,7.304,421,"[53, 80, 9648]",ko,0,0,117,"Studio N, Mizi Film, CJ Entertainment"
+1160003,tt23642744,Night of the Hunted,Night of the Hunted,2023-10-12,3.3889,6.1,194,"[27, 9648, 53]",en,0,344758,95,"Getaway Films, Cinestesia, Heavy Rainfall, Logical Pictures, Logical Content Ventures, MoJo Global Arts"
+1153222,tt28477869,Lego Disney Princess: The Castle Quest,Lego Disney Princess: The Castle Quest,2023-08-18,4.6807,6.384,56,"[16, 12, 14, 35]",en,0,0,47,"The LEGO Group, Pure Imagination Studios, Zebu Animation Studios"
+1018332,tt24249946,The Caine Mutiny Court-Martial,The Caine Mutiny Court-Martial,2023-09-03,3.6975,6.713,143,"[18, 10752]",en,0,0,109,"Loveless, Selsed House"
+1105030,tt18257114,Uso-Tsuki,Uso-Tsuki,2023-03-25,3.1238,0.0,0,[80],en,25000,0,8,Dark Ronin Films
+1059572,tt26862791,New Dimension! Crayon Shin-chan the Movie: Battle of Supernatural Powers ~Flying Sushi~,しん次元！クレヨンしんちゃんTHE MOVIE 超能力大決戦 ～とべとべ手巻き寿司～,2023-08-04,3.9328,7.061,49,"[16, 35, 28, 12, 10751, 14, 878]",ja,0,23839864,94,"Shirogumi, TOHO, ADK, Shin-Ei Animation, Futabasha, TV Asahi"
+1223184,tt30628010,Paralelo Rojo,Paralelo Rojo,2023-12-16,3.217,10.0,1,"[27, 53]",es,0,0,0,
+1165500,tt28663209,Marvel Studios Assembled: The Making of Secret Invasion,Marvel Studios Assembled: The Making of Secret Invasion,2023-09-19,3.5316,5.2,29,[99],en,0,0,48,Marvel Studios
+1121575,tt27712788,Babylon 5: The Road Home,Babylon 5: The Road Home,2023-08-14,3.5297,7.078,102,"[16, 878, 28, 12]",en,0,0,80,Warner Bros. Animation
+1091385,,The Date,La Cita,2023-02-24,3.5224,2.0,1,[10749],es,0,0,4,
+1138405,tt31033834,Summer 96,Été 96,2023-05-21,3.5208,6.5,11,"[16, 18]",fr,0,0,12,"Tita Productions, Heure d'Eté Productions, Tébéo, Tébésud, CNC, TVR"
+824016,tt14549270,The Palace,The Palace,2023-09-28,3.5182,5.369,210,"[35, 18]",en,18700000,420350,100,"Èliseo Entertainment, RAI Cinema, CAB Productions, Lucky Bob, R.P. Productions, AgentDouble Productions, Grupa Moderator Studio Filmowe"
+1034062,tt22698070,Mortal Kombat Legends: Cage Match,Mortal Kombat Legends: Cage Match,2023-10-17,3.5106,6.822,166,"[16, 28, 14]",en,0,0,80,Warner Bros. Animation
+502345,tt4556264,Scarygirl,Scarygirl,2023-10-05,3.5052,6.901,71,"[16, 12, 10751, 14]",en,0,1194805,90,"Passion Pictures Australia, Highly Spirited, Like A Photon Creative, Cosmic Dino Studio, Alceon Entertainment Partners, Madman Entertainment"
+950253,tt29005755,Dr. Cheon and the Lost Talisman,천박사 퇴마 연구소: 설경의 비밀,2023-09-27,3.5046,6.237,59,"[14, 9648, 28]",ko,0,14000000,98,"Filmmaker R&K, Semicolon Studio, CJ ENM Studios"
+1008614,tt25377618,Pranaya Vilasam,പ്രണയവിലാസം,2023-02-24,3.4977,6.417,12,"[10749, 35]",ml,0,0,123,"Green Room Productions (IN), Chavara Films"
+1080341,,Eight Brothers and Sisters,Acht Geschwister,2023-01-29,3.496,0.0,0,[99],de,0,0,90,
+962188,tt20751178,Wild Waters,Wild Waters,2023-10-21,3.4958,0.0,0,[99],fr,0,0,86,red bull
+918963,tt16532434,Big Picnic,Велика прогулянка,2023-09-28,3.4953,4.1,7,[35],uk,0,0,90,FILM.UA Group
+1215058,,Never/Always,Nunca/Siempre,2023-12-04,3.495,0.0,0,[18],es,266,0,6,CMC Producciones
+1117609,tt28607487,The Concierge,北極百貨店のコンシェルジュさん,2023-10-20,3.4878,6.9,35,"[16, 14]",ja,0,383776,70,"Production I.G, Aniplex, KDDI, ADK Marketing Solutions, Tohan"
+1209451,,The Whistle Starts Whispering,Peluit Panjang,2023-11-26,3.4856,0.0,0,[99],id,0,0,9,"Berakinema, caterpillar studios"
+1154269,,Menantu dan Mertua,Menantu dan Mertua,2023-04-27,3.481,0.0,0,"[18, 10749]",hu,0,0,0,"Kelas Bintang, Karya Bintang Bersama"
+1076366,tt26545350,Willow: Behind the Magic,Willow: Behind the Magic,2023-01-25,3.4799,4.313,16,"[99, 35]",en,0,0,34,"Lucasfilm Ltd., Imagine Documentaries"
+1088086,tt21991208,Wild Housemates,Colocation sauvage,2023-06-11,3.4786,0.0,0,[16],fr,0,0,15,Girelle
+996727,tt15441472,The Price We Pay,The Price We Pay,2023-01-13,3.4764,5.775,189,"[28, 53, 9648, 80, 27]",en,0,0,85,"828 Productions, Buffalo 8, 828 Media Capital, VMI Worldwide, ABS Payroll & Production Accounting Services, Project Indie Hope"
+963765,tt13055264,Strange Way of Life,Extraña forma de vida,2023-05-26,3.4743,6.294,395,"[18, 37, 10749]",es,800000,1064830,31,"El Deseo, Saint Laurent"
+1015928,tt22095520,Goddess Like Me,Я - богиня,2023-09-21,3.1673,5.063,16,"[35, 10749]",ru,0,0,100,"LookFilm, START Studio, Yellow, Black & White, All Media A Start Company, Studio Globus"
+853387,tt11893676,Lord of Misrule,Lord of Misrule,2023-10-26,3.8275,5.723,175,"[27, 9648, 53]",en,0,1103427,104,"Bigscope Films, The Machine Room, Riverstone Pictures, BCP Asset Management, REP Productions 12, Bankside Films"
+1243442,,Ridgewood River,Ridgewood River,2023-12-15,3.2269,0.0,0,"[27, 18]",en,0,0,59,
+813726,tt20115096,A Tourist's Guide to Love,A Tourist's Guide to Love,2023-04-21,3.9348,6.351,195,"[10749, 35]",en,0,0,96,"Head First Productions, Muse Entertainment, Ben's Sister Productions, Radius Squared Media Group, Cook and Muse Entertainment"
+1425284,tt30003782,Solo whisky,Solo whisky,2023-11-12,2.9931,0.0,0,[35],es,0,0,0,
+1000124,,Somos animales,Somos animales,2023-01-05,2.8922,0.0,0,"[99, 14]",es,0,0,17,"Escuela Nacional de Artes Cinematográficas (ENAC), UNAM"
+843794,tt22352848,JUNG_E,정이,2023-01-12,3.5938,6.081,699,"[878, 28, 12, 18]",ko,0,0,98,Climax Studios
+1018754,tt14483774,Shortcomings,Shortcomings,2023-08-04,3.8589,6.077,91,"[35, 18, 10749]",en,0,666482,92,"Topic Studios, Tango Entertainment, Roadside Attractions, Imminent Collision, Picture Films"
+1604223,,Deafening Silence,Riuh Membisu,2023-11-30,3.5197,0.0,0,[18],id,0,0,9,
+1057856,tt26427329,Sister Sister 2,Chị Chị Em Em 2,2023-10-12,3.3174,7.0,30,"[53, 18]",vi,0,4749333,115,"Galaxy Play, Muse Films, Happy Canvas, CJ HK Entertainment"
+799710,tt14916052,The Wild,더 와일드: 야수들의 전쟁,2023-11-15,3.504,5.2,25,"[28, 80]",ko,0,0,106,"JNC Media Group, ASCENDIO"
+1098110,tt18073328,Blood & Gold,Blood & Gold,2023-04-21,3.8716,6.651,434,"[28, 18, 10752]",de,0,0,100,Rat Pack Filmproduktion
+1124928,,The Roommate,The Roommate,2023-05-31,3.0325,0.0,0,"[35, 18]",en,150,0,5,Leverton Film
+1094319,tt13400336,The Best Man,The Best Man,2023-04-21,3.5041,6.022,136,"[28, 53]",en,0,0,93,Saban Films
+1145358,tt23469212,Dead Man's Hand,Dead Man's Hand,2023-07-07,4.0331,6.87,23,[37],en,0,0,96,"Grindstone Entertainment Group, TPC, Milestone Studios, Six Gun Productions, Skibavision, Source Point Press, Stormchaser Films"
+1082106,tt26731175,Dark October,Dark October,2023-02-06,2.8878,1.0,1,[18],en,0,0,109,
+1189962,,Drug Shore,毒岸,2023-10-08,3.0476,8.7,3,[18],zh,0,0,62,Blaze Studio
+1201865,tt25397596,Sleigh Queen,Sleigh Queen,2023-11-07,3.3113,0.0,0,[18],en,0,0,82,GeeChee One Films
+1640911,tt40297214,Endless Love,Endless Love,2023-03-02,2.864,0.0,0,[],en,1500,500,48,LGDR Studio
+843846,tt1462759,Butcher's Crossing,Butcher's Crossing,2023-02-03,3.3469,5.904,223,"[12, 18, 37]",en,0,15648,105,"Gabriel Polsky Productions, Phiphen Pictures, Altitude Film Entertainment, Ingenious Media, Saban Films, Saturn Films"
+1111472,,The Strength,La fuerza,2023-04-26,3.4125,4.5,2,[18],es,0,0,17,Una Presencia
+1032194,tt16374352,The Blind,The Blind,2023-09-28,3.4099,6.046,54,"[18, 10749, 53]",en,30000000,17265487,110,"Tread Lively, GND Media Group, Stacey Films"
+928333,tt16116726,Just For Meeting You,念念相忘,2023-08-22,3.4094,6.7,12,[10749],zh,0,0,108,"iQIYI, PMF Pictures"
+1040892,tt15422224,Slotherhouse,Slotherhouse,2023-08-30,3.4077,4.595,148,"[27, 35, 53]",en,350000,123000,93,"Renegade Studios Chicago, Talking Wolf Productions, Buffalo Speedway Film Company, Cinema Relics Productions"
+760245,tt8258502,Foe,Foe,2023-10-06,3.4049,5.836,314,"[878, 18]",en,0,0,111,"I Am That, See-Saw Films, Anonymous Content"
+763144,tt12404266,The Last Rifleman,The Last Rifleman,2023-12-07,3.4045,6.68,103,"[18, 36, 10752]",en,0,0,100,"WestEnd Films, Wee Buns Films, Ripple World Pictures, Ingenious Media"
+1278493,,Les Silencieux,Les Silencieux,2023-07-01,3.4005,0.0,0,[99],fr,0,0,24,Production Bourges
+788030,tt6993614,Umami,Umami no Tabi,2023-02-09,3.3979,5.77,37,"[35, 18]",ja,0,1452724,92,"Nompareille Productions, Sunny Side Up Films, Zinc"
+1088226,tt13848572,Artem & Eva,Артем и Ева,2023-03-07,3.3969,7.31,21,[99],ru,0,0,96,"Petit à Petit Production, Marx Film, ARTE, TVINDIE Film Production, CNC, PROCIREP, ANGOA, Cultural Endowment of Estonia"
+1000475,tt21291992,River Wild,River Wild,2023-10-30,3.3947,6.448,96,"[9648, 53, 12]",en,0,0,91,"Universal 1440 Entertainment, Hero Squared"
+843394,tt14647404,Cat Person,Cat Person,2023-10-06,3.3933,5.742,126,"[53, 35]",en,12000000,282000,118,"StudioCanal, The New Yorker Studios, Echelon Productions, 30WEST, Imperative Entertainment"
+1102873,tt17423932,Vienna Calling,Vienna Calling,2023-08-25,3.3921,8.0,2,"[99, 10402]",de,0,0,85,"Amour Fou Vienna, Fruitmarket"
+843889,tt6317762,Space Oddity,Space Oddity,2023-03-31,3.3913,6.007,68,"[35, 10749, 878, 18]",en,0,0,94,"Big Swing Productions, Rolling Pictures, The Arlook Group, Unique Features"
+660360,tt22813112,Noryang: Deadly Sea,노량: 죽음의 바다,2023-12-20,3.3873,6.395,166,"[10752, 28, 36, 18]",ko,40000000,34210966,153,Big Stone Pictures
+1598480,,La Oreja,La Oreja,2023-02-10,3.386,0.0,0,[99],en,0,0,35,
+1024621,tt21825858,Call Me Chihiro,ちひろさん,2023-02-23,3.3834,7.149,148,[18],ja,0,0,131,"Asmik Ace, Digital Frontier, Netflix"
+1161048,tt26547864,The Conference,Konferensen,2023-10-13,3.382,5.495,422,"[27, 35]",sv,0,0,101,SF Studios
+1053592,tt20420538,All the Names of God,Todos los nombres de Dios,2023-09-15,3.3807,6.569,175,"[18, 28, 53]",es,0,0,105,"Tripictures, Second Gen Pictures, Wanda Visión, TVE, TeleMadrid"
+1163460,tt28761189,Hook Up,Hook Up,2023-08-12,3.3771,4.0,1,[35],en,0,0,9,Coby Friesen Films
+943930,tt7354440,Tin & Tina,Tin & Tina,2023-03-24,3.3758,5.941,474,"[27, 53, 9648]",es,0,0,119,"La Claqueta, FilmGate Miami, Filmax, Albinos La Película"
+1008392,tt11703244,The Blackening,The Blackening,2023-06-15,3.367,5.845,436,"[27, 35]",en,5000000,18563767,97,"MRC, CatchLight Studios, Artists First, Tracy Yvonne Productions, The Story Company"
+980285,tt20024428,Dangerous Waters,Dangerous Waters,2023-10-13,3.3618,5.58,81,[53],en,0,0,101,"Capstone Global, Rio Luna Films, Signature Films"
+1655690,,DERNIER REQUIEM,DERNIER REQUIEM,2023-03-03,3.3593,0.0,0,[35],fr,0,0,0,
+1171297,,The Fool,The Fool,2023-05-03,3.3577,0.0,0,[],en,0,0,5,
+901121,tt21254598,Cobweb,거미집,2023-09-27,3.3574,6.5,114,"[35, 18]",ko,0,126,135,"Anthology Studios, Luz y Sonidos, Barunson, Barunson E&A, Barunson Studio"
+1389416,,Stigma,මාගම් සෝලි,2023-12-01,3.3556,0.0,0,"[18, 53]",si,0,0,96,
+1104586,,BKFC 39: Barnett vs. Alvarez,BKFC 39: Barnett vs. Alvarez,2023-03-24,3.352,1.0,1,[28],en,0,0,0,Bare Knuckle Fighting Championship
+829774,tt14097180,Somewhere in Queens,Somewhere in Queens,2023-04-21,3.3503,6.3,85,"[35, 18]",en,0,1802287,106,"Bona Fide Productions, Papa Al Productions"
+1029549,tt22375620,The Slumber Party,The Slumber Party,2023-07-27,3.3499,6.636,33,"[35, 10751, 10770]",en,0,0,83,"Imagine Kids+Family, Jax Media, Disney Branded Television"
+1100149,tt14980804,The Housekeeper,Die Haushälterin,2023-03-11,3.3468,0.0,0,[18],de,0,0,17,
+923579,tt24069962,Cats in the Museum,Коты Эрмитажа,2023-03-23,3.3409,6.5,56,"[16, 35, 10751, 14]",ru,0,8093685,80,"Licensing Brands, Luminescence, Cinema Foundation of Russia"
+818511,tt16427938,Overhaul,Carga Máxima,2023-08-28,3.3369,6.807,148,"[28, 53, 18]",pt,0,0,100,Gullane Entretenimento
+1114717,tt8840670,Moonlight Soul,Moonlight Soul,2023-04-28,3.3341,0.0,0,"[18, 53, 14]",en,0,0,120,
+1393850,,Xxxxxxxx,Xxxxxxxx,2023-09-15,3.3336,2.0,1,[],pt,20,0,0,
+1073125,tt21308736,In Your Dreams,Rüyanda Görürsün,2023-02-03,3.3299,7.218,103,"[10749, 35, 18]",tr,0,0,90,Lanistar Media
+962309,tt27851639,Second Tour,Second Tour,2023-10-25,3.3286,6.259,214,[35],fr,0,7466699,95,"Manchester Films, ADCB Films, Stadenn Prod, Pathé, France 2 Cinéma, Logical Content Ventures"
+1120472,,Boi,Boi,2023-05-02,3.3277,0.0,0,[],tl,0,0,20,"Talahib Films, Bluelights Production"
+1058647,tt24132732,The Deepest Breath,The Deepest Breath,2023-01-21,3.3248,7.579,189,[99],en,0,0,108,"A24, Motive Films, Ventureland, RAW"
+869112,tt15333984,Somebody I Used to Know,Somebody I Used to Know,2023-02-10,3.323,5.778,205,"[10749, 35, 18]",en,0,0,106,"Amazon Studios, Temple Hill Entertainment, Black Bear Pictures, Big Indie Pictures"
+1092329,tt13848804,Journey to Bethlehem,Journey to Bethlehem,2023-11-09,3.3215,7.68,103,"[10751, 18]",en,6000000,7778330,99,"Affirm Films, SPACE + ART Entertainment, Monarch Media, Night Light"
+1172674,tt28912858,The Rat Catcher,The Rat Catcher,2023-09-28,3.3179,6.609,575,[35],en,0,0,17,"American Empirical Pictures, Indian Paintbrush"
+777411,tt7645334,Landscape with Invisible Hand,Landscape with Invisible Hand,2023-08-18,3.3158,6.008,126,"[878, 35, 18]",en,0,203403,105,"Plan B Entertainment, Annapurna Pictures"
+1162791,tt28622893,Mamántula,Mamántula,2023-09-27,3.3153,4.143,7,"[18, 53, 80, 27, 878]",es,0,0,49,"Apellaniz y de Sosa, Tasio, Paola Álvarez Filmproduktion, UMMM"
+1266863,tt30877238,Kung Fu Rookie,Timuchin,2023-10-05,3.3145,6.333,9,"[28, 35, 18]",kk,0,0,78,
+1087213,,The Language,The Language,2023-03-25,3.3134,0.0,0,[],en,0,0,9,
+893752,tt1609497,Quasi,Quasi,2023-04-20,3.3132,5.174,86,"[35, 18]",en,0,0,99,"Broken Lizard Industries, Cataland Films, Searchlight Pictures"
+1044050,tt26880702,Finding Michael,Finding Michael,2023-02-21,3.3079,5.647,17,[99],en,0,0,100,"Shine TV, Banijay UK, The Natural Studios"
+1214034,tt30309769,Page Peril,Page Peril,2023-12-30,3.3051,0.0,0,[35],en,0,0,7,90M Films
+1153366,tt28306747,Head to Head,راس براس,2023-08-03,3.3042,6.373,71,"[35, 53, 28]",ar,0,0,94,Sirb Productions
+1044199,tt13849178,Leaving to Remain,Odchádzania,2023-04-28,3.3015,0.0,0,[99],sk,0,0,91,
+989596,tt19894774,The Braid,La Tresse,2023-11-29,3.3011,7.375,267,"[18, 35]",en,8500000,9235757,121,"Curiosa Films, Moana Films, Forum Films, Indigo Film, SND, Panache Productions, La Compagnie Cinématographique, France 2 Cinéma, Proximus, VOO, BeTV"
+1191293,tt6566170,Soldier Nobre,Soldado Nobre,2023-04-12,3.2999,0.0,0,"[99, 10751, 36]",pt,0,0,62,Kintop
+1119823,tt27647417,Aaron Carter: The Little Prince of Pop,Aaron Carter: The Little Prince of Pop,2023-05-01,3.2921,6.474,19,"[99, 10402, 10770]",en,0,0,57,"ABC News, ABC News Studios"
+1083615,tt21435580,Hermosa Justicia,Hermosa Justicia,2023-04-13,3.2918,2.0,1,"[28, 80, 18]",es,0,0,112,"JSB Productions, Studio Gama"
+953365,tt15488088,Moving On,Moving On,2023-03-17,3.2916,5.862,112,"[35, 18]",en,0,2134280,85,"Limelight, Depth of Field, Roadside Attractions, Boies Schiller Entertainment"
+1045205,tt21654390,Someday We'll Tell Each Other Everything,Irgendwann werden wir uns alles erzählen,2023-04-13,3.2908,5.824,51,[18],de,0,0,124,Row Pictures
+1209371,,Second Act,Second Act,2023-11-20,3.2883,0.0,0,[99],en,0,0,15,
+1176092,tt27912327,Ugonma,Ugonma,2023-05-13,3.2872,0.0,0,"[18, 14]",en,0,0,151,
+1205025,tt30343025,Foursome,Foursome,2023-12-22,3.2866,5.455,11,"[10749, 18]",tl,0,0,108,Vivamax
+948038,tt28081899,Elena Knows,Elena sabe,2023-11-16,3.2854,6.054,46,[18],es,0,0,100,Haddock Films
+745391,tt11947100,Love in Taipei,Love in Taipei,2023-08-10,3.2848,6.8,64,"[10749, 35, 18]",en,0,0,95,"ACE Entertainment, 1 Production Film, Lionsgate, Paramount Pictures, Vicarious Entertainment"
+1093485,tt26929966,The White Storm 3: Heaven or Hell,掃毒3︰人在天涯,2023-07-06,3.2833,6.085,65,"[28, 80, 53]",cn,0,0,125,"Universe Entertainment, AMTD Digital, Hero Films, Lian Ray Pictures, Sun Entertainment Culture"
+1058906,tt25994796,Detective Conan: The Story of Ai Haibara: Black Iron Mystery Train,TVシリーズ特別編集版 名探偵コナン 灰原哀物語 黒鉄のミステリートレイン,2023-01-06,3.2822,6.658,19,[16],ja,0,0,91,"TMS Entertainment, Yomiuri Telecasting Corporation, Shogakukan, TOHO"
+1177463,,Haus Morgenrot,Haus Morgenrot,2023-02-23,3.2806,0.0,0,[37],de,0,0,0,Cinebon
+801112,tt14137416,Kidnapped,Rapito,2023-05-25,3.2783,7.275,389,"[18, 36]",it,14100000,4123091,134,"The Match Factory, IBC MOvie, Kavac Film, RAI Cinema, Ad Vitam Production, BR, ARTE France Cinéma"
+1056841,tt12209830,Last Ride,Last Ride,2023-11-26,3.2738,5.273,11,[53],en,0,0,93,"Fireframe, Bass Violin Productions, Fuzzy Bunny Films, Eldorado Films"
+890215,tt15771916,You Hurt My Feelings,You Hurt My Feelings,2023-05-26,3.2726,6.297,195,"[18, 35, 10749]",en,0,5000000,93,Likely Story
+913001,tt16369708,The Imaginary,屋根裏のラジャー,2023-12-15,3.2673,7.598,97,"[16, 12, 18, 10751, 14]",ja,0,0,108,"STUDIO PONOC, TOHO, Nippon Television Network Corporation, The Walt Disney Company (Japan), KADOKAWA, Lawson, Poplar"
+899524,tt14454876,Golda,Golda,2023-08-23,3.2656,6.318,220,"[18, 36, 10752]",en,0,7039677,101,"Piccadilly Pictures, Big Entrance, Embankment Films, Lipsync Productions, Qwerty Films"
+1058949,tt13614388,Little Dixie,Little Dixie,2023-02-03,3.2587,5.769,169,"[28, 80, 53, 18]",en,0,0,105,"Roxwell Films, TPC"
+1298640,,Chrysalis,Chrysalis,2023-10-14,3.2586,0.0,0,[],en,0,0,10,AORTA films
+1123878,,The Museum,El Museo,2023-07-03,3.2576,0.0,0,"[35, 10749]",es,0,0,15,
+1416670,,El taconazo,El taconazo,2023-12-16,3.2541,0.0,0,[18],es,150,0,10,
+1174618,tt22398528,Alice in Terrorland,Alice in Terrorland,2023-12-26,3.2529,5.689,217,"[27, 53]",en,0,0,77,"Hello Princess, Lytton Bros. Pictures"
+1076298,,Squatter Tale,Nuevo Amanecer,2023-10-12,3.2522,0.0,0,[10751],es,0,0,17,"La Forma Cine, Pontificia Universidad Católica de Chile"
+1283294,,Physical Therapy,Physical Therapy,2023-12-01,3.2506,0.0,0,"[35, 10749, 9648]",en,0,0,10,
+1003456,,Four Stops,Four Stops,2023-01-29,3.2442,0.0,0,"[35, 18]",en,300,0,49,"Scouse New Wave Cinema, Doris Films, No Cash Value Productions, 41A Studios"
+717082,tt25363184,Stan Lee,Stan Lee,2023-06-10,3.2429,7.153,98,[99],en,0,0,86,"Supper Club, Marvel Studios"
+1308536,,Pintura-acción,Pintura-acción,2023-01-01,3.2409,0.0,0,[],en,0,0,4,
+1084145,tt26676104,Hammarskjöld: Fight for Peace,Hammarskjöld,2023-12-25,3.2403,6.302,43,"[53, 18, 36]",sv,0,0,114,"Unlimited Stories, Nordisk Film Sweden, SVT, Nordsvensk Filmunderhållning, Maipo Film, TV4, Cambo Production AB, Meta Film, Per Fly Aps"
+1218755,,Ojitos Mentirosos,Ojitos Mentirosos,2023-12-31,2.805,0.0,0,[99],es,0,0,6,
+1716450,tt33063251,Cold Case,Cold Case,2023-11-27,2.6039,0.0,0,"[9648, 14]",nl,0,0,0,
+898673,tt16252698,Passages,Passages,2023-06-28,3.3786,6.319,251,"[10749, 18]",fr,0,1103374,92,"SBS Productions, KNM"
+970948,tt19890316,What Happens Later,What Happens Later,2023-11-02,4.3536,4.805,100,"[10749, 35]",en,3000000,3370345,104,"Ten Acre Films, Rockhill Studios, Das Films, Prowess Pictures"
+1245424,tt33985457,Nightless Night,Yötön Yö,2023-10-27,2.9174,9.0,5,[27],fi,0,0,20,Remedy Entertainment
+1002315,tt21335356,Please Don't Destroy: The Treasure of Foggy Mountain,Please Don't Destroy: The Treasure of Foggy Mountain,2023-11-17,3.7768,6.164,174,"[35, 12, 28]",en,0,14582,92,"Universal Pictures, Apatow Productions, Mosaic Media Group, Mosaic, Talent One"
+1006911,tt21257152,Make Me Believe,Sen İnandır,2023-06-23,3.6183,6.405,131,"[10749, 35]",tr,0,0,104,TAFF Pictures
+1189198,tt24429218,Genie,Genie,2023-11-22,4.1626,6.553,282,"[14, 35]",en,0,0,93,"Working Title, Working Title Films"
+1142397,,Robo Comercial,Robo Comercial,2023-06-16,2.7815,0.0,0,"[80, 53]",es,150,0,8,"Fuego Eterno Films, Ruleta Films, Escuela Veracruzana de Cine Luis Buñuel"
+1102776,tt27197387,AKA,AKA,2023-04-28,3.89,6.862,704,[28],fr,0,0,122,"Inoxy Films, Nolita"
+1201029,tt37023966,Pulped Fiction,Pulped Fiction,2023-10-28,2.8984,0.0,0,[99],en,0,0,29,
+1141792,tt28212827,The Enigmatic Charlotte Rampling,L'Énigme Charlotte Rampling,2023-06-18,3.2337,6.6,5,[99],fr,0,0,54,"ZED, ARTE, CNC, RTBF, PROCIREP, ANGOA"
+1190012,tt29474455,South Park: Joining the Panderverse,South Park: Joining the Panderverse,2023-10-27,3.6117,7.5,301,"[16, 35, 878, 10770]",en,0,0,49,MTV Entertainment Studios
+1173347,,Любовь навсегда,Любовь навсегда,2023-08-19,2.9686,0.0,0,[35],ru,0,0,19,Nikita Mikhalkov Film Academy
+982940,tt14791590,Due Justice,Due Justice,2023-11-24,3.5637,5.828,102,"[28, 53, 80]",en,0,0,98,"Premiere Entertainment Group, Al Bravo Films, BondIt Media Capital, Quenaco Films, Saban Films, ITN Distribution"
+1207250,,Um{breast}ella,Payung Dara,2023-07-04,2.8852,0.0,0,[18],jv,0,0,15,Kembang Gula
+609768,tt9288740,Dear David,Dear David,2023-10-13,3.2945,4.689,82,"[27, 53]",en,0,0,94,"BuzzFeed Studios, CR8IV DNA, Blazing Griffin, Lionsgate"
+1516137,tt29267689,Artificial Soul,Âme artificielle,2023-07-09,3.0307,0.0,0,[35],fr,0,0,4,"Kinö Québec, Macrotoute"
+1119965,tt10364508,Caleta Palace,Caleta Palace,2023-11-24,2.9912,5.333,3,"[99, 10752, 36]",es,0,0,0,"La Ciudad Purpura A.I.E., MLK Producciones, Canal Sur, Consejería de Cultura de la Junta de Andalucía"
+1058688,tt23640230,Smoke Sauna Sisterhood,Savvusanna sõsarad,2023-03-21,3.134,6.981,52,[99],et,275000,0,89,"Alexandra Film, Kepler 22 Productions, Ursus Parvus"
+1004130,tt21379060,Stalker,Stalker,2023-03-31,3.2103,5.788,26,"[27, 53]",en,0,0,93,
+1109114,,Botting,Botting,2023-03-05,3.2066,4.0,1,[27],id,0,0,81,Dimensi Pictures
+1039690,tt14633464,Desperation Road,Desperation Road,2023-10-19,3.2056,6.61,173,"[53, 28, 80, 18]",en,0,0,112,"Grindstone Entertainment Group, Capstone Pictures, Elevated Films, Hopeful Romantix Productions"
+1081291,tt18747542,Faraway,Faraway,2023-03-08,3.2052,6.544,135,"[10749, 35]",de,0,0,109,"Pakt Media, Hrvatski Audiovizualni Centar, OLGA FILM"
+968724,tt19861526,Vértice del frío,Vértice del frío,2023-05-05,3.203,8.0,1,[],es,0,0,0,
+1127175,tt14360728,Mercy Falls,Mercy Falls,2023-09-01,3.2026,5.98,51,"[53, 27]",en,0,0,104,"Magic Monkey Films, Moonglass"
+1053600,tt21113962,"20,000 Species of Bees",20.000 especies de abejas,2023-04-21,3.2013,7.09,122,[18],es,2000000,1193593,127,"Gariza Films, Inicia Films, Sirimiri Films, Especies de Abejas, EiTB"
+1169396,tt28816425,Critter,Critter,2023-04-26,3.2004,8.0,1,"[35, 18, 27, 14]",fr,0,0,8,
+1115938,,The Trial,The Trial,2023-04-20,3.1975,0.0,0,[],en,0,0,4,
+1148189,tt28554423,Super Wings: Maximum Speed,극장판 슈퍼윙스: 맥시멈 스피드,2023-07-20,3.1961,6.3,9,"[16, 28, 12, 35, 10751, 878]",ko,0,1855078,89,"FunnyFlux Entertainment, Alpha Group, Next Entertainment World, Youku, Mofei Pictures (Beijing) International Culture & Media Co., Zhejiang Dong Yang Media Production Co."
+926599,tt10092698,All Fun and Games,All Fun and Games,2023-08-30,3.194,5.481,186,"[27, 53]",en,0,165485,76,"Anton, AGBO"
+1299532,,Su Legado,Su Legado,2023-04-18,3.1939,0.0,0,"[99, 10402]",es,0,0,6,
+1286920,,PENITENCE,PENITENCE,2023-11-10,3.1912,0.0,0,[27],en,0,0,6,
+1219926,tt30505159,South Park (Not Suitable for Children),South Park (Not Suitable for Children),2023-12-20,3.1884,7.437,230,"[16, 35, 10770]",en,0,0,47,MTV Entertainment Studios
+1760414,tt27752436,Earworm,Earworm,2023-05-13,3.1858,0.0,0,[27],en,0,0,0,Dome Video Productions
+1106395,tt26493421,Astrology Cops,Astrology Cops,2023-12-05,3.185,0.0,0,[35],en,0,0,6,
+1076032,tt26315895,Marvel Studios Assembled: The Making of Black Panther: Wakanda Forever,Marvel Studios Assembled: The Making of Black Panther: Wakanda Forever,2023-02-07,3.1838,6.304,56,[99],en,0,0,58,Marvel Studios
+1236653,tt31067036,Car Trouble,Car Trouble,2023-12-29,3.1837,0.0,0,"[28, 35]",en,200,0,7,Soaring Phoenix Films
+1213812,,Dead Serious,Dead Serious,2023-03-12,3.1832,0.0,0,"[53, 35]",en,0,0,17,LUX Film Productions
+1195929,tt28222058,Une reine,Une reine,2023-10-25,3.1817,5.0,1,[18],fr,0,0,0,Duno Films
+617882,tt13086130,Soulmate,소울메이트,2023-03-15,3.5046,7.953,106,"[18, 10749]",ko,0,2471778,124,"Studio & New, Climax Studios, ANDMARQ Studio, KEYEAST"
+1167683,,La nau,La nau,2023-07-27,2.8643,0.0,0,[35],ca,0,0,19,"Somera Films, IB3"
+1759230,tt37961591,Running,Running,2023-12-02,3.0369,0.0,0,[18],en,0,0,19,
+1078303,tt18412266,Grace & Sophie,Grace & Sophie,2023-01-23,2.6654,0.0,0,[18],en,0,0,8,
+1063422,tt16437278,The Strays,The Strays,2023-02-17,3.985,5.455,423,[53],en,0,0,100,"Air Street Films, The Bureau"
+1506375,,Huella,Huella,2023-08-29,2.7961,0.0,0,[878],es,400,0,7,Pontificia Universidad Católica Madre y Maestra (PUCMM)
+1181075,tt27052819,Mosquito Lady,Mosquito Lady,2023-10-07,2.8176,4.333,3,[27],en,0,0,13,"The Future of Film is Female, Nice Shoes, Sundance Institute Uprise Grant"
+974320,tt16452334,The Monkey,The Monkey,2023-05-20,3.1399,0.0,0,[27],en,50000,0,60,The APB
+895927,,Walk Out,Walk Out,2023-01-15,2.5667,5.0,2,"[80, 53]",en,100,0,67,Social Skeleton films
+1081676,tt26596953,Forgotten Love,Znachor,2023-09-26,3.1958,7.821,374,"[18, 10749]",pl,0,0,140,"MS Productions Magdalena Szwedkowicz, Endemol Shine Polska"
+1061671,tt18376122,"Pamela, A Love Story","Pamela, A Love Story",2023-01-30,3.848,7.037,254,[99],en,0,0,113,"Tripod Media, Dorothy St Pictures"
+1721357,,IPX-998 先生…今日、泊まっていい？ 実習期間中、ホテル暮らしのボクは生徒に迫られ、まさかの相部屋に…彼女は困惑するボクを誘惑し朝が来るまでひたすら痴女り続けた。 相沢みなみ,IPX-998 先生…今日、泊まっていい？ 実習期間中、ホテル暮らしのボクは生徒に迫られ、まさかの相部屋に…彼女は困惑するボクを誘惑し朝が来るまでひたすら痴女り続けた。 相沢みなみ,2023-02-14,3.3823,0.0,0,[18],ja,0,0,0,
+1074034,tt8270664,Ambush,Ambush,2023-02-24,3.4677,6.358,130,"[10752, 28, 53]",en,0,0,104,
+1024721,tt18298588,Monolith,Monolith,2023-10-26,2.9266,6.15,233,"[27, 9648, 878, 53]",en,0,12480,94,"South Australian Film Corporation, Black Cat White Rabbit Productions"
+1068141,tt23219684,Mighty Morphin Power Rangers: Once & Always,Mighty Morphin Power Rangers: Once & Always,2023-04-19,3.9306,6.472,302,"[28, 12, 878, 10751]",en,0,0,55,"Toei Company, Entertainment One"
+1086591,tt28036417,Rascal Does Not Dream of a Knapsack Kid,青春ブタ野郎はランドセルガールの夢を見ない,2023-12-01,3.3295,7.7,86,"[16, 18, 14]",ja,0,2050242,75,"Aniplex, KADOKAWA, CloverWorks, ABC Animation, Tokyo MX, Nagoya Broadcasting Network, BS11"
+1566867,tt21413784,Sacra Victima,Sacra Victima,2023-10-29,3.2827,0.0,0,[27],it,0,0,0,
+1150793,,Making Waves,Making Waves,2023-08-05,2.9464,0.0,0,[],en,0,0,11,
+1744207,tt32384659,Baby Steps,Baby Steps,2023-01-14,3.358,0.0,0,[18],en,0,0,6,
+1119269,,GOOD LUCK,GOOD LUCK,2023-04-28,2.981,0.0,0,"[18, 27, 10402, 878]",en,0,0,17,
+1065671,tt18501888,Headspace,Headspace,2023-05-26,3.0322,6.0,14,"[16, 28, 12, 878]",en,0,0,85,"Luma Animation, Animationville, The Ergo Company"
+691422,tt12121582,When You Finish Saving the World,When You Finish Saving the World,2023-01-20,3.5446,5.777,141,"[18, 35]",en,0,0,88,"Fruit Tree, A24"
+1121612,tt28076784,No More Bets,孤注一掷,2023-08-05,3.1969,6.972,88,"[18, 80]",zh,0,54578820,130,"Tao Piao Piao 淘票票, Beijing Shangshi Culture (Super Lion) 上狮文化, Shanghai Yuye Culture 裕野文化, 沃栢嘉文化传播（上海）有限公司, China Film Group Corporation, Bad Monkey (Shanghai) 上海坏猴子"
+1108658,tt19406606,The Shift,The Shift,2023-11-30,3.5094,6.431,101,[878],en,6500000,12238643,113,"Nook Lane Entertainment, Pinnacle Peak Pictures, Angel Studios"
+665733,tt13231544,About Dry Grasses,Kuru Otlar Üstüne,2023-07-12,3.1031,7.7,179,[18],tr,3720000,0,197,"NBC Film, Memento Production, Komplizen Film, Second Land, Film i Väst, ARTE France Cinéma, BR, Playtime, TRT 12 PUNTO"
+783110,tt28106766,Smugglers,밀수,2023-07-26,3.2351,6.5,84,"[80, 28]",ko,0,0,129,Filmmaker R&K
+898713,tt14160834,Rustin,Rustin,2023-11-03,3.776,6.5,226,"[18, 36]",en,0,0,108,"Higher Ground, Bold Choices"
+1126526,tt27999908,Return of the White Shark,Return of the White Shark,2023-07-02,3.3494,8.3,6,[99],en,0,0,44,National Geographic
+1256182,,Floor Scrapers,Floor Scrapers,2023-06-20,2.8213,0.0,0,"[35, 18]",en,5000,0,61,Dosey Doe Films
+667710,tt26996765,Nothing Like Paris,Walang KaParis,2023-03-23,2.8169,4.8,4,"[10749, 18]",tl,0,0,98,Viva Films
+1168957,,Mama Ghost,Mama Ghost,2023-09-01,3.3495,0.0,0,[27],id,0,0,89,Golden Sun
+588907,tt26456876,The Siren,La Sirène,2023-06-28,2.9576,6.15,10,"[16, 18, 10752]",fr,0,0,100,"Les Films d'Ici, Lunanime, Bac Films, TrickStudio Lutterbeck, Special Touch Studios, Rêves d'Eau productions, Amopix, Les Fées Spéciales, Katuh Studio, Bac Cinema, SR"
+938250,tt18235146,Club Zero,Club Zero,2023-09-27,3.8743,5.909,110,"[18, 35, 9648, 53]",fr,0,0,110,"Coop99 Filmproduktion, Coproduction Office, ARTE France Cinéma, BBC Film, Club Zero, Paloma Productions, Essential Filmproduktion, Parisienne"
+936117,tt14439178,The Fox,Der Fuchs,2023-04-13,3.2187,7.1,54,"[36, 18, 10752]",de,0,0,118,"Geißendörfer Film-und Fernsehproduktion, Lotus-Film, Giganten Film, 2010 Entertainment, Film AG, ORF, BR, SWR/Arte"
+965890,tt23790924,Vincent Must Die,Vincent doit mourir,2023-11-15,3.6907,6.232,228,"[14, 27, 53]",fr,4340000,158787,109,"Capricci Films, Bobi Lux, Frakas Productions, GapBusters, ARTE France Cinéma, Auvergne-Rhône-Alpes Cinéma, RTBF, VOO & Be tv, Proximus, Goodfellas, Wild West, Le Studio Canal+, Ciné+, CNC, Centre du Cinéma et de l'Audiovisuel de la FWB, Région des Pays-de-la-Loire, Région Auvergne-Rhône-Alpes, Fondation GAN pour le Cinéma, Arte Cofinova 19, Cineventure 6, Taxshelter.be & ING"
+979806,tt27444133,Shades of Desire,Shades of Desire,2023-04-02,3.1349,6.5,66,"[27, 53]",en,0,0,92,Proportion Productions
+1590086,tt22469456,Lexicon,Lexicon,2023-12-09,2.5081,0.0,0,[],en,0,0,100,
+1322470,tt29580845,She Thought,She Thought,2023-10-28,2.7221,0.0,0,[18],en,0,0,90,
+1171989,tt28810493,The Devil on Trial,The Devil on Trial,2023-10-17,3.1799,5.891,96,"[99, 18, 80]",en,0,0,81,Dorothy St Pictures
+1155285,tt28300201,The Apartment,El Apartamento,2023-08-03,2.8924,4.7,3,[27],es,85000,0,0,"Michael Kovich Jr. Films, Al Mango, LetiFleitas SdP"
+810351,tt11301546,Pornomelancholia,Pornomelancolía,2023-06-21,2.6717,6.0,12,[18],es,0,0,94,"Dublin Films, Gema Films, Desvia Productions, Mart Films"
+1004683,tt21376900,Bobi Wine: The People's President,Bobi Wine: The People's President,2023-07-28,3.3657,6.643,35,[99],en,0,44486,113,"Southern Films, Ventureland"
+912520,tt22487338,The Nature of Love,Simple comme Sylvain,2023-09-22,3.7637,7.04,227,"[10749, 35, 18]",fr,0,2349665,110,"Metafilms, MK Productions"
+1360633,,Neky.ia,Neky.ia,2023-12-12,2.5822,0.0,0,"[18, 878]",es,0,0,0,
+1163189,tt28635219,Your Mother's Son,Anak Ka Ng Ina Mo,2023-09-10,3.6204,2.6,5,[18],tl,0,0,100,"The IdeaFirst Company, Octobertrain Films, Quantum Films, Cineko Productions"
+845643,tt14197038,The Piper,The Piper,2023-10-12,3.5672,5.188,85,[27],en,0,88944,95,Millennium Media
+1096992,tt27110554,Guddu Gangster,ଗୁଡ୍ଡୁ ଗ୍ୟାଙ୍ଗ୍‌ଷ୍ଟର,2023-06-13,2.8263,0.0,0,"[28, 35]",or,0,0,155,Anasmish Productions
+1081709,tt26593387,Black Barbie,Black Barbie,2023-03-11,3.4179,6.292,24,[99],en,0,0,95,"LinLay Productions, Lady & Bird Films, Just a Rebel Media, Lovely Day Films, shondaland"
+1056380,tt21874760,The Coffee Table,La mesita del comedor,2023-11-30,3.2083,6.969,377,"[27, 53, 18, 35]",es,0,16630,91,"La Charito Films, Alhena Production, Apocalipsis Producciones"
+823598,tt14099796,The Goldfinger,金手指,2023-12-30,3.5966,6.027,56,"[80, 18]",cn,45000000,6136329,126,"Emperor Motion Pictures, Tianjin Maoyan Weying Media"
+1060090,tt23556408,The Collective,The Collective,2023-08-04,3.2419,5.5,165,"[28, 53]",en,0,0,86,"Yale Entertainment, Dawn's Light"
+923993,tt16424988,Your Lucky Day,Your Lucky Day,2023-11-10,3.6248,6.0,103,"[53, 80, 28]",en,0,18232,89,"Paradigm Talent Agency, Cine+ OCS, VVS Films"
+1097150,tt14462452,Deliver Us,Deliver Us,2023-08-30,3.0428,5.5,102,[27],en,0,0,102,"World's Fair Pictures, XYZ Films, CAA"
+1119010,,Honey Money,Honey Money,2023-04-28,2.9053,0.0,0,[18],en,0,0,0,
+884184,tt14993352,Consecration,Consecration,2023-02-09,3.3278,5.603,185,"[27, 53]",en,0,1504289,91,"AGC Studios, Bigscope Films, Moonriver TV"
+1723658,tt29626089,Nueva York,Nueva York,2023-10-12,2.4518,0.0,0,"[35, 18]",es,5000,1000,0,"Cuenco Cine, Intergalactic Coop. Audiovisual"
+1044835,,Cigarette City,Cigarette City,2023-08-15,2.8208,0.0,0,"[18, 9648, 10749]",en,100,100,8,
+790416,tt13923216,Showing Up,Showing Up,2023-04-07,3.1755,5.862,138,"[35, 18]",en,0,708854,107,"A24, filmscience"
+1118767,tt16306740,Stepping Stone,Stepping Stone,2023-05-11,2.9722,0.0,0,[18],en,0,0,0,
+1057006,tt12873300,Sight,Sight,2023-10-05,3.0421,6.372,43,"[18, 36]",en,6000000,7,103,"Open River Entertainment, Reserve Entertainment"
+1619404,tt27225361,Remotely Working,Remotely Working,2023-04-20,3.0864,0.0,0,"[10749, 35]",en,0,0,82,
+1040229,tt21988182,T.I.M.,T.I.M.,2023-08-16,3.0858,5.72,116,"[878, 53, 27]",en,0,0,101,"arthrofilm, Capture, Quickfire Films, Stigma Films, Trigger Films, Shout Loud Creative, Gorilla VFX, Brainstorm Media, Altitude Film Entertainment"
+1128568,tt19121700,You Do You,Merve Kült,2023-06-09,3.0831,6.2,126,"[35, 10749]",tr,0,0,99,CB Medya
+818648,tt14463514,Love at First Kiss,Eres tú,2023-03-03,3.0778,6.184,207,"[10749, 35]",es,0,0,96,Zeta Studios
+1208415,,Dear Grandma,Dear Grandma,2023-08-25,3.0767,0.0,0,[18],es,0,0,1,Instituto Superior de Cine y Artes Audiovisuales de Santa Fe
+976581,tt20114686,Femme,Femme,2023-12-01,3.0751,6.899,159,"[18, 53, 10749]",en,0,0,99,Agile Films
+1192079,,Everything & Nothing,Everything & Nothing,2023-10-16,3.0741,0.0,0,[],en,0,0,3,
+1121956,tt27722543,Green Border,Zielona granica,2023-09-22,3.0731,7.338,130,[18],pl,0,4175869,152,"Metro Films, Beluga Tree, Blick Productions, Marlene Film Production, dFlights, Astute Films, Česká televize, CANAL+ Polska, Mazowiecki Instytut Kultury"
+1076160,tt26432313,George-Peterland,Gösta Petter-land,2023-02-16,3.0721,6.0,1,"[99, 16]",sv,0,0,15,"Intermundos, Film i Väst, SVT"
+1213500,,Radio Silence,Radio Silence,2023-09-15,3.0711,0.0,0,[18],en,467,0,5,
+1230279,,Cá Estamos,Cá Estamos,2023-06-08,3.0658,10.0,1,"[18, 35]",pt,0,0,5,
+1078959,tt13605284,A Mistake,A Mistake,2023-09-14,3.0648,6.272,79,"[53, 18]",en,0,32811,101,"New Zealand Film Commission, GFC Films, Ingenious Media, Cornerstone Films, Images & Sound, Matthew Metcalfe Productions"
+1184872,tt15539734,Radio Oriente,Radio Oriente,2023-10-12,3.0635,0.0,0,"[35, 18]",es,500000,0,0,Vista Sur Films
+1108335,tt21881964,Nights Gone By,Antier noche,2023-04-22,3.0598,2.0,1,[99],es,0,0,106,"Esia Studio, Lomotion, SRF, Canal Extremadura"
+1170944,tt7718100,Heist 88,Heist 88,2023-10-01,3.0561,6.65,113,"[80, 18]",en,0,0,83,"MTV Entertainment Studios, Bassett Vance Productions, Gunpowder & Sky"
+828373,tt14402084,Between Us,Entre nous,2023-07-12,3.0552,5.7,92,[18],fr,0,0,90,CB Partners
+1081929,,Warprize,Eksekusi Jaminan,2023-01-01,3.0544,0.0,0,"[10752, 37]",id,0,0,25,Mondiblanc Film Workshop
+1223142,,Girl Upstairs Who Likes Big Things,흑형을 동경한 윗집 소녀,2023-12-01,3.0531,2.0,3,"[18, 10749]",ko,0,0,72,
+1368885,,Maman II,Maman II,2023-02-27,3.0529,0.0,0,[10749],en,0,0,0,Four Chambers
+1233744,,Déjà vu,Déjà vu,2023-01-25,3.0522,0.0,0,[99],en,0,0,16,
+1123276,tt27634637,Static,Static,2023-06-09,3.0501,0.0,0,[18],en,10000,0,25,Thomas Athan Productions
+1171801,tt28806860,El Viaje,El Viaje,2023-08-29,3.0496,7.0,1,"[18, 36]",es,2000,0,0,Instituto Tecnológico de Santo Domingo (INTEC)
+1150095,,Stable,Stable,2023-07-15,3.0462,6.0,1,[],en,0,0,0,
+1115396,tt26771713,Hunting Games,Hunting Games,2023-05-12,3.045,4.2,30,"[28, 53, 10770]",en,0,0,94,"Charach Productions, Koenig Pictures"
+996347,tt21222462,The Good Mother,The Good Mother,2023-08-31,3.0442,4.855,83,[53],en,0,522875,90,"SSS Entertainments, Syndicate, The, Portman Artemis Productions, Votiv Films, Priority Pictures, Vertical, First Love Films"
+813477,tt14379088,Shin Kamen Rider,シン・仮面ライダー,2023-03-17,3.0432,6.96,315,"[28, 18, 878]",ja,0,15787771,121,"khara, Cine Bazar, Toei Company, Ishimori Production, TV Asahi, ADK Emotions, Bandai, dentsu, Horipro, Akatsuki, MBS, The Asahi Shimbun, Toho Entertainment, GYAO"
+1215197,,"Waves, Away","Waves, Away",2023-12-07,3.0391,0.0,0,"[878, 10749]",en,0,0,3,Edinburgh Napier University
+1084990,,Digital Love,Digital Love,2023-02-14,3.037,6.0,2,"[10749, 878, 10402, 35]",es,0,0,11,
+983223,tt20833316,Our Son,Our Son,2023-10-14,3.0366,6.3,18,[18],en,0,0,104,"Tigresa, Slated"
+1270052,,Female Employee Who Earned Money During a Company Dinner,회식하다 벌려준 여직원,2023-09-20,3.0348,0.0,0,[18],ko,0,0,48,
+937161,tt18180926,The New Boy,The New Boy,2023-07-06,3.034,6.129,31,[18],en,0,780646,116,"Dirty Films, Scarlett Pictures, Fremantle Australia"
+1113566,tt27622722,Afam,AFAM,2023-05-05,3.033,3.25,8,[35],tl,0,0,117,Vivamax
+1031774,tt22482764,Thriller 40,Thriller 40,2023-12-02,3.0313,8.7,123,"[99, 10402]",en,0,0,89,"Company Name, Optimum Productions"
+609271,tt10551654,Under the Boardwalk,Under the Boardwalk,2023-10-27,3.0307,7.25,135,"[12, 16, 35, 10751, 10749]",en,0,0,87,"Paramount Animation, Big Kid Pictures, DNEG"
+1098946,,Obscura Justiça,Obscura Justiça,2023-03-08,3.0298,10.0,1,[16],pt,0,0,0,
+1050750,,Compound Memories,Memórias Compostas,2023-08-23,3.028,0.0,0,[99],pt,0,0,23,
+1197217,tt29644212,Amanita,Amanita,2023-10-21,3.0276,0.0,0,"[14, 16]",es,0,0,11,Estudio Caim
+1760572,,Auditor,Auditor,2023-11-01,3.027,5.0,1,"[35, 18]",cs,0,0,0,
+1229793,,Shell,Shell,2023-12-31,3.0246,0.0,0,[27],en,0,0,5,Greenthumb Productions
+1191279,,Erizo,Erizo,2023-10-06,3.0238,0.0,0,[18],es,0,0,0,Camarote Films
+812635,tt12758486,Chevalier,Chevalier,2023-04-20,3.022,6.4,136,"[10402, 18, 36]",en,35000000,4200000,104,"Searchlight Pictures, Element Pictures, TSG Entertainment"
+937220,tt14308636,Bank of Dave,Bank of Dave,2023-03-10,3.0209,6.861,147,"[35, 18]",en,0,0,107,"Tempo Productions, Future Artists Entertainment, Ingenious Media, Rojovid Films"
+1094502,,Hyper Film,Hyper Film,2023-03-03,3.0205,0.0,0,[],he,0,0,2,
+1087973,tt15825410,Mama Weds Papa,ମାମା ୱେଡ୍ସ ପାପା,2023-02-17,3.0203,0.0,0,"[10751, 18, 35]",or,0,0,0,Srihaan Cine Creations
+1077661,tt26443107,The Adults,The Adults,2023-08-18,3.0187,6.2,70,"[18, 35]",en,0,0,91,"Savage Rose Films, Dweck Productions"
+1161680,tt19287686,A Whole Life,Ein ganzes Leben,2023-11-09,3.018,6.972,54,"[18, 36]",de,0,0,116,"Tobis Film, Albolina Film, Epo-Film"
+1107815,,El aumento,El aumento,2023-05-04,3.0093,2.0,1,[18],es,0,0,8,"INCAA, ENERC"
+1181630,tt29304930,Stationary Bike,Stationary Bike,2023-09-14,3.008,0.0,0,"[18, 9648]",en,2250,0,15,
+1066298,tt21148018,Full River Red,满江红,2023-01-22,3.0074,6.0,185,"[9648, 35, 53, 36]",zh,0,673556758,157,"Huanxi Media, Edko Films, Emperor Motion Pictures"
+1100867,tt15268158,Chicho,Chicho,2023-03-25,3.0071,2.0,1,[35],en,0,0,8,
+1113018,tt27512578,Disney Intertwined Live,Disney Entrelazados Live,2023-05-05,3.007,8.0,4,"[10402, 10770, 99]",es,0,0,68,"Gloriamundi Producciones, Pampa Films, Disney Branded Television"
+1561001,,LONELINESS,LONELINESS,2023-10-10,3.004,0.0,0,"[16, 18]",fr,0,0,0,David Productions
+1118484,,Fantasma Oculto,Fantasma Oculto,2023-04-21,3.0015,6.0,2,"[18, 14]",es,0,0,14,ENERC
+1053544,tt22016156,The Abyss,Avgrunden,2023-09-15,2.9997,5.697,332,"[53, 18, 28]",sv,0,0,104,"SF Studios, MJÖLK Movies"
+1140780,tt28142790,Eternal Father,Eternal Father,2023-06-22,2.9979,4.0,2,[99],en,0,0,30,"Den Danske Filmskole, The New Yorker Studios"
+1352953,tt33365820,Suspiro,Suspiro,2023-08-29,2.9967,0.0,0,"[878, 18]",es,600,0,8,506 producciones
+1339258,,Hidden Lives,Hidden Lives,2023-02-27,2.993,0.0,0,"[80, 27, 53]",en,0,0,18,A Greek God Entertainment
+1262899,,Unrest,Unrest,2023-08-12,2.9917,0.0,0,[53],en,500,0,0,CM9 Films
+1718305,tt27369873,La Perfezione,La Perfezione,2023-10-10,2.9904,7.5,2,[35],it,0,0,0,"Ipnotica Film, Human Film  International"
+1088563,tt23023256,Lassie: A New Adventure,Lassie - Ein neues Abenteuer,2023-07-27,2.9897,6.5,35,"[12, 10751]",de,0,4937930,88,"LCH 2 Film UG, Henning Ferber Produktion, Leonine Studios, Medienboard Berlin Brandensburg, Filmförderungsanstalt"
+1395003,,Unknown,Unknown,2023-11-30,2.7015,4.0,1,[],en,0,0,0,
+1088812,tt22640250,The Tidal Zone: SpongeBob Universe Special,The Tidal Zone: SpongeBob Universe Special,2023-01-13,3.771,7.111,45,"[16, 35, 12]",en,0,0,45,"Nickelodeon Animation Studio, United Plankton Pictures"
+857553,tt14875820,Johnny & Clyde,Johnny & Clyde,2023-03-23,3.3766,5.092,49,"[28, 53, 80]",en,0,0,100,"Verdi Productions, Hyperborea Films, LaSalle Productions"
+1187558,,La Casa,La Casa,2023-10-05,2.6173,0.0,0,[99],es,0,0,0,"Ivan + Osnovikoff, Dirk Manthey Film"
+964831,tt20227026,Grand Paris,Grand Paris,2023-03-29,2.8679,6.0,22,"[35, 12, 878]",fr,200000,0,72,Ecce Films
+1298627,tt28079397,In Shades,In Shades,2023-09-29,2.9556,0.0,0,[],en,0,0,35,Peppermint Films
+1012837,tt22058628,Born to Fly,长空之王,2023-04-28,3.118,6.7,75,"[28, 18]",zh,0,80504376,127,Bona Film Group
+1094403,tt9472334,Malum,Malum,2023-03-31,2.7696,5.53,169,[27],en,0,0,92,"Welcome Villain Films, Skyra Entertainment"
+1154864,tt28037410,Cursed,Malditas,2023-10-20,2.8294,6.167,42,"[27, 28, 18]",es,400000,0,60,Sendin&Asociados
+1205080,,The blue from the night,Miedo Azul,2023-11-26,2.8763,0.0,0,"[53, 18]",es,500,0,10,Que show productions
+1140211,,Llodrigons,Llodrigons,2023-06-15,2.626,0.0,0,"[10751, 18]",es,4,0,0,
+1056719,tt14451072,Terror Firma,Terror Firma,2023-06-24,2.7099,4.444,9,[53],en,18000,0,94,Capture Theory
+1165899,tt28083015,Siembra (c),Siembra (c),2023-04-03,3.0871,0.0,0,[18],es,0,0,0,"Four Minds, Esperpento Films."
+998731,tt29092780,Sasaki and Miyano: Graduation,映画 佐々木と宮野ー卒業編ー,2023-02-17,3.0617,6.231,54,"[16, 10749]",ja,0,0,50,Studio Deen
+964825,tt15502356,Family Dinner,Family Dinner,2023-01-27,2.9874,5.828,87,"[27, 53, 9648, 18]",de,0,0,97,"Capra Filmproduktions GmbH, Film AG"
+1482809,tt30803446,The Restless,The Restless,2023-04-03,3.1121,0.0,0,"[35, 9648, 18]",en,0,0,200,Kiwi Pictures
+1175695,tt33071191,Mop,Mop,2023-09-23,2.5727,7.0,3,"[53, 27]",ms,0,0,9,Cult Film
+1207328,,Sleeping Beauties,Uyuyan Güzeller,2023-05-19,2.4656,0.0,0,[],tr,0,0,14,
+893345,tt14799576,The Secret Kingdom,The Secret Kingdom,2023-04-27,3.133,6.272,90,"[12, 10751, 14]",en,348019,0,98,Signature Entertainment
+1070777,tt15783426,One Day as a Lion,One Day as a Lion,2023-04-04,3.4421,5.758,155,"[28, 53, 80]",en,0,0,87,"Roxwell Films, TPC"
+980816,tt14866108,Miranda's Victim,Miranda's Victim,2023-10-06,3.2549,6.765,51,"[18, 36]",en,0,0,127,"Navesink River Productions, All in Films, Bee Holder Productions"
+1208217,tt23475032,Joe,ஜோ,2023-11-24,2.9772,5.9,9,"[10749, 18]",ta,0,0,147,Vision Cinema House
+1054972,tt11207270,Rock Dog 3: Battle the Beat,Rock Dog 3: Battle the Beat,2023-02-02,2.9218,6.0,32,"[16, 12, 35]",en,0,913842,90,"Splash Entertainment, Huayi Brothers Pictures, HB Wink Animation, Lionsgate"
+1280240,,DEJA VU,DEJA VU,2023-02-12,2.7754,0.0,0,[],en,0,0,5,
+1032948,tt22640398,V/H/S/85,V/H/S/85,2023-11-23,2.9018,5.78,189,"[27, 53]",en,0,0,111,"Bloody Disgusting, Studio71, Luchagore Productions, Cinepocalypse, Reserva Films, Radio Silence"
+1153620,,Instant Life,Instant Life,2023-07-13,2.9492,7.0,1,"[27, 80]",en,0,0,15,
+1143190,tt19848268,Fear the Night,Fear the Night,2023-07-21,3.9972,5.908,314,"[28, 53, 27]",en,0,0,92,"BondIt Media Capital, Highland Film Group"
+1166714,tt28689850,Mickey and Friends: Trick or Treats,Mickey and Friends: Trick or Treats,2023-10-01,3.2559,6.988,43,"[16, 10751]",en,0,0,22,"Stoopid Buddy Stoodios, Disney Junior"
+1202414,tt26918321,The Apps,The Apps,2023-02-17,3.1339,0.0,0,"[18, 35]",en,0,0,8,
+1241581,tt28510653,Ghost Bastard,Ghost Bastard,2023-07-21,2.4666,10.0,1,[35],fr,0,0,0,
+855263,tt12427158,A Thousand and One,A Thousand and One,2023-03-31,3.1853,6.6,160,"[18, 80]",en,0,3395595,116,"Sight Unseen Pictures, Makeready, Hillman Grad Productions"
+1085763,,The Freedom Machine,The Freedom Machine,2023-03-12,2.5181,0.0,0,[99],en,0,0,40,
+977013,tt3463938,Haunting of the Queen Mary,Haunting of the Queen Mary,2023-07-21,3.2911,5.305,244,"[27, 53, 9648]",en,0,0,125,"White Horse Pictures, Imagination Design Works, Creativity Capital, Fulwell 73 Productions, BCP Asset Management"
+1115379,tt27590147,Only the River Flows,河边的错误,2023-10-21,2.9829,6.4,120,"[53, 18, 80]",zh,0,42686993,102,"Hangzhou Dangdang Film, KXKH FILM, Infinite Films, Lian Ray Global Pictures, Emei Film Studio, China Film Group Corporation"
+1392193,,Shutter Love,Shutter Love,2023-11-26,2.9029,0.0,0,[10749],fr,0,0,0,
+606400,tt21111120,The Point Men,교섭,2023-01-18,3.0538,5.762,63,"[28, 53, 18]",ko,0,13325763,108,"Plus M Entertainment, Watermelon Pictures, One Take Film"
+1258764,,Behind You,Behind You,2023-01-22,3.195,6.0,1,"[27, 9648]",id,0,0,10,"TMAX Houze, Nadamaker Cinema"
+1146348,tt28508231,"Scooby-Doo! and Krypto, Too!","Scooby-Doo! and Krypto, Too!",2023-09-25,3.9463,7.3,99,"[16, 10751, 9648, 14, 35]",en,0,0,79,"Warner Bros. Animation, DC"
+1056803,tt27348312,Rascal Does Not Dream of a Sister Venturing Out,青春ブタ野郎はおでかけシスターの夢を見ない,2023-06-23,2.8788,7.7,66,"[16, 18, 14]",ja,0,0,74,"KADOKAWA, CloverWorks, Aniplex, ABC Animation, Tokyo MX, Nagoya Broadcasting Network, BS11"
+1193636,tt28700200,Tough Luv,Tough Luv,2023-01-05,2.6826,0.0,0,[80],en,0,0,64,Bolden Green Productions
+610338,tt16550728,14+: Continued,14+ Продолжение,2023-05-11,2.9405,6.6,10,[10749],ru,0,0,133,"September Film Studio, Ministry of Culture of the Russian Federation, All Media A Start Company, START Studio"
+868985,tt22185848,¡Que viva México!,¡Que viva México!,2023-03-23,2.94,7.331,204,"[18, 35]",es,0,4155903,192,Bandidos Films
+1175240,,Puff Daddy,Puff Daddy,2023-09-07,2.9393,0.0,0,"[18, 9648]",bn,0,0,0,
+1223057,,Memorium,Memorium,2023-12-27,2.9361,0.0,0,"[18, 878]",id,713,194,0,"Kurawon Studio, UMN (Universitas Multimedia Nusantara)"
+1071976,tt25012890,Ice Storm,Ice Storm,2023-03-03,2.9357,5.607,61,"[878, 28, 27, 10770]",en,0,0,82,The Asylum
+1062160,tt25275526,Tasbih Kosong,Tasbih Kosong,2023-02-02,2.9347,2.0,1,[27],id,0,0,105,"786 Production, RUMPI Entertainment"
+936952,tt8452344,Sitting in Bars with Cake,Sitting in Bars with Cake,2023-09-07,2.9345,6.978,113,"[10749, 35, 18]",en,0,0,119,"Resonate Entertainment, All Night Diner, Amazon MGM Studios"
+1128719,tt27837488,Unknown: Cosmic Time Machine,Unknown: Cosmic Time Machine,2023-07-23,2.9308,7.352,81,[99],en,0,0,64,Story Syndicate
+1000492,tt24070754,All Your Faces,Je verrai toujours vos visages,2023-03-29,2.9291,7.887,715,[18],fr,0,0,115,"Chi-Fou-Mi Productions, Trésor Films, France 3 Cinéma"
+973778,tt21810682,The End We Start From,The End We Start From,2023-12-08,2.9276,5.8,143,"[18, 9648, 53]",en,10000000,604830,102,"SunnyMarch, Hera Pictures, Anton, BBC Film, C2 Motion Picture Group, BFI"
+959395,tt15389042,Maria Montessori,La Nouvelle Femme,2023-11-05,2.9267,7.019,105,"[18, 36]",fr,3600000,0,100,"Geko Films, Tempesta"
+1066235,,Durham Place,Durham Place,2023-04-28,2.9252,0.0,0,"[53, 28]",en,500,0,10,"C.S Pictures, Blue Phoenix Cinema"
+1199897,,Black Work,Obra negra,2023-10-05,2.9246,0.0,0,[99],es,0,0,10,ESCINE | Escuela Superior de Cine
+1240875,,Obscene Mountain Lodge: Suspicious Medicine Seller,음란산장 : 수상한 약장수,2023-05-11,2.9241,5.5,4,[18],ko,0,0,0,
+1239418,,LEXICON,LEXICON,2023-09-29,2.9233,0.0,0,[99],en,0,0,13,Arc'teryx
+1192578,tt30342692,I Choose to Believe,Elijo creer,2023-12-07,2.9213,7.621,99,[99],es,0,0,96,"Grupo Octubre, GM Producción y Comunicación, Tronito Producciones, Cine Argentino"
+1013865,tt6315898,Mami Wata,Mami Wata,2023-09-08,2.9169,5.656,15,"[18, 14, 53]",en,0,0,107,"Fiery Film Company, Ifind Pictures, Guguru Studios, PalmWine Media"
+1243567,,Homem Valente,Homem Valente,2023-11-30,2.9162,0.0,0,[18],pt,20,0,0,
+1278606,tt28022731,Stolen Dough,Stolen Dough,2023-04-30,2.9133,0.0,0,"[99, 18, 80]",en,319000,0,46,Rosso Films International
+1620758,tt30295285,Rat City,Rat City,2023-01-13,2.9126,0.0,0,[99],en,0,0,43,Invert Films
+1168450,tt28499552,Red Gloves,Red Gloves,2023-08-19,2.9123,7.7,3,[27],en,0,0,11,
+1140214,,KÁYA KAYÁ,KÁYA KAYÁ,2023-06-08,2.9121,0.0,0,[],tl,0,0,5,Aninuno Productions
+983282,tt20859464,The Artifice Girl,The Artifice Girl,2023-04-27,2.9118,6.721,335,"[878, 53, 9648]",en,0,0,93,"Paper Street Pictures, Last Resort Ideas"
+1742366,,Almost There,Almost There,2023-09-21,2.911,0.0,0,[],xx,0,0,3,"Amsterdams Fonds voor de Kunst, NL Film fonds"
+1111837,tt27048268,Bleeding Butterfly,Bleeding Butterfly,2023-02-11,2.9108,0.0,0,[18],en,0,0,117,Nani Boi Productions
+1407972,,Test Drive,Test Drive,2023-10-03,2.9106,0.0,0,[],en,0,0,3,
+1106904,tt28347814,Totto-chan: The Little Girl at the Window,映画 窓ぎわのトットちゃん,2023-12-08,2.9081,7.444,45,"[16, 18, 10751]",ja,0,0,114,"Shin-Ei Animation, TOHO, Totto-chan Production Committee, dentsu, NBCUniversal Entertainment Japan, Office Yoshida, TV Asahi, Tokyu Agency, Kodansha"
+1058638,tt9048804,Birth/Rebirth,Birth/Rebirth,2023-08-18,2.908,6.449,196,"[18, 27, 9648]",en,0,138617,99,"Shudder, Retrospecter Films, Elfman + Viste, Muriel Is Alive"
+1131883,tt28091491,Tari Kematian,Tari Kematian,2023-07-06,2.9066,2.0,1,"[18, 27]",id,0,0,107,Afici Entertainment
+1136382,tt27126020,Moon Ghost,Moon Ghost,2023-10-20,2.9056,4.3,3,"[35, 27, 878]",en,0,0,86,Crazy Ants Media
+1098160,tt14687418,The Tank,The Tank,2023-04-21,2.9055,5.059,135,"[27, 53]",en,0,0,100,"Ajax Pictures Corp., Happy Dog Entertainment, GFC Films"
+1214566,,Funnel Mantra,Funnel Mantra,2023-11-30,2.9049,0.0,0,[],es,0,0,11,
+1154925,tt28335494,The Architect: A Montford Point Marine,The Architect: A Montford Point Marine,2023-09-30,2.9048,0.0,0,"[99, 10752]",en,22000,0,17,"El Dorado Films, Veteran Documentary Corps"
+1190755,,Dog Shadow,Dog Shadow,2023-10-21,2.9045,0.0,0,"[18, 27, 9648]",en,3000,0,109,
+1061855,tt14514964,Richard the Stork and the Mystery of the Great Jewel,Richard the Stork and the Mystery of the Great Jewel,2023-03-23,2.9035,7.0,15,"[16, 12, 35, 10751]",en,0,7212439,84,"Knudsen Pictures, Walking The Dog, Den Siste Skilling, Nordisk Film Norway, BNP Paribas Fortis, Senator Film, Magellan Films, Mediefondet Zefyr, NDR"
+1156255,tt26450742,The Engineer,The Engineer,2023-08-18,2.9034,5.905,100,"[28, 53, 9648]",en,0,0,93,"2B Films, Yoav Gross Productions, Taurus Film, Bleiberg Entertainment, Grindstone Entertainment Group, Lionsgate"
+1058616,tt24082438,20 Days in Mariupol,20 Days in Mariupol,2023-07-14,2.9034,8.089,314,"[99, 10752]",en,0,21000,94,"The Associated Press, FRONTLINE"
+1189310,tt26468017,Help Point,Help Point,2023-11-26,2.9023,0.0,0,[27],en,0,0,5,
+1138098,,Meta Care,Meta Care,2023-04-30,2.9018,0.0,0,[],en,0,0,17,
+1183166,tt29274601,Vjeran Tomic: The Spider-Man of Paris,Vjeran Tomic: L'homme-araignée de Paris,2023-10-20,2.9014,6.59,78,"[99, 80]",fr,0,0,86,Amos Pictures
+1182121,,El Árbol,El Árbol,2023-09-27,2.876,7.0,1,[],es,0,0,0,
+961256,tt27453633,Tokyo MER: Mobile Emergency Room - The Movie,劇場版TOKYO MER～走る緊急救命室～,2023-04-28,3.0173,7.4,7,"[18, 53]",ja,0,0,128,"TOHO, TBS, Horipro, TEN CARAT, MBS, CBC, Daiei TV-Film, TC Entertainment, RKB Mainichi Broadcasting Corporation, Hokkaido Broadcasting"
+1460780,,Entre miradas,Entre miradas,2023-07-15,2.3488,5.0,1,[18],es,0,0,0,Escuela TAI
+1238865,tt26761985,Prodigal Korea,Prodigal Korea,2023-03-05,2.5429,0.0,0,[99],en,60000,0,46,
+758769,tt12447796,Unwelcome,Unwelcome,2023-01-27,3.1226,5.8,194,"[27, 14]",en,0,392846,104,"Automatik Entertainment, Tempo Productions, Ingenious Media"
+1067950,tt21927594,Girl You Know It's True,Girl You Know It's True,2023-12-06,3.4139,7.376,141,"[18, 36, 10402]",de,0,0,124,"Leonine Studios, Wiedemann & Berg Film, Sentana Filmproduktion, Mediawan, SevenPictures Film, Voltage Pictures, Vertical"
+967585,tt20424172,Alibi.com 2,Alibi.com 2,2023-01-07,3.1351,6.549,498,"[35, 10751]",fr,0,34112816,88,"TF1 Films Production, StudioCanal, Axel Films, TF1 Studio, BAF Prod"
+1173503,,Midnight Ash,Midnight Ash,2023-10-09,2.5083,5.0,1,[16],en,0,0,2,
+1192659,tt32214523,"Backlands, America","Sertão, América",2023-10-21,2.2606,0.0,0,[],pt,0,0,18,Pique-Bandeira Filmes
+1380499,,Strange Things,Strange Things,2023-10-21,3.0271,0.0,0,[27],en,0,0,18,GeeChee One Films
+1124491,tt27690374,Entre Muros,Entre Muros,2023-04-28,2.5822,10.0,3,"[99, 36]",pt,0,0,0,
+1122221,tt7264336,Sunday Best: The Untold Story of Ed Sullivan,Sunday Best: The Untold Story of Ed Sullivan,2023-06-11,2.909,6.864,11,[99],en,0,0,87,"MPS Legacy Productions, MRC, Diamond Docs, Mass Appeal, SOFA Entertainment, Delirio Films"
+912043,tt32123782,La crecida,La crecida,2023-07-13,2.4199,10.0,1,[18],es,0,0,0,"Rita Cine, Bomba Cine, Insomnia Films"
+1204368,,Pela Arte,Pela Arte,2023-11-10,2.9353,0.0,0,[99],pt,10000,18000,13,LIGA Agência
+1312013,,Conspiracy Cases,Conspiracy Cases,2023-05-01,2.5642,0.0,0,"[27, 35, 878]",en,1000,0,29,
+1377685,tt30060848,The Key,The Key,2023-11-13,2.48,0.0,0,[878],en,0,0,7,Pico BLVD Ent.
+1217455,tt30849138,The Matrix: Generation,Matrix génération,2023-12-13,2.8168,6.92,25,"[99, 10770]",fr,0,0,0,Bellota Films
+1568823,,Angry Language,Angry Language,2023-12-13,2.8426,10.0,1,"[18, 35]",en,0,0,4,
+848116,tt14993250,Rocky Aur Rani Kii Prem Kahaani,रॉकी और रानी की प्रेम कहानी,2023-07-08,3.1276,6.18,97,"[35, 18, 10751, 10749]",hi,0,0,178,"Dharma Productions, Viacom18 Studios"
+551806,tt9658388,Praise This,Praise This,2023-04-07,3.1485,7.263,57,"[10402, 10749, 35]",en,0,0,101,"Universal Pictures, Will Packer Productions, The Story Company"
+1073035,tt22444780,Escort Girl,Эскортница,2023-03-08,2.8831,6.346,13,[10749],ru,0,0,90,
+1458746,,Sound of Rhyme,Sajak Suara,2023-04-01,2.8821,0.0,0,"[53, 28, 18]",id,0,0,12,Guyon Production
+1269785,,Tuesday Film,Tuesday Film,2023-06-11,2.8808,0.0,0,[],en,0,0,13,
+1058642,tt15289510,Slow,Tu man nieko neprimeni,2023-09-22,2.8807,6.673,49,"[18, 10749]",lt,0,258249,103,"Frida Films, Garagefilm International, M-Films, Film Stockholm"
+944306,tt15385664,The Blaze,En plein feu,2023-03-08,2.8802,4.8,43,[53],fr,0,124584,85,"22H22, GapBusters, Apollo Films, StudioCanal, APC"
+997776,tt24548912,"Justice League x RWBY: Super Heroes & Huntsmen, Part One","Justice League x RWBY: Super Heroes & Huntsmen, Part One",2023-04-25,2.8801,7.0,126,"[16, 28, 14]",en,0,0,80,"Warner Bros. Animation, DC"
+1127209,tt27799221,Kabayo,Kabayo,2023-05-26,2.8778,3.667,6,[18],tl,0,0,106,Vivamax
+925714,tt16987062,La Syndicaliste,La Syndicaliste,2023-03-01,2.8772,6.632,189,"[53, 18, 9648]",fr,0,3900000,122,"Heimatfilm, Le Bureau, France 2 Cinéma"
+1324490,tt21363090,Gutter Press,Gutter Press,2023-03-26,2.8764,0.0,0,"[53, 9648]",en,30000,0,87,
+1077650,,KK Knockout,KK Knockout,2023-07-20,2.8763,0.0,0,"[28, 35]",ms,0,0,108,Hero Legacy
+1117303,tt18314350,Nature Morte,Nature Morte,2023-04-24,2.8727,0.0,0,"[18, 53]",fr,0,0,0,"Sacrebleu Productions, oriGine Films"
+1128187,tt14687716,The Beehive,The Beehive,2023-11-24,2.87,4.955,11,"[878, 18, 27]",en,0,0,86,"Soler Pictures, Téléfilm Canada, CBC Films, Lily Pictures"
+1165137,,Rose,Rose,2023-01-01,2.8693,0.0,0,[],en,0,0,0,
+1114866,tt27737950,Blackbird Blackbird Blackberry,Blackbird Blackbird Blackberry,2023-10-26,2.8689,6.138,40,"[10749, 18]",de,0,0,112,"Alva Film, Heimatfilm, Takes Film"
+941019,tt11366674,LOLA,LOLA,2023-04-07,3.2709,6.454,120,"[18, 878, 10752]",en,0,0,79,"Cowtown Pictures, ie ie productions"
+881708,tt14731294,The Girl from Uruguay,La uruguaya,2023-08-17,2.8685,7.0,10,[18],es,600000,0,78,"Orsai Cine, 1961 Productores, Atlántico Content, Cine Argentino, INCAA, Gloriamundi Producciones, Fuentirol"
+1168798,tt23733162,Mailman,El cartero,2023-12-31,2.8683,0.0,0,[],es,0,0,85,
+1172129,tt27505604,South Facing,South Facing,2023-10-06,2.8675,0.0,0,[18],en,0,0,10,COOC Productions
+1257025,,MISS KNL,MISS KNL,2023-12-12,2.8668,10.0,1,[18],tl,0,0,6,"PNA Productions, UP Cinema"
+1385035,,Arabella,Arabella,2023-03-23,2.8596,0.0,0,[10402],en,0,0,159,Deutsche Oper Berlin
+865587,tt19711858,A Male,Un varón,2023-03-15,3.0995,5.6,9,[18],es,0,0,82,"Black Forest Films, In Vivo Films, Fortuna Films, Medio de Contención Producciones, RTVCPlay"
+1180493,,The Complete Story of Film,The Complete Story of Film,2023-08-29,2.4355,8.0,1,[99],en,0,0,999,
+883137,tt22120686,The Castle,El castillo,2023-10-06,2.4884,6.3,9,"[18, 99]",es,0,0,78,"Gema Films, Sister Productions"
+1182426,,Fantastically Real,Traumhaft Echt,2023-03-10,2.8435,0.0,0,[10402],de,0,0,10,
+1223382,,Duelo,Duelo,2023-11-03,3.0722,0.0,0,[99],en,0,0,13,
+1115939,tt22496012,Jagged Mind,Jagged Mind,2023-06-14,3.0426,5.373,63,[27],en,0,0,88,"20th Digital Studio, Palabra Productions"
+1157991,tt28796533,Swing,Swing,2023-08-30,2.4781,3.25,4,[18],tl,0,0,131,
+1123273,,Neon Coffin,Neon Coffin,2023-05-10,2.6512,0.0,0,"[27, 53]",en,2000,0,13,
+999056,tt21330770,I Did It My Way,潛行,2023-12-29,3.5014,5.111,18,"[28, 80, 18]",cn,0,76000,115,"Universe Entertainment, Alibaba Pictures Group, 上海笨小孩影视文化传媒有限公司"
+1171991,,Mal llevado,Mal llevado,2023-09-08,2.9674,4.0,1,[35],es,0,0,8,
+1020521,,Better Living,Better Living,2023-12-25,2.5398,0.0,0,"[18, 53]",en,7150,0,20,"Odyssey Pictures, Paper Knight Films"
+1104771,tt13431018,My House,My House,2023-03-07,3.1622,5.663,46,"[27, 9648, 53]",en,0,0,89,Finite Films & TV
+1735677,tt28787520,Fervor,Fervor,2023-08-22,2.783,0.0,0,[18],en,5000,0,10,
+967582,tt27712015,3 Days Max,3 Jours Max,2023-10-25,2.8903,5.4,222,[35],fr,20000000,15152854,87,"Axel Films, StudioCanal"
+1115116,tt27544817,Gloomy Sunday,Gloomy Sunday,2023-04-18,2.5115,0.0,0,[18],en,100,0,5,bouqet.
+950183,tt14722624,L’Amour,L’Amour,2023-02-23,2.6746,0.0,0,"[10749, 18, 53]",en,0,0,96,Paris Film Pictures
+1045563,tt13580484,The Piper,The Piper,2023-10-27,3.0345,4.825,20,"[27, 14]",en,0,0,105,"Cometstone Pictures, VMI WorldWide"
+971699,tt8649344,Blue Jean,Blue Jean,2023-02-10,2.9025,6.8,132,[18],en,0,110722,97,"BBC Film, Kleio Films, Great Point Media, BFI"
+1310210,,La Maniobra,La Maniobra,2023-09-12,2.6015,0.0,0,[28],es,0,0,7,"ENERC, INCAA"
+829424,tt14817802,Perlimps,Perlimps,2023-01-18,2.9831,6.333,12,"[16, 14, 10751]",pt,0,0,75,"Buriti Filmes, Globo Filmes, Gloob, Best Friend Forever, Sony Pictures International Productions"
+1657614,,Let it not happen again,Qaitalanbasyn,2023-05-01,3.0078,5.0,1,"[18, 53, 28]",kk,0,0,107,Taurus Asia Production
+1207300,tt29485210,Death Cleaning,Death Cleaning,2023-11-18,2.767,0.0,0,"[18, 35, 878]",en,0,0,89,Reveu LLC
+1312755,,Ignis,Ignis,2023-09-22,2.6768,0.0,0,[18],en,8000,0,11,Snazzy Jacket Films
+1071248,,Terminal,Terminal,2023-01-09,2.7347,9.5,1,"[18, 10749]",tl,720,0,42,KANAL FIlms
+1127507,tt27597215,Facing Time,Facing Time,2023-05-06,3.257,0.0,0,[99],de,0,0,82,
+1205519,tt29627281,Versilia Experience,Versilia Experience,2023-09-25,2.8245,5.2,2,"[28, 53]",it,0,0,0,"Goodbird Films, Versilia Cinema"
+1125061,,Palmer,Palmer,2023-10-28,2.6167,0.0,0,[99],xx,0,0,3,
+1075831,,Todavia Sinto,Todavia Sinto,2023-01-20,2.8691,0.0,0,[18],pt,0,0,9,"Mundo em Foco, Fundación del Nuevo Cine Latinoamericano, Escola Internacional de Cine e TV de San Antonio de los Banos - Cuba"
+1564838,,Sunscreen,Sunscreen,2023-10-25,2.6132,6.0,1,"[16, 18]",en,0,0,6,
+1355716,,"Niño, recuerda","Niño, recuerda",2023-12-22,2.7098,0.0,0,[],es,5013,0,17,"Napalm Rentals, Universitat Pompeu Fabra, Sociedad Estatal de Correos y Telégrafos, S.A., S.M.E."
+1113448,tt27727074,Ehrengard: The Art of Seduction,Ehrengard: Forførelsens kunst,2023-09-14,2.9131,6.036,126,"[10749, 35, 18]",da,0,0,95,"SF Studios, JJ Film"
+1587747,,Melograno,Melograno,2023-10-28,2.7327,0.0,0,[18],en,0,0,0,
+925263,tt16731908,A Brighter Tomorrow,Il sol dell'avvenire,2023-04-20,2.4648,6.967,350,[35],it,13266839,6551542,96,"Sacher Film, Fandango, RAI Cinema, Le Pacte, France 3 Cinéma"
+1198261,,Over Death,Over Death,2023-10-31,2.7267,0.0,0,"[14, 18, 10749]",en,300,0,15,"PAREA! Pictures, sal. productions"
+1081735,,Soul of a Nation Presents: Black in Vegas,Soul of a Nation Presents: Black in Vegas,2023-01-13,3.1401,2.0,1,"[99, 10770]",en,0,0,41,"ABC News Studios, ABC News"
+1007427,tt15727212,Night Train,Night Train,2023-01-13,3.1928,5.85,50,"[28, 53, 80]",en,0,0,96,
+1606258,,O DOLLCUMENTÁRIO,O DOLLCUMENTÁRIO,2023-12-01,2.7738,8.0,1,"[99, 35, 10770]",pt,0,0,0,esquizo stories
+1176070,tt29042369,Erased,Erased,2023-08-27,2.5814,10.0,1,[18],en,0,0,11,
+1108032,,The end  justifies the fears,El fin justifica los miedos,2023-10-26,2.8553,0.0,0,[],es,0,0,14,WTS Film
+1110718,,The Last One,El último,2023-04-24,2.5298,2.0,1,[],es,0,0,21,Hola Cine

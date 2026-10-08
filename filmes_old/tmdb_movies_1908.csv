@@ -1,0 +1,530 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+196650,tt0140537,Modern Sculptors,Sculpteur Moderne,1908-03-19,5.8415,6.9,8,"[16, 14]",fr,0,0,6,Pathé Frères
+426092,,Camagüey Panorama,Camagüey panorámico,1908-01-02,3.9852,0.0,0,[99],es,0,0,3,
+232954,tt0436841,Elastic Transformation,Transformations élastiques,1908-11-21,3.9791,6.0,5,"[14, 35]",fr,0,0,1,Pathé Frères
+472387,tt0000673,La Dolores,La Dolores,1908-01-02,2.7132,3.8,4,[18],es,0,0,13,Films Barcelona
+983188,,María Rosa,María Rosa,1908-01-01,1.9969,0.0,0,[],es,0,0,18,
+85221,tt0000682,Fantasmagorie,Fantasmagorie,1908-08-17,1.8585,6.623,158,"[16, 35]",fr,0,0,2,Société des Etablissements Gaumont (FR)
+771566,tt0855753,Artistic Ragpickers,Chiffonniers caricaturistes,1908-01-25,1.7299,5.0,1,"[16, 35]",fr,0,0,5,Pathé Frères
+144586,tt0000637,The Assassination of the Duke de Guise,L'assassinat du duc de Guise,1908-11-17,1.7233,5.356,66,"[36, 18]",fr,0,0,18,"Le Film d'art, Pathé Frères"
+1262314,tt0217376,Don Juan,Don Juan,1908-04-03,1.7222,6.0,2,"[18, 14]",fr,0,0,0,Pathé Frères
+205283,tt2197997,The Fairies and the Faun,Le Faune,1908-09-13,1.7087,4.8,4,[14],fr,0,0,4,Pathé Frères
+196642,tt0233728,Fireside Reminiscences,Fireside Reminiscences,1908-02-01,1.7042,4.6,5,"[18, 14]",en,0,0,8,Edison Manufacturing Company
+232942,tt1821497,The Frog,La Grenouille,1908-01-24,1.6379,5.2,12,[14],fr,0,0,3,Pathé Frères
+126829,tt0176508,Barcelona by Tram,Barcelona en tranvía,1908-12-31,1.6261,6.714,7,[99],es,0,0,8,
+365437,tt1569450,Neuropathology,La neuropatologia,1908-02-17,1.6097,5.0,2,[99],it,0,0,47,Società Anonima Ambrosio
+1265198,tt0434414,The Vestal,La Vestale,1908-01-22,1.5341,8.0,1,[18],fr,0,0,10,Pathé Frères
+1491965,tt4019956,The Roses,Les Roses,1908-06-08,1.4561,0.0,0,[14],fr,0,0,0,Société des Etablissements Gaumont (FR)
+306510,tt0238049,L'Assommoir,L'Assommoir,1908-12-21,1.4243,5.889,9,[18],fr,0,0,36,"Société cinématographique des auteurs et gens de lettres (SCAGL), Pathé Frères"
+1395322,tt0151493,Marie Stuart,Marie Stuart,1908-09-07,1.4011,8.0,1,"[18, 36]",fr,0,0,0,Pathé Frères
+329960,tt0299137,Sherlock Holmes in the Great Murder Mystery,Sherlock Holmes in the Great Murder Mystery,1908-11-27,1.3669,7.0,1,"[9648, 80]",en,0,0,8,Crescent Film Company
+3006,tt0126875,Dr. Jekyll and Mr. Hyde,Dr. Jekyll and Mr. Hyde,1908-03-07,1.3665,8.0,1,"[14, 27]",en,0,0,16,Selig Polyscope Company
+196611,tt0298570,The Tempest,The Tempest,1908-11-07,1.3635,6.15,10,"[14, 18]",en,0,0,12,Clarendon Film Company
+386820,tt1839553,Magie moderne,Magie moderne,1908-10-14,1.3238,4.0,1,[14],fr,0,0,2,Pathé Frères
+824024,tt0489977,Le Korrigan,Le Korrigan,1908-12-14,1.3209,8.0,1,"[27, 14]",fr,0,0,0,Société des Etablissements Gaumont (FR)
+1367677,tt0000630,Hamlet,Amleto,1908-05-09,1.283,2.5,1,[18],it,0,0,0,Società Italiana Cines
+356514,tt7454738,Secret Suitcase,Secret Suitcase,1908-08-28,1.2817,0.0,0,[14],fr,0,0,1,Pathé Frères
+1438731,tt21229688,"Departure of the British Antarctic Expedition from Lyttelton, New Zealand, 1st January, 1908.","Departure of the British Antarctic Expedition from Lyttelton, New Zealand, 1st January, 1908.",1908-01-01,1.2753,0.0,0,[99],en,0,0,8,
+416832,tt2977562,"The Defilee of Army Orchestra, Carriages and Horsemen","Дефиле на воен оркестар, кочии и коњаници",1908-09-18,1.2668,4.8,11,[99],xx,0,0,1,
+552430,tt0255151,Evangeline,Evangeline,1908-02-08,1.2662,10.0,1,[18],en,0,0,11,Kalem Company
+1552343,tt0196598,Os Guaranis,Os Guaranis,1908-09-14,1.2564,7.0,1,[18],pt,0,0,0,"Labanca, Leal e Cia, Photo-Cinematographica Brasileira"
+678339,tt0234671,Scarlet Letter,Scarlet Letter,1908-03-28,1.2359,9.0,1,[18],en,0,0,9,Kalem Company
+731043,tt0000668,The Count of Monte Cristo,The Count of Monte Cristo,1908-02-15,1.2218,5.2,3,"[28, 18]",en,0,0,14,Selig Polyscope Company
+1513260,tt1807962,Barcarola,Barcarola,1908-09-01,1.2155,0.0,0,[10402],pt,0,0,0,Empresa William & Cia
+533112,tt1677070,A New Way of Traveling,Voyage original,1908-01-17,1.1974,0.0,0,[14],fr,0,0,5,Pathé Frères
+349400,tt0449231,Magic Dice,Les Dés magiques,1908-06-03,1.1968,5.6,5,[14],fr,0,0,7,Pathé Frères
+465511,tt0480659,Bink's Toreador,Calino toreador,1908-08-01,1.192,8.0,1,[],it,0,0,4,Aquila Films
+470155,tt0433791,The Girl from Arles,L'Arlésienne,1908-10-16,1.1899,6.0,7,[18],fr,0,0,18,"Société cinématographique des auteurs et gens de lettres (SCAGL), Pathé Frères"
+143634,tt0000516,The Electric Hotel,El hotel eléctrico,1908-11-14,1.1833,6.172,67,"[14, 16]",es,0,0,9,Pathé Frères
+404241,tt0000709,"Julius Caesar, an Historical Tragedy","Julius Caesar, an Historical Tragedy",1908-12-01,1.1689,4.7,6,"[18, 36]",en,0,0,12,Vitagraph Company of America
+1292502,tt0000724,The Merchant of Venice,The Merchant of Venice,1908-12-22,1.1686,0.0,0,[18],en,0,0,10,Vitagraph Company of America
+416826,tt2977576,The Celebration on Hürriyet,Манифестации по повод Хуриетот,1908-09-18,1.1679,4.6,13,[99],xx,0,0,2,
+196621,tt0000632,Love that Kills,Amor que mata,1908-01-01,1.1597,4.2,6,"[10749, 18]",es,0,0,9,Films Barcelona
+382974,tt0000654,The Call of the Wild,The Call of the Wild,1908-10-27,1.1471,3.1,4,[18],en,0,0,16,American Mutoscope and Biograph Company
+1140261,tt0310569,L'abbandonata,L'abbandonata,1908-05-27,1.1456,10.0,1,[18],it,0,0,0,Società Italiana Cines
+285817,tt0139642,Ten Pickaninnies,Ten Pickaninnies,1908-10-02,1.1424,4.333,3,[35],en,0,0,1,Edison Studios
+232943,tt1802159,Diabolical Pickpocket,L'Insaisissable pickpocket,1908-04-03,1.127,4.938,8,"[35, 14, 80]",fr,0,0,4,Pathé Frères
+580980,tt0000695,The Greaser's Gauntlet,The Greaser's Gauntlet,1908-08-11,1.1268,1.0,1,[18],en,0,0,17,American Mutoscope and Biograph Company
+320269,tt3817504,The Magic Table,La table magique,1908-01-22,1.1227,5.0,6,"[35, 14]",fr,0,0,1,Pathé Frères
+1677697,tt0236391,Kolingen,Kolingen,1908-11-20,1.1149,8.0,1,[35],sv,0,0,0,Apollo
+306848,tt1610437,Sicily Illustrated,Sicilia illustrata,1908-05-09,1.1143,0.0,0,[99],it,0,0,6,Società Anonima Ambrosio
+270124,tt0000764,The Song of the Shirt,The Song of the Shirt,1908-11-17,1.1045,3.6,6,[18],en,0,0,11,American Mutoscope and Biograph Company
+196656,tt0223457,His First Job,Amour et mélasse,1908-06-19,1.104,5.2,10,[35],fr,0,0,5,Star Film
+372747,tt0000785,Where the Breakers Roar,Where the Breakers Roar,1908-09-22,1.1038,3.2,2,[18],en,0,0,9,American Mutoscope and Biograph Company
+284370,tt0434085,The Man with White Gloves,L'Homme aux gants blancs,1908-11-01,1.1012,6.1,7,[80],fr,0,0,17,"Pathé Frères, Société cinématographique des auteurs et gens de lettres (SCAGL)"
+85220,tt0288252,The Thieving Hand,The Thieving Hand,1908-02-01,1.0903,6.484,32,[35],en,0,0,6,Vitagraph Company of America
+1546805,,Gustaf V and Queen Victoria in Berlin,Gustaf V och drottning Victoria i Berlin,1908-01-01,1.0824,0.0,0,[99],xx,0,0,0,
+172135,tt0449307,Legend of a Ghost,La Légende du fantôme,1908-05-04,1.0668,5.1,11,"[14, 27]",fr,0,0,15,Pathé Frères
+350807,tt1802750,Unusual Cooking,Cuisine abracadabrante,1908-07-13,1.0662,5.0,2,"[16, 35, 14]",fr,0,0,3,Pathé Frères
+1759919,tt2121380,The Tyrol: Native Customs in the Tyrolean Alps,The Tyrol: Native Customs in the Tyrolean Alps,1908-03-08,1.0646,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+372736,tt0000694,The Girl and the Outlaw,The Girl and the Outlaw,1908-09-08,1.0638,3.0,1,"[37, 28]",en,0,0,14,American Mutoscope and Biograph Company
+382971,tt0000672,The Devil,The Devil,1908-10-02,1.0552,1.5,1,[35],en,0,0,10,American Mutoscope and Biograph Company
+1681287,,"Departure of the British Antarctic Expedition from Lyttelton, New Zealand, 1st January, 1908","Departure of the British Antarctic Expedition from Lyttelton, New Zealand, 1st January, 1908",1908-10-01,1.0544,0.0,0,[99],en,0,0,8,
+196662,tt0223423,Pharmaceutical Hallucinations,Hallucinations pharmaceutiques ou Le truc de potard,1908-12-03,1.0522,5.5,13,[14],fr,0,0,13,Star Film
+196532,tt0160150,The Pumpkin Race,La Course aux potirons,1908-01-20,1.0512,5.7,11,"[35, 28]",fr,0,0,7,Société des Etablissements Gaumont (FR)
+273178,tt0433910,Beatrice Cenci,Béatrix Cenci,1908-06-10,1.051,7.0,1,"[80, 18, 36]",fr,0,0,8,Pathé Frères
+538691,tt0206225,The Legend of Prometheus,Prométhée,1908-09-07,1.0501,10.0,1,[18],fr,0,0,4,Société des Etablissements Gaumont (FR)
+196658,tt0433844,Sleeping Beauty,La Belle au bois dormant,1908-01-31,1.045,4.6,10,[14],fr,0,0,14,Pathé Frères
+371713,tt0449879,Paper Cock-a-Doodles,Les Cocottes en papier,1908-10-25,1.039,6.2,4,"[16, 14]",fr,0,0,6,Pathé Frères
+1696365,,"Berlin Elevated Railway Disaster of September 26, 1908",Berliner Hochbahnkatastrophe vom 26.9.1908,1908-10-01,1.0379,0.0,0,[99],de,0,0,0,Deutsche Bioscope
+1408186,tt0257086,Samson and Delilah,Samson,1908-05-08,1.0372,8.0,1,"[18, 14]",fr,0,0,0,
+825498,tt0000689,For Love of Gold,For Love of Gold,1908-08-21,1.0365,3.0,1,[80],en,0,0,9,American Mutoscope and Biograph Company
+188423,tt0449252,Excursion to the Moon,Excursion dans la lune,1908-01-02,1.0325,5.258,31,"[35, 14, 878]",fr,0,0,7,Pathé Frères
+413244,tt0000730,Mr. Jones at the Ball,Mr. Jones at the Ball,1908-12-25,1.0254,4.1,4,[35],en,0,0,8,American Mutoscope and Biograph Company
+824663,tt0000720,The Man and the Woman,The Man and the Woman,1908-08-14,1.0235,2.0,1,[18],en,0,0,13,American Mutoscope and Biograph Company
+132394,tt0000628,The Adventures of Dollie,The Adventures of Dollie,1908-07-14,1.0214,5.266,32,"[18, 53]",en,1000,0,12,American Mutoscope and Biograph Company
+158727,tt0165497,Stenka Razin,Стенька Разин,1908-10-15,1.0201,4.5,23,[18],xx,0,0,8,A. Drankov's Atelier
+612266,tt0203505,For the Term of His Natural Life,For the Term of His Natural Life,1908-08-05,1.0165,7.0,1,"[80, 18]",en,0,0,60,Osborne & Jerdan
+416825,tt2977570,Celebration on the Occasion of Young Turks' Revolution in Bitola,Манифестации по повод Младотурската револуција,1908-09-18,1.0139,5.2,11,[99],xx,0,0,1,
+1546568,tt0236192,English Royal Couple Visits Stockholm,Engelska konungaparets besök i Stockholm,1908-04-26,1.0135,7.0,1,[99],xx,0,0,8,Svenska Biografteatern
+196612,tt0223821,The New Lord of the Village,Le Nouveau seigneur du village,1908-03-22,1.0083,5.4,10,[14],fr,0,0,8,Star Film
+196638,tt0000684,Father Gets in the Game,Father Gets in the Game,1908-10-09,1.0073,3.3,5,[35],en,0,0,10,American Mutoscope and Biograph Company
+1546819,,Prince Wilhelm and Princess Maria Arrive in Stockholm,Prins Wilhelm och prinsessan Maria anländer till Stockholm,1908-01-01,1.0048,0.0,0,[99],xx,0,0,0,
+470786,tt1119648,Battle at Honnôji Temple,本能寺合戦,1908-09-16,0.9998,0.0,0,[18],ja,0,0,12,Yokota Shokai
+1300085,tt0424067,The Red Hand,L'empreinte ou La main rouge,1908-11-17,0.9968,8.0,1,[9648],fr,0,0,0,Le Film d'art
+512126,tt31962418,The Harvest,The Harvest,1908-03-18,0.9916,0.0,0,[99],en,0,0,6,Natural Colour Kinematograph Company
+196644,tt0208539,A Very Fine Lady,Une dame vraiment bien,1908-08-10,0.9904,5.3,20,[35],fr,0,0,4,Société des Etablissements L. Gaumont
+196567,tt0477380,Tale the Autumn Leaves Told,Tale the Autumn Leaves Told,1908-04-11,0.9877,5.8,5,[18],en,0,0,2,Edison Manufacturing Company
+396823,tt0449438,A New Way of Traveling,Voyage original,1908-01-17,0.9848,6.0,2,[35],fr,0,0,7,Pathé Frères
+381989,tt0000725,Mixed Babies,Mixed Babies,1908-06-12,0.982,3.7,3,[35],en,0,0,8,American Mutoscope and Biograph Company
+183520,tt0449867,Sweet Dreams Intermingled With Nightmares,Cauchemar et doux rêves,1908-11-18,0.9765,6.0,5,[14],fr,0,0,5,Pathé Frères
+382979,tt0000778,The Valet's Wife,The Valet's Wife,1908-12-01,0.9727,3.5,1,[35],en,0,0,6,American Mutoscope and Biograph Company
+214280,tt1825049,Japanese Butterflies,Les Papillons japonais,1908-04-27,0.9713,5.3,6,[14],fr,0,0,4,Pathé Frères
+232938,tt0000756,The Sculptor's Nightmare,The Sculptor's Nightmare,1908-05-06,0.9707,4.3,5,"[35, 16]",en,0,0,9,American Mutoscope and Biograph Company
+273493,tt0000712,King of the Cannibal Islands,King of the Cannibal Islands,1908-04-15,0.9706,2.0,1,[35],en,0,0,11,American Mutoscope and Biograph Company
+270119,tt0000645,Betrayed by a Handprint,Betrayed by a Handprint,1908-09-01,0.969,2.9,5,[80],en,0,0,8,American Mutoscope and Biograph Company
+302838,tt0140274,The Hotel of Silence,L'Hôtel du silence,1908-10-10,0.9671,5.4,5,"[35, 878, 27]",fr,0,0,11,Société des Etablissements Gaumont (FR)
+1736483,,La maison ensorcellée,La maison ensorcellée,1908-01-01,0.9621,0.0,0,[14],en,0,0,6,
+290574,tt0000770,The Taming of the Shrew,The Taming of the Shrew,1908-11-10,0.96,4.9,6,"[10749, 35]",en,0,0,17,American Mutoscope and Biograph Company
+1339508,tt0132574,Trilby,Trilby,1908-05-10,0.9594,9.0,1,"[18, 27]",da,0,0,10,Nordisk Films Kompagni
+1402936,,Swimming Competition,შეჯიბრება ცურვაში,1908-01-03,0.9592,0.0,0,[99],ka,0,0,0,
+416828,tt2977590,Turks' Hearing Speech on Hürriyet,Turci držat govor na Huriet,1908-09-18,0.9591,4.7,11,[99],xx,0,0,2,
+608694,tt0346107,Le Violon,Le Violon,1908-01-10,0.9571,7.0,1,[18],fr,0,0,7,Société des Etablissements Gaumont (FR)
+776035,tt0000771,The Tavern Keeper’s Daughter,The Tavern Keeper’s Daughter,1908-07-24,0.9455,3.5,1,[28],en,0,0,7,American Mutoscope and Biograph Company
+825507,tt0000690,For a Wife's Honor,For a Wife's Honor,1908-08-28,0.9451,1.5,1,[18],en,0,0,8,American Mutoscope and Biograph Company
+1402938,,Transporting Coal by Camels,ქვანახშირის გადაზიდვა აქლემებით,1908-01-05,0.9448,0.0,0,[99],ka,0,0,0,
+301761,tt0000748,The Redman and the Child,The Redman and the Child,1908-07-28,0.9427,4.0,2,"[28, 37]",en,0,0,14,American Mutoscope and Biograph Company
+1402932,tt0262431,People Walking on the Seashore,ხალხის სეირნობა ზღვის სანაპიროზე,1908-01-01,0.9322,9.0,1,[99],ka,0,0,0,
+232908,tt0236417,The Lion Hunt,Lejonjakten,1908-05-13,0.9289,5.7,3,[35],sv,0,0,3,"K. O. Krantz, Lundastudenternas karnevalskommitté"
+397250,tt1969154,The New Maid,La Nouvelle bonne,1908-06-11,0.9284,4.0,1,[35],fr,0,0,3,Pathé Frères
+622716,tt0000750,"Richard III, a Shakespearian Tragedy","Richard III, a Shakespearian Tragedy",1908-09-28,0.9271,3.0,1,[18],en,0,0,12,Vitagraph Company of America
+1762587,,Dr. Jekyll and Mr. Hyde,Dr. Jekyll and Mr. Hyde,1908-05-23,0.9211,0.0,0,[27],en,0,0,0,Kalem Company
+1615555,,The Funeral of Colonel Melo Oliveira,Os Funerais do Coronel Melo Oliveira,1908-10-06,0.9203,0.0,0,[99],pt,0,0,0,Empresa Francisco Serrador
+1402937,,Types of Baku Markets,ბაქოს ბაზრის ტიპები,1908-01-04,0.9198,0.0,0,[99],ka,0,0,0,
+284799,tt0000776,The Last Days of Pompeii,Gli ultimi giorni di Pompei,1908-12-02,0.9166,4.9,10,"[18, 36]",it,0,0,19,Società Anonima Ambrosio
+443738,tt0000789,The Zulu's Heart,The Zulu's Heart,1908-10-06,0.9106,4.6,7,[28],en,0,0,8,American Mutoscope and Biograph Company
+470664,tt0000679,The Fairylogue and Radio-Plays,The Fairylogue and Radio-Plays,1908-09-23,0.9088,1.2,2,"[12, 14]",xx,0,0,120,The Radio Play Company of America
+1614023,,"Barroso and Saldanha, Translation and Tributes from the Brazilian Navy","Barroso e Saldanha, Trasladação e Homenagens da Marinha Brasileira",1908-04-27,0.9079,0.0,0,[99],pt,0,0,0,"Labanca, Leal e Cia, Photo-Cinematographica Brasileira"
+270405,tt0434273,Donkey Skin,Peau d'âne,1908-11-18,0.9005,6.0,4,"[10751, 14]",fr,0,0,15,Pathé Frères
+196587,tt0449381,Scullion's Dream,Le Rêve des marmitons,1908-01-24,0.8989,6.2,10,"[35, 14, 16]",fr,0,0,7,Pathé Frères
+823948,tt0228299,The Fight for Freedom,The Fight for Freedom,1908-07-17,0.8982,8.0,1,[37],en,0,0,10,American Mutoscope and Biograph Company
+758005,tt0000741,The Planter's Wife,The Planter's Wife,1908-10-20,0.8944,5.0,1,"[28, 18]",en,0,0,14,American Mutoscope and Biograph Company
+539493,tt1862121,The Story of Treasure Island,The Story of Treasure Island,1908-03-08,0.894,0.0,0,[18],en,0,0,10,Vitagraph Company of America
+418089,tt0245813,Result of Eating Horseflesh,Calino a mangé du cheval,1908-10-05,0.8883,4.1,7,[35],fr,0,0,7,Pathé Frères
+196613,tt0450073,The Chinese Shadows,Les Ombres chinoises,1908-10-07,0.8859,5.6,8,"[35, 16]",fr,0,0,3,Pathé Frères
+196653,tt0224048,In the Barber Shop,Salon de coiffure,1908-02-16,0.8854,4.955,11,[35],fr,0,0,3,Star Film
+1402933,,Working with Oil Wells,მუშაობა ნავთობის ჭაბურღილებთან,1908-01-02,0.8826,0.0,0,[99],ka,0,0,0,
+1546813,,King Gustaf Visits Ystad,Konung Gustafs besök i Ystad den 10 juli 1908,1908-07-10,0.8768,0.0,0,[99],xx,0,0,4,
+821806,tt4033174,"Tribulations; or, The Misfortunes of a Cobbler",Épreuves ou les Malheurs d'un savetier,1908-07-02,0.8756,5.5,2,[18],fr,0,0,9,Star Film
+382976,tt0000740,The Pirate's Gold,The Pirate's Gold,1908-11-06,0.8731,4.5,1,[28],en,0,0,16,American Mutoscope and Biograph Company
+196609,tt0000752,Romance of a Jewess,Romance of a Jewess,1908-10-23,0.8698,4.1,5,[35],en,0,0,12,American Mutoscope and Biograph Company
+764896,tt1631789,Palermo illustrata,Palermo illustrata,1908-11-16,0.8691,0.0,0,[99],it,0,0,6,Sicula Film
+777607,tt0000784,When Knights Were Bold,When Knights Were Bold,1908-05-20,0.8671,3.2,2,"[18, 36]",en,0,0,12,American Mutoscope and Biograph Company
+416831,tt2977568,The Celebration with Slogans in Greek,Манифестации со грчки натписи,1908-09-18,0.8658,4.9,9,[99],xx,0,0,1,
+570834,tt0233449,A Christmas Carol,A Christmas Carol,1908-12-09,0.8657,7.0,1,"[18, 14]",en,0,0,15,The Essanay Film Manufacturing Company
+196636,tt0250244,The Bank Robbery,The Bank Robbery,1908-12-27,0.865,5.0,4,"[37, 80]",en,0,0,28,Oklahoma Natural Mutoscene Company
+273179,tt0432492,Charlotte Corday,Charlotte Corday,1908-11-06,0.8635,9.0,1,"[80, 18, 36]",fr,0,0,8,Pathé Frères
+251486,tt1029260,Antos in Warsaw For the First Time,Antoś pierwszy raz w Warszawie,1908-10-22,0.8619,5.0,1,[],pl,0,0,7,"Kino Oaza, Pathé Frères"
+663050,tt0433925,Puss in Boots,Le Chat botté,1908-08-08,0.8614,6.0,2,[14],fr,0,0,7,Pathé Frères
+269434,tt0000629,After Many Years,After Many Years,1908-11-03,0.8549,2.5,2,[18],en,0,0,17,American Mutoscope and Biograph Company
+547988,tt0000788,The Yellow Peril,The Yellow Peril,1908-03-07,0.8518,3.0,1,[18],en,0,0,10,American Mutoscope and Biograph Company
+715521,tt2137071,Olympic Games,Jeux Olympiques de Londres,1908-09-25,0.8514,0.0,0,[99],fr,0,0,8,Pathé Frères
+398534,tt3865714,A Visit to the Seaside,A Visit to the Seaside,1908-12-01,0.8461,6.5,6,[99],en,0,0,8,
+577225,tt0925286,The Sheep Stealer,The Sheep Stealer,1908-09-09,0.8438,4.0,1,[18],en,0,0,8,William Haggar and Sons
+397351,tt6923616,Hansel und Gretel,Hansel und Gretel,1908-05-13,0.8389,5.3,3,[18],en,0,0,3,Internationale Kinematograph- und Lichtbild-Gesellschaft
+232923,tt0000728,Money Mad,Money Mad,1908-12-04,0.8371,4.8,6,"[80, 18]",en,0,0,9,American Mutoscope and Biograph Company
+1708419,,Corridas de toros en Lima,Corridas de toros en Lima,1908-12-06,0.833,0.0,0,[99],xx,0,0,0,
+196604,tt0000648,The Black Viper,The Black Viper,1908-07-21,0.8316,4.167,9,"[18, 80]",en,0,0,10,American Mutoscope and Biograph Company
+894904,,The First Day of the Spring Races of Prague,První den jarních dostihů pražských,1908-01-01,0.8286,0.0,0,[99],cs,0,0,5,
+382973,tt0000779,The Vaquero's Vow,The Vaquero's Vow,1908-10-16,0.8277,3.5,1,[18],en,0,0,13,American Mutoscope and Biograph Company
+196641,tt0000669,Cupid’s Pranks,Cupid’s Pranks,1908-02-29,0.8256,3.6,5,"[14, 10749, 35]",en,0,0,10,Edison Manufacturing Company
+196643,tt0223412,The Genii of Fire,Le Génie du feu,1908-01-19,0.8218,5.35,10,"[18, 14]",fr,0,0,4,Star Film
+382970,tt0000762,A Smoked Husband,A Smoked Husband,1908-09-25,0.8204,4.0,2,[35],en,0,0,8,American Mutoscope and Biograph Company
+196624,tt0449169,The Bee and the Rose,L'Abeille et la rose,1908-09-10,0.8165,5.0,6,[14],fr,0,0,4,Pathé Frères
+397253,tt8086184,The Magic Mirror,Le miroir magique,1908-05-12,0.8161,4.0,1,[14],fr,0,0,2,Pathé Frères
+1690953,tt0000783,When Knighthood Was in Flower,When Knighthood Was in Flower,1908-01-01,0.8155,0.0,0,[],en,0,0,0,
+416827,tt2977582,Parade on the Occasion of the Hürriyet,Parada po povod Hurietot,1908-09-18,0.815,4.7,11,[99],xx,0,0,4,
+232911,tt0000674,Don Juan Tenorio,Don Juan Tenorio,1908-11-04,0.811,3.9,9,"[18, 10749]",es,0,0,14,Hispano Films
+372723,tt0000737,Over the Hills to the Poor House,Over the Hills to the Poor House,1908-06-26,0.8102,4.8,2,[18],en,0,0,12,American Mutoscope and Biograph Company
+340111,tt0208269,The Legend of the Spinner,La Légende de la fileuse,1908-03-16,0.8097,6.1,6,"[14, 18]",fr,0,0,8,Société des Etablissements Gaumont (FR)
+382984,tt0000772,The Test of Friendship,The Test of Friendship,1908-12-15,0.8092,4.0,1,[18],en,0,0,13,American Mutoscope and Biograph Company
+1402942,tt0262637,See Your Face,ნახეთ თქვენი სახე,1908-01-06,0.8046,9.0,1,[99],ka,0,0,0,
+188080,tt0215938,Long Distance Wireless Photography,Photographie électrique à distance,1908-02-07,0.8041,5.476,21,"[878, 35]",fr,0,0,6,Star Film Company
+196646,tt0222676,Why That Actor Was Late,Why That Actor Was Late,1908-03-21,0.8035,5.1,7,[35],fr,0,0,5,Star Film
+1221706,tt0236273,Gustaf III and Bellman,Gustaf III och Bellman,1908-01-01,0.8028,10.0,1,"[18, 35, 36]",sv,0,0,8,
+415402,tt0348296,The Diligent Orderly,Усердный денщик,1908-12-14,0.7407,8.0,1,[35],ru,0,0,3,A. Drankov's Atelier
+1402950,,Walking on the Boulevard,სეირნობა ბულვარში,1908-01-11,0.7991,0.0,0,[99],ka,0,0,0,
+205281,tt2151703,The Blue Bird,L'Oiseau bleu,1908-07-12,0.7982,6.0,2,[14],fr,0,0,11,Pathé Frères
+324693,tt0449958,Cave of the Spooks,La Grotte des esprits,1908-11-02,0.7963,10.0,1,"[14, 12]",fr,0,0,5,Pathé Frères
+185438,tt0257474,The Runaway Horse,Le Cheval emballé,1908-01-03,0.7957,6.0,26,"[28, 35]",fr,0,0,7,Pathé Frères
+1476780,tt1380169,Nhô Anastácio Chegou de Viagem,Nhô Anastácio Chegou de Viagem,1908-06-19,0.7953,0.0,0,[35],pt,0,0,0,Arnaldo e Cia.
+743536,tt1754094,A Kind-Hearted Policeman,Le Bon gendarme,1908-08-02,0.7943,4.0,1,[35],fr,0,0,3,Pathé Frères
+941573,tt0127451,The Barber's Baby's Christening,Barn i kirke,1908-12-04,0.7934,8.0,1,[],da,0,0,2,Nordisk Film Denmark
+372733,tt0000727,Monday Morning in a Coney Island Police Court,Monday Morning in a Coney Island Police Court,1908-09-04,0.7933,2.5,1,[35],en,0,0,6,American Mutoscope and Biograph Company
+764909,tt8114670,"Ein Walzertraum - O Du lieber, o Du g'scheiter, o Du ganz getrauter Fratz","Ein Walzertraum - O Du lieber, o Du g'scheiter, o Du ganz getrauter Fratz",1908-11-16,0.791,0.0,0,"[10402, 99]",de,0,0,3,
+372744,tt0000747,The Red Girl,The Red Girl,1908-09-15,0.7901,3.5,1,[28],en,0,0,17,American Mutoscope and Biograph Company
+232894,,Modeopvisning - Kjoler,Modeopvisning - Kjoler,1908-11-03,0.7888,3.0,1,[99],da,0,0,1,
+196606,tt0000653,A Calamitous Elopement,A Calamitous Elopement,1908-08-07,0.788,4.2,11,[35],en,0,0,12,American Mutoscope and Biograph Company
+237533,tt0000641,Balked at the Altar,Balked at the Altar,1908-08-25,0.7857,3.3,5,[35],en,0,0,12,American Mutoscope and Biograph Company
+413241,tt0000660,The Christmas Burglars,The Christmas Burglars,1908-12-22,0.7855,2.0,2,[35],en,0,0,11,American Mutoscope and Biograph Company
+382980,tt0000685,The Feud and the Turkey,The Feud and the Turkey,1908-12-08,0.7774,2.0,1,"[10749, 18]",en,0,0,15,American Mutoscope and Biograph Company
+580979,,Mysterious Villa,Mysterious Villa,1908-01-01,0.7755,0.0,0,[],en,0,0,4,
+312435,tt0000700,Her First Adventure,Her First Adventure,1908-03-18,0.7741,4.786,7,[18],en,0,0,6,American Mutoscope and Biograph Company
+372727,tt0333312,Deceived Slumming Party,Deceived Slumming Party,1908-07-31,0.773,6.0,3,[35],en,0,0,6,American Mutoscope and Biograph Company
+1500315,,Why That Actor Was Late,Why That Actor Was Late,1908-03-21,0.7713,0.0,0,[35],fr,0,0,5,Star Film
+1163703,tt0000714,"Leah, the Forsaken","Leah, the Forsaken",1908-10-10,0.7702,2.0,1,[18],en,0,0,12,Vitagraph Company of America
+196628,tt0227669,Justinian's Human Torches,Torches humaines,1908-01-17,0.7698,4.8,12,"[36, 18]",fr,0,0,4,Star Film
+382978,tt0000663,The Clubman and the Tramp,The Clubman and the Tramp,1908-11-27,0.7695,4.0,1,[35],en,0,0,17,American Mutoscope and Biograph Company
+1708422,,"Un baile nacional en Cantagallo, también llamada Una jarana en Cantagallo","Un baile nacional en Cantagallo, también llamada Una jarana en Cantagallo",1908-12-13,0.7682,0.0,0,[99],xx,0,0,0,
+894280,tt0165383,Krechinsky's Wedding,Свадьба Кречинского,1908-11-29,0.7682,9.0,1,[35],ru,0,0,0,A. Taldykin & Co
+1036204,tt1867581,Miss Sherlock Holmes,Miss Sherlock Holmes,1908-12-04,0.7651,10.0,1,"[35, 80]",en,0,0,30,Edison Studios
+372737,tt0000644,Behind the Scenes: Where All Is Not Gold That Glitters,Behind the Scenes: Where All Is Not Gold That Glitters,1908-09-11,0.7644,2.0,1,[18],en,0,0,9,American Mutoscope and Biograph Company
+1677686,tt0185875,Memories of America,Amerikaminnen,1908-03-20,0.7622,7.0,1,[99],sv,0,0,0,Apollo
+196632,tt0223673,The Broken Violin,Lully ou le violon brisé,1908-04-25,0.7617,4.8,8,[18],fr,0,0,3,Star Film
+285512,,Nick Carter,"Nick Carter, le roi des détectives",1908-09-08,0.761,0.0,0,[],fr,0,0,60,Société Française des Films Éclair
+757989,tt0000642,The Bandit's Waterloo: The Outwitting of an Andalusian Brigand by a Pretty Senora,The Bandit's Waterloo: The Outwitting of an Andalusian Brigand by a Pretty Senora,1908-08-04,0.7599,2.5,1,[28],en,0,0,12,American Mutoscope and Biograph Company
+461110,tt0764877,The Return of the Crusader,Le Retour du croisé,1908-04-13,0.7595,4.5,1,"[18, 36]",fr,0,0,4,Société des Etablissements Gaumont (FR)
+723569,tt0477313,The Magic Sack,L'Homme au sac,1908-08-25,0.7588,7.0,2,[],fr,0,0,5,Société Française des Films Éclair
+372746,tt0000698,The Heart of O Yama,The Heart of O Yama,1908-09-18,0.7579,1.5,1,"[10749, 18]",en,0,0,15,American Mutoscope and Biograph Company
+196600,tt0222838,The Good Shepherdess and the Evil Princess,La Bonne Bergère et la mauvaise princesse,1908-12-13,0.7571,5.3,11,[14],fr,0,0,14,Star Film Company
+196605,tt0000755,The Dream of an Opium Fiend,Le Rêve d'un fumeur d'opium,1908-01-29,0.7561,5.4,13,[14],fr,0,0,5,Star Film
+1708404,,Salida de misa de Santo Domingo,Salida de misa de Santo Domingo,1908-10-11,0.7555,0.0,0,[99],xx,0,0,0,
+196652,tt0224404,Les infortunes des patineurs,Les infortunes des patineurs,1908-06-05,0.7544,4.125,8,[35],fr,0,0,7,Star Film
+410710,tt0454320,£100 Reward,£100 Reward,1908-04-25,0.754,5.333,3,[18],en,0,0,7,Williamson Kinematograph Company
+372722,tt0000721,The Man in the Box,The Man in the Box,1908-06-19,0.7533,3.0,1,"[18, 80]",en,0,0,6,American Mutoscope and Biograph Company
+1480464,tt0000744,Professional Jealousy,Professional Jealousy,1908-01-04,0.7518,0.0,0,[35],en,0,0,11,American Mutoscope and Biograph Company
+760708,tt0143205,"The Dancer and the King, a Romantic Story of Spain","The Dancer and the King, a Romantic Story of Spain",1908-12-19,0.7485,10.0,1,[10749],en,0,0,10,Vitagraph Company of America
+232919,tt1003529,The Little Soldier Who Became a God,Le Petit soldat qui devient Dieu,1908-12-21,0.7471,4.3,6,"[16, 35]",fr,0,0,4,Société des Etablissements Gaumont (FR)
+302074,tt0000651,"The Boy Detective, or The Abductors Foiled","The Boy Detective, or The Abductors Foiled",1908-03-11,0.7455,2.8,2,"[80, 35]",en,0,0,7,American Mutoscope and Biograph Company
+1708400,,Un domingo en Lima,Un domingo en Lima,1908-10-08,0.743,0.0,0,[99],xx,0,0,0,
+1211243,tt2081324,No Good for Anything,No Good for Anything,1908-10-21,0.7427,0.0,0,[35],en,0,0,8,Rosie Films
+1480618,,A Famous Escape,A Famous Escape,1908-04-07,0.7423,0.0,0,"[18, 80]",en,0,0,12,American Mutoscope and Biograph Company
+372675,tt0000713,The King's Messenger,The King's Messenger,1908-04-29,0.7417,1.0,1,[18],en,0,0,11,American Mutoscope and Biograph Company
+1708407,,El Presidente Leguía en las carreras,El Presidente Leguía en las carreras,1908-10-11,0.7416,0.0,0,[99],xx,0,0,0,
+800174,tt0139826,Les Allumettes animées,Les Allumettes animées,1908-11-16,0.7412,10.0,1,[16],fr,0,0,2,Société des Etablissements Gaumont (FR)
+196619,tt0000638,At the Crossroads of Life,At the Crossroads of Life,1908-07-02,0.7407,4.0,2,[18],en,0,0,9,American Mutoscope and Biograph Company
+303640,tt0207339,A Picture Suite from the Life of King Oscar II,En bildserie ur konung Oscar II:s lif,1908-02-22,0.7375,6.5,2,[99],sv,0,0,4,Numa Petersons Handels- och Fabriks-AB (SE)
+560282,tt0451293,L'Apprenti architecte,L'Apprenti architecte,1908-03-12,0.737,5.5,2,[35],fr,0,0,2,Pathé Frères
+298468,tt0000640,An Awful Moment,An Awful Moment,1908-12-18,0.7363,2.8,4,[18],en,0,0,12,American Mutoscope and Biograph Company
+270739,tt1868052,"Monkeyland, a Jungle Romance","Monkeyland, a Jungle Romance",1908-12-29,0.736,6.0,1,"[35, 99]",en,0,0,11,Vitagraph Company of America
+1267886,tt1804581,Haunted Castle,Le Château hanté,1908-04-21,0.7347,0.0,0,"[27, 35]",fr,0,0,0,Pathé Frères
+748393,tt0429696,Jim is Fond of Garlic,Boireau a mangé de l'ail,1908-08-12,0.7336,6.5,2,[35],fr,0,0,6,Pathé Frères
+659519,tt3978118,The Balancing Act,L'Équilibriste,1908-02-14,0.7322,0.0,0,[35],fr,0,0,6,Société des Etablissements Gaumont (FR)
+1057065,tt0366510,The Gentleman Burglar,The Gentleman Burglar,1908-05-13,0.7318,10.0,1,[80],en,0,0,0,Edison Studios
+372725,tt0000765,The Stage Rustler,The Stage Rustler,1908-07-10,0.7317,3.5,1,[37],en,0,0,8,American Mutoscope and Biograph Company
+987358,tt1151469,Only a Dart,Only a Dart,1908-09-19,0.7308,0.0,0,[35],en,0,0,0,Walturdaw Company
+196640,tt0451428,In a Difficult Position,Mon pantalon est décousu,1908-02-22,0.7296,5.2,4,[35],fr,0,0,4,Pathé Frères
+1369937,tt0228316,The Fortune Favors the Brave,Le Génie des cloches ou le Fils du sonneur,1908-11-19,0.7217,9.0,1,[14],fr,0,0,6,Star Film Company
+202548,tt0207953,Policemen as We Portray Them / Policemen as They Are,Les Agents tels qu'on nous les représente et les agents tels qu'ils sont,1908-09-01,0.7206,8.0,1,[35],fr,0,0,3,Société des Etablissements Gaumont (FR)
+283917,tt0233749,"Francesca di Rimini; or, The Two Brothers","Francesca di Rimini; or, The Two Brothers",1908-02-08,0.7186,7.0,1,[18],en,0,0,12,Vitagraph Company of America
+1465803,,The Princess in the Vase,The Princess in the Vase,1908-02-27,0.7163,0.0,0,[35],en,0,0,10,American Mutoscope and Biograph Company
+462451,tt0331957,O Comprador de Ratos,O Comprador de Ratos,1908-06-25,0.716,10.0,1,[],pt,0,0,0,"Labanca, Leal e Cia, Photo-Cinematographica Brasileira"
+625428,tt0343060,Taikoki judanme,旧劇 太功記十段目 尼ヶ崎の段,1908-12-10,0.7145,5.5,2,[],ja,0,0,17,
+382972,tt0000706,"Ingomar, the Barbarian","Ingomar, the Barbarian",1908-10-13,0.7101,3.0,1,[35],en,0,0,13,American Mutoscope and Biograph Company
+367604,tt1657382,Italian Naval Maneuvers,Le Manovre Navali Italiane,1908-09-30,0.7086,0.0,0,[99],it,0,0,8,Società Anonima Ambrosio
+760713,tt0000717,"Macbeth, Shakespeare’s Sublime Tragedy","Macbeth, Shakespeare’s Sublime Tragedy",1908-04-19,0.7029,4.0,2,[18],en,0,0,11,Vitagraph Company of America
+196595,tt0000658,The Puppet's Nightmare,Le Cauchemar du Fantoche,1908-09-14,0.7011,5.675,20,"[35, 16]",fr,0,0,2,Société des Etablissements Gaumont (FR)
+328731,tt3786998,Story of the Silk Moth,Story of the Silk Moth,1908-01-01,0.7007,0.0,0,[99],en,0,0,5,Urban Trading Company
+398537,tt0188570,The Don Cossacks in Moscow,Les Cosaques du don à Moscou,1908-01-24,0.6998,10.0,1,[99],fr,0,0,5,Pathé Frères
+382977,tt0000697,The Guerrilla,The Guerrilla,1908-11-13,0.6994,3.0,1,"[10752, 18]",en,0,0,15,American Mutoscope and Biograph Company
+1267880,tt0241382,Le Sérum du singe,Le Sérum du singe,1908-02-24,0.6983,9.0,1,"[27, 878]",fr,0,0,8,Société des Etablissements L. Gaumont
+286154,tt0222319,The Reprieve: An Episode in the Life of Abraham Lincoln,The Reprieve: An Episode in the Life of Abraham Lincoln,1908-06-20,0.6965,8.0,1,[18],en,0,0,4,Vitagraph Company of America
+758636,tt0000787,A Woman's Way,A Woman's Way,1908-11-24,0.6955,3.5,1,[18],en,0,0,11,American Mutoscope and Biograph Company
+196631,tt0477378,A Suburbanite's Ingenious Alarm,A Suburbanite's Ingenious Alarm,1908-01-18,0.6929,6.0,4,[35],en,0,0,7,Edison Studios
+285133,tt1228720,The Martyrdom of Thomas A Becket,The Martyrdom of Thomas A Becket,1908-12-05,0.6898,0.0,0,[36],en,0,0,8,Clarendon Film Company
+237888,tt2044897,Tomkins Buys a Donkey,Tomkins Buys a Donkey,1908-09-06,0.6889,5.0,1,[35],en,0,0,5,Hepworth Manufacturing Company
+372678,tt0000773,Thompson's Night Out,Thompson's Night Out,1908-06-02,0.6888,2.0,1,[35],en,0,0,8,American Mutoscope and Biograph Company
+449895,tt0241236,Beauty and the Beast,La Belle et la Bête,1908-08-08,0.6883,9.0,1,"[10749, 14, 12]",fr,0,0,5,Pathé Frères
+954856,tt2311452,The Non-Stop Motorcycle,Motorcyklisten,1908-01-01,0.6866,0.0,0,[35],da,0,0,4,Nordisk Films Kompagni
+1496325,tt0226880,The Forester's Remedy,The Forester's Remedy,1908-06-14,0.6858,8.0,1,[35],fr,0,0,0,Star Film Company
+196597,tt0223816,Not Guilty,Anaïc ou le balafré,1908-05-23,0.6846,4.429,7,[18],fr,0,0,10,Star Film
+372724,tt0000711,The Kentuckian,The Kentuckian,1908-07-07,0.6829,1.0,1,[37],en,0,0,8,American Mutoscope and Biograph Company
+196634,tt1669102,Beginning of the Serpentine Dance,Création de la serpentine,1908-09-03,0.6819,4.6,5,[14],fr,0,0,4,Pathé Frères
+372721,tt0000708,The Invisible Fluid,The Invisible Fluid,1908-06-16,0.6815,5.0,3,"[878, 35]",en,0,0,10,American Mutoscope and Biograph Company
+190956,tt0201578,Drama in a Gypsy Camp Near Moscow,Драма в таборе подмосковных цыган,1908-12-20,0.6811,6.25,4,"[10749, 18, 80]",ru,0,0,2,A. Khanzhonkov and Co.
+196575,tt0227314,The Prophetess of Thebes,La Prophétesse de Thèbes,1908-02-11,0.6807,4.9,10,[14],fr,0,0,2,Star Film
+1139714,tt1342427,Vendetta normanna,Vendetta normanna,1908-04-05,0.6787,0.0,0,[18],it,0,0,7,Società Italiana Cines
+372674,tt0000733,"Old Isaacs, the Pawnbroker","Old Isaacs, the Pawnbroker",1908-03-28,0.6767,2.0,1,[18],en,0,0,11,American Mutoscope and Biograph Company
+663046,tt1660573,The Grateful Mice,I topolini riconoscenti,1908-12-10,0.6747,7.0,1,[14],it,0,0,7,Società Anonima Ambrosio
+314914,tt1407146,The Gallant Adventure of a Provincial,Avventura galante di un provinciale,1908-10-01,0.6746,5.3,6,[35],it,0,0,4,Luca Comerio e Compagnia
+232935,tt0000683,The Fatal Hour,The Fatal Hour,1908-08-18,0.6739,2.5,1,"[80, 53, 12]",en,0,0,12,American Mutoscope and Biograph Company
+185442,tt0234315,The Physician of the Castle,Le Médecin du château,1908-03-14,0.6737,5.8,11,"[18, 53]",fr,0,0,6,Pathé Frères
+382975,tt0000665,Concealing a Burglar,Concealing a Burglar,1908-10-30,0.6712,3.0,1,[35],en,0,0,11,American Mutoscope and Biograph Company
+196637,tt0000639,At the French Ball,At the French Ball,1908-06-30,0.6706,4.5,3,[35],en,0,0,12,American Mutoscope and Biograph Company
+196602,tt0246527,The White Suit,Le Costume blanc,1908-10-06,0.6699,5.3,3,[35],fr,0,0,5,Lux Compagnie Cinématographique de France
+624778,tt0000703,Hulda's Lovers,Hulda's Lovers,1908-04-22,0.6691,1.5,1,[35],en,0,0,5,American Mutoscope and Biograph Company
+365685,tt0271775,"Donnerwetter, tadellos: Schutzmannslied","Donnerwetter, tadellos: Schutzmannslied",1908-01-01,0.6688,8.0,1,"[10402, 99]",de,0,0,4,Deutsche Mutoskop und Biograph
+462450,,Bad Apple,A Mala Sinistra,1908-10-02,0.6687,0.0,0,[],pt,0,0,32,
+538692,tt0764888,Financial Promise,Serment de fiancés,1908-05-11,0.6684,0.0,0,[18],fr,0,0,7,Société des Etablissements Gaumont (FR)
+388359,tt4033094,The Fly,La Mouche,1908-01-01,0.6684,5.0,1,[35],fr,0,0,1,Lux Compagnie Cinématographique de France
+413245,tt0000699,The Helping Hand,The Helping Hand,1908-12-29,0.668,2.0,1,[18],en,0,0,15,American Mutoscope and Biograph Company
+758635,tt0000767,The Stolen Jewels,The Stolen Jewels,1908-09-29,0.6654,4.0,1,[18],en,0,0,11,American Mutoscope and Biograph Company
+196620,tt0881394,Whimsical People,Les Lunatiques,1908-01-24,0.6649,5.5,6,"[35, 14]",fr,0,0,5,Pathé Frères
+1339954,tt1810632,Hackenschmidt-Rogers [The Great Wrestling Match],Hackenschmidt-Rogers [The Great Wrestling Match],1908-02-01,0.6628,0.0,0,[99],xx,0,0,17,
+1562402,,The World's First Caterpillar Track,The World's First Caterpillar Track,1908-01-01,0.662,0.0,0,[99],en,0,0,6,BFI
+758242,tt0000754,"Romeo and Juliet, A Romantic Story of the Ancient Feud Between the Italian Houses of Montague and Capulet","Romeo and Juliet, A Romantic Story of the Ancient Feud Between the Italian Houses of Montague and Capulet",1908-06-06,0.6619,3.5,1,[],en,0,0,15,Vitagraph Company of America
+196505,tt0249581,His First Cigar,Le Premier cigare d'un collégien,1908-03-03,0.6619,5.4,10,[35],fr,0,0,5,Pathé Frères
+997537,tt1820513,Madame is Athletic,Madame fait du sport,1908-05-19,0.6614,4.5,1,[35],fr,0,0,10,Pathé Frères
+1305635,tt0186228,In the Dressing Room and on Stage,I klädloge och på scen,1908-11-11,0.6594,10.0,1,[35],sv,0,0,7,
+196645,tt0222762,Grandmother's Tale and Child's Dream,Conte de la grand-mère et rêve de l'enfant,1908-08-23,0.6586,6.0,10,[14],fr,0,0,5,Star Film
+283935,tt0000692,The Execution of Dorrego,El fusilamiento de Dorrego,1908-01-02,0.658,1.0,1,"[18, 36]",es,0,0,12,
+274884,tt0196540,The Stranglers,Os Estranguladores,1908-08-03,0.6562,0.0,1,"[9648, 80, 18]",pt,0,0,40,"Photo-Cinematographica Brasileira, Labanca, Leal e Cia"
+196654,tt0140002,Dreams of Toyland,Dreams of Toyland,1908-02-25,0.6561,5.769,13,"[18, 16, 14]",en,0,0,7,"Alpha Trading Company, BFI"
+542402,tt0328105,The Man and His Bottle,The Man and His Bottle,1908-02-12,0.6525,6.5,2,"[35, 14]",en,0,0,5,Hepworth Manufacturing Company
+758001,tt0000707,The Ingrate,The Ingrate,1908-11-20,0.6515,2.0,1,[28],en,0,0,15,American Mutoscope and Biograph Company
+108797,tt0000602,Lion Hunting,Løvejagten,1908-11-11,0.6507,4.3,11,"[12, 99, 80]",da,0,0,12,Nordisk Film Denmark
+415830,tt3864424,His First Visit to Warsaw,Antoś pierwszy raz w Warszawie,1908-10-22,0.6501,0.0,0,[35],pl,0,0,15,
+1503112,tt0225825,The Fairy Dragonfly,La Fée Libellule ou le Lac enchanté,1908-10-08,0.6486,9.0,1,"[14, 12]",fr,0,0,0,Star Film Company
+1502102,tt0000848,Incident from Don Quixote,La Toile d'araignée merveilleuse,1908-10-04,0.6462,0.0,0,"[14, 12]",fr,0,0,0,Star Film Company
+226891,tt0350827,The Dog Outwits the Kidnapper,The Dog Outwits the Kidnapper,1908-04-20,0.645,6.333,6,"[80, 35]",en,0,0,7,Hepworth
+758245,tt0143853,"Salome; or, The Dance of the Seven Veils","Salome; or, The Dance of the Seven Veils",1908-08-29,0.6442,10.0,1,[18],en,0,0,40,Vitagraph Company of America
+954862,tt0000768,The Stepmother,Svend Dyrings hus,1908-11-06,0.644,3.0,1,[18],da,0,0,15,Nordisk Film Denmark
+712443,tt0131635,Von Stufe zu Stufe,Von Stufe zu Stufe,1908-12-01,0.6431,8.0,1,[],de,0,0,35,
+196560,tt1032938,Female Conscripts,Weibliche Assentierung,1908-05-23,0.6425,5.0,8,[35],de,0,0,4,Saturn-Film
+625879,tt0420486,L'agent gelé,L'agent gelé,1908-01-01,0.6411,10.0,1,[28],xx,0,0,1,Star Film Company
+428637,tt0000732,The Music Master,The Music Master,1908-05-06,0.6406,3.0,1,[18],en,0,0,5,American Mutoscope and Biograph Company
+183959,tt1168660,Whaling Afloat and Ashore,Whaling Afloat and Ashore,1908-01-01,0.6376,6.0,2,[99],en,0,0,12,"Robert W. Paul, Paul's Animatograph Works"
+1481069,,'Ostler Joe,'Ostler Joe,1908-06-09,0.6365,0.0,0,[18],en,0,0,3,American Mutoscope and Biograph Company
+1708424,,Vendedor de El Comercio,Vendedor de El Comercio,1908-12-03,0.6359,0.0,0,[99],xx,0,0,0,
+1708417,,"El Jubileo de Su Santidad, película de las corporaciones oficiales para celebrar la festividad del Papa en la Catedral de Lima","El Jubileo de Su Santidad, película de las corporaciones oficiales para celebrar la festividad del Papa en la Catedral de Lima",1908-12-02,0.6352,0.0,0,[99],xx,0,0,0,
+263860,tt0267049,Troubles of a Grass Widower,Vive la vie de garçon,1908-02-15,0.6325,5.5,13,[35],fr,0,0,10,Pathé Frères
+382982,tt0000746,The Reckoning,The Reckoning,1908-12-11,0.6309,4.0,1,[18],en,0,0,8,American Mutoscope and Biograph Company
+284384,,How Rastus Got His Pork Chop,How Rastus Got His Pork Chop,1908-09-21,0.6294,0.0,0,[35],en,0,0,7,Lubin Manufacturing Company
+917176,tt3722754,Franco-British Exhibition,Franco-British Exhibition,1908-12-17,0.6291,0.0,0,[99],en,0,0,1,Charles Urban Trading Company
+536261,tt0000659,Caught by Wireless,Caught by Wireless,1908-03-21,0.629,2.8,2,[18],en,0,0,13,American Mutoscope and Biograph Company
+521603,tt0855827,L’Homme à la tête de veau,L’Homme à la tête de veau,1908-01-05,0.6271,0.0,0,[35],fr,0,0,6,Pathé Frères
+894921,,Coach Transport,Kočárová doprava,1908-01-01,0.6258,0.0,0,[99],cs,0,0,1,
+196627,tt0223313,French Cops Learning English,French interpreter policeman,1908-07-26,0.6241,5.056,9,[35],fr,0,0,7,Star Film
+418088,tt1819574,The Merry Widow Waltz,La Valse à la mode,1908-10-14,0.6235,6.0,2,[35],fr,0,0,2,Pathé Frères
+1498624,tt0225765,The Wonderful Charm,La Fontaine merveilleuse,1908-09-10,0.6232,10.0,1,[14],fr,0,0,0,Star Film Company
+415626,tt0000661,Humanity Through the Ages,La Civilisation à travers les âges,1908-01-14,0.6224,2.0,1,"[18, 36]",fr,0,0,16,Star Film
+196608,tt0223740,Les malheurs d'un photographe,Les malheurs d'un photographe,1908-06-22,0.6203,4.821,14,[35],fr,0,0,3,Star Film Company
+1493857,tt0227331,A Mistaken Identity,Le Quiproquo,1908-02-18,0.6193,10.0,1,[35],fr,0,0,0,Star Film Company
+1708473,,Sesión de periodistas en la Municipalidad de Lima,Sesión de periodistas en la Municipalidad de Lima,1908-11-16,0.6142,0.0,0,[99],xx,0,0,0,
+624772,tt0255692,Way Down East,Way Down East,1908-03-07,0.613,8.0,1,[],en,0,0,12,
+1498017,tt0227010,The Helping Hand,Pour les p'tiots,1908-08-26,0.6127,7.0,1,[18],fr,0,0,0,Star Film
+1481077,,The Outlaw,The Outlaw,1908-06-23,0.6124,0.0,0,[37],fr,0,0,10,American Mutoscope and Biograph Company
+1209844,,Die fanatische Seiltänzerin,Die fanatische Seiltänzerin,1908-01-01,0.612,0.0,0,[35],fr,0,0,0,Gaumont
+196566,tt1072450,"St. Kilda, Its People and Birds","St. Kilda, Its People and Birds",1908-05-23,0.6103,0.0,0,[99],xx,0,0,5,Williamson Kinematograph Company
+1080097,tt0228358,The Göta Elf Catastrophe,Göta Elf-katastrofen,1908-04-15,0.606,5.5,2,[99],sv,0,0,6,"AB Biokronan, Svenska Biografteatern"
+1451632,,Der Karneval zu Mainz 1908,Der Karneval zu Mainz 1908,1908-01-01,0.6053,0.0,0,[99],de,0,0,6,Deutsche Bioscope
+781448,tt7906438,Der Mann mit den drei Frauen,Der Mann mit den drei Frauen,1908-08-16,0.6042,4.0,1,"[10402, 99]",de,0,0,3,Duskes Kinematographen- und Film-Fabriken GmbH
+781454,tt2018133,The Cheekiest Man on Earth,The Cheekiest Man on Earth,1908-08-27,0.6035,4.0,1,[35],en,0,0,5,British & Colonial Kinematograph Company
+222083,tt0794285,The Boutdebois Brothers,Les Frères Boutdebois,1908-12-14,0.6023,4.8,5,"[35, 16]",fr,0,0,2,Société des Etablissements Gaumont (FR)
+465517,tt0236183,"East Lynne; or, Red Astray","East Lynne; or, Red Astray",1908-06-01,0.6009,9.0,1,[18],en,0,0,4,Vitagraph Company of America
+1241891,tt0354782,Oh! What Lungs,Oh! What Lungs,1908-08-22,0.6002,7.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+635625,tt0000680,Falsely Accused!,Falsely Accused!,1908-01-18,0.5992,2.8,2,[18],en,0,0,7,American Mutoscope and Biograph Company
+1561991,,Olympic Games 4000 Children of South London Schools Hold Sports Meeting at the Crystal Palace,Olympic Games 4000 Children of South London Schools Hold Sports Meeting at the Crystal Palace,1908-12-01,0.5991,0.0,0,[99],en,0,0,1,BFI
+1494271,tt0225678,A Fake Diamond Swindler,L'Habit ne fait pas Lemoine ou Fabricant de diamants,1908-03-03,0.5947,7.0,1,[35],fr,0,0,0,Star Film Company
+196598,tt0200592,Drama at the Puppets' House,Un drame chez les fantoches,1908-11-09,0.5947,6.472,18,"[35, 16, 80]",fr,0,0,4,Gaumont
+196639,tt0271469,"Donnerwetter, tadellos","Donnerwetter, tadellos",1908-05-24,0.5944,3.0,4,[99],de,0,0,3,
+853786,,Love and Fortune,L'Amour et l’argent,1908-01-01,0.5921,5.0,1,[],fr,0,0,9,Lux Compagnie Cinématographique de France
+1311404,tt1717633,Angel of the Village,L'Ange du village,1908-01-07,0.5902,0.0,0,[18],fr,0,0,0,Pathé Frères
+1497965,tt0227030,Fun With the Bridal Party,Le Mariage de Thomas Poirot,1908-07-30,0.5897,10.0,1,[35],fr,0,0,0,Star Film Company
+196558,tt1032868,The Vain Parlor Maid,Das eitle Stubenmädchen,1908-05-23,0.5895,4.6,10,[35],de,0,0,4,Saturn-Film
+1752757,,Felsenkletterei im Badischen Schwarzwald,Felsenkletterei im Badischen Schwarzwald,1908-01-01,0.5892,0.0,0,[99],de,0,0,5,Freiburg Welt-Kinematograph
+196616,tt0225129,The Miser,L'Avare,1908-04-02,0.5886,5.278,9,[18],fr,0,0,5,Star Film
+760712,tt0143358,"Lady Jane’s Flight, a 17th Century Romance","Lady Jane’s Flight, a 17th Century Romance",1908-07-25,0.5881,9.0,1,"[18, 10749]",en,0,0,12,Vitagraph Company of America
+1493863,tt0227031,A Lover's Hazing,Mariage de raison et Mariage d'amour,1908-02-23,0.588,8.0,1,[35],fr,0,0,0,Star Film Company
+460179,tt0000662,Classmates,Classmates,1908-02-01,0.5862,3.0,2,[18],en,0,0,13,American Mutoscope and Biograph Company
+44336,tt0000749,Rescued from an Eagle's Nest,Rescued from an Eagle's Nest,1908-01-18,0.5859,5.5,47,"[18, 28, 53]",en,0,0,7,Edison Manufacturing Company
+726924,tt3848932,Flottenmarsch,Flottenmarsch,1908-01-02,0.5857,0.0,0,"[10402, 99]",de,0,0,3,Deutsche Mutoskop und Biograph
+917161,tt0461489,The Tragic Corso,Corso tragique,1908-05-12,0.585,9.0,1,[18],fr,0,0,13,Pathé Frères
+1416333,tt0764726,La Canne du douanier,La Canne du douanier,1908-01-01,0.5817,0.0,0,[18],fr,0,0,0,Société des Etablissements Gaumont (FR)
+1513824,,Dance from ”Surcouf”,Dans ur ”Surcouf”,1908-05-29,0.5812,0.0,0,[99],sv,0,0,4,Apollo
+1496774,tt0227700,Two Crazy Bugs,Two Crazy Bugs,1908-07-01,0.5804,9.0,1,[35],fr,0,0,0,Star Film Company
+237883,tt2341434,The Queen's Love,La Tosca,1908-11-17,0.5792,0.0,0,"[36, 18]",da,0,0,6,Nordisk Films Kompagni
+697264,tt1839526,L'Institut de beauté,L'Institut de beauté,1908-02-16,0.5777,0.0,0,[35],fr,0,0,3,Pathé Frères
+334444,tt1798679,Spanish Blood,Sang espagnol,1908-11-12,0.5774,5.5,2,[18],fr,0,0,3,Pathé Frères
+1497942,,Two Talented Vagabonds,Le Jugement du garde champêtre,1908-07-21,0.5771,0.0,0,[35],fr,0,0,0,Star Film Company
+1491054,tt0227152,A Night With Masqueraders in Paris,Nuit de carnaval,1908-02-03,0.5691,9.0,1,[35],fr,0,0,0,Star Film Company
+1495775,tt0224151,The Mystery of the Garrison,Sortie sans permission,1908-05-29,0.5747,9.0,1,[35],fr,0,0,0,Star Film Company
+1360150,,Bobby's Kodak,Bobby's Kodak,1908-02-10,0.5746,0.0,0,[35],en,0,0,12,American Mutoscope and Biograph Company
+1413736,,Beginning of the Serpentine,Beginning of the Serpentine,1908-09-03,0.5728,0.0,0,[99],en,0,0,5,Library of Congress
+1451637,,Truppenschau auf dem Grossen Sande bei Mainz und Einzug des Kaisers in Mainz,Truppenschau auf dem Grossen Sande bei Mainz und Einzug des Kaisers in Mainz,1908-01-01,0.5719,0.0,0,[99],de,0,0,4,Allgemeine Kinotheatergesellschaft
+1494281,tt0225441,Curiosity Punished,La Curiosité punié ou le Crime de la rue de Cherche-Midi à quatorze heures,1908-03-09,0.5717,7.0,1,[35],fr,0,0,0,Star Film Company
+1496782,tt0225107,The Hotel Mix-Up,The Hotel Mix-Up,1908-07-09,0.5689,7.0,1,[35],fr,0,0,0,Star Film Company
+1494442,tt0227473,Pranks With a Fake Python,Le Serpent de la rue de la Lune,1908-04-14,0.5687,7.0,1,[35],fr,0,0,0,Star Film Company
+1120012,,Lohengrin: Wenn ich im Kampf für dich siege,Lohengrin: Wenn ich im Kampf für dich siege,1908-07-01,0.5685,0.0,0,"[10402, 99]",de,0,0,4,Deutsche Bioscope
+917158,tt0361289,The Dreyfus Affair,L'Affaire Dreyfus,1908-07-04,0.5675,7.5,2,"[18, 36]",fr,0,0,18,Pathé Frères
+894911,,Field Mass at Old Town Square,Polní mše na Staroměstském náměstí,1908-01-01,0.5672,0.0,0,[99],cs,0,0,2,
+196659,tt0224119,Sideshow Wrestlers,Le Conseil du pipelet,1908-04-08,0.5667,4.636,11,"[18, 35]",fr,0,0,8,Star Film
+742514,,Chasse en Abyssinie: Chasse au Lion,Chasse en Abyssinie: Chasse au Lion,1908-01-01,0.5659,2.0,1,[99],xx,0,0,6,
+1498621,tt0227690,The Old Footlight Favorite,Trop vieux!,1908-08-30,0.5655,7.0,1,[18],fr,0,0,0,Star Film Company
+568033,tt9426258,Dixon-Wanamaker Expedition to Crow Agency,Dixon-Wanamaker Expedition to Crow Agency,1908-01-01,0.5638,3.6,9,[99],en,0,0,43,
+193974,tt3633038,A Funny Story at the Window,Eine lustige Geschichte am Fenster,1908-01-01,0.5625,3.375,8,[35],de,0,0,1,Saturn-Film
+894915,,Jubilee Celebration of the Prague Municipal Corps,Jubilejní hold městských sborů pražských,1908-01-01,0.5617,0.0,0,[99],cs,0,0,5,
+372941,tt0227342,Mishaps of the New York-Paris Auto Race,Le Raid Paris-New York en automobile,1908-05-21,0.5608,7.25,2,[],fr,0,0,24,Star Film
+894918,tt32331875,A Ride through Prague in an Open Tram,Jízda Prahou otevřenou tramvají,1908-01-01,0.5599,6.0,1,[99],cs,0,0,2,
+629839,tt3786872,In and Through China: China of the Present Day,In and Through China: China of the Present Day,1908-09-09,0.5599,0.0,0,[99],en,0,0,8,Charles Urban Trading Company
+894901,tt8742808,Opening Ceremony of the Čech Bridge,Slavnost otevření nového Čechova mostu,1908-01-01,0.5584,2.0,1,[99],cs,0,0,2,
+1504283,tt0227295,The Living Doll,La Poupée vivante,1908-12-23,0.5583,8.0,1,"[14, 35]",fr,0,0,0,Star Film Company
+144450,tt0223254,The Indian Sorcerer,Le Fakir de Singapour,1908-06-25,0.556,5.7,11,[14],fr,0,0,5,Star Film
+819531,tt2028575,The Robber and the Jew,The Robber and the Jew,1908-12-17,0.5558,0.0,0,[35],en,0,0,5,Robert W. Paul
+456541,tt1840952,"The Last Cartridge, An Incident of the Sepoy Rebellion in India","The Last Cartridge, An Incident of the Sepoy Rebellion in India",1908-01-18,0.5558,4.8,5,[18],en,0,0,10,Vitagraph Company of America
+1502096,tt0225099,Honeymoon in a Balloon,L'Ascension de la rosière,1908-09-20,0.5553,8.0,1,[35],fr,0,0,0,Star Film Company
+1485852,,Lost a Pretty Little Dog,Cent francs à qui rapportera,1908-02-13,0.5538,0.0,0,[35],fr,0,0,4,Pathé Frères
+1496323,tt0227008,The Magic of Catchy Songs,The Magic of Catchy Songs,1908-08-22,0.5536,7.0,1,[35],fr,0,0,0,Star Film
+778327,tt1726040,Vampires of the Coast,Les Vampires de la côte,1908-10-26,0.5517,0.0,0,[18],fr,0,0,0,Pathé Frères
+701764,tt0277892,Noisy Neighbors,Mes voisins font danser,1908-07-15,0.551,7.0,1,[35],fr,0,0,1,Pathé Frères
+369111,tt0444265,My Expectations in 1908,Mes espérances en 1908,1908-11-18,0.551,7.0,2,[99],fr,0,0,4,
+1028892,tt0000758,Sherlock Holmes,Sherlock Holmes i Livsfare,1908-11-20,0.5509,5.2,5,[9648],da,0,0,0,Nordisk Film Denmark
+1382615,tt0233416,The Cattle Rustlers,The Cattle Rustlers,1908-09-12,0.5474,9.0,1,[37],en,0,0,13,Selig Polyscope Company
+1495769,tt0227390,A Love Tragedy in Spain,Rivalité d'amour,1908-05-05,0.5468,7.0,1,[18],fr,0,0,0,Star Film Company
+1503397,tt0228409,Hypnotist's Revenge,Hypnotist's Revenge,1908-11-07,0.5466,8.0,1,[35],fr,0,0,0,Star Film Company
+196590,tt0224292,A Tricky Painter’s Fate,Ce qui arrive à un petit malin de peintre,1908-09-21,0.5464,5.063,8,[35],fr,0,0,4,Star Film
+337738,tt0312829,James Boys in Missouri,James Boys in Missouri,1908-04-12,0.5455,7.0,1,"[36, 37, 18]",en,0,0,10,The Essanay Film Manufacturing Company
+634152,,Grängesberg,Grängesberg,1908-01-01,0.544,0.0,0,[99],sv,0,0,4,AB Biokronan
+1503117,tt0227068,Moitié de polka,Moitié de polka,1908-10-19,0.5434,7.0,1,[35],fr,0,0,0,Star Film Company
+894903,,Celebratory and Everyday Scenes from the Exhibition Grounds,Slavnostní a všední výjevy z Výstaviště,1908-01-01,0.5433,0.0,0,[99],cs,0,0,2,
+196571,tt0222859,Buncoed Stage Johnnie,Pour l'étoile S.V.P.,1908-05-23,0.5432,4.0,5,[35],fr,0,0,2,Star Film
+421423,tt1520332,Carnevale di Milano,Carnevale di Milano,1908-10-14,0.5424,0.0,0,[99],it,0,0,3,
+330260,tt1626964,The Escape of the Ape,The Escape of the Ape,1908-08-29,0.5414,0.0,0,[18],en,0,0,10,The Essanay Film Manufacturing Company
+1502786,tt0227282,The Duke's Good Joke,Pochardiana ou le Rêveur éveillé,1908-09-24,0.541,7.0,1,[35],fr,0,0,0,Star Film Company
+196556,tt1032901,The Power of Hypnosis,Die Macht der Hypnose,1908-01-01,0.5402,4.143,7,[80],de,0,0,7,Saturn-Film
+355986,tt3709162,Le Bon Invalide et les Enfants,Le Bon Invalide et les Enfants,1908-03-02,0.539,4.0,4,"[14, 35]",fr,0,0,3,Société des Etablissements Gaumont (FR)
+1431601,,Auf einer Pferdefarm in Rio Grande!,Auf einer Pferdefarm in Rio Grande!,1908-01-01,0.5379,0.0,0,[99],xx,0,0,1,Raleigh et Robert
+997558,tt1872122,"Nellie, the Beautiful Housemaid","Nellie, the Beautiful Housemaid",1908-05-16,0.5371,0.0,0,[35],en,0,0,1,Vitagraph Company of America
+1168277,tt0000631,Hamlet,Amleto,1908-01-01,0.5369,1.5,1,[18],it,0,0,0,Luca Comerio e Compagnia
+1190139,tt3847724,Lace Making,Lace Making,1908-12-31,0.5367,0.0,0,[99],en,0,0,4,Hepworth Manufacturing Company
+962594,tt0131345,A Country Girl's Seminary Life and Experiences,A Country Girl's Seminary Life and Experiences,1908-03-28,0.5358,10.0,1,[18],en,0,0,11,Edison Manufacturing Company
+430633,tt0000781,The Viking's Daughter: The Story of the Ancient Norsemen,The Viking's Daughter: The Story of the Ancient Norsemen,1908-08-01,0.5347,3.0,1,"[18, 12]",en,0,0,5,Vitagraph Company of America
+686046,tt1629227,A Disastrous Flirtation,A Disastrous Flirtation,1908-08-29,0.531,0.0,0,[35],en,0,0,10,The Essanay Film Manufacturing Company
+320268,tt0448894,The Magic Hoop,Le Cerceau magique,1908-11-23,0.531,6.143,7,"[14, 16]",fr,0,0,5,Société des Etablissements Gaumont (FR)
+1497715,tt0227206,Oriental Black Art,Oriental Black Art,1908-07-17,0.5293,10.0,1,[35],fr,0,0,0,Star Film Company
+1494637,tt0227610,Hunting the Teddy Bear,Tartarin de Tarascon,1908-04-28,0.5282,7.0,1,[35],fr,0,0,0,Star Film Company
+848309,tt1226797,Robin Hood and His Merry Men,Robin Hood and His Merry Men,1908-07-02,0.5279,0.0,0,[12],en,0,0,151,Clarendon Film Company
+1066804,tt1407159,Bizzarrie di una ruota,Bizzarrie di una ruota,1908-02-05,0.5252,0.0,0,[35],it,0,0,3,Rossi & C.
+894914,,Anniversary Exhibition of the Chamber of Trade and Commerce in 1908 in Prague,Jubilejní výstava Obchodní a živnostenské komory 1908 v Praze,1908-01-01,0.5249,2.0,1,[99],cs,0,0,14,
+196648,tt1736271,The Vacuum Cleaner,L'Aspirateur,1908-08-15,0.524,4.6,5,"[14, 35, 878]",fr,0,0,4,Pathé Frères
+1416473,tt1802797,Les Déménageurs ont soif,Les Déménageurs ont soif,1908-04-18,0.5227,0.0,0,[35],fr,0,0,6,Pathé Frères
+1275179,tt1856697,Get Me a Step-Ladder,Get Me a Step-Ladder,1908-07-11,0.5221,5.0,1,[35],en,0,0,3,Vitagraph Company of America
+1494449,,Up-to-Date Clothes Cleaning,High-Life Taylor,1908-04-17,0.522,0.0,0,[35],fr,0,0,0,Star Film Company
+329965,tt3540782,In the Time of Rebellion,In the Time of Rebellion,1908-08-31,0.5219,0.0,0,[18],en,0,0,6,Norwood
+894898,,Sokol Rally in Prostějov,Slet sokolstva v Prostějově,1908-01-01,0.521,0.0,0,[99],cs,0,0,21,
+1451627,,Mainzer Karnevalszug,Mainzer Karnevalszug,1908-01-01,0.5207,0.0,0,[99],de,0,0,5,
+196371,tt0336421,The Butterflies,Le farfalle,1908-02-02,0.5193,6.333,3,"[18, 14]",it,0,0,6,Società Italiana Cines
+533115,tt1813423,Professor Bric-a-Brac's Inventions,L'Invention du professeur Brick-à-Brack,1908-06-21,0.5167,0.0,0,[35],fr,0,0,7,Pathé Frères
+1275124,,Virginia Women's Academic Soccer Club: Comical!,Kvinnliga akademiska fotbollsklubben Virginia: Ko-misk!,1908-05-13,0.5155,0.0,0,[35],sv,0,0,3,
+415628,tt1261866,In the Land of Nod,In the Land of Nod,1908-04-21,0.5149,0.0,0,[16],en,0,0,7,Alpha Trading Company
+232693,,Ellehammers første Forsøg med Aeroplan,Ellehammers første Forsøg med Aeroplan,1908-11-03,0.5142,0.0,0,[99],da,0,0,1,Nordisk Film Denmark
+928062,tt0354406,The Baseball Fan,The Baseball Fan,1908-08-29,0.5132,8.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+1612201,,Lucia di Lammermoor: Sextett,Lucia di Lammermoor: Sextett,1908-01-01,0.5118,0.0,0,"[10402, 99]",de,0,0,3,Deutsche Bioscope
+430625,tt1840963,Too Much Champagne,Too Much Champagne,1908-03-01,0.5115,0.0,0,[35],en,0,0,3,Vitagraph Company of America
+1546563,,Olympic Games in London,Olympic Games in London,1908-07-13,0.5109,0.0,0,[99],xx,0,0,8,British Pathé
+1272683,,The Olympic Games London,The Olympic Games London,1908-12-31,0.5089,0.0,0,[99],xx,0,0,4,BFI
+1494942,tt1840355,Martyrdom of Louis XVII,Le Martyre de Louis XVII,1908-11-27,0.5071,0.0,0,"[36, 18]",fr,0,0,9,Pathé Frères
+196573,tt9135894,Oh How Deceptive,Ach wie so trügerisch,1908-05-23,0.5071,0.0,0,"[10402, 99]",it,0,0,3,Duskes Kinematographen- und Film-Fabriken GmbH
+1483422,,A Trip from Stockholm to Göteborg Through the Göta and Trollhätte Canals,Resa Stockholm–Göteborg genom Göta och Trollhätte kanaler,1908-05-01,0.5064,0.0,0,[99],sv,0,0,6,AB Biokronan
+917183,tt1802180,The Inconvenience of Talking Moving Pictures,Les Inconvénients du cinématographe,1908-06-29,0.5061,0.0,0,[35],fr,0,0,7,Pathé Frères
+917182,tt2127313,Le Sacrifice,Le Sacrifice,1908-01-24,0.5049,0.0,0,[18],fr,0,0,7,Pathé Frères
+1494638,tt0227681,The Little Peace Maker,Le Trait d'union,1908-04-30,0.5005,7.0,1,[35],fr,0,0,0,Star Film Company
+894910,,Parade of Delegations in Traditional Costumes,Průvod delegací v tradičních krojích,1908-01-01,0.5004,0.0,0,[99],cs,0,0,1,
+928064,tt0000579,The Bandit Makes Good,The Bandit Makes Good,1908-09-06,0.4996,3.5,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+190964,tt1787883,Astrakhan Fisheries,Les pêcheries à Astrakhan,1908-02-23,0.4977,4.0,1,[99],fr,0,0,5,Pathé Frères
+917178,tt1775337,La Bonne farce,La Bonne farce,1908-04-03,0.4975,0.0,0,[35],fr,0,0,4,Pathé Frères
+1053735,tt0000620,The Will,Testamentet,1908-01-07,0.4969,2.5,1,[18],da,0,0,7,Nordisk Films Kompagni
+697263,tt1786561,Women Chauffeurs,Les Femmes chauffeuses,1908-12-28,0.4969,0.0,0,[35],fr,0,0,3,Pathé Frères
+917179,tt1717654,Le Mystère de la montagne,Le Mystère de la montagne,1908-07-09,0.494,0.0,0,[18],fr,0,0,7,Pathé Frères
+743541,tt3848928,Der flotte Bursche,Der flotte Bursche,1908-09-23,0.493,0.0,0,[99],de,0,0,4,Deutsche Mutoskop und Biograph
+285421,tt1864429,Nero and the Burning of Rome,Nero and the Burning of Rome,1908-04-22,0.4925,0.0,0,[36],en,0,0,20,Edison Manufacturing Company
+709764,,Une nombreuse famille,Une nombreuse famille,1908-11-16,0.4907,0.0,0,[35],fr,0,0,8,Société des Etablissements Gaumont (FR)
+1057645,,Dr. William Gorgas,Dr. William Gorgas,1908-01-01,0.4903,0.0,0,[99],en,0,0,1,
+764918,tt1669148,Jeannot veut épouser une danseuse,Jeannot veut épouser une danseuse,1908-12-16,0.4896,0.0,0,[35],fr,0,0,4,Pathé Frères
+917175,tt1725954,In a Submarine,Dans le sous-marin,1908-05-14,0.4894,0.0,0,[18],fr,0,0,7,Pathé Frères
+232905,,A Trip Through the Canals of Copenhagen,En Tur gennem Københavns Kanaler,1908-11-03,0.4874,0.0,0,[99],da,0,0,4,
+282384,tt1816439,A Comedy of Errors,A Comedy of Errors,1908-02-15,0.4873,1.0,1,[35],en,0,0,10,Vitagraph Company of America
+1185605,tt0449173,L'Album Magique,L'Album Magique,1908-08-15,0.4857,7.0,1,[14],fr,0,0,2,Pathé Frères
+1174711,,The First Case of Cholera in the City,Перший випадок холери в нашому місті,1908-12-26,0.4856,0.0,0,[99],uk,0,0,0,
+205284,tt1705832,In the Land of the Gold Mines,Au pays de l'or,1908-04-16,0.4855,5.0,1,"[18, 14]",fr,0,0,7,Pathé Frères
+1677693,tt0236678,A Journey in the Land of the Midnight Sun,En resa i midnattssolens land,1908-10-22,0.4854,9.0,1,[99],sv,0,0,9,Svenska Biografteatern
+736683,tt3768296,Round Brussels in 10 Minutes,Round Brussels in 10 Minutes,1908-01-01,0.4846,8.0,1,[99],en,0,0,8,Warwick Trading Company
+1728752,tt1839530,A Day in the Life of a Suffragette,La Journée d'une suffragette,1908-03-29,0.4821,0.0,0,[35],fr,0,0,7,Pathé Frères
+917177,tt1762268,J'ai gagné un cochon,J'ai gagné un cochon,1908-02-19,0.4821,0.0,0,[35],fr,0,0,4,Pathé Frères
+196625,tt1059291,Prussian Culture,Pruska Kultura,1908-05-23,0.4819,4.7,23,[18],pl,0,0,8,Siła-kino
+1312074,tt1786556,The Happiest Day of Her Life,Le Plus beau jour de la vie,1908-09-05,0.4817,0.0,0,[18],fr,0,0,12,Pathé Frères
+1371381,tt1943824,The Dancing Legs,The Dancing Legs,1908-04-01,0.4812,0.0,0,[35],en,0,0,1,Vitagraph Company of America
+521593,tt3722172,Alexander Girardi Sings the Fiakerlied,Alexander Girardi singt das Fiakerlied,1908-04-29,0.4796,0.0,0,[99],de,0,0,3,"Duskes Kinematographen- und Film-Fabriken GmbH, Messters Projektion GmbH"
+1714398,tt1810778,"The Airship; or, 100 Years Hence","The Airship; or, 100 Years Hence",1908-04-25,0.4785,0.0,0,"[35, 36]",en,0,0,12,
+365032,tt3643370,In Morocco: Tangier,Au Maroc: Tanger,1908-02-18,0.4782,6.0,1,[99],en,0,0,6,
+401019,tt2102461,Une noce en Bretagne,Une noce en Bretagne,1908-01-03,0.4778,0.0,0,[99],fr,0,0,8,Pathé Frères
+1425807,,Österåsens sanatorium,Österåsens sanatorium,1908-01-01,0.477,0.0,0,[99],xx,0,0,0,Svenska Biografteatern
+1546571,tt2130317,A Visit to Stockholm,Visite à Stockholm,1908-07-11,0.4764,0.0,0,[99],xx,0,0,6,Pathé Frères
+1513827,,A Trip on the Kinda Canal,En färd på Kinda Kanal,1908-10-24,0.4748,0.0,0,[99],sv,0,0,6,AB Etablissement Viking
+917150,tt1728112,Cent francs à qui rapportera,Cent francs à qui rapportera,1908-02-13,0.4747,0.0,0,[35],fr,0,0,6,Pathé Frères
+1257240,,Hong Kong: The Funicular from Victoria,Hong Kong: Le funiculaire de Victoria,1908-01-01,0.4746,0.0,0,[99],fr,0,0,4,
+232948,tt1804503,Conscience de magistrat,Conscience de magistrat,1908-09-17,0.4744,5.0,1,[18],fr,0,0,8,Pathé Frères
+1546811,,Crown Princess Margaret Visits Lund,Kronprinsessan Margaretas besök i Lund den 2 juni 1908,1908-06-02,0.4731,0.0,0,[99],xx,0,0,6,
+383279,tt1736288,Lady Barrister,Madame l'avocate,1908-04-23,0.472,3.0,2,[35],fr,0,0,8,Pathé Frères
+1406896,,Crocodile Turns Thief,Un crocodile cambrioleur,1908-07-08,0.4713,0.0,0,[35],fr,0,0,8,Pathé Frères
+214489,tt20596774,Woman Draped in Patterned Handkerchiefs,Woman Draped in Patterned Handkerchiefs,1908-08-14,0.4709,3.7,3,[99],en,0,0,1,
+1147352,tt2124831,Native Life in Egyptian Sudan,La Vie indigène au Soudan égyptien,1908-06-09,0.4707,0.0,0,[99],fr,0,0,7,Pathé Frères
+894897,tt8742800,Opening of the Exhibition in the Presence of the Prague Mayor,Zahájení výstavy za účasti pražského starosty,1908-05-23,0.4707,2.0,1,[99],cs,0,0,1,
+560279,tt2108512,En Chine - Voyage sur le canal impérial,En Chine - Voyage sur le canal impérial,1908-04-11,0.4704,0.0,0,[99],fr,0,0,6,Pathé Frères
+418086,tt1666049,Christmas Eve Tragedy,Nuit de Noël,1908-03-06,0.4699,4.5,2,[18],fr,0,0,9,Pathé Frères
+1245631,,Automobilrennen,Automobilrennen,1908-11-01,0.4697,0.0,0,[99],de,0,0,3,
+430632,tt1886736,"Turning the Tables; or, Waiting on the Waiter","Turning the Tables; or, Waiting on the Waiter",1908-05-02,0.4687,0.0,0,[35],en,0,0,10,Vitagraph Company of America
+459115,tt3749982,Miyamoto Musashi: Giant Ape Extermination Scene,宮本 武蔵 狒々退治 の 場,1908-11-11,0.4679,1.0,1,"[28, 12, 18, 27]",ja,0,0,12,
+894895,,Consecration Ceremony for the Foundation Stone of the Jubilee Church of St. Anthony in Prague VII,Svěcení základního kamene jubilejního kostela sv. Antonína v Praze VII.,1908-01-01,0.4674,0.0,0,[99],cs,0,0,3,
+764914,tt9213374,Ein Walzertraum,Ein Walzertraum,1908-01-29,0.466,0.0,0,"[10402, 99]",de,0,0,3,Deutsche Bioscope
+232895,,Typografernes Strejke,Typografernes Strejke,1908-11-04,0.4647,0.0,0,[99],da,0,0,3,
+1416327,tt3835532,Aux Champs,Aux Champs,1908-09-28,0.4645,0.0,0,[18],fr,0,0,0,Société des Etablissements L. Gaumont
+430625,tt1840963,Too Much Champagne,Too Much Champagne,1908-03-01,0.5115,0.0,0,[35],en,0,0,3,Vitagraph Company of America
+1148337,,Elephants Working in a Burmese Forest,Elephants Working in a Burmese Forest,1908-01-01,0.4402,0.0,0,[99],xx,0,0,6,Corrick
+917150,tt1728112,Cent francs à qui rapportera,Cent francs à qui rapportera,1908-02-13,0.4747,0.0,0,[35],fr,0,0,6,Pathé Frères
+232693,,Ellehammers første Forsøg med Aeroplan,Ellehammers første Forsøg med Aeroplan,1908-11-03,0.5142,0.0,0,[99],da,0,0,1,Nordisk Film Denmark
+232946,tt0417730,Grundstensnedlæggelse ved Gustav Adolfs Kirke,Grundstensnedlæggelse ved Gustav Adolfs Kirke,1908-11-04,0.4547,5.333,3,[99],da,0,0,6,
+232948,tt1804503,Conscience de magistrat,Conscience de magistrat,1908-09-17,0.4744,5.0,1,[18],fr,0,0,8,Pathé Frères
+1004877,tt1930514,The Girl Nihilist,The Girl Nihilist,1908-07-25,0.4315,0.0,0,[],en,0,0,0,Kalem Company
+1752760,,Accident dans les Alpes,Accident dans les Alpes,1908-01-01,0.4618,0.0,0,[99],fr,0,0,0,
+1546811,,Crown Princess Margaret Visits Lund,Kronprinsessan Margaretas besök i Lund den 2 juni 1908,1908-06-02,0.4731,0.0,0,[99],xx,0,0,6,
+196555,tt3633062,Preparation for the Rendezvous,Vorbereitung auf das Rendezvous,1908-05-23,0.4295,3.667,6,[18],xx,0,0,5,Saturn-Film
+214489,tt20596774,Woman Draped in Patterned Handkerchiefs,Woman Draped in Patterned Handkerchiefs,1908-08-14,0.4709,3.7,3,[99],en,0,0,1,
+634152,,Grängesberg,Grängesberg,1908-01-01,0.544,0.0,0,[99],sv,0,0,4,AB Biokronan
+1028892,tt0000758,Sherlock Holmes,Sherlock Holmes i Livsfare,1908-11-20,0.5509,5.2,5,[9648],da,0,0,0,Nordisk Film Denmark
+196618,,Tramway,Tramway,1908-05-23,0.4489,0.0,0,[99],fr,0,0,1,
+388365,tt1834838,Artist’s Inheritance,L'Héritage de rapin,1908-05-07,0.4513,5.0,1,[35],fr,0,0,3,Pathé Frères
+819531,tt2028575,The Robber and the Jew,The Robber and the Jew,1908-12-17,0.5558,0.0,0,[35],en,0,0,5,Robert W. Paul
+764918,tt1669148,Jeannot veut épouser une danseuse,Jeannot veut épouser une danseuse,1908-12-16,0.4896,0.0,0,[35],fr,0,0,4,Pathé Frères
+1677693,tt0236678,A Journey in the Land of the Midnight Sun,En resa i midnattssolens land,1908-10-22,0.4854,9.0,1,[99],sv,0,0,9,Svenska Biografteatern
+917152,tt1804500,Commissionnaire par occasion,Commissionnaire par occasion,1908-03-20,0.4504,0.0,0,[35],fr,0,0,5,Pathé Frères
+1425807,,Österåsens sanatorium,Österåsens sanatorium,1908-01-01,0.477,0.0,0,[99],xx,0,0,0,Svenska Biografteatern
+764890,tt3749908,Prolog aus Bajazzo,Prolog aus Bajazzo,1908-11-16,0.4503,0.0,0,"[10402, 99]",de,0,0,1,Messters Projektion GmbH
+196618,,Tramway,Tramway,1908-05-23,0.4489,0.0,0,[99],fr,0,0,1,
+430628,tt1882184,What One Small Boy Can Do,What One Small Boy Can Do,1908-05-02,0.4462,0.0,0,[35],en,0,0,6,Vitagraph Company of America
+1231424,,Kristianstad and Karlshamn in 1908,Kristianstad och Karlshamn 1908,1908-06-01,0.4445,0.0,0,[99],sv,0,0,15,
+1320090,tt1833724,La Momie,La Momie,1908-02-10,0.4428,0.0,0,[35],fr,0,0,0,Pathé Frères
+1275146,tt1992160,Ishibashi,石橋,1908-01-01,0.4426,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+383284,tt1817202,Grandfather's Pills,Les Dragées du grand-père,1908-05-17,0.4426,5.0,1,"[878, 35]",fr,0,0,7,Pathé Frères
+1414675,tt1717624,Pierrot's Jealousy,Jalousie et ivresse de Pierrot,1908-02-29,0.442,0.0,0,[35],fr,0,0,7,Pathé Frères
+270118,tt0460346,Wolf Hunt,Wolf Hunt,1908-12-28,0.4419,7.0,2,[99],en,0,0,14,Oklahoma Natural Mutoscene Company
+592588,,Nature's Fairest,Nature's Fairest,1908-12-09,0.4413,0.0,0,[],de,0,0,6,
+1148337,,Elephants Working in a Burmese Forest,Elephants Working in a Burmese Forest,1908-01-01,0.4402,0.0,0,[99],xx,0,0,6,Corrick
+1556990,tt1820735,Un monsieur flegmatique,Un monsieur flegmatique,1908-01-21,0.4387,0.0,0,[35],fr,0,0,0,Pathé Frères
+1165739,,Pictures from Kalmar and Sölvesborg,Bilder från Kalmar och Sölvesborg,1908-01-01,0.4375,0.0,0,[99],sv,0,0,18,
+1425808,,Timmerflottning på Indalsälven,Timmerflottning på Indalsälven,1908-01-01,0.4363,0.0,0,[99],xx,0,0,0,Svenska Biografteatern
+1165744,,Jönköping Market,Marknad i Jönköping,1908-01-01,0.4355,0.0,0,[99],sv,0,0,4,
+816386,,Homework and Street Scenes in China,Homework and Street Scenes in China,1908-01-01,0.4348,0.0,0,[99],en,0,0,7,
+1546566,,King Carlos I of Portugal and Crown Prince Luís Filipe Assassinated,King Carlos I of Portugal and Crown Prince Luís Filipe Assassinated,1908-01-01,0.4333,0.0,0,[99],xx,0,0,0,Pathé Frères
+1767533,tt2028480,For an Old Love's Sake,For an Old Love's Sake,1908-11-10,0.4326,0.0,0,[18],en,0,0,7,Walturdaw
+1004877,tt1930514,The Girl Nihilist,The Girl Nihilist,1908-07-25,0.4315,0.0,0,[],en,0,0,0,Kalem Company
+1162606,,A Trip Around Gotland,En färd runt Gotland,1908-01-02,0.4301,0.0,0,[99],sv,0,0,5,Svenska Biografteatern
+196555,tt3633062,Preparation for the Rendezvous,Vorbereitung auf das Rendezvous,1908-05-23,0.4295,3.667,6,[18],xx,0,0,5,Saturn-Film
+917186,tt1839555,Mais dépêchez-vous donc!,Mais dépêchez-vous donc!,1908-04-24,0.4288,0.0,0,[35],fr,0,0,7,Pathé Frères
+764894,tt1779467,Rempailleur de chaises,Rempailleur de chaises,1908-11-08,0.4287,4.0,1,[35],fr,0,0,7,Pathé Frères
+351207,,The Funeral of the Victims of the Mine Accident at the Radbod Colliery,Die Beerdigung der Opfer des Grubenunglücks auf der Zeche Radbod,1908-07-22,0.4225,0.0,0,[99],xx,0,0,6,
+1403569,,The Excavator – A Hell-Born Machine Behind the Brest Railway Station,Экскаватор — адская машина за Брестским вокзалом,1908-01-01,0.4211,0.0,0,[99],ru,0,0,0,
+1649580,tt1736668,A Roman Idyl,Une idylle romaine,1908-07-17,0.4194,0.0,0,[18],fr,0,0,12,Pathé Frères
+764903,tt4025252,Casino Lied,Casino Lied,1908-11-16,0.4181,0.0,0,"[10402, 99]",de,0,0,4,Deutsche Bioscope
+1267904,tt11418288,Folk-Tale of Taro,御伽 たろ,1908-01-01,0.411,0.0,0,[27],ja,0,0,0,Yokota Shokai
+1771952,tt0490002,Le secret du glacier,Le secret du glacier,1908-10-13,0.2967,0.0,0,[],fr,0,0,0,Société des Etablissements L. Gaumont

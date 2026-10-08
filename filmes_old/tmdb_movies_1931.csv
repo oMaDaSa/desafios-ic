@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+901,tt0021749,City Lights,City Lights,1931-02-06,6.013,8.25,2540,"[35, 18, 10749]",en,1500000,4250000,87,Charles Chaplin Productions
+138,tt0021814,Dracula,Dracula,1931-02-12,7.9308,7.166,1411,[27],en,355000,700000,74,Universal Pictures
+832,tt0022100,M,M - Eine Stadt sucht einen Mörder,1931-05-11,6.4237,8.1,2539,"[18, 53, 80]",de,0,35274,110,Nero-Film AG
+28257,tt0022111,The Maltese Falcon,The Maltese Falcon,1931-05-23,4.0926,6.409,55,"[9648, 80]",en,0,0,80,Warner Bros. Pictures
+3035,tt0021884,Frankenstein,Frankenstein,1931-11-21,6.0743,7.467,1849,"[18, 27, 878]",en,291000,12000000,70,Universal Pictures
+443852,tt0196062,The Dream,Le rêve,1931-07-22,3.9196,10.0,1,[18],fr,0,0,73,Pathé-Natan
+151590,tt0022453,Susan Lenox,Susan Lenox,1931-10-10,4.5578,6.143,21,"[18, 10749]",en,0,0,76,Metro-Goldwyn-Mayer
+1314167,,Melbourne Today,Melbourne Today,1931-01-01,3.4654,0.0,0,[99],en,0,0,9,"Efftee Film Productions, National Film and Sound Archive of Australia (NFSA)"
+389615,tt0021892,The forest girl,Die Försterchristl,1931-02-03,2.8046,10.0,1,[18],de,0,0,90,Transozean Film GmbH
+27899,tt0021079,Little Caesar,Little Caesar,1931-01-25,3.212,6.861,310,"[18, 80, 28]",en,281000,752000,78,"First National Pictures, Warner Bros. Pictures"
+144875,tt0022141,Méphisto,Méphisto,1931-04-17,3.1162,6.6,5,[18],fr,0,0,164,Les Films Osso
+3019,tt0022835,Dr. Jekyll and Mr. Hyde,Dr. Jekyll and Mr. Hyde,1931-12-24,3.5979,7.22,338,"[27, 878, 18]",en,535000,1300000,96,Paramount Pictures
+486221,tt0021960,Help! Raid!,Hilfe! Überfall!,1931-10-27,2.5716,10.0,1,[18],de,0,0,0,
+257427,tt0022274,Playing at Politics,Politiquerías,1931-05-01,2.5643,7.0,9,[35],es,0,0,56,Hal Roach Studios
+17687,tt0022286,The Public Enemy,The Public Enemy,1931-04-23,4.3288,7.249,401,"[80, 18]",en,151000,557000,84,"The Vitaphone Corporation, Warner Bros. Pictures"
+35545,tt0023196,Mata Hari,Mata Hari,1931-12-26,3.0548,6.2,63,"[80, 18, 10749]",en,558000,2227000,89,Metro-Goldwyn-Mayer
+314886,tt0166088,Azaïs,Azaïs,1931-05-22,2.8848,7.0,1,[],fr,0,0,102,
+467129,tt0130620,Diggers,Diggers,1931-11-05,2.6963,7.0,2,[35],en,0,0,61,Efftee Film Productions
+1166036,tt0924241,Krwawy wschód,Krwawy wschód,1931-10-08,2.7609,0.0,0,[18],pl,0,0,0,
+375282,tt0022251,Pardon Us,Pardon Us,1931-08-15,2.5478,6.447,94,[35],en,0,0,68,Hal Roach Studios
+115195,tt0132014,The Chiselers,Les Carottiers,1931-02-07,2.5932,6.833,6,[35],fr,0,0,62,Hal Roach Studios
+48905,tt0022238,Our Wife,Our Wife,1931-05-16,2.593,7.087,46,[35],en,0,0,21,Hal Roach Studios
+73420,tt0021800,Dishonored,Dishonored,1931-04-04,2.5736,6.899,79,"[18, 10752, 10749]",en,0,0,91,Paramount Pictures
+289694,tt0292384,The Streets of Istanbul,İstanbul Sokaklarında,1931-12-02,2.5546,9.0,1,[18],tr,0,0,0,
+556705,tt0129765,The Aviator,L'aviateur,1931-01-30,2.4744,8.333,3,[35],fr,0,0,70,Warner Bros. Entertainment France
+977,tt0022458,Tabu: A Story of the South Seas,Tabu: A Story of the South Seas,1931-07-30,2.465,7.124,190,"[10749, 18, 12]",en,0,0,86,"Murnau-Flaherty Productions, Paramount Pictures"
+39259,tt0021815,Drácula,Drácula,1931-03-01,2.4543,6.8,143,[27],es,66000,0,104,Universal Pictures
+36049,tt0023395,Rich and Strange,Rich and Strange,1931-12-10,2.4009,5.433,112,"[35, 10749, 18, 12]",en,0,0,83,British International Pictures
+422687,tt0021797,Devil Sea,Devil Sea,1931-02-28,2.3892,7.5,2,[10402],en,0,0,7,Paramount Pictures
+42861,tt0021746,Cimarron,Cimarron,1931-01-26,2.3837,5.525,157,"[37, 18]",en,1433000,1383000,123,RKO Radio Pictures
+52239,tt0022276,Possessed,Possessed,1931-11-21,2.3724,7.0,42,"[18, 10749]",en,0,1522000,76,Metro-Goldwyn-Mayer
+51394,tt0022208,Night Nurse,Night Nurse,1931-07-16,2.3103,6.8,91,"[80, 18]",en,0,0,72,"The Vitaphone Corporation, Warner Bros. Pictures"
+556708,tt0493085,The stranger,L'étrangère,1931-02-06,2.2993,10.0,1,[18],fr,0,0,88,Hegewald Film
+950189,tt0258699,Kalidas,Kalidas,1931-07-16,2.2861,7.0,1,"[18, 10402]",ta,0,0,0,"Sagar Films, Select Pictures Corporation, Imperial Film Company"
+99922,tt0021799,Dirigible,Dirigible,1931-02-01,2.277,5.545,11,"[12, 18, 10752]",en,0,0,100,Columbia Pictures
+1556544,tt0772868,In Conference,In Conference,1931-04-26,2.2743,0.0,0,[35],en,0,0,20,"Educational Pictures, Mack Sennett Comedies"
+84299,tt0021635,Bad Girl,Bad Girl,1931-08-13,2.2639,5.951,41,"[10749, 18]",en,100000,1100000,90,Fox Film Corporation
+156443,tt0022206,Night Beat,Night Beat,1931-12-26,2.2557,6.2,4,"[18, 80]",en,0,0,61,Ralph M. Like Productions
+930798,tt0202661,Vouloir,Vouloir,1931-04-14,2.2306,9.0,1,[],fr,0,0,66,
+95797,tt0022550,Waterloo Bridge,Waterloo Bridge,1931-09-01,2.2248,6.9,48,"[18, 10749, 10752]",en,251289,0,81,Universal Pictures
+98867,tt0022257,Party Husband,Party Husband,1931-06-06,2.222,6.5,2,[35],en,0,0,73,"First National Pictures, Warner Bros. Pictures"
+162714,tt0148499,Movie Mad,Movie Mad,1931-08-28,2.206,6.5,6,[16],en,0,0,7,Celebrity Productions
+425376,tt0129083,Karmelyuk,Кармелюк,1931-09-06,2.2053,8.0,1,"[36, 18]",uk,0,0,67,Ukrainfilm
+855731,,Such Paradise,如此天堂,1931-08-10,2.1825,0.0,0,[],zh,0,0,0,
+1249756,tt0182004,Cheri-Bibi,Cheri-Bibi,1931-10-02,2.1782,10.0,1,"[53, 18]",es,0,0,73,Metro-Goldwyn-Mayer
+286428,tt0130114,My Leopold,Mein Leopold,1931-12-18,2.154,7.3,3,[35],de,0,0,0,"Majestic-Film, Orplid-Film"
+556963,tt0171172,Luck,La Chance,1931-12-24,2.103,7.0,1,[18],fr,0,0,75,Paramount Pictures France
+1132544,tt21634618,Fata Morgana,Фата Моргана,1931-01-01,2.0673,0.0,0,"[18, 36]",uk,0,0,0,Ukrainfilm
+162614,tt0406703,The Disaster in Oaxaca,El desastre en Oaxaca,1931-01-22,2.066,6.2,14,[99],es,0,0,12,Mexican Film Trust
+50830,tt0022058,Laughing Gravy,Laughing Gravy,1931-04-04,2.0483,7.242,62,[35],en,0,0,30,Hal Roach Studios
+556674,tt0144851,Beauty Cult,Arthur,1931-01-02,2.0273,8.0,1,"[35, 10402]",fr,0,0,0,Société des Films Osso
+26884,tt0022268,Platinum Blonde,Platinum Blonde,1931-10-31,2.0264,6.7,56,"[35, 10749]",en,0,0,89,Columbia Pictures
+156404,tt0228331,Ghost Parade,Ghost Parade,1931-05-23,1.9723,8.5,2,"[35, 9648]",en,0,0,18,Mack Sennett Comedies
+1522172,tt6048096,Iracema,Iracema,1931-07-06,1.9684,0.0,0,"[18, 10749]",pt,0,0,0,Metrópole Filme
+262822,tt0021920,Goldie,Goldie,1931-06-27,1.9665,5.6,5,[35],en,0,0,68,Fox Film Corporation
+162695,tt0021587,Africa Squeaks,Africa Squeaks,1931-10-16,1.9588,7.0,2,[16],en,0,0,8,Celebrity Productions
+161607,tt0023516,Stormy Seas,Stormy Seas,1931-08-22,1.9536,8.0,3,[16],en,0,0,9,"Celebrity Productions, MGM Cartoon Studio"
+162728,tt0022011,Jail Birds,Jail Birds,1931-09-22,1.9478,7.0,2,[16],en,0,0,8,"Ub Iwerks Studio, Celebrity Productions"
+42659,tt0021673,Blonde Crazy,Blonde Crazy,1931-09-16,1.9472,7.0,46,"[18, 80, 35, 10749]",en,0,0,79,"The Vitaphone Corporation, Warner Bros. Pictures"
+48755,tt0021646,Beau Hunks,Beau Hunks,1931-12-02,1.9465,6.841,69,[35],en,0,0,37,Hal Roach Studios
+9653,tt0022183,Mädchen in Uniform,Mädchen in Uniform,1931-11-27,2.2535,7.154,123,"[18, 10749]",de,0,0,88,Deutsche Film-Gemeinschaft
+652347,tt0021627,Night attack,Attaque nocturne,1931-12-31,1.689,5.25,4,[35],fr,0,0,0,
+1088247,,Alþingishátíðin 1930,Alþingishátíðin 1930,1931-09-23,1.7422,0.0,0,[99],is,0,0,39,
+156431,tt0021963,His Woman,His Woman,1931-11-20,1.8584,4.286,7,"[18, 10749]",en,0,0,76,Paramount Pictures
+930445,tt1846761,Forced to Marry,Terpaksa Menika,1931-08-23,1.6985,0.0,0,"[18, 10402, 35]",id,0,0,0,"Tan's Film, Krugers Filmbedrijf"
+53572,tt0022402,The Stolen Jools,The Stolen Jools,1931-04-04,1.7036,5.6,34,[35],en,0,0,20,"Masquers Club of Hollywood, National Variety Artists"
+82397,tt0022335,Safe in Hell,Safe in Hell,1931-12-12,2.0559,6.67,47,"[53, 18]",en,0,0,71,First National Pictures
+202162,tt0233316,The Cradles,Les Berceaux,1931-01-01,1.7016,7.4,5,"[18, 10402]",fr,0,0,5,
+557210,tt0022337,Trapeze,Salto Mortale,1931-08-14,1.8574,10.0,1,[18],de,0,0,95,Harmonie-Film GmbH
+988746,tt0174656,Fra Diavolo,Fra Diavolo,1931-04-17,1.6835,10.0,1,"[12, 18]",it,0,0,0,Itala Film
+670041,tt0022539,Virtuous Husband,Virtuous Husband,1931-04-12,2.0712,8.0,1,"[35, 10749]",en,0,0,75,Universal Pictures
+364169,tt0173105,Rango,Rango,1931-03-07,1.7568,8.2,2,[12],en,0,0,66,Paramount Pictures
+447416,tt0022209,A Night in Montmartre,A Night in Montmartre,1931-07-16,2.1831,6.0,2,[9648],en,0,0,69,Gainsborough Pictures
+376896,tt0191297,Woman,Mulher,1931-10-12,1.8565,9.0,2,"[18, 10749]",pt,0,0,70,Cinédia
+17966,tt0022403,Smart Money,Smart Money,1931-06-11,1.7299,6.883,30,"[80, 18]",en,0,0,81,"Warner Bros. Pictures, The Vitaphone Corporation"
+515844,tt0262433,Carefree Choral Society,Gesangverein Sorgenfrei,1931-08-14,1.7866,9.0,1,[35],de,0,0,0,
+264757,tt0022578,Working Girls,Working Girls,1931-12-12,1.9005,7.125,8,[35],en,0,0,77,Paramount Pictures
+162743,tt0022057,Laughing Gas,Laughing Gas,1931-03-13,1.6018,7.0,3,[16],en,0,0,6,Celebrity Productions
+460688,tt0145028,Kismet,Kismet,1931-01-31,1.7684,9.0,1,"[10749, 18, 12, 14]",de,0,0,82,First National Pictures
+106605,tt0022021,Kept Husbands,Kept Husbands,1931-02-22,2.1168,5.296,27,[18],en,0,0,76,RKO Radio Pictures
+84296,tt0022495,Trader Horn,Trader Horn,1931-02-03,1.7564,5.375,24,"[28, 12]",en,1300000,4200000,122,Metro-Goldwyn-Mayer
+288468,tt0022345,Checkmate,Schachmatt,1931-06-01,1.6698,10.0,1,[18],de,0,0,0,Gnom-Tonfilm
+44463,tt0022153,The Miracle Woman,The Miracle Woman,1931-07-17,1.6845,6.7,54,[18],en,0,0,90,Columbia Pictures
+387961,tt0022338,Salvation Nell,Salvation Nell,1931-07-01,1.6643,7.0,1,[18],en,0,0,84,James Cruze Productions
+668969,tt0405630,Abismos,Abismos,1931-02-23,1.8474,6.3,3,[18],es,0,0,80,Aztecart
+532277,tt0131103,Vertauschte Gesichter,Vertauschte Gesichter,1931-04-18,1.4878,9.0,1,[18],de,0,0,0,
+162682,tt0152219,Rodeo Dough,Rodeo Dough,1931-02-12,1.9238,8.0,1,[16],en,0,0,6,"Columbia Pictures, Charles Mintz Productions"
+474469,tt0021107,Madame Guillotine,Madame Guillotine,1931-02-19,1.5982,8.0,1,"[10749, 36]",en,0,0,74,Reginald Fogwell Productions
+476595,tt0022519,Uneasy Virtue,Uneasy Virtue,1931-02-05,1.5249,7.0,1,[35],en,0,0,83,British International Pictures
+28048,tt0022028,King of the Wild,King of the Wild,1931-03-01,1.7418,4.167,6,"[12, 27, 28]",en,0,0,248,Mascot Pictures
+646311,tt0023264,Nice Women,Nice Women,1931-11-28,1.654,8.0,1,"[10749, 35]",en,0,0,70,Universal Pictures
+144388,tt0022246,Palmy Days,Palmy Days,1931-09-23,1.808,7.25,8,"[35, 10749, 10402]",en,0,0,77,"Samuel Goldwyn Productions, Howard Productions"
+177603,tt0022456,Sweepstakes,Sweepstakes,1931-07-10,1.8068,5.667,3,[18],en,0,0,77,RKO Radio Pictures
+178927,tt0022151,The Millionaire,The Millionaire,1931-05-01,1.9273,7.625,8,[35],en,0,0,80,Warner Bros. Pictures
+31514,tt0022599,À Nous la Liberté,À nous la liberté,1931-12-18,1.8853,6.975,121,"[35, 10402]",fr,0,0,95,Société des films sonores Tobis
+680487,tt0137860,Jääkärin morsian,Jääkärin morsian,1931-04-12,1.9023,3.8,5,"[18, 10749]",fi,0,0,101,Sarastus
+52748,tt0022395,The Skin Game,The Skin Game,1931-02-26,2.0637,5.4,95,[18],en,0,0,82,British International Pictures
+1024537,tt0021714,A Cantor on Trial,Khazan afn probe,1931-08-01,1.5988,8.0,1,[35],en,0,0,10,
+76442,tt0022434,The Big Christening,Den store barnedåpen,1931-12-26,1.5869,7.667,3,"[18, 35]",no,0,0,104,Oslo Talefilm A/S
+533777,,The First Komsomol Oil Well,Первая комсомольская,1931-07-02,1.6074,0.0,0,"[18, 36]",ru,0,0,64,Azerbaijanfilm
+470577,tt0021708,The Calendar,The Calendar,1931-10-19,1.775,8.0,1,[18],en,0,0,80,"Gainsborough Pictures, British Lion Films"
+542987,tt0021970,Honor of the Family,Honor of the Family,1931-10-17,1.664,7.0,1,[18],en,0,0,66,First National Pictures
+864542,tt0022407,Sob Sister,Sob Sister,1931-10-25,1.7891,7.0,1,[10749],en,0,0,67,Fox Film Corporation
+556731,tt0193454,The shelter,Le Refuge,1931-01-09,1.8718,7.0,1,"[10749, 18]",fr,0,0,0,
+122228,tt0022365,A Severa,A Severa,1931-06-08,1.9755,7.0,3,[18],pt,0,0,110,Sociedade Universal de Superfilmes (SUS)
+85262,tt0021768,Cracked Nuts,Cracked Nuts,1931-04-18,1.7648,8.0,3,"[35, 10749]",en,0,0,65,RKO Radio Pictures
+183296,tt0022412,Son of India,Son of India,1931-08-01,1.5721,5.7,3,"[18, 10749]",en,0,0,73,Metro-Goldwyn-Mayer
+1660237,tt0022166,Mounted Fury,Mounted Fury,1931-12-01,1.7604,7.0,1,"[18, 37]",en,0,0,63,"George W. Weeks Productions, Sono Art-World Wide Pictures"
+156415,tt0021649,Behind Office Doors,Behind Office Doors,1931-03-15,1.7857,4.921,19,"[18, 10749]",en,0,0,82,RKO Radio Pictures
+153173,tt0164134,Philips-Radio,Philips-Radio,1931-08-27,1.7077,6.647,17,[99],nl,0,0,36,"Capi-Holland, Nederlandse Philips, Eindhoven"
+976351,tt0835758,The Champion,The Champion,1931-02-25,1.5709,0.0,0,[18],en,0,0,20,Universal Pictures
+468665,tt0444318,"Okay, Chief","Okay, Chief",1931-01-22,1.5987,8.0,1,"[35, 80]",en,0,0,22,British International Pictures
+438832,tt3419140,Heretic,Heretic,1931-02-02,1.9548,5.176,17,[],en,0,0,4,
+154515,tt0021778,"Dance, Fools, Dance","Dance, Fools, Dance",1931-02-07,1.671,6.455,22,"[18, 80, 10749]",en,0,0,78,Metro-Goldwyn-Mayer
+88213,tt0021785,Daughter of the Dragon,Daughter of the Dragon,1931-09-24,1.7935,5.283,23,"[80, 18, 878]",en,0,0,70,"Paramount Pictures, Paramount Publix Corp."
+710798,tt5057308,The Necklace,Le Collier,1931-06-01,1.5045,0.0,0,[],fr,0,0,32,
+838636,tt11916992,Her Right,Её право,1931-12-01,1.792,6.0,1,[18],ru,0,0,51,Uzbekfilm
+42669,tt0021873,Five Star Final,Five Star Final,1931-09-26,1.4542,6.6,48,"[80, 18]",en,310000,822000,89,"The Vitaphone Corporation, First National Pictures"
+162688,tt0021706,Cab Waiting,Cab Waiting,1931-06-19,1.3623,10.0,1,[],en,0,0,0,
+133661,tt0021616,Ariane,Ariane,1931-02-09,1.5527,5.667,6,"[35, 10749]",de,0,0,83,Nero-Film AG
+13911,tt0022158,Monkey Business,Monkey Business,1931-09-19,2.1454,6.934,220,[35],en,0,0,77,Paramount Pictures
+475927,tt0138756,Romany Love,Romany Love,1931-02-24,1.4422,7.0,1,"[10749, 10402]",en,0,0,58,Patrick K. Heale Productions
+410251,tt6072558,Hot Biskits,Hot Biskits,1931-12-31,1.5081,5.0,4,[35],en,0,0,10,
+1522372,tt0022371,Sheer Luck,Sheer Luck,1931-01-26,1.6139,10.0,1,"[80, 18, 10749]",en,0,0,56,Hollywood Syndicate
+122805,tt0021952,"Her Majesty, Love","Her Majesty, Love",1931-12-15,1.4294,6.667,3,[35],en,0,0,75,First National Pictures
+26614,tt0021739,La Chienne,La Chienne,1931-11-01,1.6489,7.314,140,"[18, 80]",fr,0,0,96,Les Établissements Braunberger-Richebé
+428581,tt0166285,No Lady,No Lady,1931-05-05,1.6526,6.0,3,[35],en,0,0,70,
+329982,tt0021853,Fascination,Fascination,1931-07-14,1.5951,6.667,3,[18],en,0,0,70,British International Pictures
+1660184,tt0129179,Killing to Live,Моряки защищают родину,1931-12-12,1.3722,8.0,1,[99],ru,0,0,50,"Soyuzkino, Amkino Corporation"
+86232,tt0021607,An American Tragedy,An American Tragedy,1931-08-22,1.6779,6.3,18,"[80, 18, 10749]",en,0,0,96,Paramount Pictures
+6014,tt0021833,The Scoundrel,Das Ekel,1931-06-05,1.952,9.0,1,[35],de,0,0,82,UFA
+557022,tt0024343,Mistigri,Mistigri,1931-12-01,1.561,7.0,1,[],fr,0,0,80,
+245639,tt0022332,The Runaround,The Runaround,1931-08-21,1.5734,8.0,2,"[35, 10749]",en,0,0,82,RKO Radio Pictures
+200606,tt0153306,Trouble,Trouble,1931-10-10,1.5835,9.0,2,[16],en,0,0,7,Van Beuren Studios
+84298,tt0021622,Arrowsmith,Arrowsmith,1931-12-07,1.5773,6.6,32,[18],en,0,0,108,"Samuel Goldwyn Productions, Howard Productions"
+425369,tt0022479,Three Girls Lost,Three Girls Lost,1931-04-19,1.44,8.0,1,[18],en,0,0,80,Fox Film Corporation
+42816,tt0021730,The Champ,The Champ,1931-11-21,1.8952,7.1,65,"[18, 10751]",en,356000,1600000,86,Metro-Goldwyn-Mayer
+290333,tt0022548,Waltz Paradise,Walzerparadies,1931-04-09,1.569,8.0,1,[],de,0,0,0,
+322416,tt0152506,Soda Poppa,Soda Poppa,1931-05-28,1.7735,7.0,1,[16],en,0,0,7,Charles Mintz Productions
+1709816,tt0134737,El impostor,El impostor,1931-04-17,1.5587,0.0,0,"[18, 80, 10749]",en,0,0,0,Fox Film Corporation
+84252,tt0021725,Caught Plastered,Caught Plastered,1931-08-21,1.3996,6.2,5,[35],en,0,0,68,RKO Radio Pictures
+39304,tt0021666,The Birthday Party,The Birthday Party,1931-01-06,1.4455,5.864,33,[16],en,0,0,7,Walt Disney Productions
+207785,tt0829208,Julius Sizzer,Julius Sizzer,1931-09-06,1.6637,0.0,0,[],en,0,0,18,
+556933,tt0216623,Circulate!,Circulez !,1931-11-20,1.4035,7.0,1,[35],fr,0,0,102,"Les Films Osso, Patricia Films"
+967604,tt0242649,Marriage Rows,Marriage Rows,1931-01-18,1.6092,10.0,1,[35],en,0,0,19,Educational Films Corporation of America
+578022,tt0022015,June Moon,June Moon,1931-03-21,1.7334,8.0,1,[35],en,0,0,79,Paramount Pictures
+53573,tt0022382,Sidewalks of New York,Sidewalks of New York,1931-09-26,1.3542,6.15,10,"[35, 80, 10749]",en,279000,0,74,Metro-Goldwyn-Mayer
+80910,tt0022534,The rejuvenated Adolar,Der verjüngte Adolar,1931-10-05,1.5705,6.0,2,[],en,0,0,80,
+351005,tt0161923,Popcorn,Popcorn,1931-01-11,1.5826,7.0,1,[16],en,0,0,6,
+8353,tt0022080,Limite,Limite,1931-05-17,1.8237,7.073,123,"[18, 12]",pt,0,0,120,Cinédia
+48756,tt0021755,Come Clean,Come Clean,1931-09-02,1.7211,7.17,54,[35],en,0,0,20,"Hal Roach Studios, Metro-Goldwyn-Mayer"
+556926,tt0177523,Hearts Are Trumps,Atout cœur,1931-10-06,1.7355,8.0,1,"[35, 18]",fr,0,0,103,Pathé-Natan
+169761,tt0022551,Way Back Home,Way Back Home,1931-11-13,1.6657,6.286,7,[18],en,0,0,81,RKO Radio Pictures
+156322,tt0021636,The Bad Sister,The Bad Sister,1931-03-29,1.6505,5.58,25,[18],en,0,0,68,Universal Pictures
+85504,tt0022386,The Sin of Madelon Claudet,The Sin of Madelon Claudet,1931-10-23,1.8947,5.9,27,[18],en,0,0,75,Metro-Goldwyn-Mayer
+544328,tt0129927,The bat,Die Fledermaus,1931-12-25,1.4034,8.0,1,[10402],de,0,0,95,"Vandor Film, Ondra-Lamac-Film"
+288373,tt0272428,ABC Lifeline,生活線ABC,1931-12-11,1.3904,6.7,5,[],ja,0,0,0,"Shochiku, Shochiku Kinema (Kamata)"
+162581,tt0022385,Silly Scandals,Silly Scandals,1931-05-22,1.6299,5.667,12,[16],en,0,0,6,Fleischer Studios
+216328,tt0022381,Side Show,Side Show,1931-09-19,1.2595,5.6,5,"[35, 10402]",en,0,0,66,Warner Bros. Pictures
+600456,tt0021876,The Flood,The Flood,1931-02-28,1.4595,10.0,1,"[18, 10749, 53]",en,0,0,65,Columbia Pictures
+872561,tt0021783,Dante's Mysteries,Dantes mysterier,1931-02-23,1.5662,8.0,1,[18],sv,0,0,71,SF Studios
+402058,tt0022351,Sea Devils,Sea Devils,1931-01-15,1.4024,8.0,1,"[12, 80]",en,0,0,58,Larry Darmour Productions
+285859,tt0262854,Perpetrator Wanted,Täter gesucht,1931-03-12,1.5946,5.857,7,[80],de,0,0,85,Carl-Heinz Wolff Filmproduktion
+470663,tt0021716,Captivation,Captivation,1931-05-19,1.514,10.0,1,[18],en,0,0,68,John Harvel Productions
+120843,tt0021910,Girls About Town,Girls About Town,1931-11-07,1.5661,6.6,11,[35],en,0,0,80,Paramount Pictures
+665184,tt0021621,Around the World in 80 Minutes with Douglas Fairbanks,Around the World in 80 Minutes with Douglas Fairbanks,1931-11-19,1.6535,10.0,1,[99],en,0,0,80,"Elton Corporation, United Artists"
+537199,tt0026084,Ash Wednesday,Aschermittwoch,1931-01-28,1.2927,6.0,2,[35],de,0,0,0,
+110781,tt0021759,A Connecticut Yankee,A Connecticut Yankee,1931-04-06,1.4939,6.125,8,"[35, 14, 10749]",en,0,0,95,Fox Film Corporation
+141919,tt0022970,The Nail in the Boot,ლურსმანი ჩექმაში,1931-12-31,1.6093,6.647,17,"[18, 10752]",ka,0,0,53,"JSC ""Sakhkinmretsvi"""
+322205,tt0021896,Galloping Thru,Galloping Thru,1931-12-05,1.612,6.5,2,[37],en,0,0,58,Trem Carr Pictures
+1391486,tt0021592,Air Police,Air Police,1931-04-10,1.5611,10.0,1,"[28, 12, 80, 18, 10749]",en,0,0,64,George W. Weeks Productions
+302516,tt0021748,The Cisco Kid,The Cisco Kid,1931-11-01,1.5325,6.5,7,[37],en,0,0,60,Fox Film Corporation
+155641,tt0021729,Cham,Cham,1931-12-30,1.5297,10.0,1,"[10749, 18]",pl,0,0,71,
+33001,tt0022236,Other Men's Women,Other Men's Women,1931-01-17,1.7472,5.7,24,"[18, 10749]",en,0,0,70,"The Vitaphone Corporation, Warner Bros. Pictures"
+517365,tt0263651,The love doctor,Der Liebesarzt,1931-02-04,1.5835,0.0,1,[35],de,0,0,0,
+471596,tt0150219,Creeping Shadows,Creeping Shadows,1931-07-28,1.557,8.0,1,"[18, 80]",en,0,0,79,British International Pictures
+1088249,,Icelandic Industry,Íslenzkur iðnaður,1931-09-01,1.4525,0.0,0,[99],is,0,0,0,
+1512094,tt0241772,Noorjahan,Noorjahan,1931-04-09,1.864,7.0,1,[36],hi,0,0,0,Imperial Films
+3029,tt0021864,The End of the World,La fin du monde,1931-01-23,1.5866,5.15,20,[878],fr,0,0,105,L'Écran d'Art
+29745,tt0021750,City Streets,City Streets,1931-04-18,1.9828,6.274,47,"[80, 18, 10749]",en,0,0,83,Paramount Pictures
+929756,tt1846735,Si Pitoeng,Si Pitoeng,1931-02-06,1.5499,0.0,0,"[36, 28, 18]",xx,0,0,0,Halimoen Film
+286419,tt0263361,The Stranger,Die Fremde,1931-02-05,1.6739,8.5,2,[18],de,0,0,69,Hegewald Film
+497993,tt0201830,Departure,Partir,1931-09-13,1.4518,8.0,1,[18],fr,0,0,100,Pathé-Natan
+126126,tt0021657,Big Business Girl,Big Business Girl,1931-06-12,1.2874,6.75,4,"[10749, 35]",en,0,0,75,First National Pictures
+1524300,,Urwaldsymphonie,Urwaldsymphonie,1931-03-13,1.477,0.0,0,[99],de,0,0,73,Dr. Franz Eichhorn Filmproduktion
+1387226,tt13291354,Peasants' Paradise,Peasants' Paradise,1931-11-15,1.554,0.0,0,[99],en,0,0,10,Brown-Nagel Productions
+42837,tt0021818,The 3 Penny Opera,Die 3 Groschen-Oper,1931-02-18,1.556,7.103,63,"[10402, 80]",de,0,0,112,"Nero-Film AG, Tobis Filmkunst"
+121018,tt0022469,Ten Cents a Dance,Ten Cents a Dance,1931-01-30,1.693,6.7,19,"[18, 10749]",en,0,0,77,Columbia Pictures
+159047,tt0022290,Quick Millions,Quick Millions,1931-04-17,1.6828,7.3,11,"[80, 18]",en,0,0,72,Fox Film Corporation
+729013,tt0021908,The Girl Habit,The Girl Habit,1931-06-27,1.5717,8.0,1,[35],en,0,0,77,Paramount Pictures
+670051,tt0183701,Resurrection,Resurrección,1931-03-06,1.5522,6.333,3,[18],es,0,0,85,Universal Pictures
+42814,tt0021890,The Front Page,The Front Page,1931-04-04,1.7826,6.46,88,"[35, 80, 18, 10749]",en,0,0,101,"The Caddo Company, United Artists"
+207650,tt0176204,The Light Penetrates the Dark,Světlo proniká tmou,1931-02-13,1.4446,5.667,12,[99],cs,0,0,4,Legiafilm
+1617423,,Iron Brigade,Железная бригада,1931-05-03,1.2928,0.0,0,"[18, 28]",ru,0,0,0,
+162582,tt0148655,Ragtime Romeo,Ragtime Romeo,1931-05-01,1.3916,7.333,3,[16],en,0,0,8,Celebrity Productions
+528973,tt0260952,The High Tourist,Der Hochtourist,1931-11-27,1.3224,10.0,1,[35],de,0,0,0,
+475189,tt0174936,Morita,Morita,1931-12-31,1.559,8.0,1,[10402],en,0,0,39,Patrick K. Heale Productions
+156356,tt0022026,Kiki,Kiki,1931-03-14,1.4837,5.2,6,[10402],en,0,0,87,"United Artists, Feature Productions, Sam Taylor Productions"
+1048066,tt0266106,The Witty Sorcerer,Zuo ci xi cao cao,1931-03-14,1.412,10.0,1,"[18, 35]",xx,0,0,0,
+187882,tt0151114,Jazz Mad,Jazz Mad,1931-08-08,1.6527,10.0,1,[16],en,0,0,6,
+260974,tt1458728,Atlas,Atlas,1931-12-31,1.6145,0.0,0,[99],en,0,0,14,
+53571,tt0022254,"Parlor, Bedroom and Bath","Parlor, Bedroom and Bath",1931-02-28,1.6749,5.364,33,[35],en,0,0,73,Metro-Goldwyn-Mayer
+138772,tt0022105,The Neighbour's Wife and Mine,マダムと女房,1931-08-01,1.2541,6.6,15,"[18, 35]",ja,0,0,57,Shochiku
+348739,tt0192842,A Spray of Plum Blossoms,一剪梅,1931-04-01,1.501,6.25,4,[10749],zh,0,0,115,Lianhua Film Company
+263509,tt0022226,Once a Lady,Once a Lady,1931-11-07,1.5981,4.6,5,[18],en,0,0,80,Paramount Pictures
+995503,tt0123019,Our Things,Coisas Nossas,1931-11-23,1.6605,10.0,1,"[35, 10402]",pt,0,0,0,
+135790,tt0022343,Scandal Sheet,Scandal Sheet,1931-01-31,1.4715,10.0,1,"[18, 80]",en,0,0,77,Paramount Pictures
+1512088,tt0234717,Shirin Farhad,Shirin Farhad,1931-06-12,1.116,9.0,1,"[14, 10749]",hi,0,0,0,Madan Theatres
+162284,tt0021933,Guilty Hands,Guilty Hands,1931-08-22,1.4774,5.933,15,"[80, 18]",en,0,0,69,Metro-Goldwyn-Mayer
+1367471,tt0201442,"Ayarí, o el veneno del Indio","Ayarí, o el veneno del Indio",1931-03-01,1.2245,9.0,1,[18],es,0,0,66,Fílmica Horizontes
+476233,tt1314853,Stepping Stones,Stepping Stones,1931-06-01,1.2639,0.0,0,[10402],en,0,0,50,Geoffrey Benstead Films
+217776,tt0021929,Grock,Grock,1931-02-24,1.4193,10.0,1,[18],fr,0,0,98,Cinema Film
+162663,tt0022174,Musical Justice,Musical Justice,1931-12-25,1.5829,5.5,2,[],en,0,0,11,
+385446,tt0022007,It's a Wise Child,It's a Wise Child,1931-04-10,1.7871,6.2,2,[35],en,0,0,83,"Cosmopolitan Productions, Metro-Goldwyn-Mayer"
+557020,tt0192294,Let's Get Married,Marions-nous,1931-03-06,1.5539,9.0,1,"[35, 18]",fr,0,0,94,Paramount Pictures France
+1143130,tt2994980,Outboard Stunting,Outboard Stunting,1931-05-03,1.4682,0.0,0,[99],en,0,0,9,Van Beuren Corporation
+81677,tt0021764,Corsair,Corsair,1931-11-28,1.3473,4.433,15,[12],en,0,0,75,"Art Cinema Corporation, Roland West Productions"
+29499,tt0022173,Murder by the Clock,Murder by the Clock,1931-07-21,1.5274,6.4,11,"[27, 9648]",en,0,0,76,Paramount Pictures
+1149417,tt0146760,Fly Hi,Fly Hi,1931-08-31,1.3576,7.0,1,[16],en,0,0,7,
+42836,tt0022017,Comradeship,Kameradschaft,1931-11-17,1.5501,7.024,41,[18],de,0,0,93,"Gaumont-Franco Film-Aubert (G.F.F.A), Nero-Film AG"
+188734,tt0022421,The Spider,The Spider,1931-09-23,1.4683,7.0,3,"[80, 9648]",en,0,0,59,Fox Film Corporation
+724903,tt0211655,The Doctor's Secret,Tajemství lékařovo,1931-01-02,1.536,9.0,1,[18],cs,0,0,61,Paramount Pictures
+297722,tt0021981,Huckleberry Finn,Huckleberry Finn,1931-08-07,1.3659,7.0,4,"[35, 80]",en,0,0,80,Paramount Pictures
+109435,tt0022436,Street Scene,Street Scene,1931-09-05,1.7259,6.761,44,"[18, 10749]",en,584000,0,78,"Feature Productions, Samuel Goldwyn Productions"
+1530205,tt0773141,Too Many Husbands,Too Many Husbands,1931-08-30,1.3216,0.0,0,[35],en,0,0,21,Mack Sennett Comedies
+162655,tt0021340,Schubert's Dream of Spring,Schuberts Frühlingstraum,1931-01-29,1.4175,7.5,2,"[18, 10749, 10402]",de,0,0,0,Richard Oswald Produktion
+591423,tt0022052,Lariats and Six-Shooters,Lariats and Six-Shooters,1931-10-25,1.4421,5.0,3,"[28, 12, 37]",en,0,0,55,Cosmos Productions Inc.
+38453,tt0021668,The Black Camel,The Black Camel,1931-06-21,1.5911,6.1,38,"[80, 9648]",en,0,0,71,Fox Film Corporation
+286429,tt0024202,Cadets,Kadetten,1931-12-21,1.3751,7.0,1,"[18, 80]",de,0,0,111,Efzet-Film
+110659,tt0021861,Fighting Caravans,Fighting Caravans,1931-02-01,1.3571,4.95,20,"[28, 37, 10749]",en,0,0,92,Paramount Pictures
+95862,tt0022264,The Phantom of Paris,The Phantom of Paris,1931-09-12,1.4927,6.0,8,"[18, 80]",en,0,0,74,Metro-Goldwyn-Mayer
+156316,tt0022289,Road to Life,Путёвка в жизнь,1931-06-01,1.4106,6.152,23,[18],ru,0,0,113,Mezhrabpomfilm
+385985,tt0022558,White Shoulders,White Shoulders,1931-05-17,1.412,10.0,1,[18],en,0,0,80,RKO Radio Pictures
+4540,tt0021836,Emil and the Detectives,Emil und die Detektive,1931-12-02,1.5138,7.182,22,"[10751, 35, 80]",de,0,0,75,UFA
+108875,tt0021606,Ambassador Bill,Ambassador Bill,1931-11-13,1.7338,6.4,5,[35],en,0,0,69,Fox Film Corporation
+160693,tt0022415,Forty Hearts,Сорок сердец,1931-12-31,1.2622,6.4,5,[99],ru,0,0,50,Mezhrabpomfilm
+220046,tt0022569,The Woman Between,The Woman Between,1931-08-08,1.2274,5.133,15,[18],en,0,0,73,RKO Radio Pictures
+553934,tt0147629,Tropical Nights,Tropennächte,1931-05-27,1.5175,8.0,1,[18],de,0,0,65,Paramount Filmproduction
+1660036,tt0021869,First Aid,First Aid,1931-07-05,1.4216,8.0,0,"[28, 80, 18]",en,0,0,82,"Sono Art-World Wide Pictures, Gaumont British Distributors, Ralph M. Like Productions"
+968325,tt0777889,Idle Roomers,Idle Roomers,1931-11-29,1.2595,0.0,0,[35],en,0,0,9,Educational Films Corporation of America
+84295,tt0022397,Skippy,Skippy,1931-04-25,1.2748,6.13,27,"[18, 10751, 35]",en,0,0,85,Paramount Pictures
+92168,tt0022515,The Ugly Duckling,The Ugly Duckling,1931-12-16,1.6167,6.798,52,"[16, 10751, 14]",en,11909,0,6,Walt Disney Productions
+327321,tt0022525,Up Pops the Devil,Up Pops the Devil,1931-05-19,1.4667,5.0,7,[35],en,0,0,74,Paramount Pictures
+30632,tt0022001,Inspiration,Inspiration,1931-01-31,1.6639,5.889,9,"[18, 10749]",en,0,0,74,Metro-Goldwyn-Mayer
+173861,tt0276472,Scratch-As-Catch-Can,Scratch-As-Catch-Can,1931-11-06,1.3055,6.0,6,[35],en,0,0,19,RKO Radio Pictures
+190508,tt0032354,The Conquest of the Air,The Conquest of the Air,1931-12-01,1.4211,5.4,5,"[36, 99]",en,0,0,71,London Films Productions
+556941,tt0191073,Delphine,Delphine,1931-11-20,1.3817,10.0,1,[18],fr,0,0,77,Paramount Pictures France
+6059,tt0021598,Alibi,Alibi,1931-04-28,1.3841,8.0,3,"[80, 53]",en,0,0,75,Julius Hagen Productions
+212291,tt0022572,A Woman of Experience,A Woman of Experience,1931-07-08,1.4031,6.2,5,"[10749, 18]",en,0,0,74,RKO Radio Pictures
+124262,tt0021978,A House Divided,A House Divided,1931-12-05,1.4297,5.625,4,[18],en,0,0,70,Universal Pictures
+277691,tt0166220,The House That Shadows Built,The House That Shadows Built,1931-07-08,1.4781,8.5,2,[99],en,0,0,47,Paramount Pictures
+96771,tt0021917,God's Gift to Women,God's Gift to Women,1931-04-13,1.6981,4.778,9,"[35, 10749]",en,0,0,72,Warner Bros. Pictures
+181717,tt0192239,Love and Duty,戀愛與義務,1931-01-18,1.6987,7.3,7,[18],zh,0,0,152,Lianhua Film Company
+1117893,tt7720616,"Where There's a Will, There's a Way!","Waar een Wil is, is een Weg!",1931-02-05,1.6062,0.0,0,"[99, 18]",nl,0,0,96,Haghe Film
+556661,tt0493025,Mon béguin,Mon béguin,1931-05-08,1.3648,9.0,1,[18],fr,0,0,74,Les Films Alex Nalpas
+162626,tt0021707,The Skulls,Los calaveras,1931-04-18,1.2434,6.2,10,[35],es,0,0,63,Hal Roach Studios
+286116,tt0023001,The Office Manager,Der Herr Bürovorsteher,1931-11-19,1.114,8.0,1,[35],de,0,0,0,Elite-Tonfilm
+162335,tt0022065,The Thaw,Ледолом,1931-06-20,1.2141,5.9,10,[18],ru,0,0,65,Mezhrabpomfilm
+660753,tt0022050,Land of Wanted Men,Land of Wanted Men,1931-10-30,1.4517,10.0,1,[],en,0,0,62,Monogram Pictures
+476270,tt0122736,Strictly Business,Strictly Business,1931-12-29,1.2551,8.0,1,"[35, 80]",en,0,0,46,BIF
+529270,tt0192845,An Amorous History of the Silver Screen - Part II,银幕艳史（后集）,1931-02-06,1.399,9.0,2,"[35, 18]",zh,50000,0,52,Mingxing Film Company
+42818,tt0022125,Marius,Marius,1931-10-09,1.3685,7.44,108,"[35, 18, 10749]",fr,0,0,128,Les Films Paramount
+198077,tt0021732,Chances,Chances,1931-07-18,1.3601,7.429,7,"[10752, 18, 10749]",en,0,0,72,First National Pictures
+676142,tt0127002,The Song of the Nations,Das Lied der Nationen,1931-03-17,1.3965,8.0,1,[],de,0,0,106,
+476236,tt0021419,Stranglehold,Stranglehold,1931-10-01,1.1516,8.0,1,[18],en,0,0,66,Warner Bros. First National
+53232,tt0021874,Five and Ten,Five and Ten,1931-06-13,1.7735,6.071,14,"[18, 10749]",en,0,0,89,Metro-Goldwyn-Mayer
+301282,tt0022184,The men around Lucie,Die Männer um Lucie,1931-11-03,1.3609,9.0,2,[18],de,0,0,0,
+550426,tt0188927,Buenos Aires Dolls,Muñequitas porteñas,1931-08-07,1.386,9.0,1,[18],es,0,0,49,Cinematográfica Terra
+1662859,tt0021781,Danger Island,Danger Island,1931-08-24,1.6943,9.0,1,"[28, 12, 10749, 53]",en,0,0,220,Universal Pictures
+184245,tt0166849,Trader Hound,Trader Hound,1931-04-08,1.328,6.0,3,[35],en,0,0,15,Metro-Goldwyn-Mayer
+42815,tt0021770,The Criminal Code,The Criminal Code,1931-01-03,1.1456,6.061,33,"[80, 18]",en,0,0,97,Columbia Pictures
+48648,tt0021644,Be Big!,Be Big!,1931-02-07,1.2808,6.851,47,[35],en,0,0,28,Hal Roach Studios
+263147,tt0475950,Douaumont - The Hell of Verdun,Douaumont,1931-08-12,1.5063,9.0,1,"[10752, 18]",de,0,0,84,Panzer Film-Produktion GmbH
+206039,tt0022428,The Squaw Man,The Squaw Man,1931-07-21,1.3525,5.4,12,"[18, 37]",en,0,0,107,Metro-Goldwyn-Mayer
+28258,tt0022357,The Secret Six,The Secret Six,1931-04-18,1.6286,5.6,17,"[80, 18]",en,0,0,83,"Metro-Goldwyn-Mayer, Cosmopolitan Productions"
+968324,tt0242892,Smart Work,Smart Work,1931-12-27,1.107,8.0,1,[35],en,0,0,10,Educational Films Corporation of America
+177550,tt0022056,Laugh and Get Rich,Laugh and Get Rich,1931-03-27,1.2674,6.0,4,[35],en,0,0,72,RKO Radio Pictures
+246874,tt0022425,Sporting Blood,Sporting Blood,1931-08-08,1.3144,5.4,10,"[18, 10749]",en,0,0,82,Metro-Goldwyn-Mayer
+725115,tt1345523,Third Company,Třetí rota,1931-12-25,1.4284,0.0,0,"[18, 10752]",cs,0,0,0,
+505274,tt0229532,The Love Branch,Die Liebesfiliale,1931-12-08,1.3115,9.0,1,[35],de,0,0,0,
+262234,tt0021807,Don't Bet on Women,Don't Bet on Women,1931-02-15,1.233,4.875,8,"[35, 10749]",en,0,0,70,Fox Film Corporation
+97867,tt0021128,Mary,Mary,1931-03-02,1.6361,5.597,31,"[9648, 80, 53]",de,0,0,82,"British International Pictures, Südfilm"
+209433,tt0021906,Gentleman's Fate,Gentleman's Fate,1931-03-07,1.3575,6.143,7,"[18, 80]",en,0,0,90,Metro-Goldwyn-Mayer
+742260,tt0189946,Parental Rights,Право отцов,1931-01-28,1.166,7.0,1,[18],ru,0,0,0,Ukrainfilm
+266397,tt0022463,Tarnished Lady,Tarnished Lady,1931-05-01,1.5767,4.9,6,[18],en,0,0,83,Paramount Pictures
+476821,tt0022561,My Wife's Family,My Wife's Family,1931-06-03,1.4959,7.0,1,[35],en,0,0,80,British International Pictures
+944524,tt0300978,A Folk Song of the Mill,방아타령,1931-11-06,1.3078,8.0,1,[18],ko,0,0,0,Shinheung Productions
+213016,tt0022167,Movie-Town,Movie-Town,1931-07-04,1.1527,3.75,4,[35],en,0,0,17,
+1251641,tt0197339,The Cannonball,The Cannonball,1931-09-06,1.5829,10.0,1,[35],en,0,0,19,Mack Sennett Comedies
+1649907,tt0022003,Is There Justice?,Is There Justice?,1931-10-04,1.3052,7.0,1,"[80, 18]",en,0,0,65,George W. Weeks Productions
+222459,tt0022321,The Road to Singapore,The Road to Singapore,1931-09-02,1.6907,5.583,12,"[10749, 18]",en,0,0,68,Warner Bros. Pictures
+157417,tt0021986,I Like Your Nerve,I Like Your Nerve,1931-09-12,1.2513,5.857,7,"[35, 10749]",en,0,0,62,First National Pictures
+477181,tt0022400,Skyline,Skyline,1931-10-08,1.3477,8.0,1,[18],en,0,0,68,Fox Film Corporation
+230019,tt0022047,The Lady Who Dared,The Lady Who Dared,1931-05-29,1.4683,7.0,2,[18],en,0,0,59,First National Pictures
+285852,tt0022553,Who Takes Love Seriously?,Wer nimmt die Liebe ernst,1931-09-27,1.3692,8.0,1,[35],de,0,0,87,Terra-Filmkunst
+320287,tt0022549,War Mamas,War Mamas,1931-11-14,1.2016,8.0,1,[35],en,0,0,20,Hal Roach Studios
+1649898,tt0022311,Riders of the Rio,Riders of the Rio,1931-12-31,1.1652,10.0,1,"[18, 37]",en,0,0,60,Round-Up Pictures
+828167,,P.C. Josser,P.C. Josser,1931-11-04,1.411,0.0,0,[35],en,0,0,71,Gainsborough Pictures
+84277,tt0021826,East Lynne,East Lynne,1931-03-01,1.3816,6.528,18,[18],en,0,0,102,Fox Film Corporation
+166316,tt0020806,Danger Lights,Danger Lights,1931-01-09,1.2487,6.1,18,"[12, 18]",en,0,0,74,RKO Radio Pictures
+66908,tt0022252,The Darling of Paris,Paris-béguin,1931-10-09,1.3728,7.7,3,[18],fr,0,0,117,Les Films Osso
+473697,tt0021953,Her Reputation,Her Reputation,1931-07-21,1.2854,7.0,1,[35],en,0,0,67,London Screenplays
+106095,tt0021665,Birds of a Feather,Birds of a Feather,1931-02-03,1.4874,5.574,27,[16],en,14947,0,8,Walt Disney Productions
+67602,tt0022420,The Spider and the Fly,The Spider and the Fly,1931-10-15,1.594,5.75,26,"[16, 35]",en,13125,0,7,"Columbia Pictures, Walt Disney Productions"
+236742,tt0022336,Sally in Our Alley,Sally in Our Alley,1931-07-09,1.4025,5.0,5,"[10749, 35, 18, 10402]",en,0,0,74,Associated Radio Pictures (ARP)
+470441,tt0138337,Brown Sugar,Brown Sugar,1931-04-21,1.3588,10.0,1,[10749],en,0,0,70,Julius Hagen Productions
+351221,tt0021961,Hindle Wakes,Hindle Wakes,1931-10-02,1.3025,10.0,1,[18],en,0,0,78,Gainsborough Pictures
+144877,tt0156573,Gloria,Gloria,1931-10-30,1.2462,10.0,1,[18],fr,0,0,85,"Pathé-Natan, Matador-Film"
+227520,tt0021921,The Good Bad Girl,The Good Bad Girl,1931-05-20,1.3389,6.5,4,"[18, 10749]",en,0,0,67,Columbia Pictures
+285787,tt0022202,No More Love,Nie wieder Liebe,1931-07-26,1.2366,7.625,4,"[10402, 35]",de,0,0,88,UFA
+475156,tt0022144,Michael and Mary,Michael and Mary,1931-10-29,1.3562,7.0,1,[18],en,0,0,85,Gainsborough Pictures
+784021,tt0195176,The Nativity,Il presepe,1931-12-01,1.1515,10.0,1,[],it,0,0,0,
+130362,tt0022484,The Tip-Off,The Tip-Off,1931-10-16,1.1698,6.0,6,"[35, 80]",en,0,0,71,RKO Pathé Pictures
+709618,tt0949525,Heart on the street,Serce na ulicy,1931-12-31,1.4961,0.0,0,[],pl,0,0,0,
+162711,tt0021824,Dumb Patrol,Dumb Patrol,1931-05-19,1.2432,6.2,10,"[35, 16]",en,0,0,7,Harman-Ising Productions
+187956,tt0146934,In Dutch,In Dutch,1931-11-08,1.4632,2.0,2,[16],en,0,0,8,
+530853,tt0475059,The Case of Colonel Redl,Aféra plukovníka Redla,1931-02-20,1.2534,7.0,2,[18],cs,0,0,82,Elektafilm
+342070,tt2316665,Old Town,Gamla Stan,1931-11-11,1.3173,0.0,0,[99],sv,0,0,17,
+156329,tt0022103,The Mad Genius,The Mad Genius,1931-09-30,2.0205,6.4,23,"[18, 27, 10749]",en,0,0,81,Warner Bros. Pictures
+77119,tt0021859,50 Million Frenchmen,50 Million Frenchmen,1931-02-14,1.2336,6.3,4,"[35, 10749]",en,0,0,74,Warner Bros. Pictures
+733064,tt0022348,The Schlemihl,Der Schlemihl,1931-11-27,1.4827,9.0,1,[],de,0,0,75,
+1526660,tt0230658,Premi Jogan,Premi Jogan,1931-02-12,1.7313,9.0,1,[],hi,0,0,0,Ranjit Movietone
+517503,tt0020811,I'd Rather Have Cod Liver Oil,Dann schon lieber Lebertran,1931-10-23,1.1654,8.0,1,[35],de,0,0,35,UFA
+327390,tt0021821,Dude Ranch,Dude Ranch,1931-05-16,1.3277,5.3,5,"[35, 37]",en,0,0,71,"Paramount Pictures, Paramount Publix Corp."
+266948,tt0022747,Gipsy Blood,Gipsy Blood,1931-10-30,1.148,7.0,1,"[10402, 18]",en,0,0,80,British International Pictures
+136106,tt0021969,Honor Among Lovers,Honor Among Lovers,1931-03-21,1.2245,5.893,14,"[18, 10749]",en,0,0,75,Paramount Pictures
+557212,tt0249148,Oaths,Serments,1931-10-23,1.1125,10.0,1,[18],fr,0,0,0,Les Établissements Jacques Haïk
+67586,tt0021752,The Clock Store,The Clock Store,1931-09-28,1.0422,6.25,22,[16],en,11311,0,7,"Columbia Pictures, Walt Disney Productions"
+423809,tt0022422,The Spirit of Notre Dame,The Spirit of Notre Dame,1931-10-13,1.4098,7.25,4,[18],en,0,0,80,Universal Pictures
+557224,tt0193587,Un homme en habit,Un homme en habit,1931-06-26,1.2809,9.0,1,[18],fr,0,0,88,Paramount Pictures France
+351006,tt0147211,Razzberries,Razzberries,1931-02-08,1.5107,9.0,1,[16],en,0,0,6,
+154057,tt0022562,Wild Horse,Wild Horse,1931-08-02,1.1946,6.167,3,[37],en,60000,0,77,Allied Pictures
+418524,tt0978375,"Screen Snapshots (Series 10, No. 8)","Screen Snapshots (Series 10, No. 8)",1931-06-01,1.2869,6.0,1,[99],en,0,0,10,Columbia Pictures
+162730,tt0022127,Mask-A-Raid,Mask-A-Raid,1931-11-06,1.1575,6.545,11,[16],en,0,0,7,Fleischer Studios
+208676,tt0021430,One Hour of Happiness,Eine Stunde Glück,1931-03-16,1.1791,6.5,2,[18],de,0,0,82,Cicero Film
+150386,tt0021758,Confessions of a Co-Ed,Confessions of a Co-Ed,1931-07-11,1.3173,6.0,7,[18],en,0,0,75,Paramount Pictures
+556915,tt0438985,Let Us Be Gay,Soyons gais,1931-04-17,1.1439,9.0,1,[18],fr,0,0,79,Metro-Goldwyn-Mayer
+1394732,tt0140388,The Trial of Mary Dugan,Mordprozeß Mary Dugan,1931-02-02,1.2197,7.5,2,"[18, 80]",de,0,0,108,Metro-Goldwyn-Mayer
+1660144,tt0179126,The Cheyenne Cyclone,The Cheyenne Cyclone,1931-12-15,1.1287,8.0,1,"[18, 37]",en,0,0,57,First Division Pictures
+600462,tt0022094,Lover Come Back,Lover Come Back,1931-06-16,1.25,3.333,3,"[28, 35, 18, 10749]",en,0,0,68,Columbia Pictures
+387649,tt0021852,The Carnival Fairy,Die Faschingsfee,1931-02-14,1.0909,6.667,3,[10402],de,0,0,90,Hisa-Film-Vertrieb GmbH
+558154,tt0196839,Peludo City,Peludópolis,1931-09-16,1.1326,7.0,1,[16],es,0,0,80,Estudios Cristiani
+260466,tt0022481,Three Who Loved,Three Who Loved,1931-07-03,1.5731,6.0,6,[18],en,0,0,64,RKO Radio Pictures
+431191,tt0021860,Figaro and His Great Day,Figaro e la sua gran giornata,1931-11-21,1.4823,7.0,0,[35],it,0,0,78,Cinès-Pittaluga
+31409,tt0022074,The Smiling Lieutenant,The Smiling Lieutenant,1931-08-01,1.2013,6.8,72,"[35, 10749]",en,0,0,89,Paramount Pictures
+304224,tt0022595,Golden Mountains,Златые горы,1931-11-06,1.0647,6.3,3,[18],ru,0,0,88,Soyuzkino
+372466,tt0021991,Her Grace Commands,Ihre Hoheit befiehlt,1931-03-03,1.2073,7.0,2,"[35, 10749]",de,0,0,96,UFA
+362224,tt0022314,Riders of the Purple Sage,Riders of the Purple Sage,1931-10-22,1.3965,8.0,1,[37],en,0,0,58,Fox Film Corporation
+267655,tt0022135,Men Call It Love,Men Call It Love,1931-03-14,1.5759,6.0,3,"[10749, 18]",en,0,0,72,Metro-Goldwyn-Mayer
+196362,tt0022121,The Man in Search of His Murderer,"Der Mann, der seinen Mörder sucht",1931-02-04,1.5587,7.2,5,"[35, 18]",de,0,0,97,UFA
+586403,tt0021848,The Wrong Millionaire,Falska miljonären,1931-10-26,1.256,5.667,3,[35],sv,0,0,90,Minerva Film AB
+957912,tt2420862,The Nun,La Monjita,1931-04-17,1.3655,0.0,0,[10402],tl,0,0,0,Malayan Movies
+287723,tt0022263,The Little Cafe,Le Petit Café,1931-01-20,1.2711,7.5,2,"[35, 10749]",fr,0,0,85,Paramount Pictures
+156439,tt0022159,The Montana Kid,The Montana Kid,1931-08-09,1.1189,7.5,2,"[28, 18, 10749]",en,0,0,60,Trem Carr Pictures
+273111,tt0021594,Alam Ara,आलम आरा,1931-03-14,1.2927,6.5,2,[14],hi,0,0,124,Imperial Film Company
+852595,tt0270661,Sport Slants #3,Sport Slants #3,1931-12-01,1.2094,6.5,2,[],en,0,0,0,
+1512090,tt0234076,Laila Majnu,Laila Majnu,1931-10-09,1.3149,10.0,1,[10749],hi,0,0,0,Madan Theatres
+557003,tt0204549,The Small Gap,Le petit écart,1931-10-23,1.206,8.0,0,[35],fr,0,0,88,UFA
+295749,tt0021841,Ex-Bad Boy,Ex-Bad Boy,1931-07-15,1.199,8.0,1,"[10749, 35]",en,0,0,76,Universal Pictures
+117001,tt0022353,Seas Beneath,Seas Beneath,1931-01-30,1.3215,5.3,10,"[28, 18, 10752]",en,0,0,90,Fox Film Corporation
+120844,tt0022435,Strangers May Kiss,Strangers May Kiss,1931-04-04,1.1527,5.182,11,"[18, 10749]",en,0,0,81,Metro-Goldwyn-Mayer
+944622,tt18352136,Reed Flower,갈대꽃,1931-12-31,1.0486,0.0,0,"[10749, 18]",ko,0,0,111,Tongyeong Samkwang Film Company
+1055063,,Oiwa Nagaya,お岩長屋,1931-08-08,1.1189,0.0,0,"[18, 27]",ja,0,0,0,Teikoku Kinema
+1034120,tt0021851,Farornas paradis,Farornas paradis,1931-10-03,1.433,9.0,1,[18],sv,0,0,72,Les Studios Paramount
+200594,tt0022404,Smart Woman,Smart Woman,1931-09-12,1.1512,5.444,9,"[35, 18, 10749]",en,0,0,68,RKO Radio Pictures
+32317,tt0022150,Le Million,Le Million,1931-02-04,1.1229,6.848,89,"[35, 10402]",fr,0,0,83,Société des films sonores Tobis
+338349,tt0021850,Fanny Foley Herself,Fanny Foley Herself,1931-10-09,1.479,7.0,1,"[35, 18]",en,0,0,82,RKO Radio Pictures
+453700,tt0021902,The Mystery of the Red Cat,Das Geheimnis der roten Katze,1931-05-20,1.4461,8.0,1,"[35, 80]",de,0,0,81,Deutsche Tonfilm Produktions
+271545,tt2148768,Round About Hollywood,Round About Hollywood,1931-05-22,1.3449,6.0,1,[99],en,0,0,7,Wardour Films
+322145,tt0021911,Girls Demand Excitement,Girls Demand Excitement,1931-02-08,1.4994,10.0,1,"[35, 10749]",en,0,0,69,Fox Film Corporation
+221806,tt0021694,Branded Men,Branded Men,1931-11-07,1.2462,6.0,4,"[10749, 37]",en,0,0,63,Tiffany Productions
+156324,tt0021735,The Cheat,The Cheat,1931-11-28,1.4965,6.3,16,[18],en,0,0,67,Paramount Pictures
+50865,tt0021738,Chickens Come Home,Chickens Come Home,1931-02-21,1.1611,6.653,59,[35],en,0,0,30,Hal Roach Studios
+453737,tt0022355,The Secret Call,The Secret Call,1931-07-24,1.219,7.7,3,"[18, 10749]",en,0,0,73,Paramount Pictures
+321206,tt0021211,Once a Sinner,Once a Sinner,1931-01-25,1.149,8.0,1,[10749],en,0,0,71,Fox Film Corporation
+473651,tt0137801,Guilt,Guilt,1931-01-28,1.34,8.0,1,[10749],en,0,0,65,Reginald Fogwell Productions
+485995,tt0021733,Charlie Chan Carries On,Charlie Chan Carries On,1931-04-11,1.4924,7.0,4,"[80, 9648]",en,0,0,76,Fox Film Corporation
+214728,tt0022449,Sundown Trail,Sundown Trail,1931-09-11,1.2433,7.75,4,[37],en,0,0,56,RKO Radio Pictures
+162566,tt0021579,100% Service,100% Service,1931-08-01,1.586,6.6,5,[35],en,0,0,11,"Paramount Pictures, Kino Video, Cohen Media Group"
+1200783,tt26885841,Bâtir,Bâtir,1931-01-01,1.3229,10.0,1,[99],fr,0,0,17,
+116783,tt0022391,Sit Tight,Sit Tight,1931-02-18,1.161,6.6,4,"[10749, 35, 28]",en,0,0,74,Warner Bros. Pictures
+139753,tt0021664,Bimbo's Initiation,Bimbo's Initiation,1931-07-24,1.2201,7.016,94,"[35, 16, 10402, 27]",en,0,0,7,Fleischer Studios
+323099,tt0022320,The Road to Reno,The Road to Reno,1931-09-25,1.2269,4.0,5,[18],en,0,0,73,Paramount Pictures
+61417,tt0021659,The Big Gamble,The Big Gamble,1931-09-04,1.1181,6.125,8,"[53, 80]",en,0,0,65,RKO Radio Pictures
+557025,tt0161822,My Heart and Its Millions,Mon cœur et ses millions,1931-11-06,1.1867,7.0,1,[35],fr,0,0,75,"Les Établissements Jacques Haïk, Minerva Film AB"
+940653,tt0022107,Maid to Order,Maid to Order,1931-08-28,0.9949,9.0,1,"[35, 9648]",en,0,0,65,Jesse Weil Productions
+345118,tt0022524,The Man with the Claw,L'Uomo dall'Artiglio,1931-11-01,1.2039,7.0,1,"[9648, 53]",it,0,0,80,Cinès-Pittaluga
+556947,tt0193999,Hard guys,Hardi les gars !,1931-11-07,1.1002,6.0,2,[],fr,0,0,93,
+285357,tt0021618,The Arizona Terror,The Arizona Terror,1931-09-13,1.222,8.0,1,"[10749, 37]",en,0,0,65,Tiffany Productions
+1232834,,Friendly Flies,Friendly Flies,1931-01-01,1.0723,0.0,0,[],en,0,0,0,
+50600,tt0021885,A Free Soul,A Free Soul,1931-06-02,1.3829,6.163,49,"[18, 10749]",en,0,0,93,Metro-Goldwyn-Mayer
+162741,tt0021476,And Quiet Flows the Don,Тихий Дон,1931-05-14,1.201,5.1,8,"[18, 36]",ru,0,0,87,Soyuzkino
+136111,tt0021879,Flying High,Flying High,1931-11-14,1.025,5.8,5,"[10749, 35, 10402]",en,0,0,80,Metro-Goldwyn-Mayer
+322995,tt0021997,In Old Cheyenne,In Old Cheyenne,1931-05-24,1.3086,7.0,1,[],en,0,0,60,
+399724,tt0022927,The Gay Buckaroo,The Gay Buckaroo,1931-12-02,1.3588,9.0,1,[37],en,0,0,66,"Allied Pictures, M.H. Hoffman Inc."
+6060,tt0021669,Black Coffee,Black Coffee,1931-08-24,1.8358,8.0,2,"[80, 53, 9648]",en,0,0,78,"Les Établissements Jacques Haïk, Julius Hagen Productions"
+325218,,Magic Myxies,Magic Myxies,1931-02-01,1.3549,0.0,0,[99],en,0,0,10,BIF
+95004,tt0021931,The Guardsman,The Guardsman,1931-10-20,1.2407,5.231,13,"[35, 18]",en,0,0,82,Metro-Goldwyn-Mayer
+195810,tt0022261,Penrod and Sam,Penrod and Sam,1931-10-01,1.1031,7.0,2,"[35, 18]",en,0,0,71,First National Pictures
+347416,tt0022165,Mother and Son,Mother and Son,1931-07-31,1.1729,9.0,1,[18],en,0,0,60,"Monogram Pictures, Trem Carr Pictures"
+727831,,The Shadow of Red Tears,红泪影,1931-12-31,1.2329,0.0,0,[],zh,0,0,100,
+187884,tt0150028,Canadian Capers,Canadian Capers,1931-08-22,1.3877,9.0,1,[16],en,0,0,0,
+266284,tt0022241,Over the Hill,Over the Hill,1931-11-29,1.2221,8.143,7,[18],en,0,0,89,Fox Film Corporation
+136668,tt0022042,Ladies of the Big House,Ladies of the Big House,1931-12-26,1.352,6.0,3,[18],en,0,0,77,Paramount Pictures
+447488,tt0022022,Kick In,Kick In,1931-05-22,1.2701,7.5,2,"[80, 18]",en,0,0,74,Paramount Pictures
+261930,tt0022504,Traveling Husbands,Traveling Husbands,1931-08-15,0.9937,6.0,3,"[35, 80]",en,0,0,73,RKO Radio Pictures
+214677,tt0022180,Suicide Fleet,Suicide Fleet,1931-11-20,1.1212,5.0,8,"[35, 18, 10752]",en,0,0,87,RKO Pathé Pictures
+266398,tt0021589,The Age for Love,The Age for Love,1931-10-17,1.3473,9.0,1,[18],en,0,0,81,"The Caddo Company, United Artists"
+266272,tt0022137,Men in Her Life,Men in Her Life,1931-11-10,1.9055,6.1,5,[18],en,0,0,70,Columbia Pictures
+417297,tt0022591,Young as You Feel,Young as You Feel,1931-08-06,1.4617,9.0,1,[35],en,0,0,78,Fox Film Corporation
+263142,tt0022043,Ladies' Man,Ladies' Man,1931-04-16,1.6259,4.571,14,[18],en,0,0,70,Paramount Pictures
+1667056,tt0021955,Heroes of the Flames,Heroes of the Flames,1931-06-02,1.1014,9.0,1,"[28, 18]",en,0,0,220,Universal Pictures
+165860,tt0021680,Body and Soul,Body and Soul,1931-02-22,1.2836,5.375,4,[18],en,0,0,70,Fox Film Corporation
+131455,tt0022440,The Struggle,The Struggle,1931-12-10,1.1705,6.7,11,[18],en,0,0,87,"United Artists, D.W. Griffith Productions"
+162620,tt0021745,The Christmas Party,The Christmas Party,1931-12-17,0.9905,5.389,9,[10751],en,0,0,9,Metro-Goldwyn-Mayer
+98413,tt0022293,The Range Feud,The Range Feud,1931-10-14,1.1197,5.2,23,"[9648, 37, 10749]",en,0,0,64,Columbia Pictures
+882832,tt0023039,Husband's Holiday,Husband's Holiday,1931-12-19,1.3763,9.0,1,[18],en,0,0,70,Paramount Pictures
+290335,tt0130160,Opera Ball,Opernredoute,1931-07-25,1.5064,8.0,1,"[35, 10402]",de,0,0,85,Greenbaum-Film
+91961,tt0022430,The Star Witness,The Star Witness,1931-08-22,1.1248,6.882,17,"[80, 18]",en,0,0,68,"The Vitaphone Corporation, Warner Bros. Pictures"
+136109,tt0021761,Consolation Marriage,Consolation Marriage,1931-11-21,1.244,6.364,11,"[18, 10749]",en,0,0,81,RKO Radio Pictures
+473979,tt0182239,Hot Heir,Hot Heir,1931-02-05,1.2916,8.0,1,[35],en,0,0,39,Gainsborough Pictures
+162734,tt0021804,Doctors' Wives,Doctors' Wives,1931-03-14,1.4029,6.0,2,[18],en,0,0,80,Fox Film Corporation
+559098,tt0282467,Meet the Sister,Er und seine Schwester,1931-03-20,1.228,8.3,3,"[10402, 35]",de,0,0,75,Ondra-Lamac-Film GmbH (Berlin)
+470435,tt0021650,The Bells,The Bells,1931-10-09,1.3073,8.0,1,"[80, 27, 18]",en,0,0,75,Associated Sound Film Industries
+556912,tt0160782,Romance to the unknown,Romance à l'inconnue,1931-03-02,1.0907,8.0,1,[18],fr,0,0,83,Gaumont-Franco Film-Aubert (G.F.F.A)
+267341,tt0022295,The Theft of the Mona Lisa,Der Raub der Mona Lisa,1931-08-24,1.3449,6.25,4,[18],de,0,0,83,Super-Film GmbH
+162747,tt0216533,So Quiet on the Canine Front,So Quiet on the Canine Front,1931-01-31,1.0131,6.667,3,[35],en,0,0,16,Metro-Goldwyn-Mayer
+202125,tt0021780,Just a Gigolo,Just a Gigolo,1931-06-06,1.051,5.25,6,"[10749, 35]",en,0,0,66,Metro-Goldwyn-Mayer
+89988,tt0022259,Peach-o-Reno,Peach-o-Reno,1931-12-25,1.0875,6.5,4,"[35, 10749]",en,0,0,63,RKO Radio Pictures
+1088184,tt2016945,Moedertjie,Moedertjie,1931-12-31,1.6177,0.0,0,[],en,0,0,30,
+1695074,tt21811758,Lights of Bessemer,Огни Бессемера,1931-01-01,1.2076,0.0,0,[18],ru,0,0,0,Kyiv Film Studio
+923112,tt0022157,Messing Around,Monerías,1931-04-08,1.3191,10.0,1,[35],en,0,0,45,Hal Roach Studios
+321684,tt18349658,Mountain Monster,산괴령,1931-11-18,1.0046,0.0,0,[27],ko,0,0,0,Seoseon Kinema
+112499,tt0021681,Bombs Over Monte Carlo,Bomben auf Monte Carlo,1931-08-31,1.3457,6.4,5,"[35, 18, 10402]",de,0,0,111,UFA
+97554,tt0022373,The Sleeping Cardinal,The Sleeping Cardinal,1931-02-15,0.9291,5.5,16,"[9648, 80]",en,0,0,84,"Julius Hagen Productions, Warner Bros. Pictures"
+162717,tt0022538,The Village Specialist,The Village Specialist,1931-09-12,1.0567,6.0,2,[16],en,0,0,6,Celebrity Productions
+477791,tt0022797,Dance Pretty Lady,Dance Pretty Lady,1931-12-10,1.1399,10.0,1,[18],en,0,0,64,BIF
+45803,tt0022454,Svengali,Svengali,1931-05-20,1.1963,6.287,68,"[18, 27, 10749]",en,0,0,81,"Warner Bros. Pictures, The Vitaphone Corporation"
+291365,tt0023095,The Little Escapade,Der kleine Seitensprung,1931-08-13,1.3426,7.0,1,[35],de,0,0,88,UFA
+933221,tt0350203,Three Hollywood Girls,Three Hollywood Girls,1931-01-04,1.0124,3.333,3,[35],en,0,0,20,Educational Pictures
+478835,tt0021858,Fifty Fathoms Deep,Fifty Fathoms Deep,1931-08-20,1.0315,3.667,3,"[18, 12]",en,0,0,65,Columbia Pictures
+48253,tt0022418,The Speckled Band,The Speckled Band,1931-03-05,1.205,5.833,12,"[10749, 9648, 80, 18]",en,0,0,66,"British & Dominions Film Corporation, Herbert Wilcox Productions"
+305764,tt0020780,Command Performance,Command Performance,1931-01-19,0.9786,5.1,5,[18],en,0,0,72,James Cruze Productions
+1241942,tt0772956,Poker Widows,Poker Widows,1931-09-13,1.1462,0.0,0,[35],en,0,0,20,Mack Sennett Comedies
+295736,tt0022480,Three Rogues,Three Rogues,1931-03-08,1.3512,10.0,1,[37],en,0,0,70,Fox Film Corporation
+136245,tt0022765,Moon over Morocco,Les Cinq Gentlemen maudits,1931-10-29,1.0869,6.2,4,"[9648, 14]",fr,0,0,82,Les Films Marcel Vandel et Charles Delac
+556940,tt0021774,Typist,Dactylo,1931-04-04,1.2273,6.0,2,"[35, 10749]",fr,0,0,77,"Pathé-Natan, Greenbaum-Film"
+1660152,tt0021773,The Cyclone Kid,The Cyclone Kid,1931-10-26,1.0004,9.0,1,"[18, 37]",en,0,0,60,Big 4 Film
+265936,tt0022032,The Trunks of Mr. O.F.,Die Koffer des Herrn O.F.,1931-12-02,1.1271,8.0,2,"[18, 35, 10402]",de,0,0,80,Tobis Filmkunst
+262508,tt0021867,Finn and Hattie,Finn and Hattie,1931-02-04,1.1057,6.25,4,[35],en,0,0,78,Paramount Pictures
+939712,tt0190871,The Gold Route,La vía de oro,1931-10-20,1.3179,10.0,1,[80],es,0,0,80,
+475683,tt0022277,Potiphar's Wife,Potiphar's Wife,1931-03-28,1.2042,8.0,1,[10749],en,0,0,78,British International Pictures
+194310,tt0022002,Iron Man,Iron Man,1931-04-29,1.199,5.7,20,[18],en,0,0,73,Universal Pictures
+557227,tt0153415,Dragnet Night,Un soir de rafle,1931-07-09,1.3312,6.0,7,[18],fr,0,0,109,
+556990,tt0165131,Captain Craddock,Le Capitaine Craddock,1931-12-04,1.0215,7.0,3,"[35, 10402]",fr,0,0,0,UFA
+1315051,,Stranger in the Old House,古屋怪人,1931-01-01,1.1842,0.0,0,[27],zh,0,0,0,
+398083,tt0021602,Aloha,Aloha,1931-04-26,1.039,8.0,1,"[10749, 18]",en,0,0,90,Tiffany Productions
+309597,tt0022205,The Night Angel,The Night Angel,1931-07-18,1.0802,4.875,4,"[18, 80, 10749]",en,0,0,86,Paramount Pictures
+42813,tt0022243,The Painted Desert,The Painted Desert,1931-01-18,1.136,5.167,21,[37],en,0,0,79,Pathé Exchange
+262505,tt0021847,The False Madonna,The False Madonna,1931-12-05,1.1159,7.0,4,[18],en,0,0,70,Paramount Pictures
+387888,tt0206077,Headlong into happiness,Kopfüber ins Glück,1931-01-26,1.0612,6.0,2,[35],de,0,0,0,
+1249784,tt0182471,Su Última Noche,Su Última Noche,1931-05-01,1.0812,9.0,1,[35],es,0,0,75,
+162648,tt0153687,Weenie Roast,Weenie Roast,1931-09-13,1.112,8.0,2,[16],en,0,0,6,
+120845,tt0022489,Tonight or Never,Tonight or Never,1931-01-04,1.3194,6.2,10,"[35, 10749]",en,0,0,80,"Feature Productions, Samuel Goldwyn Productions"
+853656,tt0196116,Sport Slants #2,Sport Slants #2,1931-10-01,1.0986,7.5,2,[99],en,0,0,9,
+928308,tt2088759,Two Mothers,Две матери,1931-09-16,1.5197,0.0,0,[18],ru,0,0,0,Sovkino
+99679,tt0192665,The Peach Girl,桃花泣血記,1931-12-31,1.3131,6.333,3,"[10749, 18]",zh,0,0,100,Lianhua Film Company
+156438,tt0022114,The Man Who Came Back,The Man Who Came Back,1931-01-11,1.2533,4.333,6,[18],en,0,0,74,Fox Film Corporation
+162780,tt0021691,Bought!,Bought!,1931-08-22,1.1189,8.0,2,"[18, 10749]",en,0,0,92,Warner Bros. Pictures
+1372268,tt0359555,Kikos,Kikos,1931-03-12,1.43,8.0,1,"[35, 10752]",hy,0,0,53,Armenkino
+423811,tt0022142,Merely Mary Ann,Merely Mary Ann,1931-09-06,1.1091,9.0,1,[],en,0,0,74,
+162333,tt0347107,Gow,Gow,1931-04-17,1.3071,7.5,2,[99],en,0,0,61,
+288474,tt0133220,The mute of Portici,Der Stumme von Portici,1931-05-12,1.097,7.0,1,[18],de,0,0,77,UFA
+283805,tt0130233,The Big House,Révolte dans la prison,1931-05-14,1.2506,7.0,1,[18],fr,0,0,95,Metro-Goldwyn-Mayer
+99283,tt0022279,Private Lives,Private Lives,1931-12-12,1.1803,6.5,17,"[35, 10749]",en,0,0,84,Metro-Goldwyn-Mayer
+187991,tt0021812,Down South,Down South,1931-04-14,1.4117,5.333,3,[16],en,0,0,6,
+248741,tt0021595,Alexander Hamilton,Alexander Hamilton,1931-09-12,1.1344,4.4,8,"[18, 36]",en,0,0,70,Warner Bros. Pictures
+97846,tt0021772,The Cuban Love Song,The Cuban Love Song,1931-11-18,1.3416,4.75,8,"[10402, 10749]",en,0,0,86,Metro-Goldwyn-Mayer
+120743,tt0021798,Devotion,Devotion,1931-09-25,1.2449,7.2,5,"[35, 18, 10749]",en,0,0,81,RKO Pathé Pictures
+855739,,The Souls of Freedom,自由魂,1931-12-31,1.027,0.0,0,[],zh,0,0,0,
+109661,tt0022501,Transgression,Transgression,1931-06-27,1.0684,4.333,6,[18],en,0,0,70,RKO Radio Pictures
+356384,tt0022126,Father and Son,Markurells i Wadköping,1931-02-16,1.0955,7.0,2,[18],sv,0,0,96,
+930120,tt1846596,Indonesia Malaise,Indonesia Malaise,1931-11-27,1.1964,0.0,0,"[35, 18]",id,0,0,0,Halimoen Film
+938992,tt12116046,Pigs Will Be Pigs,Свині завжди свині,1931-02-10,1.1366,4.5,2,[35],uk,0,0,58,Ukrainfilm
+200463,tt0022242,The Pagan Lady,The Pagan Lady,1931-09-07,1.1398,4.0,4,"[12, 18, 10749]",en,0,0,80,Columbia Pictures
+980122,tt3887642,Apeing Hollywood,Apeing Hollywood,1931-08-16,1.061,0.0,0,[35],en,0,0,20,Tiffany Productions
+97963,tt0022134,Arizona,Arizona,1931-06-27,1.2359,4.75,12,"[18, 10749]",en,0,0,67,Columbia Pictures
+116639,tt0022191,The Naughty Flirt,The Naughty Flirt,1931-01-11,1.301,6.2,5,"[35, 18, 10749]",en,0,0,56,"The Vitaphone Corporation, First National Pictures"
+1046995,tt0173859,For the Love of Fanny,For the Love of Fanny,1931-12-27,1.1213,10.0,1,[35],en,0,0,20,Christie Film Company
+1273456,tt2155379,Sight Seeing in New York,Sight Seeing in New York,1931-11-22,1.0812,0.0,0,[35],en,0,0,10,RKO Radio Pictures
+229005,tt0021633,The Bachelor Father,The Bachelor Father,1931-01-10,1.0192,6.5,8,"[35, 18, 10749]",en,0,0,90,"Cosmopolitan Productions, Metro-Goldwyn-Mayer"
+208689,tt0139144,The Darktown Revue,The Darktown Revue,1931-01-31,1.2684,4.333,6,"[35, 10402]",en,0,0,18,Micheaux Picture Corporation
+121852,tt0021966,A Holy Terror,A Holy Terror,1931-07-19,0.903,6.417,6,"[37, 28, 12]",en,0,0,53,Fox Film Corporation
+288473,tt0209036,I Marry My Husband,Ich heirate meinen Mann,1931-04-17,1.0255,10.0,4,[35],de,0,0,100,Paramount Pictures
+262037,tt0022132,"My Wife, the Adventuress","Meine Frau, die Hochstaplerin",1931-09-17,1.2373,7.5,2,[],de,0,0,0,
+321273,tt0021605,The Lovers of Midnight,Les Amours de minuit,1931-01-16,1.2752,5.25,4,"[10749, 80, 18]",fr,0,0,109,"Les Établissements Braunberger-Richebé, Carl Froelich-Film GmbH (I)"
+1506823,,Change is Growing,Зміна росте,1931-01-01,1.5088,0.0,0,[],uk,0,0,0,Ukrainfilm
+557016,tt0191262,Television: French Version,Magie moderne,1931-07-24,1.0831,7.0,1,[],fr,0,0,85,Paramount Pictures
+1603756,tt0211337,The White Woman,La Donna Bianca,1931-01-01,1.0304,0.0,0,[80],it,0,0,65,Paramount Pictures
+150489,tt0022405,"Smile, Darn Ya, Smile!","Smile, Darn Ya, Smile!",1931-09-05,1.1698,5.484,32,"[16, 35, 10402]",en,0,0,7,"Harman-Ising Productions, The Vitaphone Corporation, Leon Schlesinger Productions"
+556945,tt0192054,Make a living,Gagne ta vie,1931-10-09,1.0494,10.0,1,[],fr,0,0,95,
+428974,tt0020715,Too Young to Marry,Too Young to Marry,1931-05-03,1.4012,8.0,1,[35],en,0,0,67,First National Pictures
+105986,,I'll Say She Is,I'll Say She Is,1931-12-31,1.095,5.2,3,[35],en,0,0,4,
+106097,tt0021742,The China Plate,The China Plate,1931-05-22,1.4045,6.327,26,[16],en,15326,0,7,Walt Disney Productions
+290331,tt0130365,Viennese love affairs,Wiener Liebschaften,1931-03-06,1.1167,10.0,1,[18],de,0,0,0,
+156325,tt0132118,There Were Thirteen,Eran trece,1931-12-04,1.0002,7.1,10,"[80, 9648]",es,0,0,79,Fox Film Corporation
+1058421,tt2090590,Misunderstood,Понятая ошибка,1931-12-31,1.2642,0.0,0,[18],ru,0,0,62,"Lenfilm, Soyuzkino"
+151756,tt0021660,Big Man from the North,Big Man from the North,1931-01-31,1.166,5.406,16,"[80, 16, 35, 10402]",en,0,0,7,"Harman-Ising Productions, The Vitaphone Corporation, Leon Schlesinger Productions"
+556959,tt0819773,The inconstant. I go out and you stay there.,L'inconstante. Je sors et tu restes là,1931-07-18,1.3704,0.0,0,[],fr,0,0,0,
+264310,tt0022198,New Adventures of Get Rich Quick Wallingford,New Adventures of Get Rich Quick Wallingford,1931-10-03,1.1287,6.0,3,"[35, 80, 10749]",en,0,0,95,Metro-Goldwyn-Mayer
+387894,tt0021119,The Man Who Committed the Murder,"Der Mann, der den Mord beging",1931-01-23,1.3268,5.8,5,[18],de,0,0,71,Terra-Filmkunst
+173808,tt0023209,Men of Chance,Men of Chance,1931-12-26,1.0316,6.0,6,[18],en,0,0,67,RKO Radio Pictures
+264601,tt0022392,Six Cylinder Love,Six Cylinder Love,1931-05-10,1.8214,9.0,1,[35],en,0,0,79,Fox Film Corporation
+1521109,tt37798752,Tom & Jerry and Friends,Tom & Jerry and Friends,1931-01-01,0.993,10.0,1,"[16, 35]",en,0,0,61,The Van Beuren Corporation
+725442,tt12690892,Hurry Doctor!,Hurry Doctor!,1931-03-13,1.2594,0.0,0,[16],en,0,0,8,Fleischer Studios
+162633,tt0149017,The Soup Song,The Soup Song,1931-01-30,1.2433,6.0,2,[16],en,0,0,7,"Celebrity Productions, Ub Iwerks Studio"
+156407,tt0022006,It Pays to Advertise,It Pays to Advertise,1931-02-18,1.1639,5.583,6,[35],en,0,0,63,Paramount Pictures
+979799,tt0778132,Torchy,Torchy,1931-10-04,1.0124,0.0,0,[35],en,0,0,21,C.C. Burr Productions Inc.
+943297,tt0322407,The Grief of Geumgan,금강한,1931-01-13,1.1315,10.0,1,"[18, 28]",ko,0,0,0,Wonsanman Production
+525103,tt0022589,Young Donovan's Kid,Young Donovan's Kid,1931-06-06,1.2435,10.0,1,"[80, 18]",en,0,0,77,RKO Radio Pictures
+324118,tt0021613,Anybody's Blonde,Anybody's Blonde,1931-11-01,1.1385,9.0,1,[18],en,0,0,59,Ralph M. Like Productions
+1656768,tt5424416,How Comedies Are Born,How Comedies Are Born,1931-01-01,1.0018,0.0,0,[35],en,0,0,20,RKO Pathé Pictures
+426114,tt0021609,The Other Side,Die andere Seite,1931-10-29,1.1331,7.0,3,"[10752, 18]",de,0,0,107,Cando-Film
+162576,tt0022297,The Reckless Hour,The Reckless Hour,1931-08-15,1.1749,6.6,5,[18],en,0,0,71,First National Pictures
+945458,tt0154387,Dena Paona,দেনা পাওনা,1931-12-30,0.9621,8.0,1,[18],bn,0,0,70,New Theatres Limited
+189198,tt0258690,Son-in-Law,Jamaibabu,1931-12-31,1.1892,5.0,5,[],xx,0,0,24,
+513833,tt0019732,Brothers,Brothers,1931-05-18,1.1452,7.0,1,[18],en,0,0,60,Trem Carr Pictures
+457019,tt0156487,Down River,Down River,1931-05-08,0.9855,9.0,1,[],en,0,0,73,Gaumont-British Picture Corporation
+162679,tt0022031,Kitty from Kansas City,Kitty from Kansas City,1931-11-01,1.2883,5.389,9,"[16, 10402, 35]",en,0,0,8,Fleischer Studios
+469882,tt0022459,A Tailor-Made Man,A Tailor-Made Man,1931-03-28,1.2607,7.0,1,[35],en,0,0,81,Metro-Goldwyn-Mayer
+1088192,tt0022341,Sarie Marais,Sarie Marais,1931-05-25,1.2978,9.0,1,[],en,0,0,10,
+556989,tt0026172,The Lost Course,Le Cap perdu,1931-04-03,1.0602,8.0,1,[18],fr,0,0,93,
+263616,tt0022442,Study No. 8,Studie Nr. 8,1931-09-01,1.0705,7.25,4,[16],de,0,0,4,
+305946,tt0022085,Local Boy Makes Good,Local Boy Makes Good,1931-11-27,1.1207,6.75,4,"[10749, 35, 10402]",en,0,0,68,First National Pictures
+876242,tt0194222,Not on the mouth,Pas sur la bouche,1931-10-06,1.0778,8.0,1,[],fr,0,0,92,
+221671,tt0021697,Broadminded,Broadminded,1931-08-01,1.1206,4.143,7,[35],en,0,0,72,First National Pictures
+344727,tt0021942,The Haunted Barn,The Haunted Barn,1931-11-28,1.0696,9.0,1,[35],en,0,0,45,
+279813,tt0022284,The Vicar of Vejlby,Præsten i Vejlby,1931-05-07,1.1548,6.556,9,"[36, 18]",da,0,0,107,Nordisk Film Denmark
+474808,tt0022118,Man of Mayfair,Man of Mayfair,1931-11-30,1.124,8.0,1,"[35, 10402]",en,0,0,83,Paramount British Pictures
+443368,tt0021988,I Take This Woman,I Take This Woman,1931-06-26,1.0494,5.25,8,"[10749, 18]",en,0,0,72,Paramount Pictures
+284308,tt0135457,House of Mystery,House of Mystery,1931-12-16,1.3908,8.5,2,"[9648, 27]",en,0,0,16,"Bryan Foy Productions, Universal Pictures"
+252500,tt0150155,Club Sandwich,Club Sandwich,1931-01-25,1.1043,8.5,2,[16],en,0,0,5,
+506341,tt0258231,A sweet secret,Ein süsses Geheimnis,1931-12-11,1.0149,7.0,1,[10749],de,0,0,0,Deutsches Lichtspiel-Syndikat
+619548,tt0249605,The Itching Hour,The Itching Hour,1931-02-01,1.1811,10.0,1,[35],en,0,0,21,Larry Darmour Productions
+48903,tt0022227,One Good Turn,One Good Turn,1931-10-31,1.1393,6.926,47,[35],en,0,0,20,"Hal Roach Studios, Metro-Goldwyn-Mayer"
+183292,tt0021786,Daybreak,Daybreak,1931-05-02,1.5173,4.333,6,[18],en,0,0,76,Metro-Goldwyn-Mayer
+619544,tt0022234,One of the Smiths,One of the Smiths,1931-05-23,1.2914,8.0,2,[35],en,0,0,26,Hal Roach Studios
+473530,tt0164609,The Girl in the Night,The Girl in the Night,1931-07-21,1.1834,9.0,1,[80],en,0,0,65,Henry Edwards Productions
+550983,tt0021760,The Conquering Horde,The Conquering Horde,1931-03-01,0.9758,7.0,2,"[37, 36]",en,0,0,73,Paramount Pictures
+399532,tt0164452,Bracelets,Bracelets,1931-02-01,1.1968,10.0,1,[80],en,0,0,50,Gaumont-British Picture Corporation
+184933,tt0021889,Friends and Lovers,Friends and Lovers,1931-10-03,1.0985,4.9,8,"[18, 10749]",en,0,0,68,RKO Radio Pictures
+261462,tt0021580,24 Hours,24 Hours,1931-10-03,1.2655,6.3,3,[18],en,0,0,66,Paramount Pictures
+497375,tt0022431,The Movie Star,La stella del cinema,1931-06-19,1.1243,5.389,9,[18],it,0,0,64,Società Italiana Cines
+1669068,tt0155973,The Trial of Mary Dugan,El proceso de Mary Dugan,1931-10-01,1.1461,8.0,1,"[18, 80]",es,0,0,88,Metro-Goldwyn-Mayer
+1126091,,On Edge,On Edge,1931-05-12,1.0808,0.0,0,[35],en,0,0,20,The Vitaphone Corporation
+769020,tt0209298,Leave The Kitchen!,¡Salga de la cocina!,1931-02-25,1.0817,10.0,1,[35],es,0,0,76,Paramount Pictures
+162559,tt0021645,The Beach Party,The Beach Party,1931-11-04,1.1527,6.136,33,"[16, 35]",en,0,0,7,Walt Disney Productions
+295690,tt0021696,The Upright Sinner,Der brave Sünder,1931-10-21,1.2374,8.0,2,[35],de,0,0,87,Allianz Tonfilm GmbH
+322199,tt0021822,Dugan of the Badlands,Dugan of the Badlands,1931-06-23,1.0221,10.0,1,[37],en,0,0,56,Trem Carr Pictures
+162563,tt0022110,The Male Man,The Male Man,1931-04-24,0.83,7.0,3,"[16, 35]",en,0,0,6,Fleischer Studios
+281346,tt0022346,Shadows of the Underworld,Schatten der Unterwelt,1931-04-26,0.9784,8.0,1,[80],de,0,0,0,Ariel Film
+342706,tt0022283,The Prodigal,The Prodigal,1931-02-21,1.0325,4.0,5,[10749],en,0,0,76,Metro-Goldwyn-Mayer
+188665,tt0022359,Secrets of a Secretary,Secrets of a Secretary,1931-09-05,1.4357,6.0,3,[18],en,0,0,71,Paramount Pictures
+290202,tt0020940,The Big Attraction,Die große Attraktion,1931-04-23,1.081,7.0,1,[18],de,0,0,87,
+557002,tt0130202,The single father,Le Père célibataire,1931-01-10,0.937,8.0,1,[35],fr,0,0,0,Metro-Goldwyn-Mayer
+180254,tt0021927,The Great Lover,The Great Lover,1931-07-18,1.0171,6.4,5,[18],en,0,0,71,Metro-Goldwyn-Mayer
+106098,tt0021831,Egyptian Melodies,Egyptian Melodies,1931-08-21,0.9124,6.057,35,[16],en,10461,0,6,Walt Disney Productions
+156318,tt0021654,Berlin-Alexanderplatz: The Story of Franz Biberkopf,Berlin-Alexanderplatz,1931-10-07,1.1803,6.0,21,"[80, 18]",de,0,0,90,Allianz Tonfilm GmbH
+156414,tt0021643,Battling with Buffalo Bill,Battling with Buffalo Bill,1931-11-22,1.2646,5.75,4,"[37, 28]",en,0,0,217,Universal Pictures
+156365,tt0022265,The Phantom,The Phantom,1931-11-01,0.9968,4.026,19,"[27, 53, 9648]",en,0,0,61,Supreme Feature Films Company
+921516,,Mechanical Traitor,Механический предатель,1931-04-25,1.1365,0.0,0,[35],ru,0,0,0,Mezhrabpomfilm
+887694,tt0021875,The Girl from Värmland,Flickan från Värmland,1931-02-16,1.2797,9.0,1,[18],sv,0,0,85,Petschler-Film
+557005,tt0178001,The King of Grease,Le Roi du cirage,1931-11-13,1.0626,8.0,1,[35],fr,0,0,103,Pathé-Natan
+100431,tt0022472,The Terror of Batignolles,La Terreur des Batignolles,1931-12-31,1.0106,6.1,12,"[35, 80]",fr,0,0,15,Les Films Osso
+994931,tt0864361,Straszna noc,Straszna noc,1931-12-19,1.0496,0.0,0,[],pl,0,0,0,
+476271,tt0022439,The Stronger Sex,The Stronger Sex,1931-02-26,1.1657,10.0,1,[18],en,0,0,85,Gainsborough Pictures
+305801,tt0148436,The Mad Parade,The Mad Parade,1931-09-18,1.0519,7.0,2,"[18, 10752]",en,0,0,63,"Liberty Pictures, Paramount Pictures"
+270198,tt0021726,Cavalier of the West,Cavalier of the West,1931-11-15,1.5171,5.125,4,[37],en,0,0,75,Supreme Feature Films Company
+387976,tt0022566,We’re Switching to Hollywood,Wir schalten um auf Hollywood,1931-06-09,1.4719,5.2,5,[35],de,0,0,82,
+380027,tt0022073,Love Games,Liebesspiele,1931-03-01,1.193,8.667,3,[16],de,0,0,2,
+610802,tt0022310,A Rider of the Plains,A Rider of the Plains,1931-05-03,1.2266,9.0,1,[37],en,0,0,57,Trem Carr Pictures
+285850,tt0262377,Duty Is Duty,Dienst ist Dienst,1931-10-11,0.9702,9.0,1,[18],de,0,0,0,Aco-Film
+1010588,tt0830533,Disappearing Enemies,Disappearing Enemies,1931-03-01,1.2036,0.0,0,[35],en,0,0,21,RKO Pathé Pictures
+95759,tt0022034,Congress Dances,Der Kongress tanzt,1931-09-29,1.1201,7.2,17,"[36, 35]",de,0,0,94,UFA
+1282301,tt13959086,"Fröken, Ni liknar Greta Garbo!","Fröken, Ni liknar Greta Garbo!",1931-09-18,1.0491,0.0,0,"[99, 18]",sv,0,0,8,
+281757,tt0021656,Beyond Victory,Beyond Victory,1931-04-03,1.0562,9.0,1,"[18, 10752]",en,0,0,70,RKO Radio Pictures
+492774,tt0021129,The Costume Falls,Die Maske fällt,1931-02-05,0.9779,9.0,1,[],de,0,0,73,"First National Pictures, Warner Bros. Pictures"
+96482,tt0021632,Bachelor Apartment,Bachelor Apartment,1931-04-15,1.0163,5.889,9,"[35, 18, 10749]",en,0,0,76,RKO Radio Pictures
+380654,tt0022262,Personal Maid,Personal Maid,1931-09-12,1.226,6.5,2,"[18, 10749]",en,0,0,74,Paramount Pictures
+247564,tt0022520,Unfaithful,Unfaithful,1931-03-14,1.1212,7.0,2,[18],en,0,0,85,Paramount Pictures
+130162,tt0021751,Clearing the Range,Clearing the Range,1931-04-01,1.1896,5.143,7,"[18, 28, 12]",nl,0,0,61,Allied Pictures
+1213463,tt0261604,Casa de Caboclo,Casa de Caboclo,1931-09-07,1.1002,10.0,1,[18],pt,0,0,0,
+99732,tt0022054,The Last Flight,The Last Flight,1931-08-29,1.057,6.5,14,[18],en,0,0,76,First National Pictures
+206264,tt0023681,West of Broadway,West of Broadway,1931-11-28,1.2703,6.75,4,"[18, 10749]",en,585000,263000,66,Metro-Goldwyn-Mayer
+471125,tt0021731,The Chance of a Night Time,The Chance of a Night Time,1931-05-15,1.0842,9.0,1,"[35, 18]",en,0,0,70,"British & Dominions Film Corporation, Herbert Wilcox Productions"
+423805,tt0022333,Russian Lullaby,Russian Lullaby,1931-12-26,0.9613,6.5,2,[16],en,0,0,6,Fleischer Studios
+156424,tt0122448,Daphnis and Chloe,Δάφνις και Χλόη,1931-06-27,0.9544,5.7,13,"[18, 10749]",el,0,0,68,
+87306,tt0022500,Transatlantic,Transatlantic,1931-08-19,1.2721,5.846,13,"[35, 18, 53]",en,0,0,78,Fox Film Corporation
+188657,tt0022214,Jirokichi the Rat,御誂次郎吉格子,1931-12-31,0.933,6.375,8,"[18, 28]",ja,0,0,80,Nikkatsu Corporation
+323108,tt0021695,The Brat,The Brat,1931-08-23,1.1969,5.423,13,[35],en,0,0,65,Fox Film Corporation
+778777,tt0022445,Her Wedding Night,Su noche de bodas,1931-04-04,1.2512,7.0,1,"[18, 35, 10749]",es,0,0,83,Paramount Pictures
+1694865,tt0233621,"Duren, You're a Fool!","Дурень, ты дурень!",1931-01-01,0.9705,0.0,0,[35],ru,0,0,0,Soyuzkino
+528957,tt0022309,Rich Man's Folly,Rich Man's Folly,1931-11-14,1.4089,5.25,6,[18],en,0,0,80,Paramount Pictures
+150488,tt0026328,The Eyes Have It,The Eyes Have It,1931-10-01,1.0628,5.2,5,[35],en,0,0,10,Warner Bros. Pictures
+399357,tt0023416,Rynox,Rynox,1931-11-04,0.9381,6.25,4,[18],en,0,0,47,Film Engineering
+944705,tt18352692,A Rhapsody of Love,연애광상곡,1931-12-31,1.225,0.0,0,[18],ko,0,0,0,Chosun Theater
+106096,tt0021703,The Busy Beavers,The Busy Beavers,1931-06-22,1.2055,6.19,29,[16],en,11925,0,7,Walt Disney Productions
+600472,tt0021507,The Deceiver,The Deceiver,1931-11-21,1.0591,8.0,1,"[18, 9648]",en,0,0,66,Columbia Pictures
+556744,tt0161821,My Friend Victor,Mon ami Victor,1931-01-09,0.9196,9.5,2,[35],fr,0,0,109,
+375922,tt0022061,The Law of the Tong,The Law of the Tong,1931-12-15,0.992,7.5,2,[80],en,0,0,61,Willis Kent Productions
+67448,tt0021855,Faubourg Montmartre,Faubourg Montmartre,1931-10-02,1.3887,6.0,4,[18],fr,0,0,115,Pathé-Natan
+556698,tt0252452,Fra Diavolo,Der Teufelsbruder (Fra Diavolo),1931-03-17,1.2738,10.0,1,[],de,0,0,82,Itala-Film
+80914,tt0022115,We Need No Money,Man braucht kein Geld,1931-12-24,1.285,6.3,3,[35],de,0,0,92,Allianz Tonfilm GmbH
+287735,tt0022267,The Big Trail,La Piste des géants,1931-03-29,1.0013,7.0,1,[37],fr,0,0,0,Fox Film Corporation
+305624,tt0262713,Purple and True Blue,Purpur und Waschblau,1931-09-04,0.9663,7.0,1,[35],de,0,0,0,
+293940,tt0022097,The Merry Wives of Vienna,Die lustigen Weiber von Wien,1931-03-06,0.9429,8.25,2,[35],de,0,0,85,Super-Film GmbH
+606093,tt0169983,Out of the Way!,ხაბარდა!,1931-12-13,1.1209,10.0,1,"[35, 18]",ka,0,0,61,"JSC ""Sakhkinmretsvi"""
+125660,tt0021312,Sentimental Romance,Romance sentimentale,1931-02-28,0.9956,6.7,22,[10402],ru,0,0,20,Sequana Films
+156413,tt0022580,X Marks the Spot,X Marks the Spot,1931-12-13,1.1729,6.5,4,"[80, 18]",en,0,0,72,Tiffany Productions
+1572660,tt0772880,Just a Bear,Just a Bear,1931-03-29,1.0054,0.0,0,[35],en,0,0,19,Mack Sennett Comedies
+1515339,tt0180414,Alvorada de Glória,Alvorada de Glória,1931-11-16,1.1672,8.0,1,"[18, 10402, 10749, 10752]",pt,0,0,0,"Victor Filme, Synchrocinex"
+769408,,Village rivals,Vesničtí soupeři,1931-02-01,1.008,0.0,0,[],cs,0,0,0,Propagafilm
+224121,tt0445212,Intimate Interviews: Bela Lugosi,Intimate Interviews: Bela Lugosi,1931-11-26,1.0047,7.0,9,[99],en,0,0,7,Talking Picture Epics
+241376,tt0022491,Too Many Cooks,Too Many Cooks,1931-07-18,1.0617,4.333,3,"[10749, 35]",en,0,0,77,RKO Radio Pictures
+985058,,El amanecer de una nueva era en España,El amanecer de una nueva era en España,1931-04-14,0.9949,0.0,0,[99],es,0,0,23,Fox Movietone News
+718526,tt0022258,Disaster,Patatrac,1931-12-31,1.0411,9.0,1,[],it,0,0,0,
+204442,tt0021865,The Finger Points,The Finger Points,1931-04-11,1.2035,6.429,7,"[80, 18, 53]",en,0,0,90,"First National Pictures, The Vitaphone Corporation, First National Pictures"
+156448,tt0022326,The Royal Bed,The Royal Bed,1931-01-15,0.8994,4.333,12,[35],en,0,0,75,RKO Radio Pictures
+219697,tt0021591,Air Eagles,Air Eagles,1931-12-20,1.1011,6.333,3,"[28, 12, 80, 10749, 18]",en,0,0,72,"Larry Darmour Productions, Standard Photoplay Company"
+205722,tt0022273,Politics,Politics,1931-02-26,0.968,6.917,6,"[35, 10749, 80]",en,0,0,72,Metro-Goldwyn-Mayer
+262451,tt0021581,24 Hours of a Woman's Life,24 Stunden aus dem Leben einer Frau,1931-10-11,0.9441,8.0,3,[18],de,0,0,73,"Henny Porten Filmproduktion, Nero-Film AG"
+541854,tt0022414,Sooky,Sooky,1931-12-26,0.9481,5.0,2,"[10751, 35]",en,0,0,77,Paramount Pictures
+347801,tt0022452,Surrender,Surrender,1931-12-06,1.0325,5.5,4,"[18, 10749]",en,0,0,69,Fox Film Corporation
+246873,tt0021928,The Great Meadow,The Great Meadow,1931-01-24,0.998,6.0,2,"[37, 18]",en,0,0,75,Metro-Goldwyn-Mayer
+387975,tt0022546,True Jacob,Der wahre Jakob,1931-03-16,1.0158,7.0,2,[35],de,0,0,82,Lothar Stark-Film
+1100793,tt0267936,So This Is Arizona,So This Is Arizona,1931-08-01,1.1012,8.0,1,[37],en,0,0,55,Hooper-Connell Productions
+1067292,tt2008472,Bill and Coo,Bill and Coo,1931-08-14,1.0173,0.0,0,"[35, 10402]",en,0,0,37,British International Pictures
+53178,tt0021720,The Cat's Out,The Cat's Out,1931-07-28,1.2098,5.975,20,"[16, 27, 35]",en,11087,0,7,"Columbia Pictures, Walt Disney Productions"
+38784,tt0022204,Hell on Earth,Niemandsland,1931-12-10,0.9913,6.6,6,[10752],de,0,0,93,Resco-Filmproduktion
+188501,tt0231752,"How I Play Golf, by Bobby Jones No. 10: 'Trouble Shots'","How I Play Golf, by Bobby Jones No. 10: 'Trouble Shots'",1931-09-13,1.3942,7.0,3,[],en,0,0,11,
+311180,tt0022306,Resurrection,Resurrectio,1931-05-30,1.0395,6.8,10,[18],it,0,0,65,Cinès-Pittaluga
+262460,tt0020619,1914: The Last Days Before the War,"1914, die letzten Tage vor dem Weltbrand",1931-01-20,1.0551,6.333,3,"[10752, 18]",de,0,0,112,UFA
+1309531,,Italian Wings Over the Skies of Brazil,Azas Italianas sob os Céos do Brasil,1931-01-15,1.0374,7.0,1,"[99, 36]",pt,0,0,10,
+319124,tt0832944,Second Hand Kisses,Second Hand Kisses,1931-03-29,0.9832,0.0,0,[35],en,0,0,19,Chelsea Rialto Studios
+106100,tt0022164,Mother Goose Melodies,Mother Goose Melodies,1931-04-15,1.1683,6.167,33,[16],en,16343,0,8,Walt Disney Productions
+156345,tt0021825,The Easiest Way,The Easiest Way,1931-02-07,1.0163,5.133,15,"[18, 10749]",en,0,0,73,Metro-Goldwyn-Mayer
+297376,tt0145809,Harlequin,Harlekin,1931-12-31,1.1823,6.786,7,"[16, 10749]",de,0,0,25,
+162285,tt0022496,Traffic Troubles,Traffic Troubles,1931-03-14,1.3601,6.286,28,"[16, 35]",en,0,0,7,Walt Disney Productions
+1543482,tt37513469,O Campeão,O Campeão,1931-01-01,1.4293,0.0,0,"[18, 10749]",pt,0,0,0,Cuba Filme
+285409,tt0022109,Maker of Men,Maker of Men,1931-08-03,1.048,7.0,1,[18],en,0,0,71,Columbia Pictures
+247669,tt0214803,It Might Be Worse,It Might Be Worse,1931-01-03,0.9049,5.4,5,[35],en,0,0,18,Paramount Pictures
+156344,tt0021820,The Drums of Jeopardy,The Drums of Jeopardy,1931-03-01,1.3192,5.5,16,"[27, 18]",en,0,0,65,Tiffany Productions
+303937,tt0022503,Fanfare about love,Trara um Liebe,1931-09-03,0.9614,7.0,1,[35],de,0,0,0,
+57222,tt0021883,The Fox Hunt,The Fox Hunt,1931-10-21,1.1586,4.868,19,"[16, 35]",en,12434,0,6,"Columbia Pictures, Walt Disney Productions"
+325219,tt13310280,The World in a Wine-Glass,The World in a Wine-Glass,1931-04-01,0.9904,0.0,0,[99],en,0,0,8,"Wardour Films, BIF"
+1026959,tt0435081,Jean Valjean: Part One,ジャンバルジャン 前篇,1931-02-17,1.0956,7.0,1,"[18, 10749]",ja,0,0,0,Nikkatsu Uzumasa
+223557,tt0022360,Seed,Seed,1931-05-14,1.2147,6.5,2,[18],en,0,0,96,Universal Pictures
+668971,tt0406175,Regeneration,Regeneración,1931-04-02,1.0108,6.0,3,[18],es,0,0,47,Guillermo Calles
+241501,tt0021615,Are These Our Children?,Are These Our Children?,1931-11-13,1.0183,6.833,6,[18],en,0,0,84,RKO Radio Pictures
+1660110,tt0022372,The Sheriff’s Secret,The Sheriff’s Secret,1931-06-14,1.1772,7.0,1,"[18, 37]",en,0,0,58,"Cosmos Productions, William Steiner Distribution"
+556930,tt0250999,Calais-Douvres,Calais-Douvres,1931-09-18,1.0689,7.0,1,[],fr,0,0,87,
+575715,tt14482302,Chicago – A Metropolis in the Making,Chicago – Weltstadt in Flegeljahren,1931-10-02,0.9617,0.0,0,[99],de,0,0,65,Naturfilm Hubert Schonger
+266422,tt0022512,Two-Gun Caballero,Two-Gun Caballero,1931-12-15,1.0232,4.75,4,"[28, 12, 80, 10749, 37]",en,0,0,58,"Cardinal Productions, Imperial Productions"
+390226,tt0022023,The Kick-Off!,The Kick-Off!,1931-12-05,0.8941,4.5,2,"[80, 35, 28]",en,0,0,20,
+1131095,tt0211290,Carne de Cabaret,Carne de Cabaret,1931-05-08,0.9911,5.5,2,"[80, 18, 10402, 10749]",es,0,0,97,Columbia Pictures
+283180,tt0257537,Devi Devayani,Devi Devayani,1931-12-31,1.1357,8.0,1,[],en,0,0,0,
+256738,tt0426124,Seven Seas: Virginity Chapter,七つの海・前篇・処女篇,1931-12-23,0.8544,7.5,2,"[18, 10749]",ja,0,0,60,
+727644,tt0139921,Casanova Against His Will,Casanova wider Willen,1931-10-19,0.979,6.7,3,[35],de,0,0,76,Metro-Goldwyn-Mayer
+175723,tt0022120,Manhattan Parade,Manhattan Parade,1931-12-24,1.1024,3.2,5,[35],en,0,0,75,"The Vitaphone Corporation, Warner Bros. Pictures"
+165423,tt0147110,Old Hokum Bucket,Old Hokum Bucket,1931-03-28,1.0011,5.5,2,[16],en,0,0,7,Van Beuren Studios
+112882,tt0022485,Tokyo Chorus,東京の合唱,1931-08-15,1.3969,6.755,47,"[35, 18]",ja,0,0,91,Shochiku
+99080,tt0022537,The Viking,The Viking,1931-03-05,0.8684,5.313,8,"[28, 18, 10749, 12]",en,0,0,70,
+475349,tt0142724,The Old Man,The Old Man,1931-12-15,1.2643,7.0,1,[9648],en,0,0,77,British Lion Films
+410153,tt0021538,Road to Rio,Der Weg nach Rio,1931-01-15,1.1237,6.0,5,[18],de,0,0,71,Lothar Stark-Film
+241674,tt0021900,The Gay Diplomat,The Gay Diplomat,1931-08-22,0.983,4.833,6,"[18, 10749]",en,0,0,67,RKO Radio Pictures
+1425855,tt0149687,Anoush,Անուշ,1931-01-01,1.0751,7.0,1,"[18, 10749]",hy,0,0,60,"Armenkino, Soyuzkino"
+320310,tt0022245,The Pajama Party,The Pajama Party,1931-10-03,1.0349,7.0,3,[35],en,0,0,20,Hal Roach Studios
+220462,tt0022432,Stepping Out,Stepping Out,1931-04-11,1.3485,6.667,3,[35],en,0,0,73,Metro-Goldwyn-Mayer
+111579,tt0022169,Mr. Lemon Of Orange,Mr. Lemon Of Orange,1931-03-22,1.2386,7.0,2,[],en,0,0,70,
+1649896,tt0022563,Wild West Whoopee,Wild West Whoopee,1931-03-08,1.0985,9.0,1,"[18, 10749, 37]",en,0,0,57,Cosmos Productions Inc.
+199030,tt0022478,This Modern Age,This Modern Age,1931-08-29,0.9718,5.9,13,"[18, 35, 10749]",en,361000,891000,68,Metro-Goldwyn-Mayer
+556949,tt0194054,I'll Be Alone After Midnight,Je serai seule après minuit,1931-08-21,1.0869,5.286,7,"[35, 18]",fr,0,0,102,Les Films Osso
+305597,tt0021630,The Avenger,The Avenger,1931-03-06,1.0778,6.0,5,"[10749, 37]",en,0,0,72,"Sol Lesser Productions, Columbia Pictures"
+387971,tt0207022,The Pranks,Die Pranke,1931-11-10,1.1137,7.5,2,"[18, 80]",de,0,0,80,
+556670,tt0184085,Halfway Up the Sky,À mi-chemin du ciel,1931-06-12,1.0697,10.0,1,[],fr,0,0,0,
+1650268,,Valencia celebra sus fiestas de las Fallas,Valencia celebra sus fiestas de las Fallas,1931-01-01,0.9633,0.0,0,[99],es,0,0,11,
+1654575,,Kabarettfilm No. VI,Kabarettfilm No. VI,1931-01-01,1.0902,0.0,0,[10402],de,0,0,18,Universum Film
+584963,tt0289862,Crossless Graves,Безкръстни гробове,1931-12-21,1.052,8.0,1,[18],bg,0,0,79,
+556956,tt0169862,The bewitchment of Seville,L'ensorcellement de Séville,1931-10-26,0.918,7.0,1,[],fr,0,0,70,
+156326,tt0022235,The Threepenny Opera,L'Opéra de quat'sous,1931-06-08,1.3871,6.9,13,"[10402, 18, 80]",fr,0,0,104,Tobis Filmkunst
+66138,tt0021671,Black and White,Le Blanc et le Noir,1931-03-27,1.4911,6.1,10,[35],fr,0,0,106,"Les Établissements Braunberger-Richebé, Cinelux-Film"
+335512,tt0021907,The Ghost Train,The Ghost Train,1931-09-22,0.9085,8.0,1,"[35, 27, 53]",en,0,0,71,Gainsborough Pictures
+483756,,Retribution,Retribution,1931-12-31,0.9775,0.0,0,"[80, 53, 9648]",en,0,0,17,
+223367,tt0021932,The Guilty Generation,The Guilty Generation,1931-11-19,1.2024,6.222,9,"[18, 80]",en,0,0,82,Columbia Pictures
+1049229,tt0169906,Figuration,Figuration,1931-12-31,1.0813,9.0,1,[35],fr,0,0,0,Gaumont-Franco Film-Aubert (G.F.F.A)
+162584,tt0021676,Blue Rhythm,Blue Rhythm,1931-08-17,1.5848,5.6,27,"[16, 10402, 35]",en,0,0,7,Walt Disney Productions
+144867,tt0022494,All That Is Not Worth Love,Tout ça ne vaut pas l'amour,1931-10-15,1.1823,6.333,6,"[35, 10749]",fr,0,0,87,Pathé-Natan
+153168,tt0021756,The Common Law,The Common Law,1931-07-17,1.0,5.4,13,[18],en,0,0,74,"Charles R. Rogers Productions, RKO Pathé Pictures"
+120847,tt0022582,The Yellow Ticket,The Yellow Ticket,1931-10-30,1.0728,5.063,16,"[12, 18, 10752]",en,0,0,88,Fox Film Corporation
+162570,tt0021996,In My Merry Oldsmobile,In My Merry Oldsmobile,1931-03-14,1.1265,6.6,10,"[10402, 35, 16]",en,0,0,7,Fleischer Studios
+77110,tt0022523,The Unholy Garden,The Unholy Garden,1931-10-06,0.9982,6.75,4,"[10749, 18]",en,0,0,75,Samuel Goldwyn Productions
+1657094,tt0021753,A Co-respondent's Course,A Co-respondent's Course,1931-03-24,0.959,9.0,1,[35],en,0,0,42,Efftee Film Productions
+156327,tt0022086,Lonely Wives,Lonely Wives,1931-02-15,1.1349,5.3,10,[35],en,0,0,85,Pathé Exchange
+108091,tt0021684,Born to Love,Born to Love,1931-04-17,0.9493,5.333,6,"[10752, 18]",en,0,0,82,RKO Radio Pictures
+600470,tt0022233,The One Way Trail,The One Way Trail,1931-10-15,0.9592,10.0,1,"[12, 18, 10749, 37]",en,0,0,60,Columbia Pictures
+757401,tt12381202,Dress Rehearsal,Генеральная репетиция,1931-12-31,0.847,0.0,0,[18],ru,0,0,0,"Kyiv Film Studio, VUFKU"
+214368,tt0022161,Morals for Women,Morals for Women,1931-10-24,1.1023,4.111,9,[18],en,0,0,65,Tiffany Productions
+533333,tt0160783,Round of Hours,La ronde des heures,1931-02-13,1.09,9.0,1,[18],fr,0,0,111,Les Établissements Jacques Haïk
+456533,tt0021863,The Fighting Sheriff,The Fighting Sheriff,1931-05-15,0.95,10.0,1,[37],en,0,0,62,"Columbia Pictures, Sol Lesser Productions"
+90667,tt0021845,Expensive Women,Expensive Women,1931-10-24,0.9683,5.667,6,[18],en,0,0,60,Warner Bros. Pictures
+233374,tt0023517,Stout Hearts and Willing Hands,Stout Hearts and Willing Hands,1931-06-15,0.8674,7.333,3,[35],en,0,0,20,"RKO Radio Pictures, Masquers Club of Hollywood"
+470173,tt0021582,77 Park Lane,77 Park Lane,1931-07-02,1.1037,0.0,1,"[53, 80, 18]",en,0,0,82,"Famous Players Guild, United Artists"
+600459,tt0022398,The Sky Raiders,The Sky Raiders,1931-05-15,1.0607,5.333,3,"[12, 80]",en,0,0,59,Columbia Pictures
+578420,tt4886216,Intimate Interviews: Walter Huston,Intimate Interviews: Walter Huston,1931-12-31,0.9711,0.0,0,[35],en,0,0,9,Talking Picture Epics
+106573,tt0022119,Man of the World,Man of the World,1931-03-24,1.0356,6.214,21,"[18, 10749]",en,0,0,72,"Paramount Pictures, Paramount Publix Corp."
+887701,tt0022334,The Red Day,Röda dagen,1931-04-13,0.9544,7.0,1,[35],sv,0,0,74,"Film AB Minerva, SF Studios"
+444477,tt0021474,Thundering Tenors,Thundering Tenors,1931-02-07,0.9449,7.0,3,[35],en,0,0,21,Hal Roach Studios
+1223578,tt12464264,The Rout,Разгром,1931-09-10,1.1685,0.0,0,"[18, 10752]",ru,0,0,53,Sovkino
+556919,tt0199111,A whim of the Pompadour,Un caprice de la Pompadour,1931-05-08,1.1755,10.0,1,[],fr,0,0,93,
+286821,tt0022072,Love's Command,Liebeskommando,1931-11-10,0.9999,7.0,1,[35],de,0,0,0,Super-Film GmbH
+385991,tt0274080,The Secret Menace,The Secret Menace,1931-12-28,0.9779,7.0,2,[37],en,0,0,59,Cardinal Productions
+335440,tt4135792,Jingles,Jingles,1931-10-27,0.9702,5.0,1,[16],en,0,0,6,
+1377585,tt0142372,Hollywood Halfbacks,Hollywood Halfbacks,1931-12-23,1.1002,9.0,1,[35],en,0,0,18,Universal Pictures
+500572,tt0133378,Poor little Eva,"Arme, kleine Eva",1931-04-01,1.0694,10.0,1,[18],de,0,0,0,
+1015987,tt0151669,Madame X,La mujer X,1931-03-28,1.0266,7.0,1,[18],es,0,0,78,Metro-Goldwyn-Mayer
+156654,tt0022601,10 Condemned,Dziesięciu z Pawiaka,1931-09-19,1.0265,7.25,2,"[28, 18, 10749]",pl,0,0,94,Blok-Muzafilm
+904125,tt0022316,The Ridin' Fool,The Ridin' Fool,1931-05-31,1.1071,10.0,1,[37],en,0,0,50,
+727812,tt0205086,Pleasures of the Dance Hall,歌場春色,1931-12-31,0.9549,7.0,1,[],zh,0,0,80,
+473212,tt0150599,The Flying Fool,The Flying Fool,1931-08-01,0.9588,10.0,1,"[35, 18]",en,0,0,65,British International Pictures
+475478,tt0022239,Out of the Blue,Out of the Blue,1931-11-05,1.1878,8.0,1,[10402],en,0,0,88,British International Pictures
+1608980,tt0134601,La dama atrevida,La dama atrevida,1931-03-20,1.0249,10.0,1,[18],en,0,0,88,First National Pictures
+474182,tt0142404,Inquest,Inquest,1931-12-16,1.0797,10.0,1,"[9648, 80]",en,0,0,95,"Majestic Film Company, New Era Films"
+983995,tt0777860,The Freshman's Finish,The Freshman's Finish,1931-09-20,0.9115,0.0,0,[35],en,0,0,21,Christie Film Company
+299567,tt0263972,Wibbel the Tailor,Schneider Wibbel,1931-01-05,0.9844,9.0,1,[35],de,0,0,0,
+620978,tt0327098,The Last Bohemian,Poslední bohém,1931-08-21,0.9103,7.5,2,"[18, 10749, 35]",cs,0,0,0,"Elektafilm, Sonorfilm"
+156346,tt0021828,East of Borneo,East of Borneo,1931-08-01,1.0303,5.8,6,[12],en,0,0,77,Universal Pictures
+320623,tt0022069,Let's Do Things,Let's Do Things,1931-06-06,1.0797,8.0,1,[35],en,0,0,27,Hal Roach Studios
+734552,tt0351848,Turner Alekseev,Токарь Алексеев,1931-12-05,0.9785,7.0,1,[18],ru,0,0,0,Mosfilm
+782317,tt0022123,Many a Slip,Many a Slip,1931-03-02,0.9076,10.0,1,[35],en,0,0,64,Universal Pictures
+513091,tt0021846,The Wrong Husband,Der falsche Ehemann,1931-03-27,0.8801,7.0,1,[35],de,0,0,85,UFA
+428972,tt0022154,Misbehaving Ladies,Misbehaving Ladies,1931-04-16,0.8751,9.0,1,[18],en,0,0,75,Warner Bros. Pictures
+170232,tt0022376,Shipmates,Shipmates,1931-04-25,1.1001,5.8,5,"[35, 10749, 18]",en,0,0,72,Metro-Goldwyn-Mayer
+1631081,tt0132145,The Case of Colonel Redl,Der Fall des Generalstabs-Oberst Redl,1931-02-27,0.9175,8.0,2,[18],de,0,0,82,"Sonor Film, Elekta Film"
+455716,tt0021935,Gun Smoke,Gun Smoke,1931-04-10,0.9944,6.667,3,"[37, 28, 80, 35, 10749]",en,0,0,65,Paramount Pictures
+290431,tt0197678,My Cousin From Warsaw,Meine Cousine aus Warschau,1931-08-05,0.9116,6.0,5,[35],de,0,0,80,Allianz Tonfilm
+162724,tt1816674,The High School Hoofer,The High School Hoofer,1931-12-14,1.1673,5.0,1,[],en,0,0,10,
+390208,tt0021675,Blood and Thunder,Blood and Thunder,1931-01-17,0.945,6.0,2,[35],en,0,0,20,
+882857,tt0254491,Do you know the country,Kennst Du das Land,1931-07-03,0.9253,7.0,1,[],de,0,0,0,
+369963,tt0122255,Showgirl's Luck,Showgirl's Luck,1931-11-25,0.9447,9.0,1,"[10402, 10749]",en,0,0,55,Australian Talkies Ltd.
+424626,tt3785452,The Lame Girl,Хромоножка,1931-01-03,0.9347,0.0,0,[18],ru,0,0,35,Belgoskino
+305990,tt0021882,Forgotten Women,Forgotten Women,1931-11-25,0.9964,8.0,1,[18],en,0,0,67,Liberty Pictures
+1221799,tt0022417,The Spanish Fly,Die spanische Fliege,1931-12-09,1.0068,8.0,2,"[35, 10402]",de,0,0,91,Felsom-Film
+943321,tt18329392,Guilty Woman,죄지은 여자,1931-12-16,0.9211,0.0,0,[18],ko,0,0,0,Seoseon Kinema
+534961,tt0022138,Men of the Sky,Men of the Sky,1931-06-20,0.9986,10.0,1,[18],en,0,0,71,First National Pictures
+265116,tt0021943,The Captain from Köpenick,Der Hauptmann von Köpenick,1931-12-22,1.1961,6.0,6,[35],de,0,0,107,Roto Film
+181373,tt0022029,Kiss Me Again,Kiss Me Again,1931-01-07,0.9537,8.0,2,"[10749, 10402]",en,0,0,75,First National Pictures
+121020,tt0021992,Illicit,Illicit,1931-02-14,1.1711,5.63,23,"[18, 10749]",en,0,0,77,"The Vitaphone Corporation, Warner Bros. Pictures"
+390211,tt0021958,High Gear,High Gear,1931-02-28,0.9296,4.333,3,[35],en,0,0,25,
+285365,tt0022294,Range Law,Range Law,1931-10-10,1.093,10.0,1,[37],en,0,0,63,Tiffany Productions
+499845,tt0021662,The Sorrow of the Beautiful Woman,美人哀愁,1931-05-29,0.9065,8.0,1,[18],ja,0,0,158,Shochiku
+162561,tt0022160,The Moose Hunt,The Moose Hunt,1931-05-02,1.0951,5.6,27,[16],en,0,0,7,Walt Disney Productions
+1285640,tt0022041,En kärleksnatt vid Öresund,En kärleksnatt vid Öresund,1931-11-18,1.0248,10.0,1,[35],sv,0,0,106,
+556929,tt0197301,White as snow,Blanc comme neige,1931-07-31,0.9661,9.0,1,[],fr,0,0,91,
+156397,tt0020673,Beau Ideal,Beau Ideal,1931-01-25,0.9893,4.5,12,"[10752, 12, 10749]",en,0,0,82,RKO Radio Pictures
+775319,tt0021916,God's Country and the Man,God's Country and the Man,1931-05-01,0.8717,8.0,1,[37],en,0,0,59,Trem Carr Pictures
+557033,tt0385916,Stowaway Olive,Olive Passager Clandestin,1931-12-31,0.8955,7.0,1,[18],fr,0,0,50,Paris Comedies Films
+319135,tt0022450,The Sunrise Trail,The Sunrise Trail,1931-02-07,0.9759,5.5,2,[37],en,0,0,65,Trem Carr Pictures
+164205,tt0022285,The Public Defender,The Public Defender,1931-08-01,0.9756,6.4,5,"[9648, 80, 18]",en,0,0,69,RKO Radio Pictures
+162732,tt0022083,Little Daddy,Little Daddy,1931-03-28,0.9585,6.864,11,[35],en,0,0,21,Hal Roach Studios
+260525,tt0022303,Reducing,Reducing,1931-01-03,0.9967,5.125,8,[35],en,0,0,77,Metro-Goldwyn-Mayer
+369872,tt2969530,Night Raids,Штурмові ночі,1931-03-05,1.1585,0.0,0,[18],uk,0,0,59,Ukrainfilm
+166829,tt0021599,Alice in Wonderland,Alice in Wonderland,1931-09-20,1.2088,5.364,11,"[14, 35]",en,0,0,55,"Metropolitan Studios, Commonwealth Pictures"
+474178,tt0194038,In a Lotus Garden,In a Lotus Garden,1931-02-25,0.9405,8.0,1,[10402],en,0,0,48,Patrick K. Heale Productions
+476447,tt0021478,To Oblige a Lady,To Oblige a Lady,1931-02-16,1.0331,8.0,1,[35],en,0,0,70,British Lion Films
+471114,tt0829197,The Hot Spot,The Hot Spot,1931-09-14,0.87,0.0,0,[35],en,0,0,18,RKO Radio Pictures
+94258,tt0022470,Ten Nights in a Bar-room,Ten Nights in a Bar-room,1931-03-01,1.0046,5.6,5,[18],en,0,0,72,Willis Kent Productions
+556914,tt0022389,Sirocco,Sirocco,1931-11-25,0.9959,9.0,1,[12],fr,0,0,75,
+1695062,tt21629302,Marhota's Heroes,Герои Мархоты,1931-01-01,0.895,0.0,0,[99],ru,0,0,0,Mosfilm
+1632027,tt0263818,Onna wa itsu no yo nimo,女はいつの世にも,1931-06-28,0.8934,7.0,1,[],ja,0,0,0,Shochiku
+477564,tt0173181,His girlfriend Annette,Seine Freundin Annette,1931-04-20,1.0879,10.0,1,[18],de,0,0,0,
+388886,tt0022162,Meier und Co.,Moritz macht sein Glück,1931-03-02,1.0685,9.0,1,[35],de,0,0,85,Films André Hugon
+116846,tt0021793,Delicious,Delicious,1931-12-27,0.8141,6.5,5,"[10749, 35]",en,0,0,106,Fox Film Corporation
+297532,tt0022886,The Fighting Marshal,The Fighting Marshal,1931-11-25,1.066,6.6,5,[37],en,0,0,58,Columbia Pictures
+288476,tt0227441,Circus Life,Schatten der Manege,1931-02-20,0.825,6.5,2,"[80, 9648]",de,0,0,79,Tobis Filmkunst
+1250166,tt0261849,True Caucasian,ნამდვილი კავკასიელი,1931-01-01,1.183,0.0,0,[35],ka,0,0,50,"JSC ""Sakhkinmretsvi"""
+215603,tt0123062,Europa Radio,Europa Radio,1931-12-31,1.3492,8.0,1,[99],de,0,0,9,Philips
+464420,tt0166017,The Week End Mystery,The Week End Mystery,1931-12-01,0.9472,9.0,1,[9648],en,0,0,17,
+145862,tt0021977,The Hound of the Baskervilles,The Hound of the Baskervilles,1931-07-28,0.9903,7.25,4,"[27, 80, 9648]",en,0,0,72,Gainsborough Pictures
+377081,tt0134662,The bitter fruit,La fruta amarga,1931-03-13,1.0897,6.5,2,"[35, 18]",es,0,0,67,Metro-Goldwyn-Mayer
+283517,tt0022044,The Lady from Nowhere,The Lady from Nowhere,1931-08-01,0.9845,10.0,1,"[80, 18]",en,0,0,65,Chesterfield Motion Pictures Corporation
+1694973,tt0172677,The Roots of the Commune,Корешки коммуны,1931-01-01,1.0347,0.0,0,"[10751, 18]",ru,0,0,0,Ukrainfilm
+162744,tt0021530,The Wall Street Mystery,The Wall Street Mystery,1931-11-04,1.1359,6.167,6,"[9648, 35]",en,0,0,17,Warner Bros. Pictures
+348046,tt0024209,The Blue Idol,A kék bálvány,1931-07-08,1.1281,8.667,3,[35],hu,0,0,73,
+1166033,tt0132188,Głos serca,Głos serca,1931-01-01,0.9646,8.0,1,[],pl,0,0,0,
+475353,tt0023296,Old Soldiers Never Die,Old Soldiers Never Die,1931-02-25,0.9404,10.0,1,[35],en,0,0,58,British International Pictures
+184246,tt0246294,The Two Barks Brothers,The Two Barks Brothers,1931-10-17,0.9633,6.25,4,[35],en,0,0,17,Metro-Goldwyn-Mayer
+965768,tt0778010,Queenie of Hollywood,Queenie of Hollywood,1931-11-08,0.8659,0.0,0,[35],en,0,0,20,Educational Pictures
+404870,tt0022201,Newly Rich,Newly Rich,1931-07-02,1.3683,4.333,3,"[35, 10751, 12]",en,0,0,77,Paramount Pictures
+423818,tt0021596,Alexander's Ragtime Band,Alexander's Ragtime Band,1931-05-08,0.8178,4.5,2,[16],en,0,0,7,Fleischer Studios
+328140,tt0022358,The Secret Witness,The Secret Witness,1931-12-12,1.1293,4.3,5,"[18, 35, 9648]",en,0,0,66,Famous Attractions
+556685,tt0238159,Twice twenty years,Deux fois vingt ans,1931-03-14,0.9519,8.0,1,[],fr,0,0,78,
+680131,tt0022455,Swanee River,Swanee River,1931-03-15,0.9905,9.0,1,"[18, 10402]",en,0,0,55,Sono Art-World Wide Pictures
+562046,tt0020868,Fair Warning,Fair Warning,1931-02-01,1.0088,9.0,1,[37],en,0,0,74,Fox Film Corporation
+444387,tt0451960,The Lost Paradise,Das verlorene Paradies,1931-12-31,0.873,7.0,1,[],de,0,0,33,UFA
+80912,tt0021832,Marriage with Limited Liability,Ehe mit beschränkter Haftung,1931-12-31,1.0083,6.0,2,[35],en,0,0,75,
+402140,tt0021723,Caught,Caught,1931-08-08,1.0008,7.5,2,"[37, 10749]",en,0,0,68,"Paramount Pictures, Paramount Publix Corp."
+1138516,tt0021999,In the Shade of the Old Applesauce,In the Shade of the Old Applesauce,1931-10-16,0.9518,9.0,1,"[16, 10402]",en,0,0,7,Fleischer Studios
+381909,tt0022593,His Wife's Lover,His Wife's Lover,1931-09-25,0.8856,0.0,0,[35],yi,0,0,80,High Arts Pictures Corp.
+247760,tt0022106,The Magnificent Lie,The Magnificent Lie,1931-07-25,0.8191,7.0,1,[18],en,0,0,81,Paramount Pictures
+98279,tt0022594,The Squeeker,Der Zinker,1931-07-30,1.1184,5.5,6,"[80, 18, 9648]",de,0,0,64,Ondra-Lamac-Film GmbH (Berlin)
+54538,tt0021234,Scent of the Woman in Black,Le Parfum de la dame en noir,1931-11-06,1.219,5.667,6,"[80, 9648]",fr,0,0,110,Les Films Osso
+72194,tt0022199,The New Car,The New Car,1931-07-25,0.9924,7.1,5,[16],en,0,0,7,"Celebrity Productions, Ub Iwerks Studio"
+247763,tt0020739,Captain Applejack,Captain Applejack,1931-01-31,0.9755,7.333,3,"[35, 80]",en,0,0,63,Warner Bros. Pictures
+286421,tt0129856,Express 13,D-Zug 13 hat Verspätung,1931-05-13,1.1499,5.75,4,[18],de,0,0,65,UFA
+557004,tt0193473,The King of Camembert,Le Roi du camembert,1931-12-25,1.1735,10.0,1,[18],fr,0,0,66,Massoulard E.L.
+208691,tt0021844,The Exile,The Exile,1931-05-15,0.9086,5.2,10,"[18, 10402]",en,15000,0,74,Micheaux Picture Corporation
+556711,tt0171221,La dernière berceuse,La dernière berceuse,1931-06-16,1.1148,7.0,1,[18],fr,0,0,75,Le Film d'Art (Vandal et Delac)
+162580,tt0022423,Spooks,Spooks,1931-12-20,0.892,7.143,7,"[16, 35, 27, 14]",en,0,0,8,"Celebrity Productions, Ub Iwerks Studio"
+156360,tt0022149,Millie,Millie,1931-02-06,1.3106,5.273,22,"[18, 10749]",en,0,0,85,RKO Radio Pictures
+235669,tt0022836,Dragnet Patrol,Dragnet Patrol,1931-12-14,0.8754,6.2,5,"[28, 80, 18]",en,0,0,55,Action Pictures
+239190,tt0022063,The Lawyer's Secret,The Lawyer's Secret,1931-06-06,1.126,6.2,5,"[80, 18]",en,0,0,70,Paramount Pictures
+1067312,,My Old China,My Old China,1931-08-26,0.9371,0.0,0,[35],en,0,0,36,Gainsborough Pictures
+608869,tt0282747,Darling of the Regiment,Miláček pluku,1931-08-31,0.8245,9.0,1,"[35, 10402]",cs,0,0,92,Sonorfilm
+476115,tt0022424,The Sport of Kings,The Sport of Kings,1931-02-23,1.2048,7.0,2,[35],en,0,0,98,Gainsborough Pictures
+218397,tt0022177,My Past,My Past,1931-05-03,0.9951,4.0,7,"[10749, 18]",en,0,0,74,"The Vitaphone Corporation, Warner Bros. Pictures"
+1650378,tt0022574,Women Love Once,Women Love Once,1931-07-04,1.1274,10.0,1,[18],en,0,0,71,Paramount Pictures
+983547,tt0773181,Who's Who in the Zoo,Who's Who in the Zoo,1931-10-11,0.9628,0.0,0,[35],en,0,0,9,Mack Sennett Comedies
+156403,tt0021895,The Galloping Ghost,The Galloping Ghost,1931-09-01,0.9427,4.667,3,[28],en,0,0,226,Mascot Pictures
+537193,tt0261405,Weekend in Paradise,Wochenend im Paradies,1931-10-13,0.8109,9.0,2,"[35, 10402]",de,0,0,84,
+619545,tt0022396,Skip the Maloo!,Skip the Maloo!,1931-09-03,0.8724,7.0,2,[35],en,0,0,21,Hal Roach Studios
+322209,tt0245345,Passport 13.444,Passeport 13.444,1931-07-08,0.8126,7.0,2,[35],fr,0,0,92,
+484342,tt0134173,The Unknown Guest,Der unbekannte Gast,1931-12-30,0.847,10.0,1,[35],de,0,0,83,
+162685,tt0021640,Bargain Day,Bargain Day,1931-05-01,0.9946,6.083,6,[35],en,0,0,20,
+290337,tt0022175,The Company's Mother,Die Mutter der Kompagnie,1931-10-22,1.0601,7.5,2,[35],de,0,0,84,"Münchner Lichtspielkunst, Allegro"
+89812,tt0021653,Mountains on Fire,Berge in Flammen,1931-09-27,1.2569,6.5,4,"[18, 10752]",de,0,0,98,Les Films Marcel Vandal et Charles Delac
+556750,tt0154895,Mr. Duke,Monsieur le duc,1931-02-27,1.0554,7.0,1,[35],fr,0,0,85,Pathé-Natan
+176008,tt0023526,Stranger in Town,Stranger in Town,1931-08-06,0.9918,5.0,2,[18],en,0,0,66,Warner Bros. Pictures
+422665,tt0022288,Pulling a Bone,Pulling a Bone,1931-01-10,0.8475,7.667,3,[35],en,0,0,10,Paramount Pictures
+473693,tt0150827,The Happy Ending,The Happy Ending,1931-10-01,0.7228,9.0,1,[18],en,0,0,72,Gaumont-British Picture Corporation
+476435,tt0022477,These Charming People,These Charming People,1931-07-23,0.9007,10.0,1,[18],en,0,0,82,Paramount British Pictures
+718523,tt0020790,Before the Jury,Corte d'Assise,1931-01-31,1.0177,10.0,1,"[18, 9648]",it,0,0,66,Cines
+243791,tt0021918,Gold Dust Gertie,Gold Dust Gertie,1931-06-27,0.932,6.0,2,[35],en,0,0,65,"The Vitaphone Corporation, Warner Bros. Pictures"
+352206,tt0022384,Silence,Silence,1931-08-29,0.9004,7.667,3,"[18, 80]",en,0,0,60,Paramount Pictures
+1434843,,Tanya at the Front,ტანია ფრონტზე,1931-07-16,1.1762,0.0,0,[18],ka,0,0,65,"JSC ""Sakhkinmretsvi"""
+769058,,"October 28, 1918 in Prague",28. říjen 1918 v Praze,1931-10-21,0.9162,0.0,0,[99],cs,0,0,0,A-B
+1142372,tt0022383,The Sign of the Wolf,The Sign of the Wolf,1931-05-01,1.1621,10.0,1,"[28, 37]",en,0,0,194,Metropolitan Pictures
+436652,tt0021638,The Ball,Le Bal,1931-09-11,1.0752,6.8,4,"[35, 18]",fr,0,0,75,Les Films Marcel Vandal et Charles Delac
+162716,tt0182855,Bric a Brac and Company,Bric-à-brac et compagnie,1931-04-14,1.0594,5.5,6,"[10749, 35]",fr,0,0,48,
+177304,tt0021661,The Big Shot,The Big Shot,1931-12-31,0.928,10.0,1,[35],en,0,0,66,RKO Pathé Pictures
+528982,tt0025304,Once I Loved a Girl in Vienna,In Wien hab' ich einmal ein Mädel geliebt,1931-04-05,0.9459,8.0,1,[10749],de,0,0,87,Hegewald Film
+725163,tt0286906,The Dogheads,Psohlavci,1931-09-18,0.8016,7.0,1,"[18, 36]",cs,0,0,0,A-B
+63787,tt0021763,Convicted,Convicted,1931-11-01,0.8674,5.0,6,"[18, 53, 9648]",en,0,0,63,Supreme Feature Films Company
+1471100,tt0022287,Pueblo Terror,Pueblo Terror,1931-04-15,0.9171,5.0,2,[37],en,0,0,59,West Coast Pictures
+235668,tt0164828,A Private Scandal,A Private Scandal,1931-12-30,0.9835,5.75,4,"[12, 80, 10749]",en,0,0,68,
+342059,tt0022025,Kihnu,Kihnu,1931-05-26,0.8546,8.0,1,[],en,0,0,0,
+134360,tt0022147,Mickey's Orphans,Mickey's Orphans,1931-12-09,1.1961,6.14,50,"[16, 35]",en,0,0,7,Walt Disney Productions
+128368,tt0021810,Working on the Douro River,"Douro, Faina Fluvial",1931-09-19,0.9666,7.063,40,[99],pt,0,0,20,
+1649903,tt0267889,The Ridin' Kid,The Ridin' Kid,1931-01-01,0.9815,10.0,1,"[18, 37]",en,0,0,50,G.A. Durlam Productions
+88270,tt0022048,The Lady and the Beard,淑女と髭,1931-02-07,0.9974,5.962,13,"[10749, 35]",ja,0,0,75,Shochiku
+291937,tt0025390,The Song of Life,Das Lied vom Leben,1931-04-24,0.8528,9.0,1,[18],de,0,0,65,
+470439,tt0166099,Bill's Legacy,Bill's Legacy,1931-11-01,0.7397,7.0,1,[35],en,0,0,57,Julius Hagen Productions
+632877,tt0022416,Soul of the Slums,Soul of the Slums,1931-11-15,1.1851,6.667,3,"[28, 80, 18]",en,0,0,60,Ralph M. Like Productions
+600450,tt0022081,The Lion and the Lamb,The Lion and the Lamb,1931-01-01,1.1581,7.0,1,"[18, 53]",en,0,0,75,Columbia Pictures
+967668,tt0432449,That's My Line,That's My Line,1931-07-13,0.9172,10.0,1,[35],en,0,0,20,RKO Pathé Pictures
+422691,tt0023294,Old Man Blues,Old Man Blues,1931-03-19,0.8781,5.667,3,"[10402, 10749]",en,0,0,10,Paramount Pictures
+1131311,tt0021788,The Outcasts,De utstötta,1931-01-31,1.2382,7.0,1,[18],sv,0,0,89,"AB Irefilm, Kommittén för Arbetslöshetsfilmen"
+556954,tt0166078,American Love,L'Amour à l'américaine,1931-12-24,1.1023,7.0,1,[35],fr,0,0,96,
+177320,tt0122805,Two Stars in the Milky Way,銀漢雙星,1931-03-14,1.0224,6.5,2,"[18, 10749]",xx,0,0,100,
+740481,tt0256208,The Avenger,Мститель,1931-12-31,1.0184,8.0,1,[18],ru,0,0,76,Lenfilm
+539775,tt0280401,"Farewell, friends",Adieu les copains,1931-03-14,0.8354,7.0,1,[],fr,0,0,60,
+177777,tt0022195,The Nevada Buckaroo,The Nevada Buckaroo,1931-07-28,0.8922,8.0,1,[37],en,0,0,53,Trem Carr Pictures
+465959,tt0132480,The Erl King,Le Roi des aulnes,1931-02-27,1.0661,6.833,6,"[18, 14]",fr,0,0,46,Les Artistes Réunis
+1706482,tt0022068,A Lenda de Miragaia,A Lenda de Miragaia,1931-01-06,0.9695,0.0,0,[16],pt,0,0,0,"Ulyssea Filme, Sociedade Universal de Superfilmes (SUS)"
+1408920,tt0022053,Lasca of the Rio Grande,Lasca of the Rio Grande,1931-12-01,1.0498,10.0,1,[37],en,0,0,60,Universal Pictures
+266269,tt0129185,Kriss,Kriss,1931-12-24,0.8856,6.5,2,"[14, 10749]",en,0,0,48,Andre Roosevelt and Armand Denis Productions
+769102,tt0277939,The settlement of the young dream,Osada mladých snů,1931-09-04,1.0521,7.0,1,[35],cs,0,0,0,"A-B, Starfilm"
+976343,tt4983538,Ship Ahoy,Ship Ahoy,1931-03-01,0.9776,0.0,0,[10402],en,0,0,9,Warner Bros. Pictures
+384473,tt0021959,High Stakes,High Stakes,1931-08-18,0.9675,3.75,4,[35],en,0,0,72,RKO Radio Pictures
+164272,tt0022437,Strictly Dishonorable,Strictly Dishonorable,1931-12-01,1.1498,5.417,6,"[18, 10749, 35]",en,0,0,91,Universal Pictures
+471593,tt0021762,Contraband Love,Contraband Love,1931-04-01,0.8814,10.0,1,[80],en,0,0,67,British Screenplays
+605899,tt0162767,Wild and Woolly,Wild and Woolly,1931-11-07,0.854,7.0,2,[99],en,0,0,9,
+1290716,,"Έτσι κάνεις, σαν αγαπήσεις","Έτσι κάνεις, σαν αγαπήσεις",1931-03-30,1.054,0.0,0,[18],el,0,0,0,
+314163,tt0152717,Svengarlic,Svengarlic,1931-08-03,1.0261,8.5,2,[16],en,0,0,8,
+1654179,tt0021948,Hell-Bent for Frisco,Hell-Bent for Frisco,1931-07-10,1.0221,9.0,1,"[28, 12, 18, 9648, 10749]",en,0,0,65,"George W. Weeks Productions, Sono Art-World Wide Pictures"
+556950,tt0023073,Jean of the Moon,Jean de la Lune,1931-02-27,1.0566,6.5,2,[35],fr,0,0,85,Les Productions Georges Marret
+322625,tt0021610,Annabelle's Affairs,Annabelle's Affairs,1931-06-14,0.8696,8.0,1,[10749],en,0,0,76,Fox Film Corporation
+409950,tt0141576,A Man's a Man,Mann ist Mann,1931-12-31,0.7882,6.4,5,[],de,0,0,52,
+342060,tt0022330,Ruhno,Ruhno,1931-05-26,1.1668,8.25,2,[99],et,0,0,17,Theodor Lutsu Filmiproduktsioon
+437779,tt0022361,The Private Secretary,La segretaria privata,1931-12-31,0.8794,6.5,2,[35],it,0,0,78,
+1327014,tt1268911,Excelsior,Himatschal - Der Thron der Götter,1931-03-10,0.8968,0.0,0,[99],de,0,0,82,Transocean-Film-Co.
+480808,tt0022592,Remember Their Faces,Запомните их лица,1931-05-14,0.9046,10.0,1,[18],ru,0,0,68,"GTK, Soyuzkino"
+202842,tt0022559,Wicked,Wicked,1931-10-04,0.9935,5.5,4,[18],en,0,0,57,Fox Film Corporation
+290974,tt0262797,Stormy Night,Stürmisch die Nacht,1931-04-04,1.0129,10.0,1,[18],de,0,0,0,Trianon-Film GmbH
+932382,tt1015385,Nani ga kanojo o koroshita ka,何が彼女を殺したか,1931-09-24,1.1292,0.0,0,[18],ja,0,0,0,Shinkô Kinema
+153444,tt0020814,David Golder,David Golder,1931-03-06,1.0203,6.471,17,[18],fr,0,0,86,Les Films Marcel Vandal et Charles Delac
+1327075,tt0262269,Der bebende Berg,Der bebende Berg,1931-11-17,0.9457,7.0,1,[18],de,0,0,100,Leo-Film AG
+187306,tt0166723,Men on the Offsides,Muži v offsidu,1931-09-11,0.8892,6.8,5,[35],cs,0,0,96,A-B
+474968,tt0022122,Many Waters,Many Waters,1931-11-01,0.9387,8.0,1,[10749],en,0,0,0,Associated Metropolitan
+301545,tt0022140,Men Behind Bars,Menschen hinter Gittern,1931-06-23,0.9111,6.333,3,[18],de,0,0,0,
+797684,tt3368190,Corianton: A Story of Unholy Love,Corianton: A Story of Unholy Love,1931-10-01,0.7984,0.0,0,"[10752, 10749, 36]",en,0,0,108,
+210217,tt0330416,"How I Play Golf, by Bobby Jones No. 8: 'The Brassie'","How I Play Golf, by Bobby Jones No. 8: 'The Brassie'",1931-08-01,1.0077,7.0,2,[99],en,0,0,9,
+983583,tt0246508,A College Racket,A College Racket,1931-06-14,0.9454,9.0,1,[35],en,0,0,20,Christie Film Company
+1695010,,The Front,Фронт,1931-01-01,1.0657,0.0,0,[18],ru,0,0,0,Ukrainfilm
+982211,tt0432697,"Love, Be with Humanity: Part 2",愛よ人類と共にあれ　後篇　米国篇,1931-04-17,1.0329,8.0,1,[],ja,0,0,80,"Shochiku, Shochiku Kinema (Kamata)"
+385987,tt0021796,The Devil Plays,The Devil Plays,1931-12-15,1.0211,4.615,13,"[9648, 10749]",en,0,0,63,Chesterfield Motion Pictures Corporation (I)
+188954,tt0022331,The Ruling Voice,The Ruling Voice,1931-09-10,1.2922,6.2,8,"[10749, 18, 80]",en,0,0,76,"First National Pictures, Warner Bros. Pictures"
+156319,tt0022185,The Murderer Dmitri Karamazov,Der Mörder Dimitri Karamasoff,1931-02-05,1.3435,6.222,9,[80],de,0,0,93,Terra-Filmkunst
+1250163,tt0265926,Ugubziara,უგუბზიარა,1931-03-08,1.4464,8.0,1,[18],ka,0,0,77,"JSC ""Sakhkinmretsvi"""
+321281,tt0171185,Heart of Paris,Cœur de Paris,1931-12-24,1.0149,8.0,1,[],fr,0,0,93,
+556943,tt0202172,Checkmate,Échec et mat,1931-08-21,0.9129,6.5,2,[53],fr,0,0,75,Pathé-Natan
+162593,tt0021871,Fishin' Around,Fishin' Around,1931-09-14,0.993,6.327,26,"[16, 35]",en,0,0,7,Walt Disney Productions
+124848,tt0023820,Blue of the Night,Blue of the Night,1931-09-13,0.9883,5.8,5,"[35, 10402]",en,0,0,15,Mack Sennett Comedies
+1239040,tt0194195,"No, No, Lady","No, No, Lady",1931-01-04,0.8599,10.0,1,[35],en,0,0,20,Mack Sennett Comedies
+80909,tt0022187,One Night at the Grand Hotel,Eine Nacht im Grandhotel,1931-12-08,0.988,7.75,2,[18],de,0,0,91,
+262745,tt0022215,Alone,Одна,1931-10-09,0.8159,5.5,12,[18],ru,0,0,90,Lenfilm
+41062,tt0021985,"Hyppolit, the Butler",Hyppolit a lakáj,1931-11-27,1.1596,7.417,18,"[35, 10749]",hu,0,0,72,"Sonor Film, Kovács Emil és Társa"
+660750,tt0022218,Oklahoma Jim,Oklahoma Jim,1931-10-10,0.8791,9.0,1,[],en,0,0,53,Monogram Pictures
+505092,tt0258131,Madame Bluebeard,Das Schicksal einer schönen Frau,1931-12-31,1.0312,8.0,1,"[35, 18]",de,0,0,70,Conrad Wiene Filmproduktion
+476827,tt0168261,The Wrong Mr. Perkins,The Wrong Mr. Perkins,1931-12-31,0.851,7.0,1,[35],en,0,0,38,Starcraft
+600455,tt0022446,Subway Express,Subway Express,1931-05-01,1.0213,10.0,1,"[12, 80, 18]",en,0,0,72,Columbia Pictures
+610773,tt0022230,One More Chance,One More Chance,1931-11-15,0.826,7.0,2,"[10402, 35]",en,0,0,20,Mack Sennett Comedies
+122434,tt0022552,The White Ecstasy,Der weiße Rausch,1931-12-10,0.8415,5.583,6,[35],de,0,0,70,Sokal-Film GmbH
+506537,tt0022349,Shooting festival in Schilda,Schützenfest in Schilda,1931-10-18,1.0036,10.0,1,[35],de,0,0,0,
+288478,tt0209059,Every Woman Has Something,Jede Frau hat etwas,1931-03-20,0.8207,9.0,1,[35],de,0,0,85,
+162737,tt0022225,"Once Over, Light","Once Over, Light",1931-05-22,0.9128,8.0,2,[35],en,0,0,10,
+144808,tt0021802,Dizzy Red Riding-Hood,Dizzy Red Riding-Hood,1931-12-12,0.9598,6.525,20,"[35, 16]",en,0,0,6,Fleischer Studios
+48735,tt0023300,On the Loose,On the Loose,1931-12-26,0.92,6.889,18,[35],en,0,0,20,Hal Roach Studios
+557015,tt0188868,My aunt from Honfleur,Ma tante d'Honfleur,1931-10-26,0.8476,10.0,1,[],fr,0,0,85,
+534969,tt0021740,Children of Dreams,Children of Dreams,1931-06-25,1.0411,7.0,1,[10402],en,0,0,78,Warner Bros. Pictures
+1075708,tt0021737,Black Skin,Чёрная кожа,1931-12-01,1.025,7.667,3,[18],ru,0,0,68,Ukrainfilm
+1447170,,Hegemon,Гегемон,1931-01-29,1.0282,0.0,0,[],uk,0,0,84,Ukrainfilm
+321282,tt0197479,The crazy adventure,La folle aventure,1931-03-13,0.9353,9.0,1,[80],fr,0,0,103,"Carl Froelich-Film GmbH (I), Films P.J. de Venloo"
+162776,tt0021794,The Delivery Boy,The Delivery Boy,1931-06-06,0.9895,5.9,25,"[16, 10402, 35]",en,0,0,8,Walt Disney Productions
+967945,tt0242988,Up Pops the Duke,Up Pops the Duke,1931-09-20,1.2723,8.0,1,[35],en,0,0,20,Jack White
+470302,tt0759487,Aroma of the South Seas,Aroma of the South Seas,1931-02-05,1.0199,0.0,0,[35],en,0,0,38,Gainsborough Pictures
+156393,tt0022514,The Two Gun Man,The Two Gun Man,1931-05-15,1.0267,7.0,3,[37],en,0,0,58,Tiffany Productions
+477149,tt0021984,Hush Money,Hush Money,1931-07-05,0.78,10.0,1,"[35, 18]",en,0,0,68,Fox Film Corporation
+287480,tt0021721,Catch-As Catch-Can,Catch-As Catch-Can,1931-08-22,1.0097,3.333,3,[35],en,0,0,20,Hal Roach Studios
+342085,tt0131430,Hot News Margie,Hot News Margie,1931-11-27,0.8974,6.667,3,[35],en,0,0,7,"The Vitaphone Corporation, Warner Bros. Pictures"
+288464,tt0021817,Three Days of Love,Drei Tage Liebe,1931-02-18,0.9671,6.0,5,[18],de,0,0,92,
+728333,tt0021949,Hell Bound,Hell Bound,1931-05-01,0.9933,7.0,1,"[80, 18]",en,0,0,81,James Cruze Productions
+556673,tt0474544,Lovers of Vienna,Amours viennoises,1931-01-02,0.7834,8.0,1,"[35, 18]",fr,0,0,72,"Roland-Film, Gaumont"
+600464,tt0021693,Branded,Branded,1931-09-01,0.8804,6.5,2,[37],en,0,0,61,Columbia Pictures
+283549,tt0021982,The Hurricane Horseman,The Hurricane Horseman,1931-10-10,0.9734,9.0,1,[37],en,0,0,59,Willis Kent Productions
+820550,tt0022313,Riders of the North,Riders of the North,1931-04-05,0.8561,7.0,2,"[10749, 18, 37]",en,0,0,59,G.A. Durlam Productions
+876915,tt0451958,The Magnificent Wanderers,Les vagabonds magnifiques,1931-08-21,0.9222,8.0,1,[18],fr,0,0,84,
+293911,tt0023009,Excursion into Life,Ausflug ins Leben,1931-09-30,0.8638,5.75,4,[35],de,0,0,86,Sascha-Film
+915333,tt1846664,Melati van Agam (I and II),Melati Van Agam (I dan II),1931-12-16,1.1155,0.0,0,"[18, 10749]",xx,0,0,0,Tan's Film
+778969,tt0134704,You Have to Marry the Prince,Hay que casar al príncipe,1931-07-24,0.7917,9.0,1,[35],es,0,0,73,Fox Film Corporation
+97327,tt0022059,Laughing Sinners,Laughing Sinners,1931-05-30,0.9121,5.286,14,"[18, 10749]",en,338000,765000,72,Metro-Goldwyn-Mayer
+127082,tt0022223,Baby's Laxative,On purge bébé,1931-06-21,1.1992,5.721,34,[35],fr,0,0,56,
+778754,tt0132903,Do You Know Your Wife?,¿Conoces a tu mujer?,1931-09-11,1.0313,10.0,1,[35],es,0,0,76,Fox Film Corporation
+175959,tt0021376,The Sin Ship,The Sin Ship,1931-04-18,0.8395,5.8,6,[18],en,0,0,65,RKO Radio Pictures
+401194,tt0021898,The Gang Buster,The Gang Buster,1931-01-17,0.9114,6.143,7,"[35, 10749, 80]",en,0,0,65,Paramount Pictures
+104456,tt0021967,Homicide Squad,Homicide Squad,1931-08-01,0.904,8.0,1,"[80, 18]",en,0,0,70,Universal Pictures
+402315,tt0023304,One Man Law,One Man Law,1931-12-04,0.9696,6.333,3,[37],en,0,0,63,Columbia Pictures
+566889,tt2095774,Sport Slants #1,Sport Slants #1,1931-06-14,0.9257,6.0,1,[99],en,0,0,0,
+191389,tt0021941,Hasty Marriage,Hasty Marriage,1931-12-16,0.9992,7.7,3,[35],en,0,0,21,Hal Roach Studios
+430418,tt0021651,The Beloved Bachelor,The Beloved Bachelor,1931-10-23,0.9915,10.0,1,"[18, 10751, 10749]",en,0,0,72,Paramount Pictures
+1473852,tt0021945,Headin' for Trouble,Headin' for Trouble,1931-09-22,1.0149,8.0,1,[37],en,0,0,60,Burton King Productions
+940548,tt0022039,We must have love,Kärlek måste vi ha,1931-01-16,0.9909,9.0,1,[],sv,0,0,81,
+230571,tt0021973,The Hot Heiress,The Hot Heiress,1931-03-28,0.9426,6.25,4,[10749],en,0,0,79,First National Pictures
+887705,tt0022393,Ship Ahoy!,Skepp ohoj!,1931-12-26,0.9195,9.0,1,[35],sv,0,0,82,Film AB Minerva
+156405,tt0142340,Grief Street,Grief Street,1931-10-01,0.8338,4.4,13,"[80, 9648, 10749]",en,0,0,64,Chesterfield Motion Pictures Corporation
+1522066,,Um Bravo no Nordeste,Um Bravo no Nordeste,1931-05-08,0.8032,0.0,0,"[18, 37]",pt,0,0,0,
+389610,tt0132300,Mamsell Nitouche,Mamsell Nitouche,1931-08-26,0.899,10.0,1,[18],de,0,0,76,"Ondra-Lamac-Film, Vandor Film"
+328766,tt0021947,Heaven on Earth,Heaven on Earth,1931-11-27,0.8478,5.333,3,[18],en,0,0,77,Universal Pictures
+546166,tt0150135,Circus Time,Circus Time,1931-01-25,0.9256,9.0,1,"[35, 16]",en,0,0,5,"Winkler Pictures, Screen Gems"
+425095,tt0022055,The Last Parade,The Last Parade,1931-01-31,1.0794,9.0,1,"[28, 18, 10752]",en,0,0,82,Columbia Pictures
+473363,tt0021905,A Gentleman of Paris,A Gentleman of Paris,1931-12-04,0.7948,4.25,4,"[80, 18]",en,0,0,78,Gaumont-British Picture Corporation
+247983,tt0214442,The African Dodger,The African Dodger,1931-05-04,0.8761,5.333,3,[35],en,0,0,10,Paramount Pictures
+556995,tt0193842,The tough PTT,Le costaud des PTT,1931-10-16,1.2179,9.0,1,[],fr,0,0,80,
+339068,tt5131546,Shining Love,かがやく愛,1931-05-07,0.9334,0.0,0,[18],ja,0,0,38,
+828173,tt0156767,The Man They Couldn't Arrest,The Man They Couldn't Arrest,1931-07-24,0.8901,9.0,1,"[80, 18]",en,0,0,72,Gainsborough Pictures
+942351,tt0242624,The Lure of Hollywood,The Lure of Hollywood,1931-07-05,1.0553,4.0,3,[35],en,0,0,20,Educational Pictures
+1110291,tt0022168,Mr. Gallagher and Mr. Shean,Mr. Gallagher and Mr. Shean,1931-08-29,1.1471,10.0,1,"[16, 35, 10402]",en,0,0,6,Fleischer Studios
+284225,tt0313191,The All-American Kickback,The All-American Kickback,1931-11-29,0.9651,10.0,1,[35],en,0,0,20,Mack Sennett Comedies
+725313,tt0021699,Scattered Pages,Brokiga blad,1931-01-01,0.9878,9.0,1,[35],sv,0,0,98,
+247609,tt0021775,Daddy Long Legs,Daddy Long Legs,1931-06-05,0.9334,4.7,5,"[35, 10749]",en,0,0,80,Fox Film Corporation
+621660,tt0166235,Career of Pavel Camrda,Kariéra Pavla Čamrdy,1931-12-25,1.1113,10.0,1,[35],cs,0,0,93,Elektafilm
+922831,tt0022217,Oh! Oh! Cleopatra,Oh! Oh! Cleopatra,1931-08-17,1.0218,3.5,4,[35],en,0,0,18,"Masquers Club of Hollywood, RKO Pathé Pictures"
+428971,tt0021854,Father's Son,Father's Son,1931-03-07,0.9313,9.0,1,[18],en,0,0,76,First National Pictures
+448736,tt0132672,Aatamin puvussa ja vähän Eevankin,Aatamin puvussa ja vähän Eevankin,1931-02-02,0.9189,4.25,4,[35],fi,0,0,104,Suomi-Filmi
+156417,tt0021683,Border Law,Border Law,1931-10-12,0.9026,6.0,4,"[35, 37, 10749, 18]",en,0,0,63,Columbia Pictures
+414516,tt0021180,Next Door Neighbors,Next Door Neighbors,1931-01-28,0.8249,10.0,1,[],en,0,0,22,
+339391,tt0021629,A Crafty Youth,Ein ausgekochter Junge,1931-10-23,1.0141,8.0,2,[35],de,0,0,86,Engels & Schmidt Tonfilm GmbH
+364885,tt0832857,Blondes Prefer Bonds,Blondes Prefer Bonds,1931-05-14,1.041,0.0,0,[35],en,0,0,21,Larry Darmour Productions
+97024,tt0022117,The Man in Possession,The Man in Possession,1931-07-04,1.5103,6.944,9,"[35, 10749]",en,0,0,84,Metro-Goldwyn-Mayer
+534071,tt0021777,Damaged Love,Damaged Love,1931-01-24,0.9549,8.0,1,"[18, 10749]",xx,0,0,69,Superior Talking Pictures
+940559,tt0022186,The Night of the Decision,Die Nacht der Entscheidung,1931-09-17,0.9709,7.0,1,"[18, 10749]",de,0,0,76,Les Studios Paramount
+609756,tt0406525,Alma de América,Alma de América,1931-12-31,0.9974,6.25,4,"[99, 18]",es,0,0,85,La Mexicana
+534960,tt0021728,Woman Hungry,Woman Hungry,1931-04-04,1.0157,10.0,1,"[37, 10749]",en,0,0,65,First National Pictures
+342062,tt1829043,The Mighty Conqueror,The Mighty Conqueror,1931-05-26,1.0315,6.0,2,[],en,0,0,0,
+162564,tt0021663,Bimbo's Express,Bimbo's Express,1931-08-21,0.8683,5.65,10,"[35, 16]",en,0,0,6,Fleischer Studios
+284402,tt0022388,The Single Sin,The Single Sin,1931-02-23,0.9065,7.0,1,[35],en,0,0,90,Tiffany Productions
+53797,tt0022000,Indiscreet,Indiscreet,1931-04-25,1.0572,6.107,14,"[18, 10749, 35]",en,0,0,92,"Feature Productions, Joseph M. Schenck Productions"
+720564,tt0206267,Somersault,Salto Mortale,1931-05-29,0.9863,10.0,1,[],fr,0,0,89,
+445045,,"Voice of Hollywood (Series 2, No. 3)","Voice of Hollywood (Series 2, No. 3)",1931-12-31,1.2583,0.0,0,[99],en,0,0,8,Tiffany Productions
+186449,tt0142386,The Hunter,The Hunter,1931-10-11,0.8814,6.833,3,[16],en,0,0,6,Walter Lantz Productions
+556727,tt0177982,The Malay Dagger,Le poignard malais,1931-01-30,0.9316,9.0,1,[],fr,0,0,0,

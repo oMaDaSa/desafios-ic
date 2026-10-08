@@ -1,0 +1,49 @@
+{
+  "motivation": "Usuário pediu redução de MAE e tratamento dos metadados disponíveis",
+  "original_validation_mae": 0.5619986852010092,
+  "metric": "MAE no último passo; menor é melhor",
+  "test_policy": "Não reavaliar 2023–2025; exposto na versão anterior. Melhorias medidas na validação, sem novo teste intacto.",
+  "controls": {
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.0031622776601683794,
+      "schedule": "constant",
+      "seed": 17,
+      "steps": 2400,
+      "batch_size": 128,
+      "log_every": 20,
+      "weight_decay": 0.01,
+      "clip_norm": 5.0,
+      "aux_lr": 0.001,
+      "warmup_fraction": 0.1,
+      "min_lr_factor": 0.01
+    },
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "validation_years": [
+      2021,
+      2022
+    ],
+    "validation_min_votes": 10
+  },
+  "numeric_sequence": [
+    "base",
+    "runtime com mediana + log1p + z + ausência",
+    "runtime e budget com o mesmo tratamento"
+  ],
+  "credits": "Testar estúdios, diretores e elenco separadamente sobre a representação numérica selecionada; combinar apenas blocos cujo ganho supere desvio pareado",
+  "vocab_limits": {
+    "production_companies": 64,
+    "director": 64,
+    "cast": 128
+  },
+  "credit_min_df": 20,
+  "vote_sensitivity": ">=50 apenas no treino; avaliar nos mesmos 1274 filmes >=10 votos; não escolher universo mais fácil de validação",
+  "selection": "menor média; escolher menor dimensão entre receitas a até um desvio pareado da melhor",
+  "secondary_window": "base e representação selecionada: treino até 2018 / validação 2019–2020; sem buscar alternativas nessa janela",
+  "finish": "congelar atributos, repetir protocolo D3 com todos os otimizadores/grades/agendas/sementes no novo tensor; não abrir teste",
+  "preparation_code_sha256": "371618375031367787eacebb349e861060ab2ef92e57fe1616fcb00f3f13707b"
+}

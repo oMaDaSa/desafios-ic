@@ -1,0 +1,17 @@
+# Segredos locais (incluindo o token usado pelos scripts do TMDB)
+.env
+.env.*
+!.env.example
+
+# Ferramentas instaladas para uso local
+.tools/
+
+# Caches Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Datasets baixados automaticamente para os desafios de imagem
+/dados/
+/desafio_2/dados/
+/desafio_2/desafio2/dados/

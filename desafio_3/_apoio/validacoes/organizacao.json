@@ -1,0 +1,77 @@
+{
+  "arquivos_movidos": 709,
+  "arquivos_preservados_byte_a_byte": 694,
+  "arquivos_com_caminhos_ou_links_adaptados": [
+    "02_apresentacao/apresentacao_desafio3.html",
+    "01_estudo/guia_desafio3.html",
+    "_apoio/historico/documentos/rodada_inicial/apresentacao_desafio3.html",
+    "_apoio/historico/documentos/rodada_inicial/guia_desafio3.html",
+    "03_codigo/melhorar_dados.py",
+    "_apoio/gerar_materiais.py",
+    "03_codigo/treino.py",
+    "_apoio/verificar.py",
+    "_apoio/verificar_melhoria.py",
+    "02_apresentacao/slide.pdf",
+    "_apoio/recursos/ablacoes_slide.svg",
+    "_apoio/historico/documentos/rodada_tratada/apresentacao_desafio3.html",
+    "_apoio/historico/documentos/rodada_tratada/guia_tratamento.html",
+    "_apoio/templates/apresentacao.html",
+    "_apoio/templates/guia.html"
+  ],
+  "todos_os_resultados_modelos_dados_e_zips_anteriores_inalterados": true,
+  "funcoes_numericas_e_preparacao_identicas": true,
+  "links_locais_conferidos": 444,
+  "links_quebrados": [],
+  "pasta_temporaria_revisao": "C:\\Users\\matheus\\AppData\\Local\\Temp\\ic-d3-organizacao-bgxymclk",
+  "html_layouts": [
+    {
+      "pagina": "guia_desafio3.html",
+      "largura": 1600,
+      "body": 1600,
+      "width": 1600,
+      "images": true
+    },
+    {
+      "pagina": "guia_desafio3.html",
+      "largura": 390,
+      "body": 390,
+      "width": 390,
+      "images": true
+    },
+    {
+      "pagina": "apresentacao_desafio3.html",
+      "largura": 1600,
+      "body": 1600,
+      "width": 1600,
+      "images": true
+    },
+    {
+      "pagina": "apresentacao_desafio3.html",
+      "largura": 390,
+      "body": 390,
+      "width": 390,
+      "images": true
+    }
+  ],
+  "javascript_sem_erros": true,
+  "paginas_pdf": {
+    "02_apresentacao/slide.pdf": 1,
+    "04_resultados/painel.pdf": 10
+  },
+  "reproducao_zip": {
+    "original_config": "C:\\Users\\matheus\\AppData\\Local\\Temp\\ic-d3-organizacao-bgxymclk\\desafio3\\logs\\final\\confirm_adamw_warmup_cosine_s17\\config.json",
+    "codigo_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc",
+    "dataset_sha256": "7d1c97ba8657b3e1041094596decca605e0711c4ebd3aa4bbcea500cb6fe0f2d",
+    "curvas_identicas_byte_a_byte": true,
+    "metricas_identicas": true,
+    "inicializacao_identica": true,
+    "lotes_identicos": true,
+    "teste_reavaliado": false
+  },
+  "pesos_reproduzidos_identicos": true,
+  "zip_126_linhas_com_dados_codigo_e_configuracao_validos": true,
+  "status": "passed",
+  "links_readmes_conferidos": 46,
+  "comandos_e_caminhos_do_indice_no_workspace_conferidos": 126,
+  "revisao_visual_html_e_slide_pdf": "Conferidos nas imagens temporarias; conteudo visivel, grafico legivel e slide de uma pagina."
+}

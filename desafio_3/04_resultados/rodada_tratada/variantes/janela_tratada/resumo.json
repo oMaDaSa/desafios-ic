@@ -1,0 +1,25 @@
+{
+  "name": "janela_tratada",
+  "numeric": [
+    "runtime"
+  ],
+  "credits": [],
+  "train_votes": 10,
+  "window": "2019_2020",
+  "n_features": 44,
+  "n_train": 34348,
+  "n_val": 1179,
+  "values": [
+    0.5620551705360413,
+    0.5751977562904358,
+    0.5949270725250244
+  ],
+  "mean": 0.5773933331171671,
+  "std": 0.016545570503759866,
+  "folder": "melhoria_dados/variantes/janela_tratada",
+  "run_ids": [
+    "janela_tratada_s17",
+    "janela_tratada_s29",
+    "janela_tratada_s43"
+  ]
+}

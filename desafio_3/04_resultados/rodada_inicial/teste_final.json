@@ -1,0 +1,17 @@
+{
+  "run_id": "confirm_adamw_constant_s17",
+  "recipe_sha256": "22d3a29d2d2499c92015ab9b327a10499d7388b77c5438919b2c034401f20818",
+  "n": 2034,
+  "model": {
+    "mse": 0.49888432025909424,
+    "mae": 0.552268922328949,
+    "rmse": 0.7063174247741699
+  },
+  "constant_train_median": {
+    "mae": 0.6621991991996765,
+    "rmse": 0.838154673576355
+  },
+  "constant_value": 6.273,
+  "prediction_min": 4.873106002807617,
+  "prediction_max": 7.905094623565674
+}

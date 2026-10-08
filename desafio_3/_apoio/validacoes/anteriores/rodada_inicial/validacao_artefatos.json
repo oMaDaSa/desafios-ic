@@ -1,0 +1,59 @@
+{
+  "pdf": {
+    "painel.pdf": {
+      "pages": 8,
+      "out_of_page_text": []
+    },
+    "slide.pdf": {
+      "pages": 1,
+      "out_of_page_text": []
+    }
+  },
+  "html": [
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "Guia D3 — TMDB, treino e evidência"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "Apresentação D3 — fala de 3 minutos"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "Guia D3 — TMDB, treino e evidência"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "Apresentação D3 — fala de 3 minutos"
+    }
+  ],
+  "broken_local_links": [],
+  "protocol_checked": {
+    "run_count": 51,
+    "optimizers": 5,
+    "lr_counts": {
+      "adam": 6,
+      "adamw": 5,
+      "muon": 5,
+      "nesterov": 6,
+      "sgd": 6
+    },
+    "schedule_runs": 8,
+    "confirmation_runs": 9,
+    "baseline_runs": 3,
+    "replay_exact": true,
+    "test_recipe_hash_unchanged": true
+  },
+  "pdf_sha256": {
+    "slide.pdf": "ce61af00771ce49a859ed85af63b3189ca104870a76145ca1c78ad66bf15360a",
+    "painel.pdf": "242a538a68e64a01ecfa05606e9a87832e3aa56a4daedfb552ed91c02c914ea9"
+  }
+}

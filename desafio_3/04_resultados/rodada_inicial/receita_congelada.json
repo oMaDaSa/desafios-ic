@@ -1,0 +1,89 @@
+{
+  "confirmation": [
+    {
+      "optimizer": "adamw",
+      "schedule": "step",
+      "mean": 0.5596623222033182,
+      "std": 0.006093838194050561,
+      "values": [
+        0.5542942881584167,
+        0.5662862658500671,
+        0.558406412601471
+      ],
+      "run_ids": [
+        "confirm_adamw_step_s17",
+        "confirm_adamw_step_s29",
+        "confirm_adamw_step_s43"
+      ]
+    },
+    {
+      "optimizer": "adamw",
+      "schedule": "constant",
+      "mean": 0.5619986852010092,
+      "std": 0.011688540859187363,
+      "values": [
+        0.5485048294067383,
+        0.5689882636070251,
+        0.5685029625892639
+      ],
+      "run_ids": [
+        "confirm_adamw_constant_s17",
+        "confirm_adamw_constant_s29",
+        "confirm_adamw_constant_s43"
+      ]
+    },
+    {
+      "optimizer": "muon",
+      "schedule": "warmup_cosine",
+      "mean": 0.5668418606122335,
+      "std": 0.002179285573192533,
+      "values": [
+        0.5692675113677979,
+        0.566209077835083,
+        0.5650489926338196
+      ],
+      "run_ids": [
+        "confirm_muon_warmup_cosine_s17",
+        "confirm_muon_warmup_cosine_s29",
+        "confirm_muon_warmup_cosine_s43"
+      ]
+    }
+  ],
+  "selected": {
+    "optimizer": "adamw",
+    "schedule": "constant",
+    "mean": 0.5619986852010092,
+    "std": 0.011688540859187363,
+    "values": [
+      0.5485048294067383,
+      0.5689882636070251,
+      0.5685029625892639
+    ],
+    "run_ids": [
+      "confirm_adamw_constant_s17",
+      "confirm_adamw_constant_s29",
+      "confirm_adamw_constant_s43"
+    ]
+  },
+  "lowest_mean": {
+    "optimizer": "adamw",
+    "schedule": "step",
+    "mean": 0.5596623222033182,
+    "std": 0.006093838194050561,
+    "values": [
+      0.5542942881584167,
+      0.5662862658500671,
+      0.558406412601471
+    ],
+    "run_ids": [
+      "confirm_adamw_step_s17",
+      "confirm_adamw_step_s29",
+      "confirm_adamw_step_s43"
+    ]
+  },
+  "tie_rule": "diferença média <= desvio amostral das diferenças pareadas; heuristicamente indistinguíveis com 3 sementes",
+  "test_run_id": "confirm_adamw_constant_s17",
+  "test_seed_predefined": 17,
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "training_source_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc"
+}

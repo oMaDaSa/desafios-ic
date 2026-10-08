@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "new_runs_verified": 75,
+  "raw_csv_hashes_unchanged": true,
+  "no_original_test_ids_in_new_tensors": true,
+  "transform_fit_train_only": true,
+  "features_invariant_to_target_votes_revenue_popularity": true,
+  "norms_schedules_metrics_verified": true,
+  "full_new_optimizer_protocol": true,
+  "original_recipe_hash_matches_original_test_receipt": true,
+  "new_test_2026_plan_recipe_hashes_verified": true,
+  "new_test_2026_ids_disjoint_from_all_prior_splits": true,
+  "new_test_2026_metrics_recomputed_from_saved_predictions": true,
+  "new_test_inference_repeated": false
+}

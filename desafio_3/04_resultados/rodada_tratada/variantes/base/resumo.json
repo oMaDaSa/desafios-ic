@@ -1,0 +1,23 @@
+{
+  "name": "base",
+  "numeric": [],
+  "credits": [],
+  "train_votes": 10,
+  "window": "2021_2022",
+  "n_features": 43,
+  "n_train": 35527,
+  "n_val": 1274,
+  "values": [
+    0.5485048294067383,
+    0.5689882636070251,
+    0.5685029625892639
+  ],
+  "mean": 0.5619986852010092,
+  "std": 0.011688540859187363,
+  "folder": "melhoria_dados/variantes/base",
+  "run_ids": [
+    "base_s17",
+    "base_s29",
+    "base_s43"
+  ]
+}

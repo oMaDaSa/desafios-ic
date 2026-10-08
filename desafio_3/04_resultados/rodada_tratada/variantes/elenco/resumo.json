@@ -1,0 +1,27 @@
+{
+  "name": "elenco",
+  "numeric": [
+    "runtime"
+  ],
+  "credits": [
+    "cast"
+  ],
+  "train_votes": 10,
+  "window": "2021_2022",
+  "n_features": 175,
+  "n_train": 35527,
+  "n_val": 1274,
+  "values": [
+    0.5240873694419861,
+    0.5452151298522949,
+    0.5305569171905518
+  ],
+  "mean": 0.533286472161611,
+  "std": 0.010825128994329754,
+  "folder": "melhoria_dados/variantes/elenco",
+  "run_ids": [
+    "elenco_s17",
+    "elenco_s29",
+    "elenco_s43"
+  ]
+}

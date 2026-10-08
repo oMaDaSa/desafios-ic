@@ -1,0 +1,122 @@
+{
+  "pdf": {
+    "painel.pdf": {
+      "pages": 10,
+      "out_of_page_text": [],
+      "sha256": "5dafdd3f06c420954735d542ff46ce3eabf382d6ebc9db9bb7747795cac397cb"
+    },
+    "slide.pdf": {
+      "pages": 1,
+      "out_of_page_text": [],
+      "sha256": "92c0de7816c66162bb8811134ff479b91aa89327eead3571dfe6a651c7c3dda4"
+    }
+  },
+  "html": [
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "D3 — tratamento dos dados: ganho e limites",
+      "path": "desafio_3/desafio3/melhoria_dados/guia_tratamento.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "D3 — apresentação da melhoria dos dados",
+      "path": "desafio_3/desafio3/melhoria_dados/apresentacao_desafio3.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "Guia D3 — TMDB, treino e evidência",
+      "path": "desafio_3/desafio3/guia_desafio3.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "Apresentação D3 — fala de 3 minutos",
+      "path": "desafio_3/desafio3/apresentacao_desafio3.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "title": "Histórico do projeto TMDB — IC",
+      "path": "historico_projeto_tmdb.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "D3 — tratamento dos dados: ganho e limites",
+      "path": "desafio_3/desafio3/melhoria_dados/guia_tratamento.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "D3 — apresentação da melhoria dos dados",
+      "path": "desafio_3/desafio3/melhoria_dados/apresentacao_desafio3.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "Guia D3 — TMDB, treino e evidência",
+      "path": "desafio_3/desafio3/guia_desafio3.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "Apresentação D3 — fala de 3 minutos",
+      "path": "desafio_3/desafio3/apresentacao_desafio3.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "title": "Histórico do projeto TMDB — IC",
+      "path": "historico_projeto_tmdb.html"
+    }
+  ],
+  "broken_local_links": [],
+  "local_link_count": 295,
+  "status": "passed",
+  "visual_review": {
+    "pdf_pages_reviewed": {
+      "painel.pdf": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "slide.pdf": [
+        1
+      ]
+    },
+    "html_samples_reviewed": [
+      "guia_tratamento.html at 390px",
+      "apresentacao_desafio3.html at 1280px"
+    ],
+    "legible_without_clipped_text": true
+  },
+  "initial_archive_comparison": {
+    "only_changes_to_existing_submission_files": [
+      "ic/desafio_3/desafio3/apresentacao_desafio3.html",
+      "ic/desafio_3/desafio3/guia_desafio3.html",
+      "ic/desafio_3/desafio3/README.md"
+    ],
+    "all_initial_logs_models_data_test_receipt_and_training_source_unchanged": true,
+    "initial_archive_sha256": "cf1b6e17838edfb1c6b2209399a77ce830068b6e4d05ceb7dadcfa9a0b661110"
+  }
+}

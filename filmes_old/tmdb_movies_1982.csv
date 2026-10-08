@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+687259,,Ghost Stories,镜花风月三之螺女挑情,1982-01-01,32.8231,6.2,2,[27],zh,0,0,80,
+78,tt0083658,Blade Runner,Blade Runner,1982-06-25,29.0728,7.936,15404,"[878, 18, 53]",en,28000000,41722424,118,"Shaw Brothers, The Ladd Company, Warner Bros. Pictures"
+1368,tt0083944,First Blood,First Blood,1982-10-22,22.3349,7.52,7093,"[28, 53, 18]",en,15000000,125212904,93,"Carolco Pictures, Anabasis, Elcajo Productions"
+1091,tt0084787,The Thing,The Thing,1982-06-25,20.0285,8.074,8252,"[27, 9648, 878]",en,15000000,19629760,109,"Universal Pictures, The Turman-Foster Company"
+601,tt0083866,E.T. the Extra-Terrestrial,E.T. the Extra-Terrestrial,1982-06-11,18.7879,7.518,12260,"[12, 878, 10751]",en,10500000,797307407,115,"Universal Pictures, Amblin Entertainment"
+9387,tt0082198,Conan the Barbarian,Conan the Barbarian,1982-03-16,13.5723,6.805,2923,"[12, 14, 28]",en,20000000,68851475,130,"The De Laurentiis Company, Pressman Film"
+56793,tt0084880,Long Live the Seal,W la foca,1982-03-28,11.8616,6.476,41,[35],it,0,0,92,Cinemaster
+1371,tt0084602,Rocky III,Rocky III,1982-05-28,10.1577,6.911,4640,"[18, 28]",en,17000000,125052898,100,"United Artists, Metro-Goldwyn-Mayer, Winkler Films"
+609,tt0084516,Poltergeist,Poltergeist,1982-06-04,9.5265,7.163,3453,[27],en,10700000,121733131,114,"Metro-Goldwyn-Mayer, SLM Production Group"
+97,tt0084827,Tron,Tron,1982-07-09,9.0669,6.626,2861,"[878, 28, 12]",en,17000000,33002371,96,"Lisberger/Kushner Productions, Walt Disney Productions"
+154,tt0084726,Star Trek II: The Wrath of Khan,Star Trek II: The Wrath of Khan,1982-06-04,9.0179,7.5,2214,"[28, 12, 878, 53]",en,12000000,96594943,113,Paramount Pictures
+150,tt0083511,48 Hrs.,48 Hrs.,1982-12-07,8.4161,6.675,1786,"[80, 28, 35]",en,12000000,78868508,96,"Paramount Pictures, Lawrence Gordon Productions, Silver Pictures"
+262,tt0085794,The King of Comedy,The King of Comedy,1982-12-18,7.3578,7.773,2661,"[18, 35]",en,19000000,2536000,109,Embassy International Pictures
+6217,tt0083722,Cat People,Cat People,1982-04-02,7.3103,6.053,590,"[14, 27]",en,12500000,21000000,118,"Universal Pictures, RKO Pictures, Charles Fries Productions"
+11639,tt0083791,The Dark Crystal,The Dark Crystal,1982-12-17,7.1591,7.16,1308,"[12, 10751, 14]",en,15000000,44626631,93,"ITC Entertainment, Henson Associates"
+783,tt0083987,Gandhi,Gandhi,1982-12-01,7.1496,7.555,2568,"[18, 36]",en,22000000,77737889,192,"Goldcrest Films International, Indo-British, International Film Investors, National Film Development Corporation of India"
+415541,tt0084326,My Pussy is the Best,Mi conejo es el mejor,1982-10-10,6.9482,5.0,10,"[35, 18]",es,0,0,90,Diasa P.C.
+13342,tt0083929,Fast Times at Ridgemont High,Fast Times at Ridgemont High,1982-08-13,6.9457,6.795,1414,"[35, 10749, 18]",en,4500000,27100000,90,"Refugee Films, Universal Pictures"
+2665,tt0083530,Airplane II: The Sequel,Airplane II: The Sequel,1982-12-10,6.8285,6.082,1307,[35],en,15000000,27150534,84,Paramount Pictures
+9037,tt0084021,Grease 2,Grease 2,1982-06-11,6.7495,5.256,759,"[35, 10402, 10749]",en,13200000,15172313,115,"Paramount Pictures, Fine Arts Films, Robert Stigwood Organization"
+216471,tt0084153,Irezumi,雪華葬刺し,1982-11-27,5.8772,5.692,13,"[10749, 18]",ja,0,0,102,Daiei Film
+479787,,Lost Youth,버려진 청춘,1982-09-24,5.5279,0.0,0,[10749],ko,0,0,100,
+106520,tt0343495,The White Crocodile,Buaya putih,1982-02-01,5.2337,10.0,1,"[14, 27]",id,0,0,94,
+9728,tt0083972,Friday the 13th Part III,Friday the 13th Part III,1982-08-13,6.0165,5.876,1654,[27],en,2300000,36697702,95,"Jason Productions, Georgetown Productions, Paramount Pictures, Sean S. Cunningham Films, Frank Mancuso Jr. Productions"
+6217,tt0083722,Cat People,Cat People,1982-04-02,7.3103,6.053,590,"[14, 27]",en,12500000,21000000,118,"Universal Pictures, RKO Pictures, Charles Fries Productions"
+16363,tt0083642,The Best Little Whorehouse in Texas,The Best Little Whorehouse in Texas,1982-07-23,5.8502,6.2,186,[35],en,27500000,69702172,114,Miller-Milkis-Boyett Productions
+12104,tt0084503,Pink Floyd: The Wall,Pink Floyd: The Wall,1982-07-14,6.6238,7.951,1706,"[10402, 18]",en,12000000,22244207,95,"Goldcrest Films International, Tin Blue, Metro-Goldwyn-Mayer"
+11639,tt0083791,The Dark Crystal,The Dark Crystal,1982-12-17,7.1591,7.16,1308,"[12, 10751, 14]",en,15000000,44626631,93,"ITC Entertainment, Henson Associates"
+9037,tt0084021,Grease 2,Grease 2,1982-06-11,6.7495,5.256,759,"[35, 10402, 10749]",en,13200000,15172313,115,"Paramount Pictures, Fine Arts Films, Robert Stigwood Organization"
+24226,tt0084855,The Verdict,The Verdict,1982-12-08,5.9044,7.467,766,[18],en,16000000,53977250,129,"20th Century Fox, The Zanuck/Brown Company"
+24740,tt0082334,The Entity,The Entity,1982-09-30,6.1972,6.852,603,"[27, 9648, 53]",en,9000000,13277558,125,"American Cinema Productions, 20th Century Fox"
+15764,tt0084707,Sophie's Choice,Sophie's Choice,1982-12-08,5.4437,7.307,966,"[18, 10749, 10752]",en,12000000,30036166,151,"ITC Entertainment, Keith Barish Productions"
+2665,tt0083530,Airplane II: The Sequel,Airplane II: The Sequel,1982-12-10,6.8285,6.082,1307,[35],en,15000000,27150534,84,Paramount Pictures
+11704,tt0084649,The Secret of NIMH,The Secret of NIMH,1982-06-17,6.4526,7.44,985,"[12, 16, 18, 10751, 14, 9648, 878]",en,7000000,14665733,83,"United Artists, Aurora, Don Bluth Entertainment, Mrs. Brisby, Metro-Goldwyn-Mayer"
+428228,tt0492066,İffet,İffet,1982-01-01,4.688,5.0,12,[18],tr,0,0,96,
+54989,tt0083552,Love Strange Love,Amor Estranho Amor,1982-01-11,5.6734,5.8,74,"[18, 36]",pt,0,0,123,"Cinearte Produções Cinematográficas, Embrafilme"
+5961,tt0083922,Fanny and Alexander,Fanny och Alexander,1982-12-17,5.6432,7.771,913,"[14, 18, 9648]",sv,6000000,6800000,188,"Cinematograph AB, Svenska Filminstitutet, SVT, Gaumont, Personafilm, Tobis"
+16235,tt0083550,Amityville II: The Possession,Amityville II: The Possession,1982-09-24,5.7722,5.727,417,[27],en,5000000,12534817,104,"The De Laurentiis Company, Media Transactions, Estudios Churubusco Azteca"
+14373,tt0082250,Death Wish II,Death Wish II,1982-02-20,4.7264,6.235,552,"[28, 80, 18, 53]",en,8000000,45000000,92,"Golan-Globus Productions, City Film, Landers-Roberts Productions, The Cannon Group, Filmways Pictures"
+9576,tt0084805,Tootsie,Tootsie,1982-12-17,5.444,7.209,1976,"[35, 10749]",en,21000000,177200000,116,"Mirage Enterprises, Punch Productions, Delphi Films, Columbia Pictures"
+106520,tt0343495,The White Crocodile,Buaya putih,1982-02-01,5.2337,10.0,1,"[14, 27]",id,0,0,94,
+10724,tt0083943,Firefox,Firefox,1982-06-18,5.0328,6.1,645,"[878, 28, 53]",en,18000000,70700000,136,Malpaso Productions
+16441,tt0083630,The Beastmaster,The Beastmaster,1982-08-16,5.0041,6.3,478,"[14, 12, 28]",en,8000000,14056528,118,"Leisure Investment Company, Beastmaster NV, ECTA Filmproduktion"
+557900,tt0359304,Gadis Bionik,Gadis Bionik,1982-01-01,4.8241,10.0,1,[35],id,0,0,102,PT Bola Dunia Film
+12614,tt0084865,Victor/Victoria,Victor/Victoria,1982-04-25,4.7401,7.273,465,"[10402, 35, 10749]",en,15000000,28215453,134,"Peerford Ltd., Artista Management, Metro-Goldwyn-Mayer"
+14373,tt0082250,Death Wish II,Death Wish II,1982-02-20,4.7264,6.235,552,"[28, 80, 18, 53]",en,8000000,45000000,92,"Golan-Globus Productions, City Film, Landers-Roberts Productions, The Cannon Group, Filmways Pictures"
+10150,tt0084237,The Last Unicorn,The Last Unicorn,1982-11-19,4.7163,7.3,621,"[14, 16, 10751, 12]",en,0,6455530,93,"Rankin/Bass Productions, ITC Entertainment"
+428228,tt0492066,İffet,İffet,1982-01-01,4.688,5.0,12,[18],tr,0,0,96,
+468668,tt2396561,Rain Blues,Lietus blūzs,1982-12-20,4.6268,6.0,1,[10749],lv,0,0,85,Rīgas kinostudija
+15739,tt0083564,Annie,Annie,1982-05-21,4.609,6.538,797,"[35, 18, 10751]",en,35000000,57063861,127,"Columbia Pictures, Rastar Productions"
+222517,tt0128076,Snow White and 7 Wise Men,Biancaneve & Co...,1982-04-03,4.5313,4.694,18,[35],it,0,0,93,Valiant
+16281,tt0083767,Creepshow,Creepshow,1982-11-10,4.5256,6.902,1192,"[27, 35]",en,8000000,21028755,120,"Laurel Entertainment, United Film Distribution Company (UFDC)"
+17918,tt0084745,Swamp Thing,Swamp Thing,1982-02-19,4.5009,5.418,491,"[27, 878]",en,3000000,0,91,Melniker-Uslan Productions
+10275,tt0079891,Shaolin Temple,少林寺,1982-01-21,4.2746,7.0,146,[28],zh,0,16157801,100,Chung Yuen Motion Picture Co.
+11564,tt0083739,Class of 1984,Class of 1984,1982-08-20,4.2654,6.385,418,"[28, 80, 18, 53]",en,4300000,0,98,"Guerilla High Productions, PSO, United Film Distribution Company (UFDC)"
+23942,tt0084469,Paradise,Paradise,1982-03-12,4.2339,5.989,139,"[10749, 12]",en,0,5588800,102,"RSL Entertainment Corp., Guardian Trust Company, Moviecorp VI, New World-Mutual"
+24266,tt0084296,The Man from Snowy River,The Man from Snowy River,1982-03-25,4.1953,7.0,169,"[18, 10749, 12, 37, 10751]",en,3500000,20659423,104,"Cambridge Productions, Michael Edgley International, Snowy River Investment Pty. Ltd."
+982294,,Copy Zero,Copia Cero,1982-01-01,4.1661,0.0,0,[18],es,0,0,102,Cinema de Callejón
+343866,tt0236123,Cosa fácil,Cosa fácil,1982-12-09,4.0389,6.0,7,"[53, 28, 80, 18, 9648]",es,0,0,115,Conacite Dos
+247806,tt4575526,Forgotten Things,Aizmirstās lietas,1982-01-03,4.0276,9.0,1,"[35, 18]",lv,0,0,69,Rīgas kinostudija
+10275,tt0079891,Shaolin Temple,少林寺,1982-01-21,4.2746,7.0,146,[28],zh,0,16157801,100,Chung Yuen Motion Picture Co.
+480275,tt0491321,Baş Belası,Baş Belası,1982-02-01,3.6834,6.222,9,[],tr,0,0,0,
+11564,tt0083739,Class of 1984,Class of 1984,1982-08-20,4.2654,6.385,418,"[28, 80, 18, 53]",en,4300000,0,98,"Guerilla High Productions, PSO, United Film Distribution Company (UFDC)"
+206648,tt0084222,Red Bells Part I: Mexico in Flames,Красные колокола. Фильм 1. Мексика в огне,1982-03-19,3.553,4.2,15,"[18, 37]",ru,0,0,135,"Conacite Dos, CineFinance Italia, RAI, Vides International, Mosfilm"
+222517,tt0128076,Snow White and 7 Wise Men,Biancaneve & Co...,1982-04-03,4.5313,4.694,18,[35],it,0,0,93,Valiant
+17918,tt0084745,Swamp Thing,Swamp Thing,1982-02-19,4.5009,5.418,491,"[27, 878]",en,3000000,0,91,Melniker-Uslan Productions
+14742,tt0084412,Night Shift,Night Shift,1982-07-30,3.4696,6.069,245,[35],en,8100000,21095683,106,"The Ladd Company, Brian Grazer Productions"
+619376,tt0084039,Géminis,Géminis,1982-01-01,3.1746,9.0,1,[18],es,0,0,0,
+24266,tt0084296,The Man from Snowy River,The Man from Snowy River,1982-03-25,4.1953,7.0,169,"[18, 10749, 12, 37, 10751]",en,3500000,20659423,104,"Cambridge Productions, Michael Edgley International, Snowy River Investment Pty. Ltd."
+11340,tt0082045,Banana Joe,Banana Joe,1982-03-24,3.6791,6.684,519,"[28, 35]",it,0,0,96,"Lisa Film, Derby Cinematografica"
+13396,tt0084701,The Snowman,The Snowman,1982-12-26,3.2749,7.586,367,"[12, 16, 10751, 14]",en,0,0,25,"TVC London, Snowman Enterprises"
+4416,tt0084340,Les Misérables,Les Misérables,1982-10-20,3.0754,6.981,79,"[18, 36]",fr,0,0,220,"G.E.F., Modern Media Filmproduktion, SFP, TF1 Films Production"
+1280432,tt0382250,Profession : Agricultrices,Profession : Agricultrices,1982-04-01,2.8012,7.0,1,[99],fr,0,0,39,"La Théâtrelle, Centre audiovisuel Simone de Beauvoir"
+369471,tt0241349,The Unspoiled Diamond,ダイアモンドは傷つかない,1982-05-15,3.5432,4.286,7,"[10749, 18]",ja,0,0,104,Toei Company
+48311,tt0084472,Parasite,Parasite,1982-03-12,3.8381,4.881,88,"[27, 878]",en,800000,7000000,85,
+16407,tt0084266,Dragon Lord,龍少爺,1982-01-21,3.6122,6.518,164,"[28, 35]",cn,0,8904632,96,"Paragon Films, Lo Wei Motion Picture Company, Authority Films Ltd., Orange Sky Golden Harvest"
+434738,tt13476080,Taran,Tarāns,1982-01-12,3.1289,7.0,1,[18],lv,0,0,69,Rīgas kinostudija
+487342,tt0163655,Hambacher Frühling,Hambacher Frühling,1982-05-18,2.8791,7.0,1,[18],de,0,0,0,
+11541,tt0086617,The Year of Living Dangerously,The Year of Living Dangerously,1982-12-17,3.5807,6.663,374,"[10749, 18]",en,6000000,13200000,114,"McElroy & McElroy, Metro-Goldwyn-Mayer, Freddie Fields Productions"
+31646,tt0082910,Piranha II: The Spawning,Piranha II: The Spawning,1982-07-13,3.5983,4.282,323,[27],en,145786,0,94,"Brouwersgracht Investments, Chako Film Company, Columbia Pictures"
+23943,tt0084945,Zapped!,Zapped!,1982-07-23,3.6549,5.176,162,[35],en,0,16897768,98,"Apple / Rose, Embassy Pictures"
+13945,tt0084749,The Sword and the Sorcerer,The Sword and the Sorcerer,1982-04-01,3.8733,5.51,146,"[28, 12, 14, 27]",en,4000000,39103425,100,Sorcerer Productions
+1023182,tt7613054,Denwa bôkô-ma: Okasareta 17-nin no wakamono,電話暴行魔　犯された１７人の若妻,1982-10-15,3.1111,2.0,2,[18],ja,0,0,61,Production Taka
+157224,tt0084038,Stardust,Gwiezdny Pył,1982-01-01,2.9709,6.6,9,"[10770, 18]",pl,0,0,58,"Zespół Filmowy ""Perspektywa"""
+27150,tt0084684,Silent Rage,Silent Rage,1982-04-02,3.7596,6.109,192,"[28, 27, 878, 10749]",en,4500000,10500000,103,"Topkick Productions, Columbia Pictures"
+11307,tt0084917,The World According to Garp,The World According to Garp,1982-07-23,3.8055,6.68,399,"[18, 35]",en,17000000,29712172,136,"Pan Arts, Warner Bros. Pictures"
+396900,tt3787460,Bagpiper Antalík,Gajdoš Antalík,1982-01-01,2.8444,0.0,0,[99],en,0,0,14,Slovenská filmová tvorba
+171,tt0083686,The Party 2,La Boum 2,1982-12-08,3.7554,6.434,665,"[35, 10749, 18]",fr,0,0,109,"Productions Marcel Dassault, Gaumont, Gaumont International"
+473710,,Urban Fire,Urban Fire,1982-09-02,2.9291,5.0,1,[],en,0,0,15,
+284638,tt0294659,Unfinished Diary,Journal inachevé,1982-01-02,2.8442,8.0,2,[99],fr,0,0,48,"7 Art Distribution, Les Films de l'Atalante"
+80785,tt0088703,Amazon Jail,Curral de Mulheres,1982-01-01,3.9696,4.352,27,"[53, 12, 28]",pt,0,0,99,"Produções Cine Televisão (PROCITEL), Atlas International Film, Cena Filmes Ltda."
+411521,tt0121584,Merette,Mérette,1982-04-03,3.055,5.0,5,[18],fr,0,0,95,
+580116,tt0084569,The Rape,ザ・レイプ,1982-05-15,3.0527,4.5,10,[18],ja,0,0,100,"Gentosha, Toei Company"
+15600,tt0084335,Missing,Missing,1982-02-12,3.484,7.244,443,"[18, 9648, 53]",en,9600000,14000000,123,"Universal Pictures, Polygram Pictures, Edward Lewis Productions"
+42135,tt0084565,Querelle,Querelle,1982-09-08,2.8823,6.586,220,"[18, 80]",en,1600000,0,109,"Gaumont, Planet Film, Albatros Filmproduktion"
+364259,tt0084080,I Want to Live,Hoću živjeti,1982-01-01,2.9734,7.8,5,[18],sh,0,0,94,Jadran Film
+39899,tt0082338,Turkey Shoot,Turkey Shoot,1982-03-25,3.4442,5.394,104,"[878, 28, 27]",en,32000000,0,93,"FGH, Hemdale, Filmco Limited"
+336768,tt0128322,Sick Love,Malamore,1982-09-02,3.0038,4.111,9,[18],it,0,0,93,Arcana Film Produzione
+1006814,,仇侣,仇侣,1982-06-01,2.646,0.0,0,"[18, 10749]",zh,0,0,0,长春电影制片厂
+301462,tt0857404,Sein Doppelgänger,Sein Doppelgänger,1982-08-21,2.9171,0.0,0,[35],de,0,0,0,
+29702,tt0084777,Tenebre,Tenebre,1982-10-28,3.0514,6.8,717,"[27, 9648, 53]",it,0,0,101,Produzioni Intersound
+355578,tt7538156,A Generation,Une génération,1982-01-01,2.9572,4.5,4,[99],fr,0,0,10,
+1499726,,First Ascent,First Ascent,1982-01-01,2.9145,8.0,1,[99],en,0,0,13,"Sports Imagery, Pyramid Films"
+518640,,European Crisis,European Crisis,1982-10-06,2.8156,0.0,0,[],en,0,0,14,
+71494,tt0294590,Future War 198X,FUTURE WAR 198X年,1982-10-30,3.0978,5.9,12,"[18, 10752, 28, 878, 16]",ja,0,0,125,Toei Animation
+19415,tt0084737,Summer Lovers,Summer Lovers,1982-07-16,3.4773,5.4,93,"[18, 10749, 35]",en,0,0,98,Filmways Pictures
+25001,tt0084049,Hanky Panky,Hanky Panky,1982-06-04,3.6384,5.257,72,"[9648, 28, 35, 80]",en,14000000,9000000,103,Columbia Pictures
+27088,tt0084234,The Last American Virgin,The Last American Virgin,1982-06-26,3.416,6.6,266,[35],en,0,5829781,93,"Golan-Globus Productions, The Cannon Group"
+1113170,,The Last Stone,Posledný kameň,1982-01-01,2.3637,0.0,0,[16],sk,0,0,5,
+27475,tt0084695,The Slumber Party Massacre,The Slumber Party Massacre,1982-09-10,2.6522,5.56,415,"[27, 35]",en,220000,3600000,76,Santa Fe Productions
+19322,tt0083941,Who Dares Wins,Who Dares Wins,1982-08-26,3.2179,6.3,52,"[28, 53]",en,0,0,125,"Varius Entertainment Trading A.G., Richmond Light Horse Productions"
+463729,tt0216867,Lagunilla 2,Lagunilla 2,1982-03-31,2.9656,6.3,7,[35],es,0,0,98,
+41760,tt0083598,Author! Author!,Author! Author!,1982-06-18,3.1872,6.0,120,"[35, 18, 10749]",en,0,13100000,110,20th Century Fox
+76395,tt0084704,The Soldier,The Soldier,1982-06-01,3.0416,5.31,42,"[28, 18, 53]",en,5450000,6300000,88,Embassy Pictures
+148850,tt0082133,Caligula: The Untold Story,Caligola: La storia mai raccontata,1982-02-02,3.6672,5.4,49,"[18, 36, 27]",it,0,0,109,Metaxa Corporation
+415351,tt0083815,Depravación,Depravación,1982-01-01,2.6784,4.75,4,"[18, 9648]",es,0,0,0,
+289886,tt0083953,Fleeting Acquaintances,Flüchtige Bekanntschaften,1982-09-22,2.8102,4.0,3,[18],de,0,0,0,
+680121,,Smetana: The Bartered Bride (Wiener Staatsoper),Prodaná nevěsta,1982-09-10,2.8866,0.0,0,[],cs,0,0,155,
+1024925,tt0084673,Shock-Trauma,Shock-Trauma,1982-10-27,2.9554,10.0,1,"[18, 10770]",en,0,0,98,"Glen Warren Productions, Telecom Entertainment Inc."
+361547,tt0260894,Evil Excitement,Excitação Diabólica,1982-09-26,2.812,9.0,1,"[80, 27]",es,0,0,86,
+355578,tt7538156,A Generation,Une génération,1982-01-01,2.9572,4.5,4,[99],fr,0,0,10,
+184004,tt4184350,Doraemon: Nobita and the Haunts of Evil,映画ドラえもん のび太の大魔境,1982-03-13,2.9568,6.688,48,"[10751, 16, 12, 14, 878]",ja,0,21100000,92,"Shin-Ei Animation, Shogakukan, TV Asahi"
+79257,tt0084359,Mother Lode,Mother Lode,1982-08-06,2.9559,5.7,38,"[28, 12, 53]",en,0,0,103,Agamemnon Films
+1024925,tt0084673,Shock-Trauma,Shock-Trauma,1982-10-27,2.9554,10.0,1,"[18, 10770]",en,0,0,98,"Glen Warren Productions, Telecom Entertainment Inc."
+46885,tt0083296,Visiting Hours,Visiting Hours,1982-05-21,2.9527,5.5,119,"[27, 53]",en,6000000,13258670,105,"Canadian Film Development Corporation, Filmplan International"
+473710,,Urban Fire,Urban Fire,1982-09-02,2.9291,5.0,1,[],en,0,0,15,
+415351,tt0083815,Depravación,Depravación,1982-01-01,2.6784,4.75,4,"[18, 9648]",es,0,0,0,
+47955,tt0084899,White Dog,White Dog,1982-07-07,2.9273,6.614,311,"[18, 27, 53]",en,8000000,46509,90,Paramount Pictures
+301462,tt0857404,Sein Doppelgänger,Sein Doppelgänger,1982-08-21,2.9171,0.0,0,[35],de,0,0,0,
+39274,tt0083726,The Challenge,The Challenge,1982-07-23,2.9166,5.9,53,"[28, 18]",en,0,3600000,109,"Poncher-Rosen-Beckman Productions, CBS Theatrical Films, Polyphony Digital"
+9442,tt0083798,Dead Men Don't Wear Plaid,Dead Men Don't Wear Plaid,1982-05-21,2.8958,6.643,462,"[35, 9648, 80]",en,9000000,18196170,89,"Universal Pictures, Aspen Film Society"
+680121,,Smetana: The Bartered Bride (Wiener Staatsoper),Prodaná nevěsta,1982-09-10,2.8866,0.0,0,[],cs,0,0,155,
+42135,tt0084565,Querelle,Querelle,1982-09-08,2.8823,6.586,220,"[18, 80]",en,1600000,0,109,"Gaumont, Planet Film, Albatros Filmproduktion"
+487342,tt0163655,Hambacher Frühling,Hambacher Frühling,1982-05-18,2.8791,7.0,1,[18],de,0,0,0,
+482417,tt3335456,Underground Wife,黑市夫人,1982-01-01,2.8785,4.7,3,"[53, 28, 80]",zh,0,0,89,Fortuna Film Co.
+104729,tt0082744,Midnight,Midnight,1982-12-31,2.8687,5.4,24,[27],en,200000,0,94,Congregational Productions
+427169,tt0227268,Pink Curtain,ピンクのカーテン,1982-07-23,2.865,5.5,9,[18],ja,0,0,70,Nikkatsu Corporation
+396900,tt3787460,Bagpiper Antalík,Gajdoš Antalík,1982-01-01,2.8444,0.0,0,[99],en,0,0,14,Slovenská filmová tvorba
+284638,tt0294659,Unfinished Diary,Journal inachevé,1982-01-02,2.8442,8.0,2,[99],fr,0,0,48,"7 Art Distribution, Les Films de l'Atalante"
+27273,tt0083951,The Flight of Dragons,The Flight of Dragons,1982-08-17,2.8421,6.77,115,"[16, 14, 10751, 12]",en,0,0,96,"Rankin/Bass Productions, Topcraft"
+267072,tt0260147,Lucia di Lammermoor - Metropolitan Opera,Lucia di Lammermoor - Metropolitan Opera,1982-11-13,2.6962,8.5,2,"[10402, 18]",it,0,0,136,"Deutsche Grammophon, The Metropolitan Opera"
+49483,tt0084438,Oliver Twist,Oliver Twist,1982-03-23,2.9821,6.7,29,"[80, 18]",en,0,0,103,"Norman Rosemont Productions, Claridge Productions, Grafton Productions"
+11915,tt0083996,The Gendarme and the Gendarmettes,Le Gendarme et les Gendarmettes,1982-10-03,3.1727,6.03,609,[35],fr,0,0,100,"Société Nouvelle de Cinématographie, SND"
+30060,tt0084509,The Plague Dogs,The Plague Dogs,1982-10-01,3.3734,7.8,308,"[12, 16, 18]",en,6000000,423281,103,"Nepenthe Productions, Goldcrest Films International"
+685651,tt14408090,Olho neles,Olho neles,1982-04-17,2.7673,0.0,0,[],pt,0,0,0,
+31665,tt0083619,Barbarosa,Barbarosa,1982-02-19,2.8195,5.9,47,"[37, 28]",en,0,1736123,90,"ITC Entertainment, Universal Pictures, Witliff, Nelson and Busey Productions, Associated Film Distribution"
+43279,tt0083591,Attack Force Z,Attack Force Z,1982-06-01,2.9871,5.875,72,"[10752, 28]",en,0,88000,93,"Fauna Productions, Central Motion Picture Corporation, Australian Film Commission, John McCallum Productions"
+433158,tt0260099,Insônia,Insônia,1982-01-01,2.7744,9.0,1,[],pt,0,0,125,
+719811,tt0083589,Asuma,Asuma,1982-01-01,2.3113,7.0,1,[],de,0,0,0,
+19887,tt0208903,Disco Dancer,डिस्को डांसर,1982-12-10,2.353,6.1,33,"[10402, 18]",hi,0,106000000,134,B. Subhash Movie Unit
+176167,tt0084476,Parsifal,Parsifal,1982-04-30,2.483,6.7,12,"[18, 10402]",de,0,0,245,"Bavaria Film, Artificial Eye, TMS Film GmbH, Gaumont"
+816789,tt0342830,Ni guang,逆光,1982-01-01,2.3135,8.0,1,"[18, 10749]",zh,0,0,97,珠江电影制片
+1756146,tt44811840,The Station,Stanica,1982-01-01,2.3358,0.0,0,[16],sh,0,0,6,Dunav Film
+1680722,,El Angolo,El Angolo,1982-12-30,3.0135,0.0,0,[],es,0,0,10,
+452428,tt0329391,Los Montes,Los Montes,1982-01-01,2.6353,6.6,5,[18],es,0,0,35,IDHEC
+322770,tt0280390,Anandha Ragam,Anandha Ragam,1982-01-14,2.4422,9.0,1,"[18, 10749]",ta,0,0,131,Panchu Associates
+22023,tt0083678,The Border,The Border,1982-01-29,2.2818,6.033,151,"[80, 18]",en,22000000,6118683,108,"Universal Pictures, Efer Productions, RKO Pictures"
+1164925,tt21977052,Who was loved by all,...которого любили все,1982-10-01,2.4558,0.0,0,[99],ru,0,0,69,Dovzhenko Film Studios
+113674,tt0075035,Panic,Bakterion,1982-12-07,2.4775,4.2,27,"[27, 878]",it,0,0,90,"Arco Films, European Film Distribuzione, Nuova Glassia Films"
+26730,tt0083701,Bugs Bunny's 3rd Movie: 1001 Rabbit Tales,Bugs Bunny's 3rd Movie: 1001 Rabbit Tales,1982-11-19,2.7267,7.164,201,"[16, 35, 10751, 12, 10402]",en,0,78350,74,Warner Bros. Pictures
+107391,tt0083559,The Angel,L'Ange,1982-05-25,2.6403,6.8,25,"[16, 14]",fr,0,0,66,Kira B.M. Films
+47955,tt0084899,White Dog,White Dog,1982-07-07,2.9273,6.614,311,"[18, 27, 53]",en,8000000,46509,90,Paramount Pictures
+27348,tt0084314,Mazes and Monsters,Mazes and Monsters,1982-12-27,2.7345,4.276,107,"[14, 18, 10770]",en,0,0,100,McDermott Productions
+79257,tt0084359,Mother Lode,Mother Lode,1982-08-06,2.9559,5.7,38,"[28, 12, 53]",en,0,0,103,Agamemnon Films
+546646,tt0272614,The First Film,Pierwszy film,1982-01-05,2.222,6.0,2,"[36, 16]",pl,0,0,9,Se-Ma-For
+931029,tt0287110,Indecent Family: Mother & Daughter,ワイセツ家族　母と娘,1982-05-14,2.3125,3.7,3,"[18, 35]",ja,0,0,60,Nikkatsu Corporation
+3584,tt0215887,The Longest Tunnel,海峡,1982-10-16,2.4653,10.0,1,[18],ja,0,0,142,Toho Pictures
+22765,tt0084666,The Shadow Riders,The Shadow Riders,1982-09-28,2.6289,6.5,55,"[37, 10770]",en,0,0,96,"CBS Entertainment Productions, Columbia Pictures Television, The Pegasus Group"
+633662,tt2752958,Don’t Forget,No olvidar,1982-01-01,2.2411,6.8,4,[99],es,0,0,30,Grupo Memoria-Aida
+68797,tt0084953,The Quack,Znachor,1982-04-12,2.6803,7.496,113,"[18, 10749]",pl,0,0,128,Studio Filmowe Zodiak
+40952,tt0083542,Alone in the Dark,Alone in the Dark,1982-11-12,2.5587,5.821,168,"[27, 53]",en,1000000,1400000,93,"Masada Productions, New Line Cinema"
+32065,tt0083960,Forced Vengeance,Forced Vengeance,1982-07-30,3.1456,5.537,80,"[28, 12, 53, 18]",en,0,6660333,90,"SLM Production Group, Metro-Goldwyn-Mayer"
+178182,tt0226254,Female Teacher Hunting,女教師狩り,1982-08-28,2.3071,4.667,9,[18],ja,0,0,66,Nikkatsu Corporation
+452428,tt0329391,Los Montes,Los Montes,1982-01-01,2.6353,6.6,5,[18],es,0,0,35,IDHEC
+196016,tt0197845,As Safadas,As Safadas,1982-11-19,2.5197,6.111,9,[35],pt,0,0,86,
+25834,tt0086610,Xtro,Xtro,1982-12-06,2.5931,5.696,253,"[878, 27]",en,0,0,86,"Amalgamated Film Enterprises, Ashley Productions Ltd., New Realm Entertainments"
+1589335,tt5808898,Noyoner Alo,Noyoner Alo,1982-03-25,2.4339,0.0,0,[],bn,0,0,0,
+482417,tt3335456,Underground Wife,黑市夫人,1982-01-01,2.8785,4.7,3,"[53, 28, 80]",zh,0,0,89,Fortuna Film Co.
+28940,tt0083869,Eating Raoul,Eating Raoul,1982-03-24,2.7714,6.5,154,"[35, 80]",en,350000,0,87,"20th Century Fox, Films Incorporated, Quartet, Bartel"
+27380,tt0084316,MegaForce,MegaForce,1982-06-25,2.7812,4.04,87,"[12, 28, 878]",en,20000000,5675599,99,"Orange Sky Golden Harvest, Northshore Investments, 20th Century Fox"
+9442,tt0083798,Dead Men Don't Wear Plaid,Dead Men Don't Wear Plaid,1982-05-21,2.8958,6.643,462,"[35, 9648, 80]",en,9000000,18196170,89,"Universal Pictures, Aspen Film Society"
+42131,tt0084423,That Night of Varennes,La Nuit de Varennes,1982-05-15,2.6392,6.878,74,"[36, 35, 18]",fr,0,0,151,"Gaumont, Opera Film Produzione"
+23805,tt0084809,The Toy,The Toy,1982-12-10,2.4435,5.904,235,"[35, 10751]",en,28000000,47118057,102,"Delphi Films, Columbia Pictures, Rastar Productions"
+32048,tt0084732,Still of the Night,Still of the Night,1982-11-19,2.5732,5.723,168,"[53, 18, 9648]",en,10000000,6000000,91,"United Artists, Metro-Goldwyn-Mayer"
+44859,tt0087746,Mortuary,Mortuary,1982-05-07,2.3845,5.206,90,[27],en,0,0,92,"Hickmar Productions, Film Ventures International"
+52777,tt0084714,Split Image,Split Image,1982-10-03,2.6913,5.966,29,[18],en,0,263635,111,"Orion Pictures, Polygram Pictures"
+41889,tt0086340,Sorceress,Sorceress,1982-03-01,2.467,4.392,83,"[28, 12, 14]",en,0,0,83,"Conacine, New World Pictures"
+134245,tt0193438,Pure Blood,Pura sangre,1982-05-11,2.1556,6.917,12,"[80, 27]",es,0,0,99,Compañía para el Fomento Cinematográfico - FOCINE
+13776,tt0083833,Diner,Diner,1982-03-05,2.6141,6.827,313,"[35, 18]",en,5000000,14100000,110,"Metro-Goldwyn-Mayer, SLM Production Group"
+67347,tt0084587,The Dead and the Deadly,人嚇人,1982-12-22,2.1456,6.1,27,"[35, 27, 14, 28]",cn,0,0,99,"Bo Ho Films, Orange Sky Golden Harvest"
+34697,tt0082122,Butterfly,Butterfly,1982-02-05,3.2932,4.9,40,"[80, 18]",en,3500000,0,108,Par-Par Productions
+260461,tt1538494,Portrait of a Fanatic,苦戀,1982-10-22,2.3928,0.0,0,[],zh,0,0,105,
+39274,tt0083726,The Challenge,The Challenge,1982-07-23,2.9166,5.9,53,"[28, 18]",en,0,3600000,109,"Poncher-Rosen-Beckman Productions, CBS Theatrical Films, Polyphony Digital"
+1681364,,Danza Moderna,Danza Moderna,1982-09-30,2.5593,0.0,0,[99],es,0,0,15,
+579458,tt0249830,Nalugu Stambalata,Nalugu Stambalata,1982-05-15,2.5568,7.0,1,"[18, 10749]",te,0,0,140,
+675285,tt1907809,Last Night…,Viimeistä iltaa...,1982-05-28,2.1077,0.0,0,[],fi,0,0,0,
+185648,tt0286571,The Girl and the Wooden Horse Torture,団鬼六　少女木馬責め,1982-12-03,2.0789,6.043,23,"[53, 27]",ja,0,0,68,Nikkatsu Corporation
+65733,tt0084634,An Ideal Adventure,Sballato gasato completamente fuso,1982-04-01,2.6926,5.015,32,[35],it,0,0,93,"Titanus, Dean Film"
+346822,tt0083597,Der Auslöser,Der Auslöser,1982-03-08,2.1045,9.0,1,[18],de,0,0,0,
+89947,tt0280802,Jungle Virgin Force,Perawan Rimba,1982-01-01,2.5175,4.4,5,"[28, 27]",id,0,0,73,Parkit Films
+23805,tt0084809,The Toy,The Toy,1982-12-10,2.4435,5.904,235,"[35, 10751]",en,28000000,47118057,102,"Delphi Films, Columbia Pictures, Rastar Productions"
+54339,tt0263208,Abbas in Flower,Çiçek Abbas,1982-09-01,2.4434,7.292,96,"[35, 10749]",tr,0,0,87,Kök Film
+322770,tt0280390,Anandha Ragam,Anandha Ragam,1982-01-14,2.4422,9.0,1,"[18, 10749]",ta,0,0,131,Panchu Associates
+1589335,tt5808898,Noyoner Alo,Noyoner Alo,1982-03-25,2.4339,0.0,0,[],bn,0,0,0,
+24830,tt0084786,They Call Me Bruce?,They Call Me Bruce?,1982-11-10,2.43,5.0,38,"[28, 35, 53]",en,0,16894678,85,
+28574,tt0084869,Violence in a Women's Prison,Violenza in un carcere femminile,1982-09-09,2.4209,5.621,70,"[28, 53, 27]",it,0,0,98,"Les Films Jacques Leitienne, Beatrice Film, Imp.Ex.Ci."
+670423,tt0190057,Tara Maldita,Tara Maldita,1982-08-25,2.4107,8.0,1,[18],pt,0,0,82,
+74262,tt0084557,The Miracle Fighters,奇門遁甲,1982-07-23,2.4099,7.4,30,"[28, 35, 14]",cn,0,0,95,"Peace Film Production Co., Orange Sky Golden Harvest, Paragon Films"
+8219,tt0084228,Labyrinth of Passion,Laberinto de pasiones,1982-09-29,2.4091,6.044,136,"[35, 18, 10749]",es,0,0,94,Alphaville S.A.
+115427,tt0292081,Macbeth,Macbeth,1982-03-16,2.4039,6.472,18,"[18, 10770]",hu,0,0,62,
+30412,tt0084084,Homework,Homework,1982-08-27,2.4031,3.283,23,"[35, 18]",en,0,2914328,90,"Junior, Jensen Farley Pictures"
+10831,tt0083851,The Draughtsman's Contract,The Draughtsman's Contract,1982-11-12,2.3994,7.078,274,"[36, 9648, 35]",en,370800,2256246,108,"BFI, Channel Four Films"
+260461,tt1538494,Portrait of a Fanatic,苦戀,1982-10-22,2.3928,0.0,0,[],zh,0,0,105,
+44859,tt0087746,Mortuary,Mortuary,1982-05-07,2.3845,5.206,90,[27],en,0,0,92,"Hickmar Productions, Film Ventures International"
+23615,tt0084637,The Scarlet Pimpernel,The Scarlet Pimpernel,1982-11-09,2.3844,6.735,51,"[10749, 10770, 12]",en,0,0,142,Edgar J. Scherick Associates
+693908,,Biological Cycle No. 5,生物的サイクル No.5,1982-01-01,2.3791,0.0,0,[16],xx,0,0,8,
+331881,,Raja Laut,Raja Laut,1982-01-01,2.3746,0.0,0,[28],ms,0,0,97,
+1113170,,The Last Stone,Posledný kameň,1982-01-01,2.3637,0.0,0,[16],sk,0,0,5,
+39457,tt0083755,The Concrete Jungle,The Concrete Jungle,1982-10-03,2.3622,5.979,73,"[80, 18]",en,0,0,99,Ideal Films
+185647,tt0267406,Black Hair Velvet Soul,団鬼六　黒髪縄夫人,1982-03-12,2.3619,4.1,7,[18],ja,0,0,66,Oni Production
+149974,tt0087186,El día de los albañiles,El día de los albañiles,1982-01-13,2.5355,5.8,18,[35],es,0,0,95,Frontera Films
+731892,,Glass Gardens,Glass Gardens,1982-01-01,2.1624,0.0,0,[],en,0,0,7,
+71524,tt0083580,Ace of Aces,L'As des as,1982-10-27,2.7027,7.1,357,"[12, 35]",fr,0,0,100,"Bavaria Film, Rialto Films, Gaumont International, Cerito Films, Gaumont"
+359882,,Inquisición y libertad,Inquisición y libertad,1982-01-01,2.0013,5.0,1,[99],es,0,0,95,La Linterna Mágica
+158622,tt0131496,Nero and Poppea - An Orgy of Power,Nerone e Poppea,1982-03-18,2.5823,4.182,11,"[18, 36]",it,0,0,105,"Beatrice Film, Italfrance Films"
+670423,tt0190057,Tara Maldita,Tara Maldita,1982-08-25,2.4107,8.0,1,[18],pt,0,0,82,
+535785,tt0237516,Deer Hunting,Оленья охота,1982-05-15,2.0294,5.167,3,[10752],ru,0,0,73,Gorky Film Studios
+943538,tt12003992,Arnold Matteus,Arnold Matteus,1982-12-10,1.9887,0.0,0,[99],et,0,0,54,Eesti Reklaamfilm
+47886,tt0082748,Pieces,Mil gritos tiene la noche,1982-08-23,2.6623,5.933,291,"[27, 53]",es,0,1198346,85,Almena Films
+41378,tt0084921,Five Element Ninjas,五遁忍術,1982-04-21,2.3045,6.833,96,"[28, 18]",zh,0,0,108,Shaw Brothers
+16127,tt0080752,Forbidden Zone,Forbidden Zone,1982-03-21,2.2704,6.221,113,"[10402, 35, 14]",en,100000,0,74,"Hercules Films, The Samuel Goldwyn Company, Taurus Film"
+244407,tt0084683,The Silence,The Silence,1982-01-01,2.029,6.75,4,[],en,0,0,30,
+652751,tt0357324,Heart of Spring,心泉,1982-01-01,2.2545,10.0,1,[],zh,0,0,87,
+5972,tt0084911,Witness for the Prosecution,Witness for the Prosecution,1982-12-04,2.2533,6.635,26,"[80, 18, 10770]",en,0,0,97,"Rosemont Productions, Hallmark Hall of Fame Productions, CBS Entertainment Productions"
+693908,,Biological Cycle No. 5,生物的サイクル No.5,1982-01-01,2.3791,0.0,0,[16],xx,0,0,8,
+633662,tt2752958,Don’t Forget,No olvidar,1982-01-01,2.2411,6.8,4,[99],es,0,0,30,Grupo Memoria-Aida
+51112,tt0082107,Bruce Strikes Back,Bruce Strikes Back,1982-06-17,2.174,4.0,14,[28],cn,0,0,81,21st Century Distribution
+338480,tt0180115,Outrage,Sablazan,1982-10-25,2.0831,4.571,7,"[10752, 18]",sh,0,0,82,"Morava film, Avala Film, Beograd Film"
+63460,tt0084861,Vice Squad,Vice Squad,1982-01-22,2.6533,6.226,93,"[80, 53, 18, 28]",en,5500000,13253583,97,"Hemdale, Dynamic Productions, Sandy Howard Productions, Taurus Film, Embassy Pictures, AVCO Embassy Pictures"
+52556,tt0084934,The Road,Yol,1982-09-01,2.1658,7.322,135,"[18, 10749]",tr,0,0,110,"Cactus Films, Güney Film, Antenne 2, SRF"
+1279969,tt0354850,Les Prédateurs,Les Prédateurs,1982-01-01,2.024,9.0,1,[],fr,0,0,97,
+115427,tt0292081,Macbeth,Macbeth,1982-03-16,2.4039,6.472,18,"[18, 10770]",hu,0,0,62,
+23615,tt0084637,The Scarlet Pimpernel,The Scarlet Pimpernel,1982-11-09,2.3844,6.735,51,"[10749, 10770, 12]",en,0,0,142,Edgar J. Scherick Associates
+351795,,Window Painting,Window Painting,1982-01-01,2.1617,0.0,0,[],en,0,0,3,
+1064305,tt0083617,The banquet,A bankett,1982-01-01,2.2151,7.0,1,[99],hu,0,0,84,
+357065,tt2375257,Local Life,Local Life,1982-01-02,1.9835,4.0,1,[],en,0,0,0,
+1546775,tt0125520,Der Sturz,Der Sturz,1982-12-12,2.2187,8.0,1,[10751],de,0,0,0,
+1075982,tt0202030,In Agony,U agoniji,1982-09-20,2.304,9.0,2,"[18, 10770]",sh,0,0,123,Radiotelevizija Beograd
+1297973,,Radio Adios,Radio Adios,1982-01-01,2.2488,0.0,0,[],en,0,0,11,
+39457,tt0083755,The Concrete Jungle,The Concrete Jungle,1982-10-03,2.3622,5.979,73,"[80, 18]",en,0,0,99,Ideal Films
+847000,tt0252110,Capture,Захват,1982-12-19,2.1252,7.2,4,"[9648, 80]",ru,0,0,73,Tajikfilm
+69177,tt0084635,Scandale,Scandale,1982-07-20,2.0983,4.0,5,[35],fr,0,0,97,Films RSL
+69163,tt0087555,The Clairvoyant,The Clairvoyant,1982-10-24,2.2905,5.607,14,"[53, 27, 9648, 14, 80]",en,0,0,97,Lansbury/Beruh Productions
+17132,tt0084633,Savannah Smiles,Savannah Smiles,1982-04-09,2.1859,6.53,33,"[10751, 35]",en,0,0,105,"Savannah Smiles Productions, Embassy Pictures"
+45840,tt0083641,Best Friends,Best Friends,1982-12-17,2.4595,5.259,56,"[35, 10749]",en,15000000,36800000,116,"Warner Bros. Pictures, Timberlane Productions"
+81887,tt0081203,Murder by Phone,Murder by Phone,1982-12-01,2.1764,5.5,25,"[878, 53, 27, 9648]",en,0,0,90,"Coco Films I, Canadian Film Development Corporation, Famous Players"
+1322569,tt41977265,Summer Solstice,Ljetni solsticij,1982-01-01,2.1549,0.0,0,[18],sh,0,0,9,Kino Klub Split
+26639,tt0083694,Britannia Hospital,Britannia Hospital,1982-05-27,2.6582,6.2,74,"[35, 878]",en,4000000,375713,116,EMI Films
+54339,tt0263208,Abbas in Flower,Çiçek Abbas,1982-09-01,2.4434,7.292,96,"[35, 10749]",tr,0,0,87,Kök Film
+153546,tt0434155,Little People,Little People,1982-10-09,2.1532,8.0,1,[],en,0,0,88,
+51925,tt0083110,Les Sous-Doués En Vacances,Les Sous-Doués En Vacances,1982-03-10,2.2207,5.391,276,[35],fr,0,0,95,Films 7
+1546775,tt0125520,Der Sturz,Der Sturz,1982-12-12,2.2187,8.0,1,[10751],de,0,0,0,
+1064305,tt0083617,The banquet,A bankett,1982-01-01,2.2151,7.0,1,[99],hu,0,0,84,
+1092333,tt5871766,The Selfish Giant,Velikan-egoist,1982-05-10,2.2128,0.0,0,[16],ru,0,0,10,
+49332,tt0083801,Deadly Eyes,Deadly Eyes,1982-10-23,2.2079,5.64,50,"[27, 878, 53]",en,0,0,87,"J.G. Arnold & Associates, Orange Sky Golden Harvest, Filmtrust Productions, Northshore Investments"
+52083,tt0083449,The Missionary,The Missionary,1982-11-02,2.2072,5.611,54,[35],en,0,7241180,90,"Handmade Films, Columbia Pictures"
+160715,tt0084431,O'Hara's Wife,O'Hara's Wife,1982-01-01,2.1978,5.667,3,"[18, 35]",en,0,0,87,O'Hara Cinema Group
+85948,tt0082656,Liar's Moon,Liar's Moon,1982-01-15,2.1971,5.5,19,"[18, 10749]",en,2000000,0,106,"Hanna Productions, Crown International Pictures"
+482157,tt0334262,As You Wish,"如意, Ru Yi",1982-10-19,2.196,7.0,3,[18],zh,0,0,98,Beijing Film Studio
+290062,tt1189033,Dr. Slump: Hoyoyo! Space Adventure,Dr.SLUMP “ほよよ!”宇宙大冒険,1982-07-10,2.1902,6.25,8,"[16, 35, 12, 14, 878]",ja,0,0,90,Toei Animation
+541703,tt0355825,Night of 100 Stars,Night of 100 Stars,1982-03-08,2.1877,5.8,5,"[35, 10402, 10770, 99]",en,0,0,182,
+17132,tt0084633,Savannah Smiles,Savannah Smiles,1982-04-09,2.1859,6.53,33,"[10751, 35]",en,0,0,105,"Savannah Smiles Productions, Embassy Pictures"
+27873,tt0084887,Battletruck,Battletruck,1982-01-01,2.1815,4.6,37,"[878, 28, 12]",en,1000000,3000000,91,Battletruck Films
+289990,tt0084174,Johnny Belinda,Johnny Belinda,1982-10-19,2.1808,6.333,3,"[18, 10770]",en,0,0,95,"Lorimar Productions, Stonehenge Productions"
+81887,tt0081203,Murder by Phone,Murder by Phone,1982-12-01,2.1764,5.5,25,"[878, 53, 27, 9648]",en,0,0,90,"Coco Films I, Canadian Film Development Corporation, Famous Players"
+372233,tt0200152,Il sommergibile più pazzo del mondo,Il sommergibile più pazzo del mondo,1982-08-13,2.1751,4.0,14,[35],it,0,0,0,Regency Productions
+155994,tt0082224,Thursdays for the Poor,Czwartki ubogich,1982-10-18,2.1746,7.25,2,[18],pl,0,0,92,"Zespół Filmowy ""Iluzjon"""
+51112,tt0082107,Bruce Strikes Back,Bruce Strikes Back,1982-06-17,2.174,4.0,14,[28],cn,0,0,81,21st Century Distribution
+577596,tt0261294,As Pipas,As Pipas,1982-04-10,2.1692,9.0,1,[35],pt,0,0,82,
+52556,tt0084934,The Road,Yol,1982-09-01,2.1658,7.322,135,"[18, 10749]",tr,0,0,110,"Cactus Films, Güney Film, Antenne 2, SRF"
+107641,tt0163777,Onimasa: A Japanese Godfather,鬼龍院花子の生涯,1982-06-05,2.1648,6.154,26,"[28, 80, 18]",ja,0,0,146,"Toei Company, Haiyuza Eiga Hoso Company"
+38849,tt0083557,Android,Android,1982-10-15,2.1629,5.422,58,"[878, 53]",en,0,0,80,New World Pictures
+731892,,Glass Gardens,Glass Gardens,1982-01-01,2.1624,0.0,0,[],en,0,0,7,
+420252,,Long-Haired Grandmother,Nenek Gondrong,1982-01-01,2.1623,0.0,0,[27],id,0,0,84,
+351795,,Window Painting,Window Painting,1982-01-01,2.1617,0.0,0,[],en,0,0,3,
+432245,tt0083892,Entre paréntesis,Entre paréntesis,1982-07-21,2.1611,4.5,6,[35],es,0,0,0,P.C. del Mediterráneo
+48249,tt0084776,Tempest,Tempest,1982-08-13,2.1608,5.927,48,"[35, 18, 10749]",en,13000000,0,140,Columbia Pictures
+32014,tt0086443,Timerider: The Adventure of Lyle Swann,Timerider: The Adventure of Lyle Swann,1982-08-27,2.158,5.417,60,"[878, 37]",en,0,0,93,"Zoomo Productions, Eaves Movie Ranch"
+32085,tt0084868,Vincent,Vincent,1982-10-01,2.1568,7.84,945,"[16, 14]",en,60000,0,6,Walt Disney Productions
+134245,tt0193438,Pure Blood,Pura sangre,1982-05-11,2.1556,6.917,12,"[80, 27]",es,0,0,99,Compañía para el Fomento Cinematográfico - FOCINE
+1322569,tt41977265,Summer Solstice,Ljetni solsticij,1982-01-01,2.1549,0.0,0,[18],sh,0,0,9,Kino Klub Split
+60261,tt0084465,The Prefab People,Panelkapcsolat,1982-12-09,2.1537,6.514,37,[18],hu,0,0,102,"Magyar Televízió Fiatal Müvészek Stúdiója (MTV-FMS), Balázs Béla Stúdió, Mafilm, Társulás Stúdió"
+153546,tt0434155,Little People,Little People,1982-10-09,2.1532,8.0,1,[],en,0,0,88,
+33050,tt0310123,Schöne Tage,Schöne Tage,1982-01-01,2.1476,5.6,5,[18],de,0,0,152,"ORF, Teamfilm Produktion"
+67347,tt0084587,The Dead and the Deadly,人嚇人,1982-12-22,2.1456,6.1,27,"[35, 27, 14, 28]",cn,0,0,99,"Bo Ho Films, Orange Sky Golden Harvest"
+1685889,,Why Not?,Proč ne?,1982-01-01,2.143,2.0,1,[99],cs,0,0,29,Československá televize Praha
+388682,tt0084190,Kaliyugaya,කලියුගය,1982-03-19,2.1296,8.5,2,[18],si,0,0,85,
+400510,tt0227003,Madam Scandal: Let Me Die for 10 Seconds,マダム・スキャンダル 10秒死なせて,1982-04-23,2.1292,4.588,17,[18],ja,0,0,77,"Nikkatsu Corporation, New Century Producers"
+1202961,,Sin Frontera,Sin Frontera,1982-01-01,2.1278,0.0,0,[99],es,0,0,42,Centro Costarricense de Producción Cinematográfica
+64527,tt0227066,A Pool Without Water,水のないプール,1982-02-20,2.127,5.4,17,"[18, 80, 10749]",ja,0,0,103,Wakamatsu Production
+26851,tt0083590,The Atomic Cafe,The Atomic Cafe,1982-03-17,2.1267,7.329,77,"[99, 36]",en,300000,22293,86,The Archives Project
+403543,tt2204704,Dangerous Company,Dangerous Company,1982-02-09,2.1264,6.0,2,"[10770, 80]",en,0,0,100,"Finnegan Productions, The Dangerous Company"
+847000,tt0252110,Capture,Захват,1982-12-19,2.1252,7.2,4,"[9648, 80]",ru,0,0,73,Tajikfilm
+42134,tt0084354,Moonlighting,Moonlighting,1982-09-26,2.1206,7.061,74,[18],en,0,0,97,Michael White Productions
+307976,tt0247907,Aa Divasam,ആ ദിവസം,1982-11-26,2.1147,8.0,1,[],ml,0,0,128,Sunitha Productions
+605628,tt0334757,After Being Trapped,诱捕之后,1982-01-01,2.1109,9.0,1,[9648],zh,0,0,100,长春电影制片厂
+675285,tt1907809,Last Night…,Viimeistä iltaa...,1982-05-28,2.1077,0.0,0,[],fi,0,0,0,
+455502,tt0319856,My Partner,Mi socio,1982-04-30,2.1077,8.917,72,"[35, 18]",es,0,0,83,Ukamau Group
+27016,tt0082639,"Ladies and Gentlemen, the Fabulous Stains","Ladies and Gentlemen, the Fabulous Stains",1982-10-01,2.107,6.3,67,"[35, 18, 10402]",en,0,0,87,"Red Stripe, Paramount Pictures, Barclays Mercantile Industrial Finance"
+346822,tt0083597,Der Auslöser,Der Auslöser,1982-03-08,2.1045,9.0,1,[18],de,0,0,0,
+140530,tt0288217,White Rose Campus,白薔薇学園　そして全員犯された,1982-06-25,2.1044,5.0,15,"[18, 53]",ja,0,0,66,Nikkatsu Corporation
+105184,tt0082361,The Fan,Der Fan,1982-06-04,2.0999,6.559,76,"[18, 27]",de,0,0,92,Barbara Moorse Workshop
+69177,tt0084635,Scandale,Scandale,1982-07-20,2.0983,4.0,5,[35],fr,0,0,97,Films RSL
+49398,tt0083824,Quarter to Two Before Jesus Christ,Deux heures moins le quart avant Jésus-Christ,1982-10-06,2.0964,6.046,207,[35],fr,0,0,82,"Carthago Films, Renn Productions"
+333060,tt0083842,Domino,Domino,1982-06-11,2.096,5.3,7,[18],de,0,0,112,
+79953,tt0083348,The Postman Strikes Back,巡城馬,1982-06-04,2.0914,6.591,22,[28],cn,0,0,87,"Peace Film Production Co., Paragon Films, Orange Sky Golden Harvest"
+197976,tt0125144,Himala,Himala,1982-12-25,2.0905,8.0,22,[18],tl,68415,684150,124,Experimental Cinema of the Philippines
+419986,tt0084523,Los pornoaficionados,Los pornoaficionados,1982-01-01,2.0874,6.333,3,[35],es,0,0,80,ISMAEL GONZALEZ DIAZ
+338480,tt0180115,Outrage,Sablazan,1982-10-25,2.0831,4.571,7,"[10752, 18]",sh,0,0,82,"Morava film, Avala Film, Beograd Film"
+61755,tt0085124,1990: The Bronx Warriors,1990: I guerrieri del Bronx,1982-08-22,2.0821,4.975,119,"[28, 878, 53]",it,0,0,93,Deaf Internacional Film SrL.
+46925,tt0084690,Six Pack,Six Pack,1982-07-16,2.0809,6.513,38,"[18, 35, 10751]",en,0,20225989,108,"20th Century Fox, Lion Share Productions"
+185648,tt0286571,The Girl and the Wooden Horse Torture,団鬼六　少女木馬責め,1982-12-03,2.0789,6.043,23,"[53, 27]",ja,0,0,68,Nikkatsu Corporation
+255973,tt0084363,The Herdsman,牧马人,1982-01-01,2.0748,7.619,21,"[18, 10749]",zh,0,0,103,Shanghai Film Studio
+3028,tt0084171,Jekyll and Hyde... Together Again,Jekyll and Hyde... Together Again,1982-11-10,2.0747,5.0,26,"[35, 27, 878]",en,0,0,87,Paramount Pictures
+4483,tt0084589,The Return of Martin Guerre,Le Retour de Martin Guerre,1982-05-14,2.0734,6.738,227,"[18, 36]",fr,3704433,3723036,107,"SFP, Productions Marcel Dassault, FR3"
+30644,tt0084573,Raw Force,Raw Force,1982-07-01,2.072,5.4,57,"[28, 12, 27]",en,0,0,86,Ansor International
+276754,tt0241808,Pecado Horizontal,Pecado Horizontal,1982-03-02,2.0672,4.6,10,[35],pt,0,0,90,Cinedistri
+1484641,,Der Märchenmantel,Der Märchenmantel,1982-07-13,2.0641,0.0,0,"[16, 14, 10751]",de,0,0,21,DEFA-Studio für Trickfilme
+65013,tt0084259,A Little Sex,A Little Sex,1982-04-02,2.06,3.625,8,"[35, 18, 10749]",en,0,0,95,"Universal Pictures, Company Four, MTM Enterprises"
+37607,tt0083107,Some Kind of Hero,Some Kind of Hero,1982-04-02,2.0515,5.594,48,"[35, 18]",en,8000000,23671186,97,"Paramount Pictures, Howard W. Koch Productions"
+33374,tt0084395,Class Reunion,Class Reunion,1982-10-29,2.0501,5.0,45,"[35, 27]",en,0,0,84,"ABC Motion Pictures, 20th Century Fox"
+68331,tt0184910,The Sorcerer,The Sorcerer,1982-05-31,2.045,7.0,1,"[35, 10402, 10770]",en,0,0,116,Brent Walker Film Productions
+30314,tt0084651,Bloody Sect,Secta siniestra,1982-11-22,2.0428,4.6,14,[27],es,0,0,89,Conexión Films
+1700834,tt0381639,Table Settings,Table Settings,1982-04-26,2.042,5.0,1,"[35, 10770]",en,0,0,90,
+799138,,Ulice,Ulice,1982-01-01,2.0362,0.0,0,[10402],cs,0,0,0,
+1286786,tt0136429,For Love,No Amor,1982-03-23,2.034,10.0,1,[18],pt,0,0,11,Casa de Cinema de Porto Alegre
+535785,tt0237516,Deer Hunting,Оленья охота,1982-05-15,2.0294,5.167,3,[10752],ru,0,0,73,Gorky Film Studios
+244407,tt0084683,The Silence,The Silence,1982-01-01,2.029,6.75,4,[],en,0,0,30,
+1279969,tt0354850,Les Prédateurs,Les Prédateurs,1982-01-01,2.024,9.0,1,[],fr,0,0,97,
+768159,tt0083927,Farrell: For the People,Farrell: For the People,1982-10-18,2.0204,4.5,2,"[18, 10770]",en,0,0,96,"InterMedia Entertainment Company, MGM Television, Tal Productions"
+2644,tt0084955,Aces Go Places,最佳拍檔,1982-01-16,2.0187,6.5,92,"[28, 35]",cn,0,0,93,Cinema City Company Limited
+1689543,tt0414612,El Trapero,El Trapero,1982-09-27,2.0163,6.0,1,"[10770, 27]",es,0,0,0,
+1081610,tt0082018,Amy and the Angel,Amy and the Angel,1982-09-22,2.0119,6.667,3,"[18, 10770]",en,0,0,45,"Walt Disney Productions, ABC"
+41913,tt0084293,Making Love,Making Love,1982-02-12,2.0116,6.946,46,"[18, 10749]",en,14000000,11897978,113,"20th Century Fox, IndieProd Company Productions"
+1184634,,To Be,To Be,1982-01-01,2.0101,0.0,0,[],ro,0,0,6,
+804820,tt0084613,The Rules of Marriage,The Rules of Marriage,1982-05-10,2.0081,3.0,3,"[18, 10770]",en,0,0,193,"Entheos Unlimited Productions, 20th Century Fox Television"
+219100,tt0084003,Ginger Meggs,Ginger Meggs,1982-12-16,2.0068,6.0,4,"[35, 9648]",en,0,0,100,John Sexton Productions
+84993,tt0084408,Next of Kin,Next of Kin,1982-04-30,2.0059,6.26,123,"[27, 9648]",en,0,0,89,"The Film House, SIS, Filmco Limited"
+359882,,Inquisición y libertad,Inquisición y libertad,1982-01-01,2.0013,5.0,1,[99],es,0,0,95,La Linterna Mágica
+161543,tt0083998,Gian Burrasca,Gian Burrasca,1982-11-18,2.0003,5.1,41,[35],it,0,0,85,"Filmes International, Nuova Dania Cinematografica, Medusa Distribuzione"
+66127,tt0083264,Ferat Vampire,Upír z Feratu,1982-05-28,1.9946,5.462,39,"[27, 878]",cs,0,0,93,Filmové studio Barrandov
+67772,tt0083745,"Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean","Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean",1982-11-12,1.9927,5.9,79,[18],en,850000,840000,110,"Sandcastle 5, Mark Goodson Productions"
+943538,tt12003992,Arnold Matteus,Arnold Matteus,1982-12-10,1.9887,0.0,0,[99],et,0,0,54,Eesti Reklaamfilm
+1461861,tt37718383,The Source,Źródło,1982-06-01,1.9845,0.0,0,[16],pl,0,0,7,Studio Filmów Animowanych w Krakowie
+54116,tt0180274,Unhinged,Unhinged,1982-10-14,1.9841,4.786,42,"[27, 9648]",en,0,0,80,Anavisio Productions
+27400,tt0081432,Black Candles,Los Ritos Sexuales del Diablo,1982-04-03,1.984,6.2,145,[27],es,0,200298,84,La Hispaniola P.C.
+357065,tt2375257,Local Life,Local Life,1982-01-02,1.9835,4.0,1,[],en,0,0,0,
+53234,tt0084116,Identification of a Woman,Identificazione di una donna,1982-10-15,1.9826,5.912,85,"[18, 10749]",it,0,0,128,"Gaumont, RAI, Iter Film"
+4023,tt0082749,A Thousand Billion Dollars,Mille milliards de dollars,1982-02-09,1.9825,6.899,74,[53],fr,0,0,132,"V Films, S.F.P.C., Films A2"
+2861,tt0082053,A Good Marriage,Le Beau Mariage,1982-05-19,1.981,6.79,93,"[18, 10749, 35]",fr,0,0,97,"Les Films du Carrosse, Les Films du Losange"
+311211,,Whitewater Sam,Whitewater Sam,1982-01-01,1.979,0.0,0,"[12, 18]",en,0,0,85,
+52772,tt0084675,Shoot the Moon,Shoot the Moon,1982-01-22,1.9748,6.3,50,"[18, 10749]",en,0,8100000,124,"SLM Production Group, Metro-Goldwyn-Mayer"
+104412,tt0084034,One-Week Bachelors,Gräsänklingar,1982-12-16,1.9745,4.808,13,[35],sv,0,0,99,"Europa Film, Drakfilm Produktion"
+374131,tt0141552,Likainen puolitusina,Likainen puolitusina,1982-08-27,1.9738,5.875,4,[35],fi,83000,0,96,Tuotanto Visa Mäkinen
+1558471,tt1422726,Prema Mathsara,Prema Mathsara,1982-04-13,1.9736,0.0,0,"[53, 18]",kn,0,0,106,Ravi Cine Creations
+603888,tt0444236,Loucuras Sexuais,Loucuras Sexuais,1982-08-21,1.9711,7.0,1,[35],pt,0,0,80,
+75372,tt0155858,"Maria, Mirabella","Maria, Mirabela",1982-03-03,1.9705,6.0,23,"[16, 35, 10751]",mo,0,0,69,"Soyuzmultfilm, Casa de Filme 5, Moldova-Film"
+218788,tt0084866,Vidhaata,Vidhaata,1982-09-03,1.9703,7.583,6,"[28, 18, 10751]",hi,0,0,168,Trimurti Films Pvt. Ltd.
+15468,tt0082342,"Spy, Stand Up","Espion, lève-toi",1982-01-27,1.9696,7.2,84,"[53, 18]",fr,0,0,98,"Cathala Productions, TF1 Films Production"
+20980,tt0085852,Liquid Sky,Liquid Sky,1982-08-01,1.9677,5.783,145,"[878, 53, 18]",en,500000,0,113,Z Films Inc.
+83301,tt0084273,Love Child,Love Child,1982-10-15,1.9673,5.571,7,"[10749, 18, 80]",en,50091,112940,96,The Ladd Company
+157160,tt0082275,Documenteur,Documenteur,1982-01-20,1.9654,6.586,58,[18],fr,0,0,65,Ciné-Tamaris
+57901,tt0087592,The Last Horror Film,The Last Horror Film,1982-08-12,1.9651,5.295,73,"[27, 35]",en,0,0,87,"Winters Hollywood Entertainment Holdings Corporation, Shere Productions"
+185693,tt0285496,Blue Woman,団鬼六　蒼いおんな,1982-08-28,1.965,4.667,6,"[18, 27]",ja,0,0,68,Nikkatsu Corporation
+1285445,,Figaros bröllop,Figaros bröllop,1982-01-03,1.9623,0.0,0,"[10402, 35]",sv,0,0,189,SVT
+2262,tt0084654,Veronika Voss,Die Sehnsucht der Veronika Voss,1982-05-13,1.9604,7.193,161,[18],de,0,0,105,"Laura Film, Tango Film, Rialto Film, Trio Film, Maran Film, Süddeutscher Rundfunk"
+4628,tt0083891,Enigma,Enigma,1982-10-15,1.9603,5.628,43,"[18, 53]",en,0,0,122,"Goldcrest Films International, Archerwest, Filmcrest Productions, International Film Investors, M.G. Films, Peroquet"
+32202,tt0084070,Hey Good Lookin',Hey Good Lookin',1982-10-01,1.9602,5.489,44,"[16, 35, 18]",en,1500000,0,77,"Bakshi Productions, Warner Bros. Pictures"
+1152996,,Náledí,Náledí,1982-12-31,1.9597,0.0,0,[35],cs,0,0,0,Československá televize Brno
+141313,tt0083577,Arpa Colla,Άρπα Colla,1982-10-06,1.9512,6.071,14,[35],el,0,0,104,"Giorgos Panousopoulos EPE, Greek Film Centre, Spentzos Films, Taurus Film"
+1621899,,Nothing Personal,Nothing Personal,1982-01-01,1.9505,0.0,0,[35],en,0,0,0,"RoBo Productions, Columbia University School of the Arts"
+50470,tt0164539,Emanuelle: Queen of the Desert,La belva dalla calda pelle,1982-01-01,1.9503,4.333,30,"[12, 18, 28]",it,0,0,96,Cinema 13 Cooperativa Produzione
+91065,tt0123915,Invaders of the Lost Gold,Horror Safari,1982-09-20,1.9452,3.786,21,"[12, 28, 27, 10752]",en,0,0,88,Spectacular Trading Company
+756782,,Cinématon XXI,Cinématon XXI,1982-05-23,1.9435,0.0,0,[],fr,0,0,30,Les Amis de Cinématon
+76681,tt0083310,Wacko,Wacko,1982-11-12,1.9411,5.088,34,"[35, 27]",en,0,0,85,Jensen Farley Pictures
+56827,tt0084060,Heidi's Song,Heidi's Song,1982-11-19,1.9409,6.3,7,"[10751, 16]",en,0,0,94,Hanna-Barbera Cartoons
+27332,tt0084783,Tex,Tex,1982-07-30,1.9386,6.067,60,[18],en,5000000,7400000,103,Walt Disney Productions
+541590,tt0084895,A Wedding on Waltons Mountain,A Wedding on Waltons Mountain,1982-02-02,1.9376,5.0,4,"[10751, 18, 10770]",en,0,0,100,"Amanda Productions, Lorimar Productions"
+52702,tt0084739,Superstition,Superstition,1982-08-26,1.9365,6.063,135,[27],en,0,0,85,Penaria
+1279844,tt0974212,The Breadwinner,The Breadwinner,1982-07-17,1.9353,0.0,0,[],en,0,0,0,Yorkshire Television
+85196,tt0122070,The Forest,The Forest,1982-06-11,1.9323,3.915,53,[27],en,0,0,85,Wide World of Entertainment
+31044,tt0084370,My Favorite Year,My Favorite Year,1982-10-01,1.9308,6.649,121,"[35, 18]",en,7900000,20123620,92,"Brooksfilms, Metro-Goldwyn-Mayer"
+198983,tt0477951,Castle of De Sade,O Castelo das Taras,1982-06-01,1.9306,3.0,3,"[18, 27]",pt,0,0,90,Dorival Coutinho Produções Cinematográficas
+428731,tt0340056,Contrabando Humano,Contrabando Humano,1982-02-16,1.9295,5.4,5,"[28, 18]",es,0,0,89,
+94066,tt0084698,Smithereens,Smithereens,1982-11-09,1.9248,6.385,52,"[18, 10402, 10749]",en,0,0,94,Domestic Productions
+420095,tt0080333,"Adiós, querida mamá","Adiós, querida mamá",1982-06-21,1.9236,4.4,5,[18],es,0,0,0,Celtisur
+1755185,tt0164072,Die Klassefrau,Die Klassefrau,1982-10-18,1.922,0.0,0,[18],de,0,0,0,"FFG Film- und Fernsehgesellschaft, ZDF"
+81001,tt0084210,Kiss Me Goodbye,Kiss Me Goodbye,1982-12-22,1.9199,5.904,47,"[35, 14, 10749]",en,0,15782478,101,"Boardwalk Productions, 20th Century Fox, Keith Barish Productions"
+471193,tt0084908,Will: G. Gordon Liddy,Will: G. Gordon Liddy,1982-01-10,1.9187,5.0,2,"[10770, 18, 36]",en,0,0,120,A. Shane Company
+77073,tt0084691,Six Weeks,Six Weeks,1982-12-24,1.9172,5.979,24,[18],en,0,0,107,"Polygram Pictures, The Guber-Peters Company"
+130922,tt0085626,In Our Time,光陰的故事,1982-08-28,1.917,7.2,28,[18],zh,0,0,110,Central Motion Picture Corporation
+11949,tt0084352,Monty Python Live at the Hollywood Bowl,Monty Python Live at the Hollywood Bowl,1982-06-25,1.9168,7.359,188,[35],en,0,327958,80,"Handmade Films, Columbia Pictures"
+54803,tt0083628,The Beach Girls,The Beach Girls,1982-03-26,1.9159,4.728,46,[35],en,0,0,91,"Crown International Pictures, Marimark Productions"
+1096502,tt1042342,Wedding 83,Perkawinan 83,1982-12-30,1.9147,0.0,0,[18],id,0,0,93,PT Gramedia Film
+27630,tt0086971,The Black Room,The Black Room,1982-12-09,1.9146,4.288,26,"[27, 53]",en,250000,2160000,88,"Lancer Productions Limited, Butler-Cronin Productions, Ram Productions"
+277952,tt0215023,Padayottam,പടയോട്ടം,1982-08-06,1.9132,6.875,4,"[28, 18]",ml,0,0,178,Navodaya Studio
+119577,tt0274877,Special Silencers,Serbuan Halilintar,1982-06-01,1.909,6.167,6,"[27, 28]",id,0,0,86,Parkit Films
+129689,tt0084778,"I Are You, You Am Me",転校生,1982-04-17,1.9082,6.433,15,"[35, 18]",ja,0,0,113,Art Theatre Guild
+676151,tt0083836,Dirty Angel,沙煲兄弟,1982-03-12,1.9069,6.0,2,[80],zh,0,0,79,
+59738,tt0087336,Girls Nite Out,Girls Nite Out,1982-06-20,1.9063,4.724,49,[27],en,0,0,96,Concepts Unlimited
+486622,tt0472289,Boy Condenado,Boy Condenado,1982-01-27,1.9043,7.0,2,"[28, 28]",tl,0,0,85,"F. Puzon Film Enterprises, Seiko Films"
+98140,tt1265963,Boem-Boem,Boem-Boem,1982-04-30,1.9033,6.0,1,[10402],nl,0,0,0,
+541567,tt0084331,The Million Dollar Infield,The Million Dollar Infield,1982-02-02,1.9013,10.0,1,"[10770, 35, 18]",en,0,0,100,CBS Entertainment Productions
+139925,tt0085585,The Ghost,Das Gespenst,1982-10-30,1.9012,6.75,6,[18],de,0,0,88,Herbert Achternbusch Filmproduktion
+1368976,,Potatohead Blues,Potatohead Blues,1982-06-04,1.901,0.0,0,[],en,0,0,0,BBC
+904661,,The Fox and the Ouzel,Лис і Дрізд,1982-01-01,1.8996,0.0,0,"[16, 10770]",uk,0,0,9,Kyivnaukfilm
+33481,tt0083579,The Worthless,Arvottomat,1982-10-15,1.8981,6.383,30,"[80, 18]",fi,0,0,119,"Villealfa Filmproductions, Jörn Donner Productions"
+19373,tt0083909,The Executioner's Song,The Executioner's Song,1982-09-10,1.8979,5.8,34,"[80, 18, 10770]",en,0,0,135,Film Communications Inc.
+84784,tt0084464,Pandemonium,Pandemonium,1982-04-01,1.897,4.766,32,"[35, 27, 9648]",en,0,0,82,"United Artists, Krost/Chapin Productions, Metro-Goldwyn-Mayer"
+461099,tt1571578,Fools of Fame,Kuulsuse narrid,1982-12-27,1.8961,4.7,3,[35],et,0,0,85,Tallinn television studio
+1417518,,The Jaguar,Si Jagur,1982-04-27,1.8947,0.0,0,[28],id,0,0,101,PT Kalimantan Film
+1070223,tt26240878,Avgörandet,Avgörandet,1982-01-01,1.8863,0.0,0,[18],sv,0,0,23,Rapportfilm
+540803,,Snig,Snig,1982-01-01,1.8863,0.0,0,[],en,0,0,5,
+45331,tt2991512,Kontraste,Kontraste,1982-01-01,1.8858,8.0,1,[16],de,0,0,5,DEFA-Studio für Trickfilme
+504766,tt0144615,Are We?,¿Somos?,1982-09-02,1.8854,4.714,7,"[35, 18]",es,0,0,92,Nogales Producciones
+1715468,,Taboo 2,Taboo 2,1982-05-03,1.8833,0.0,0,[],en,0,0,0,
+5063,tt0084479,The Passerby,La Passante du Sans-Souci,1982-04-14,1.8804,6.167,42,[18],fr,0,0,110,Elephant Production
+40229,tt0085694,The House on Sorority Row,The House on Sorority Row,1982-11-19,1.8787,5.777,235,"[27, 9648, 53]",en,425000,10604986,91,"VAE Productions, Artists Releasing Corporation (ARC), Film Ventures International"
+377317,tt0370474,Ohnsorg Theater - Doktor Puust,Ohnsorg Theater - Doktor Puust,1982-01-01,1.8764,8.0,1,[35],de,0,0,0,
+88451,tt0084931,"Yes, Giorgio","Yes, Giorgio",1982-09-24,1.8759,3.929,14,"[10402, 18, 35, 10749]",en,19000000,2279543,110,Metro-Goldwyn-Mayer
+525328,tt0090143,The Tempest,The Tempest,1982-09-24,1.8758,6.0,3,[],en,0,0,0,"American Educ. Video, Bard Productions, Century Home Video"
+384507,tt0323312,Muerte en el Río Grande,Muerte en el Río Grande,1982-10-07,1.8752,6.667,3,"[80, 28, 12]",es,0,0,0,"Televicine, Rodas Films"
+97287,tt0083965,Foxfire Light,Foxfire Light,1982-01-01,1.8746,6.75,4,"[18, 10749]",en,0,0,102,
+20188,tt0083699,Buddha's Palm,如來神掌,1982-08-20,1.8743,7.8,36,"[28, 14]",cn,0,0,93,Shaw Brothers
+28307,tt0085640,Hammett,Hammett,1982-06-09,1.874,6.2,81,"[18, 53]",en,0,0,98,American Zoetrope
+69870,tt0084658,The Sender,The Sender,1982-10-22,1.8725,5.579,62,"[27, 53, 878]",en,0,0,91,"Kingsmere, Paramount Pictures"
+78079,tt0084065,Hero,Hero,1982-06-05,1.8723,5.0,6,"[18, 28]",gd,0,0,92,"Maya Films, Channel Four Films"
+283951,tt0084030,Grog,Grog,1982-09-03,1.871,9.0,1,[35],it,0,0,95,"Film Coop, RAI"
+80135,tt0084847,Valentina,Valentina,1982-11-12,1.871,6.053,19,[18],es,0,0,92,"Ofelia Films, Kaktus Producciones Cinematográficas, TVE"
+219779,tt9044786,"Let It Rain, Let It Rain!","Дощику, дощику, припусти!",1982-09-06,1.8691,0.0,0,[16],uk,0,0,9,Kyivnaukfilm
+124352,tt0083734,The Shock,Le Choc,1982-04-28,1.8665,5.3,37,"[80, 28, 10749]",fr,0,0,100,"Sara Films, T. Films"
+414216,,The Story of a Mad Woman,瘋女淚,1982-01-01,1.8659,0.0,0,[18],zh,0,0,83,"Jhn-Wha TV and Movie Co., Ltd., Sin-Chi Movie Co., Ltd."
+987783,tt0082152,Le Certificat,Le Certificat,1982-01-01,1.8648,9.0,1,[],en,0,0,83,
+1525154,tt27523115,Renovo,Renovo,1982-01-01,1.8641,0.0,0,[99],pt,0,0,0,
+85194,tt0083803,Deadly Games,Deadly Games,1982-10-12,1.8637,3.179,28,"[27, 9648, 80]",en,0,0,95,"Great Plains Films, Monterey Films"
+106521,tt1213679,Karma Punishment,Hukum Karma,1982-01-01,1.8613,5.0,1,"[27, 14, 28, 9648]",id,0,0,87,Virgo Putra Film
+158652,tt0084527,Poor Love,Pover'ammore,1982-04-02,1.8612,7.5,2,[18],en,0,0,88,DIC
+64560,tt0086165,The Girl from Trieste,La ragazza di Trieste,1982-10-28,1.8595,4.8,20,"[18, 53]",it,0,0,113,Faso Film
+291589,tt0084891,Washington Mistress,Washington Mistress,1982-01-13,1.8593,3.5,4,"[18, 10770]",en,0,0,96,"Lorimar Productions, CBS"
+403127,tt0086382,The Student,Lo studente,1982-01-21,1.8592,5.4,5,[10749],it,0,0,102,Giada Cinematografica
+264931,tt0250406,Six God Combination GodMars: The Movie,六神合体ゴッドマーズ,1982-04-16,1.8577,5.0,3,"[878, 16, 28]",ja,0,0,99,Tokyo Movie Shinsha
+89571,tt0083947,Five Days One Summer,Five Days One Summer,1982-11-12,1.8546,5.717,23,"[18, 10749]",en,0,199966,108,The Ladd Company
+587941,tt0083808,Debutante,Debiutantka,1982-08-16,1.853,6.0,4,[18],pl,0,0,101,Zespół Filmowy Kadr
+72785,tt0084136,The Flight of the Eagle,Ingenjör Andrées luftfärd,1982-08-26,1.8494,6.967,30,"[18, 12]",sv,0,0,140,"Svenska Filminstitutet, Bold Productions, SVT, SF Studios, Norsk Film, Adnorsk, Polyphon"
+1391168,,Applausordnung,Applausordnung,1982-11-10,1.8489,0.0,0,[99],de,0,0,61,FilmFörderung Hamburg
+260922,tt0083555,Ana,Ana,1982-09-15,1.8483,7.222,9,[18],pt,0,0,110,Centro Português de Cinema (CPC)
+768424,,Hotel,Hotel,1982-01-01,1.8477,0.0,0,[35],de,0,0,0,
+435123,tt0318085,Sree Ayyappanum Vavarum,ശ്രീ അയ്യപ്പനും വാവരും,1982-10-28,1.8477,7.5,2,"[28, 12, 18, 10751, 14, 10402]",ml,0,0,93,Sreedevi Movies
+46963,tt0213689,The Grinch Grinches the Cat in the Hat,The Grinch Grinches the Cat in the Hat,1982-05-20,1.8476,6.2,38,"[16, 10751, 10402, 10770]",en,0,0,25,"Marvel Productions, DePatie-Freleng Enterprises"
+805066,,Vicious Animal,Nõialoom,1982-02-04,1.8454,0.0,0,[99],et,0,0,25,Tallinn television studio
+756469,,Cinématon XVI,Cinématon XVI,1982-05-04,1.8446,0.0,0,[],fr,0,0,30,Les Amis de Cinématon
+493202,tt1918890,Midday,Keskpäev,1982-02-05,1.8429,8.0,1,"[35, 12, 10751, 10770]",et,0,0,0,"Tallinn television studio, Gosteleradio USSR"
+1432461,,ESWARA KATAKSHAM,ESWARA KATAKSHAM,1982-01-22,1.8399,0.0,0,[],te,0,0,136,
+30168,tt0084156,It Came from Hollywood,It Came from Hollywood,1982-10-29,1.8367,5.293,29,"[35, 99]",en,5000000,2091037,80,Paramount Pictures
+70011,tt0084099,Human Highway,Human Highway,1982-09-10,1.8356,5.2,25,"[878, 35, 18]",en,0,0,88,Shakey Pictures
+49245,tt1205608,Yogi Bear's All-Star Comedy Christmas Caper,Yogi Bear's All-Star Comedy Christmas Caper,1982-12-21,1.8351,6.6,30,"[16, 35, 12]",en,0,0,24,Hanna-Barbera Cartoons
+18813,tt0084267,Ninja in the Dragon's Den,龍之忍者,1982-06-23,1.8334,7.679,53,"[28, 35]",cn,0,0,95,"Seasonal Film Corporation, Toei Company"
+80692,tt0083673,The Bosom Friend,De boezemvriend,1982-12-09,1.8332,6.0,10,"[12, 10751, 35]",nl,0,0,100,Joop van den Ende Filmproducties
+306284,,Senja Merah,Senja Merah,1982-01-01,1.8329,0.0,0,[18],ms,0,0,97,Cahaya Jaya Productions
+32692,tt0084481,Godard's Passion,Passion,1982-05-26,1.8326,5.578,68,"[18, 35]",fr,0,0,87,"Sara Films, Sonimage, Films A2, Film et Video Productions, SRG SSR"
+1144472,,The Trip to Panama,Panama,1982-01-01,1.8315,9.0,0,[16],en,0,0,7,Weston Woods Studios
+157229,tt0084248,Nomad,烈火青春,1982-11-25,1.829,6.9,22,"[18, 10749, 53]",cn,0,0,96,"Century Motion Picture & Dist. Co., Ltd."
+30038,tt0084652,The Seduction,The Seduction,1982-01-22,1.8268,5.8,45,[53],en,0,4888270,104,"The Romantic Venture, AVCO Embassy Pictures"
+282858,tt0301078,Camelot,Camelot,1982-09-26,1.825,8.5,2,"[10749, 10402, 14, 18]",en,0,0,146,HBO
+631173,tt0131797,Aranycsapat,Aranycsapat,1982-04-15,1.8245,0.0,1,[99],hu,0,0,133,
+43215,tt0191280,Mighty Mouse in the Great Space Chase,Mighty Mouse in the Great Space Chase,1982-12-10,1.8218,6.8,6,"[10751, 16, 35]",en,0,0,87,"Filmation Associates, Viacom Productions"
+99911,tt0084098,Huevos revueltos,Huevos revueltos,1982-01-01,1.8174,6.0,2,[35],es,0,0,75,Enrique Jiménez Producciones Cinematográficas S.A.
+253822,tt0186488,An Affair,Relasyon,1982-07-02,1.8172,6.375,8,"[18, 10749]",tl,0,0,115,Regal Entertainment
+59871,tt0077731,Emanuelle in the Country,Messo comunale praticamente spione,1982-06-01,1.817,4.6,26,"[35, 18]",it,0,0,84,Cinevideo 80
+565605,tt2036398,Le transfuge,Le transfuge,1982-03-03,1.8156,0.0,0,"[18, 28]",fr,0,0,95,"La SMAC, OTP Ciné Productions"
+101444,tt0084104,The Hunters of the Golden Cobra,I cacciatori del cobra d'oro,1982-08-11,1.8155,5.417,18,"[80, 12, 28, 10752]",it,0,0,95,"Gico Cinematografica S.r.L., Regal"
+1710888,tt30220416,Open Asylum,Open Asylum,1982-05-01,1.8144,0.0,0,[18],en,0,0,74,
+77086,tt0080438,Satan's Baby Doll,La bimba di Satana,1982-06-29,1.8108,5.167,39,[27],it,0,0,75,"Filmarte, Rewind Film"
+483741,tt0227240,Wild Fighter,Pendekar Liar,1982-01-01,1.8101,9.0,1,[28],id,0,0,112,PT Cinta Alam Semesta Film
+256190,tt6385174,La dernière énigme,La dernière énigme,1982-01-01,1.8092,4.8,4,[],fr,0,0,13,MKB Fraction Provisoire
+123984,tt0084202,The Kid with the Broken Halo,The Kid with the Broken Halo,1982-04-05,1.8088,6.667,3,[35],en,0,0,100,"Satellite Productions, Zephyr Productions"
+898975,,Noisy Neighbours,Noisy Neighbours,1982-01-01,1.8072,0.0,0,"[10402, 35]",fr,0,0,6,
+29495,tt0083724,The Icebox Murders,El cepo,1982-01-01,1.8049,4.0,4,[27],es,0,0,86,
+21158,tt0084735,A Stranger Is Watching,A Stranger Is Watching,1982-01-22,1.8045,4.58,25,"[18, 27, 53]",en,3200000,2519559,92,"Heron Communications, Metro-Goldwyn-Mayer"
+328633,,Hotel Cartograph,Hotel Cartograph,1982-04-15,1.8039,0.0,0,[],en,0,0,12,
+259990,tt0161414,Cavalleria rusticana,Cavalleria rusticana,1982-06-15,1.8038,7.7,3,"[10770, 10402]",it,0,0,70,
+224069,tt0083923,Fantasies,Fantasies,1982-01-18,1.8038,4.2,4,"[27, 53, 10770, 9648]",en,0,0,120,Mandy Productions
+810169,tt0084517,Polvo rojo,Polvo rojo,1982-03-26,1.8027,7.0,2,[18],es,0,0,0,
+66756,tt0092855,Shaolin Prince,少林傳人,1982-01-01,1.802,7.0,15,"[28, 35]",cn,0,0,100,Shaw Brothers
+30875,tt0084298,Manhattan Baby,Manhattan Baby,1982-08-12,1.7974,5.06,108,[27],it,300000,0,89,Fulvia Film
+83412,tt0088134,Slapstick of Another Kind,Slapstick of Another Kind,1982-12-09,1.7971,3.146,24,"[35, 878]",en,0,0,84,The S. Paul Company
+1524325,,Dom Quixote,Dom Quixote,1982-01-01,1.7939,0.0,0,[99],pt,0,0,0,
+42128,tt0084109,I Ought to Be in Pictures,I Ought to Be in Pictures,1982-03-26,1.7936,6.923,13,"[18, 35]",en,0,0,108,20th Century Fox
+412618,tt0384790,A Caminho das Índias,A Caminho das Índias,1982-03-18,1.7926,10.0,1,[],pt,0,0,0,
+52970,tt0089691,Ninja Wars,伊賀忍法帖,1982-12-18,1.7909,5.64,25,"[28, 18]",ja,0,0,100,"Toei Company, KADOKAWA"
+1261837,,America in the Bathhouse,Amerika pirtyje,1982-02-10,1.7907,7.0,1,"[35, 10402, 10770]",lt,0,0,90,Lithuanian Television
+54121,tt0084694,The Slayer,The Slayer,1982-10-08,1.7884,5.33,87,[27],en,0,0,80,The International Picture Show Company
+52113,tt0083812,Crime on the Highway,Delitto sull'autostrada,1982-09-30,1.7883,6.0,49,"[35, 80]",it,0,0,91,Intercapital
+153543,tt0162269,Dark Circle,Dark Circle,1982-10-08,1.7864,6.0,4,[99],en,0,0,82,IDC
+14243,tt0084904,Wild Style,Wild Style,1982-08-01,1.7863,6.1,62,"[18, 10402]",en,0,0,82,Wild Style
+1551515,,Khadeema Kallaru,Khadeema Kallaru,1982-11-10,1.7849,0.0,0,"[28, 18]",kn,0,0,137,Ravi Cine Creations
+1339728,tt2188933,Trans,Trans,1982-10-30,1.7781,0.0,0,[99],es,0,0,22,Departamento de Cine de la Universidad de Los Andes
+60060,tt0200126,Shaolin Drunken Monk,少林醉八拳,1982-12-31,1.7778,5.7,7,[28],zh,0,0,84,Star Sea Motion Picture Co.
+1716406,tt7371682,Twilight Theater II,Twilight Theater II,1982-10-16,1.7776,0.0,0,[35],en,0,0,90,40 Share Productions
+1680655,,El Chicle,El Chicle,1982-02-18,1.7772,0.0,0,[16],es,0,0,9,
+278662,tt1570368,Showbiz Goes to War,Showbiz Goes to War,1982-12-31,1.7771,10.0,1,"[99, 10770]",en,0,0,90,
+24160,tt0083549,My Friends Act II,Amici miei - Atto II°,1982-12-22,1.7757,7.629,373,[35],it,0,0,130,Filmauro
+461687,tt0084568,The Rainmaker,The Rainmaker,1982-10-23,1.7733,7.4,5,"[18, 10770]",en,0,0,135,
+493732,tt0253786,The Metropolitan Opera - Wagner: Tannhäuser,The Metropolitan Opera - Wagner: Tannhäuser,1982-12-20,1.7721,7.0,1,[10402],de,0,0,189,
+1679263,tt14230720,Sangdil,Sangdil,1982-01-02,1.7707,0.0,0,"[10751, 18, 10749, 28]",ur,0,0,150,
+325292,tt0266426,Contact,Contact,1982-01-01,1.7696,10.0,1,"[99, 878]",en,0,0,98,"Phoenix Film Group, Savadore Young Films"
+193586,tt0084129,In the Custody of Strangers,In the Custody of Strangers,1982-05-26,1.7694,6.423,13,"[18, 10770]",en,0,0,91,"Filmways Television, Moonlight Productions"
+255572,tt0087735,Model Behavior,Model Behavior,1982-01-02,1.7685,4.5,6,[18],en,0,0,85,Boptex
+1558467,,Shankar Sundar,Shankar Sundar,1982-03-25,1.7684,0.0,0,"[28, 18]",kn,0,0,146,Varuna Movies
+1719935,,Aas Paas,آس پاس,1982-05-21,1.7676,0.0,0,[10749],ur,0,0,0,
+80784,tt0279223,The Girl and the Rapist,A Menina e o Estuprador,1982-01-01,1.7673,5.583,12,[18],pt,0,0,78,Produções Cinematográficas Galante
+50752,tt0084780,Tight Skin,Tesna koža,1982-09-20,1.7666,6.364,22,[35],sh,0,0,92,"Film Danas, Union film"
+64666,tt0083585,Scorpion with Two Tails,Assassinio al cimitero etrusco,1982-09-17,1.7659,4.74,25,[27],it,0,0,94,"Dania Film, Medusa Distribuzione, Imp.Ex.Ci., Les Films Jacques Leitienne"
+359109,tt0457880,Escalada da Violência,Escalada da Violência,1982-09-10,1.7635,6.0,5,"[27, 80, 53]",pt,0,0,92,
+304512,tt0154120,Agni Sakshi,அக்னி சாட்சி,1982-11-14,1.7634,6.5,2,"[10749, 18, 10751]",ta,0,0,152,Kavithalayaa Productions
+103210,tt0083936,Fighting Back,Fighting Back,1982-05-21,1.7634,5.773,22,"[28, 53, 80, 18]",en,9000000,3355948,98,"The De Laurentiis Company, Permut Presentations"
+193720,tt0083958,Forbidden Love,Forbidden Love,1982-10-18,1.7625,5.222,9,"[18, 10770, 10749]",en,0,0,100,"Moonlight Productions, Gross-Weston Productions, CBS"
+1295285,tt5589758,Smiles of Nechiporovka,Усмішки Нечипорівки,1982-06-01,1.7622,0.0,0,"[10402, 10770]",uk,0,0,71,Ukrtelefilm
+42124,tt0083702,Burden of Dreams,Burden of Dreams,1982-10-01,1.762,7.56,157,[99],en,0,0,97,Flower Films
+714730,tt0215738,Ee Nadu,ഈ നാട്,1982-04-14,1.7607,7.0,1,[18],ml,0,0,150,Geo Movies
+171292,tt0083821,"I, Desire","I, Desire",1982-11-15,1.7601,5.7,7,"[10770, 80, 27, 53]",en,0,0,95,"Green/Epstein Productions, Columbia Pictures Television, ABC"
+884431,tt1137381,Odloty,Odloty,1982-12-01,1.76,0.0,0,[16],pl,0,0,9,Studio Filmów Rysunkowych
+371160,tt0165719,Manager Of The Shaolin Hall,소림관 지배인,1982-12-03,1.7594,6.25,4,"[35, 18, 28]",ko,0,0,83,
+195503,tt0086554,Love by Request,Влюблен по собственному желанию,1982-11-01,1.7573,6.0,30,"[18, 10749, 35]",ru,0,0,89,Lenfilm
+48935,tt0188277,Viuuulentemente mia,Viuuulentemente mia,1982-10-21,1.7564,5.745,55,[35],it,0,0,88,"Horizon Productions, Paneuropean Production Pictures"
+45329,tt0084459,"P'tang, Yang, Kipperbang","P'tang, Yang, Kipperbang",1982-11-03,1.7557,6.8,24,"[35, 10749, 10770]",en,0,0,77,"Goldcrest Films International, Enigma Productions"
+174626,tt0084763,Tangiers,Tangiers,1982-01-01,1.755,7.5,2,"[28, 12, 80, 53]",en,0,0,82,
+106511,tt0285808,The Snake Queen,Nyi Blorong,1982-10-21,1.7541,7.5,4,"[27, 14]",id,0,0,82,Rapi Films
+29743,tt0080393,Attila Scourge of God,Attila flagello di Dio,1982-12-22,1.7537,6.0,244,[35],it,0,0,97,Intercapital
+59455,tt0084526,"For 200 Grand, You Get Nothing Now",Pour 100 briques t'as plus rien...,1982-05-12,1.7532,6.318,85,[35],fr,0,0,85,"Uranium Films, TF1 Films Production"
+330641,tt3359808,The Barber of the Poor District,حلاق درب الفقراء,1982-01-02,1.7531,5.0,2,[18],ar,0,0,105,Reggab Films
+47878,tt0084268,Lookin' to Get Out,Lookin' to Get Out,1982-10-08,1.7531,5.093,14,[35],en,17000000,946461,105,"Northstar International, Lorimar Motion Pictures"
+306529,tt0216361,Vigili e vigilesse,Vigili e vigilesse,1982-03-18,1.7528,5.1,4,[35],it,0,0,0,New Kim Cinematografica S.r.l.
+315059,tt0080494,Mercenaries' Trap,Capcana mercenarilor,1982-05-13,1.7526,7.417,12,"[10752, 12]",ro,0,0,109,"Centrul de Producție Cinematografică București, Casa de Filme 5, DEFA-Studio für Spielfilme"
+244426,tt0083914,Fake-Out,Fake-Out,1982-11-18,1.7512,4.143,7,"[28, 35, 80]",en,0,0,96,Par-Par Productions
+457825,tt0319796,The Making of 'Superman: The Movie',The Making of 'Superman: The Movie',1982-01-24,1.7421,6.8,9,[99],en,0,0,52,Film Export A.G.
+325976,tt0083768,The Criminals,Los Criminales,1982-07-28,1.7411,8.0,1,[18],es,0,0,112,
+1576797,tt10229760,89th Minute,Phút 89,1982-01-01,1.7405,0.0,0,[10751],vi,0,0,77,Vietnam Feature Film Studio
+85512,tt0082580,Jaws of Satan,Jaws of Satan,1982-01-15,1.7405,5.1,43,"[27, 9648, 53]",en,0,0,92,United Artists
+77010,tt0084357,The Living Dead Girl,La morte vivante,1982-10-23,1.7403,6.0,99,[27],fr,0,0,86,"Les Films du Yaka, Films A.B.C., Les Films Aleriaz"
+1253156,,Lumberjacks,Girių kirtėjai,1982-10-21,1.74,0.0,0,[18],ru,0,0,90,Lithuanian Television
+484503,tt6553018,The Black Pearl,黑珍珠,1982-01-01,1.74,0.0,0,[18],zh,0,0,0,"Fong Kwang Film Co., Ltd."
+72215,tt0216434,"Once Upon a Time, There Lived a Dog",Жил-был пёс,1982-11-10,1.736,7.969,163,"[35, 16, 10751]",ru,0,0,10,Soyuzmultfilm
+1722661,tt6464466,Aahat,آہٹ,1982-04-16,1.7354,5.5,1,[18],ur,0,0,133,Buzdar Productions
+1097006,tt0083814,Der Depp,Der Depp,1982-10-30,1.7354,8.0,1,[35],en,0,0,86,
+66389,tt0187318,Moondram Pirai,மூன்றாம் பிறை,1982-02-19,1.7351,6.5,18,"[18, 10749]",ta,0,0,143,Sathya Jyothi Films
+368420,tt0085202,The Farewell,Avskedet,1982-04-08,1.7349,2.375,4,[18],sv,0,0,90,"Cinematograph AB, MTV, AB Svensk Filmindustri"
+499933,tt7900676,The Fighters,Perempuan Bergairah,1982-04-20,1.7346,0.0,0,"[18, 28, 80]",id,0,0,93,Parkit Films
+85195,tt0083844,Don't Go to Sleep,Don't Go to Sleep,1982-12-10,1.7334,6.5,39,"[27, 10770]",en,0,0,93,"Warner Bros. Television, Aaron Spelling Productions"
+739825,,Das Gaswerk,Das Gaswerk,1982-01-02,1.733,0.0,0,[99],de,0,0,19,DEFA-Studio für Dokumentarfilme
+836471,tt1037761,Eight Mirrors,Kahdeksan peiliä,1982-01-01,1.7327,1.0,2,[],fi,0,0,39,
+1557478,,Butterfly,Butterfly,1982-01-01,1.7324,0.0,0,[18],es,0,0,12,
+368405,tt0084055,Having It All,Having It All,1982-10-13,1.732,6.5,2,"[35, 10749, 10770]",en,0,0,100,Hill/Mandelker Films
+430028,tt0267954,Stigma,Το στίγμα,1982-10-13,1.7317,6.667,9,"[18, 80]",el,0,0,100,"Filmakers Corporation Ltd., Greek Film Centre, Pavlos Tasios Productions"
+116698,tt0084784,That Championship Season,That Championship Season,1982-12-09,1.7317,5.273,11,[18],en,0,0,110,"The Cannon Group, Golan-Globus Productions"
+33782,tt0082799,National Lampoon's Movie Madness,National Lampoon's Movie Madness,1982-04-23,1.7309,3.4,40,[35],en,15000000,5027193,89,"Matty Simmons Productions, National Lampoon, United Artists, Metro-Goldwyn-Mayer"
+1296852,tt0452366,A Sheet of Paper,Paberileht,1982-01-18,1.7285,10.0,1,[16],et,0,0,9,Tallinnfilm
+1092664,tt0149570,Aagaman,Aagaman,1982-07-25,1.7279,7.0,1,[],hi,0,0,150,Integrated Films
+25872,tt0084504,The Pirate Movie,The Pirate Movie,1982-08-06,1.7268,5.3,49,"[10749, 12, 35]",en,5900000,8996086,104,Joseph Hamilton International Productions
+721707,tt0297887,Fiebre amarilla,Fiebre amarilla,1982-03-18,1.7261,7.0,1,[18],es,0,0,90,
+172297,tt0129807,The Shimmering Beast,La bête lumineuse,1982-10-15,1.726,7.0,12,[99],fr,0,0,128,ONF | NFB
+106524,tt0437468,Sangkuriang,Sangkuriang,1982-01-01,1.7256,4.0,2,"[9648, 14, 28, 27]",id,0,0,97,Rapi Films
+979891,tt0084622,Sabine,Sabine,1982-01-14,1.7255,4.6,5,"[10749, 18]",nl,0,0,99,Dessa Films BV
+300124,tt2955240,La operación,La operación,1982-06-17,1.7254,6.9,6,[99],es,0,0,40,Latin American Film Project
+122741,tt0084111,I'm Dancing as Fast as I Can,I'm Dancing as Fast as I Can,1982-03-05,1.7253,7.0,4,[18],en,6000000,291390,107,Paramount Pictures
+72445,tt0084807,Boat People,投奔怒海,1982-10-13,1.725,7.585,59,[18],cn,0,1988145,109,Bluebird Movie Enterprises
+1211551,,Gemeinsam,Gemeinsam,1982-01-01,1.7243,0.0,0,[99],de,0,0,27,Filmstudio der NVA
+842653,,Meharbani,Meharbani,1982-12-03,1.7239,0.0,0,[],ur,0,0,150,
+670424,tt0334550,Os Três Palhaços e o Menino,Os Três Palhaços e o Menino,1982-08-18,1.7214,8.0,1,"[35, 10751]",pt,0,0,0,
+742481,tt3309152,Harlem Valentines Day: Blood Is Sex,BLOOD is SEX ハーレム・バレンタイン・デイ,1982-11-20,1.7213,4.5,2,"[878, 53]",ja,0,0,50,"Directors Company, Joy Pack Film"
+103117,tt0084495,Desirable Teacher 2,Pierino colpisce ancora,1982-02-19,1.7204,5.37,72,[35],it,0,0,90,"Medusa Distribuzione, Dania Film, Filmes International"
+371361,tt0084309,Massarati and the Brain,Massarati and the Brain,1982-08-26,1.7194,5.667,3,"[28, 12, 35, 10770]",en,0,0,120,
+724711,,Treemonisha,Treemonisha,1982-01-01,1.7183,0.0,0,[10402],en,0,0,86,Houston Grand Opera
+186896,tt0084922,Tiger Killer,武松,1982-10-28,1.7181,7.5,4,[28],zh,0,0,94,Shaw Brothers
+508341,tt14696342,The Interchange,L'Échangeur,1982-05-18,1.7177,5.3,3,[18],fr,0,0,23,"Antenne 2, INA"
+286598,tt0084197,Wasted Lives,Kettévált mennyezet,1982-08-13,1.7168,8.5,2,[18],en,0,0,102,
+483761,tt1603946,Woman Police,Zhong Guo nu jing,1982-01-01,1.7162,0.0,0,"[18, 28, 80]",zh,0,0,0,Prince Movie Company Ltd.
+1586091,tt0082877,Palmira,Palmira,1982-03-15,1.716,7.0,1,[],es,0,0,75,Brezal P.C.
+1541801,,Cabedal,Cabedal,1982-01-01,1.7138,0.0,0,[],pt,0,0,11,
+582524,tt0291912,Football,ഫുട്ബാള്‍,1982-03-19,1.7132,8.0,1,[],ml,0,0,0,Mummy Films
+1626313,,Das Ei,Das Ei,1982-01-01,1.7121,0.0,0,[16],de,0,0,7,
+307908,tt1416714,Hosa Belaku,ಹೊಸಬೆಳಕು,1982-03-05,1.7121,7.0,1,"[10749, 18]",kn,0,0,149,Kathyayini Cine Arts
+18852,tt0084105,Legend of a Fighter,霍元甲,1982-02-12,1.7103,6.389,18,"[28, 36]",cn,0,0,89,Seasonal Film Corporation
+968954,tt12592618,"Oops, Those Hollywood Bloopers!","Oops, Those Hollywood Bloopers!",1982-01-01,1.7093,6.0,1,[99],en,0,0,105,
+507477,tt13259796,Hello! Spank,おはよう!スパンク,1982-03-13,1.7084,6.5,2,"[16, 35, 10749, 18]",ja,0,0,99,"Asashi Tsuhonsha, Tokyo Movie Shinsha"
+1063033,tt3699170,Highway Honeys,Highway Honeys,1982-08-14,1.7081,0.0,0,[10770],en,0,0,60,NBC
+448670,tt0254339,A Fábrica de Camisinhas,A Fábrica de Camisinhas,1982-09-13,1.707,8.0,1,[35],pt,0,0,85,
+1006765,tt7852782,张铁匠的罗曼史,张铁匠的罗曼史,1982-12-01,1.7069,0.0,0,"[18, 10749]",zh,0,0,0,长春电影制片厂
+1524838,tt14604058,10 Speed,10 Speed,1982-11-26,1.7042,0.0,0,"[18, 35]",en,0,0,89,"Select-a-tape, Night Rider Productions"
+310576,tt0202239,Aladdin and the Wonderful Lamp,アラジンと魔法のランプ,1982-03-13,1.7035,7.0,9,"[12, 16, 14]",ja,0,0,65,Toei Animation
+40110,tt0083609,Burst City,爆裂都市,1982-04-09,1.7025,6.426,34,"[28, 10402, 878]",ja,0,0,115,"Toei Central Film, Dynamite Productions"
+89381,tt0245400,Runaway Nightmare,Runaway Nightmare,1982-01-01,1.8546,4.8,15,"[53, 27, 35]",en,0,0,105,
+68320,tt0186170,The Gondoliers,The Gondoliers,1982-06-01,1.7013,10.0,1,[10402],en,0,0,116,
+546610,tt0084227,The Shootout,凶弾,1982-09-15,1.7005,7.0,2,"[18, 80, 28]",ja,0,0,116,"Shochiku Eizo Co., Ltd., Fuji Eiga Company"
+127598,tt0778646,Clint Eastwood: Director,Clint Eastwood: Director,1982-01-01,1.7004,7.0,1,[99],en,0,0,30,BBC
+136103,tt0083759,Canta Gitano,Canta Gitano,1982-01-01,1.6998,6.0,3,[],en,0,0,10,C.E.P.E.C.
+712993,tt32345127,Inventaire lausannois,Inventaire lausannois,1982-05-14,1.6983,0.0,0,[99],fr,0,0,26,
+1097701,tt8974916,Joulupukki,Joulupukki,1982-01-01,1.6957,0.0,0,[16],fi,0,0,48,Yle TV2 Lastenohjelmat
+38271,tt0084018,Grand Hotel Excelsior,Grand Hotel Excelsior,1982-10-07,1.6957,6.077,195,[35],it,0,0,111,Intercapital
+1329535,tt0123854,Gala,Gala,1982-01-01,1.6956,8.0,1,[99],en,665656,0,91,ONF | NFB
+746788,tt43735610,Becoming American,Becoming American,1982-05-24,1.6945,0.0,0,[99],en,0,0,45,Iris Films
+428523,tt0282328,Spider's Web,Spider's Web,1982-12-26,1.6926,7.222,9,"[9648, 80, 53, 10770]",en,0,0,95,BBC
+96448,tt0086051,"One Down, Two to Go","One Down, Two to Go",1982-11-19,1.6919,4.7,14,"[28, 80, 18]",en,0,0,89,Po' Boy Productions
+45919,tt0168135,The Assistant,Pomocník,1982-07-02,1.6887,10.0,1,[18],sk,0,0,91,Slovenská filmová tvorba
+331628,,The Embers,La Braise,1982-01-02,1.6872,0.0,0,[18],en,0,0,0,
+1603680,,Spring Gathering,Spring Gathering,1982-09-26,1.686,0.0,0,[],en,0,0,8,
+1519205,,Navigatorul solitar,Navigatorul solitar,1982-01-01,1.685,0.0,0,"[16, 878]",ro,0,0,0,Studioul Cinematografic Animafilm
+952698,,Tears of Regret,دموع الندم,1982-01-01,1.6826,0.0,0,[],ar,0,0,0,
+1013293,tt0227997,After the Big One: Nuclear War on the Prairies,After the Big One: Nuclear War on the Prairies,1982-10-25,1.6815,6.5,2,[99],en,0,0,23,"ONF | NFB, CBC"
+29131,tt0166218,Here Comes Garfield,Here Comes Garfield,1982-10-25,1.681,7.0,28,"[16, 35, 12, 10751, 10770]",en,0,0,24,"United Media Productions, Lee Mendelson Film Productions, Bill Melendez Productions"
+485197,tt0170570,Comrades,Shoket,1982-04-10,1.6808,7.0,1,[18],sq,0,0,67,
+280380,tt0240653,Kelkatha Sabdam,കേള്‍ക്കാത്ത ശബ്ദം,1982-07-04,1.6802,9.0,1,"[10749, 18]",ml,0,0,156,Century Films
+821729,,Ghost Sonata,Ghost Sonata,1982-06-01,1.6794,0.0,0,"[10402, 14]",en,0,0,43,Doublevision
+529397,tt8558272,"Corre, gitano","Corre, gitano",1982-06-14,1.6793,5.0,2,"[10402, 18]",es,0,0,80,Oronova Films
+97731,tt0083828,Carry On Pickpocket,提防小手,1982-03-31,1.6785,6.4,8,"[28, 35]",zh,0,0,100,"Always Good Film Co., Ltd."
+488659,tt0084271,Love,Love,1982-07-01,1.6782,4.885,13,[18],en,3,0,105,"Hemsphere Productions, Velvet Film Productions"
+644687,tt0084360,Mother's Day on Waltons Mountain,Mother's Day on Waltons Mountain,1982-05-02,1.6771,4.75,4,"[10751, 18, 10770]",en,0,0,97,
+72574,tt0083805,Death Valley,Death Valley,1982-05-07,1.6762,5.132,53,"[80, 27, 53]",en,0,0,87,Universal Pictures
+1361059,tt0308710,Peking Encounter,Peking Encounter,1982-08-27,1.6754,9.0,1,[10770],en,0,0,90,Robert Halmi Inc.
+42136,tt0085622,The Grey Fox,The Grey Fox,1982-12-16,1.6753,6.888,40,"[37, 36]",en,4500000,6000000,92,"Mercury Pictures, David Brady Productions"
+40464,tt0083670,Boardinghouse,Boardinghouse,1982-12-31,1.6752,3.717,30,[27],en,0,0,88,Blustarr
+19156,tt0084671,Legendary Weapons of China,十八般武藝,1982-01-21,1.6741,7.087,52,"[28, 35, 18]",cn,0,0,101,Shaw Brothers
+437601,tt0084119,Illuminated Texts,Illuminated Texts,1982-01-27,1.6737,7.6,9,[99],en,0,0,174,Lightworks
+485195,tt0351678,The Way of Freedom,Rruga e lirisë,1982-03-26,1.671,9.5,2,"[10752, 18]",sq,0,0,72,
+722047,,Pengorbanan,Pengorbanan,1982-05-03,1.6685,0.0,0,"[18, 10749]",id,0,0,124,PT Rhoma Irama Film
+189308,tt0084799,To er mundo e... ¡güeno!,To er mundo e... ¡güeno!,1982-03-18,1.6661,4.0,3,[35],es,0,0,83,"Kalender Films International, Lima P.C., Paraguas Films S.A."
+139287,tt0084564,Queen Millennia,1000年女王,1982-03-13,1.665,6.567,15,"[28, 878, 16]",ja,0,0,121,Toei Company
+1550596,tt8922460,Kolme toivomusta,Kolme toivomusta,1982-02-25,1.6649,0.0,0,[],fi,0,0,0,
+1432558,,Sebastián,Sebastián,1982-12-31,1.6628,0.0,0,[],es,0,0,0,Canario Rojo
+30363,tt0084725,The State of Things,Der Stand der Dinge,1982-03-22,1.6623,6.4,85,[18],de,0,0,121,"Pro-ject Filmproduktion, ZDF, Artificial Eye, V.O. Filmes, Wim Wenders Productions, Gray City, Pari Films, Musidora Films, Film International, Road Movies"
+1226405,tt0084653,Seguin,Seguin,1982-01-26,1.6619,0.0,0,[36],en,0,0,90,"PBS, American Playhouse"
+1022861,tt0288281,Uno Koichiro no joi mo nureruno,宇能鴻一郎の　女医も濡れるの,1982-10-01,1.6618,4.75,4,[],ja,0,0,59,Nikkatsu Corporation
+1295607,tt2130175,"Old Men, Old Men...","Qocalar, qocalar...",1982-01-01,1.6614,7.0,1,"[18, 10770]",az,0,0,65,Azerbaijanfilm
+403278,tt0082240,Dazwischen,Dazwischen,1982-03-01,1.6606,7.0,1,"[18, 10770]",de,0,0,80,WDR
+1060391,,Fire,Fire,1982-01-01,1.6601,0.0,0,[],en,0,0,2,
+506928,tt0223912,Fire of Vengeance,Perhitungan Terakhir,1982-01-01,1.6593,5.0,5,[28],id,0,0,89,Parkit Films
+222960,tt0084458,The Wizard of Oz,オズの魔法使い,1982-10-06,1.6592,6.472,18,"[16, 14, 10751, 12]",ja,0,0,78,"Topcraft, TOHO, Alan Enterprises"
+76387,tt0213933,"Nestor Burma, détective de choc","Nestor Burma, détective de choc",1982-04-14,1.6591,4.667,9,"[28, 35, 9648]",fr,0,0,90,"FR3, Zénith Production"
+372867,tt0257777,Huevos rancheros,Huevos rancheros,1982-11-04,1.659,4.625,8,[35],es,0,0,85,
+995851,tt0252313,La Cerisaie,La Cerisaie,1982-01-31,1.6588,4.667,3,"[18, 10770]",fr,0,0,0,"France Régions 3 (FR3), Ministère de la culture, Centre International de Créations Théâtrales (CICT)"
+194390,tt1656301,Old Chums,Old Chums,1982-09-06,1.6577,5.857,7,"[35, 18]",en,0,0,6,BBC
+48362,tt0188708,Jackie and Bruce to the Rescue,쌍배,1982-01-23,1.657,6.2,4,[28],ko,0,0,90,Lucky Star (H.K.) Film Co.
+1730618,,Spider-Woman,Spider-Woman,1982-10-30,1.6565,0.0,0,"[28, 12, 16, 14, 878]",en,0,0,100,MCA Home Video
+245400,tt0765055,The Bicycle,Das Fahrrad,1982-07-22,1.6563,5.5,6,[18],de,0,0,88,DEFA-Studio für Spielfilme
+92238,tt0084829,The Trout,La Truite,1982-09-22,1.6562,5.868,19,"[10749, 18]",fr,0,0,103,"Gaumont, S.F.P.C., TF1 Films Production, Partner's Productions"
+126031,tt0084914,A Woman Called Golda,A Woman Called Golda,1982-04-26,1.6556,7.7,11,"[10770, 18, 36]",en,0,0,192,"Paramount Television, Operation Prime Time (OPT), Harve Bennett Productions"
+418200,tt0234020,Kattresan,Kattresan,1982-10-14,1.6543,7.0,1,"[16, 10751]",sv,0,0,8,"Team Film AB, Svenska Filminstitutet"
+356579,tt0161917,Ohnsorg-Theater - Das Piratenstück,Ohnsorg-Theater - Das Piratenstück,1982-01-01,1.6541,7.0,1,"[10402, 35]",de,0,0,0,
+828684,tt0304178,I Love Liberty,I Love Liberty,1982-03-21,1.6534,0.0,0,"[10402, 10770, 99]",en,0,0,120,People for the American Way
+84609,tt0085607,Gold Raiders,Gold Raiders,1982-01-01,1.6698,4.4,5,"[12, 28]",en,0,0,106,"บางกอกการภาพยนตร์, Bangkok Film Co."
+20787,tt0182060,The Man Who Saved the World,Dünyayı Kurtaran Adam,1982-11-04,1.6532,4.799,117,"[878, 28, 12, 14]",tr,300000,29934,97,Anıt  Film
+646840,tt0360163,Everything Could Have Been Otherwise,Всё могло быть иначе,1982-12-20,1.6515,7.0,1,"[18, 10751]",ru,0,0,82,Moldova-Film
+41916,tt0083117,St. Helens,St. Helens,1982-01-01,1.6512,6.0,12,"[28, 53, 10770]",en,0,0,92,Davis-Panzer Productions
+76427,tt0084774,Techno Police 21C,テクノポリス21C,1982-08-07,1.6485,6.3,10,"[16, 28, 878]",ja,0,0,80,"ARTMIC, Studio Nue, Dragon Production, TOHO"
+164061,tt0201084,Shaolin Teenage Heroines,소림 10대 여걸,1982-01-25,1.6481,7.0,2,[],ko,0,0,0,
+4269,tt0084843,A Room in Town,Une chambre en ville,1982-10-27,1.6473,6.4,90,"[18, 10749]",fr,0,0,94,"TF1 Films Production, UGC Films, Top n°1, Progéfi"
+954469,,Bach: Christmas Oratorio,Bach: Weihnachtsoratorium,1982-07-01,1.6461,0.0,0,[10402],de,0,0,80,Deutsche Grammophon
+329162,tt0083637,Boy Takes Girl,בן לוקח בת,1982-01-02,1.6458,5.3,9,[18],he,0,0,90,The Cannon Group
+79008,tt0084173,Jinxed!,Jinxed!,1982-10-22,1.6424,4.5,27,[35],en,0,0,103,"United Artists, Herb Jaffe, Pacific Bay Entertainment, Metro-Goldwyn-Mayer"
+163592,tt0082673,The Chinese Stuntman,龍的影子,1982-07-15,1.7665,6.3,6,[28],zh,0,0,88,Vikings Film
+115903,tt0080554,Pals,Colegas,1982-10-25,1.6422,6.25,40,[18],es,0,646714,99,"Ópalo Films, Award Films International"
+198486,tt0080508,Cecilia,Cecilia,1982-05-01,1.642,4.714,7,[18],es,0,0,127,"Impala, ICAIC"
+435808,tt0385648,Deu Veado na Cabeça,Deu Veado na Cabeça,1982-01-01,1.6412,3.1,5,[35],pt,0,0,90,
+280382,tt0291891,Ente Mohangal Poovaninju,എന്‍റെ മോഹങ്ങള്‍ പൂവന്നിഞ്ഞു,1982-07-04,1.6408,7.0,2,[10749],ml,0,0,146,BEBEES COMBINES
+1537589,,Foxi,Foxi,1982-01-01,1.6403,0.0,0,"[35, 18]",en,0,0,12,
+376591,tt2351299,Medea,Medea,1982-02-08,1.6399,7.0,1,"[18, 10770]",nl,0,0,46,"VARA, VPRO"
+80587,tt0083219,All Fired Up,"Tout feu, tout flamme",1982-01-13,1.6383,5.95,60,"[35, 18]",fr,0,0,105,"Gaumont, Philippe Dussart, France•3, Filmédis"
+454256,tt0194679,Motor Tour,Autótortúra,1982-01-01,1.6381,6.5,2,"[16, 10751, 35]",hu,0,0,0,Pannónia Filmstúdió
+278711,tt0083705,El cabezota,El cabezota,1982-12-06,1.6379,5.4,5,[],es,0,0,94,
+716942,tt0082129,Café Tacuba,Café Tacuba,1982-04-03,1.6351,6.0,3,[],es,0,0,0,"UNAM, Centro Universitario de Estudios Cinematográficos (CUEC)"
+776442,,Poppée,Poppée,1982-01-01,1.6348,0.0,0,[],fr,0,0,10,
+517169,tt1235916,Pepeng Kaliwete,Pepeng Kaliwete,1982-06-04,1.6344,0.0,0,[28],tl,0,0,112,FPJ Productions
+651872,tt0084806,Toto,Toto,1982-09-10,1.6342,6.0,3,[18],fi,0,0,82,Filmiauer
+685057,tt5806374,Devdas,Devdas,1982-03-12,1.6325,3.5,4,"[18, 10749]",bn,0,0,144,
+134226,tt1343050,Night Trip,Nachttocht,1982-02-21,1.6317,5.6,10,[18],nl,0,0,63,
+73835,tt0084471,The Paramedic,Il Paramedico,1982-02-07,1.6317,4.467,15,[35],it,0,0,110,Italian International Film
+790096,tt0084026,Grelles Licht,Grelles Licht,1982-01-01,1.6313,7.0,1,[99],de,0,0,88,Peter Schreiner Filmproduktion (echt.zeit.film)
+493853,tt0251982,The Song of the Summer,Šlaager,1982-12-13,1.6286,7.0,2,"[10402, 18]",et,0,0,81,Tallinnfilm
+722951,tt0083729,Charles & Diana: A Royal Love Story,Charles & Diana: A Royal Love Story,1982-09-17,1.6283,4.0,5,"[18, 10770]",en,0,0,93,ABC
+901269,tt0176929,The Bright and Dark Side of Things,Лице И Опако,1982-01-01,1.6276,7.0,1,[99],en,0,0,129,Boyana Film
+78830,tt0082690,Singles,Ma femme s'appelle reviens,1982-01-27,1.6274,5.1,84,"[35, 10749]",fr,0,0,85,"Les Films Christian Fechner, Fildebroc"
+1176670,tt0359642,Magic with the Stars,Magic with the Stars,1982-01-17,1.6263,9.0,1,"[10751, 10770]",en,0,0,120,The Cates Brothers Company
+445397,tt0084110,I Was a Mail Order Bride,I Was a Mail Order Bride,1982-12-14,1.6256,6.0,8,"[35, 10749]",en,0,0,92,"MGM Television, Jaffe Productions, Tuxedo Limited Productions"
+756474,,Cinématon XIX,Cinématon XIX,1982-04-20,1.625,0.0,0,[],fr,0,0,30,Les Amis de Cinématon
+278688,tt0083708,Once Upon a Rainbow,彩雲曲,1982-04-21,1.6236,7.5,2,[18],cn,0,0,83,"Golden Princess Film Productions, Cinema City Company Limited"
+39878,tt0100472,Calamity of Snakes,人蛇大戰,1982-06-26,1.6233,5.0,14,[27],zh,0,0,86,Kee Woo Film (H.K.) Co.
+132321,tt0222294,The Pencil Murders,De potloodmoorden,1982-01-01,1.6227,7.0,1,"[80, 27, 53]",nl,0,0,80,Skyline Films p.v.b.a.
+36835,tt0086486,Oasis of the Zombies,La tumba de los muertos vivientes,1982-04-20,1.6214,3.264,53,[27],es,0,0,85,"Diasa P.C., Eurociné, Marte Films Internacional"
+434765,tt0084262,Lois Gibbs and the Love Canal,Lois Gibbs and the Love Canal,1982-02-17,1.6206,6.5,2,"[18, 10770]",en,0,0,100,"Filmways Television, CBS"
+1598983,tt0084303,Marge Digari,Marge Digari,1982-03-17,1.6203,7.0,1,[18],fa,0,0,0,
+5599,tt0124997,Bahnwärter Thiel,Bahnwärter Thiel,1982-11-21,1.6189,3.5,4,[18],de,0,0,73,"DEFA-Studio für Spielfilme, Fernsehen der DDR"
+64344,tt0084468,Paradise for All,Paradis pour tous,1982-08-25,1.6166,6.033,45,"[18, 35, 878]",fr,0,0,110,"Films A2, A.J. Films"
+244435,tt0084820,Traveling Hopefully,Traveling Hopefully,1982-01-06,1.6161,6.5,4,[99],en,0,0,28,
+54132,tt0082279,The Dorm That Dripped Blood,The Dorm That Dripped Blood,1982-04-02,1.616,5.137,62,"[27, 9648, 53]",en,90000,0,88,Jeff Obrow Productions
+166412,tt1732576,Blood Ah Go Run,Blood Ah Go Run,1982-01-01,1.6147,0.0,0,[99],en,0,0,20,Kuumba Black Arts
+246545,tt0084280,Rickshaw Boy,骆驼祥子,1982-01-01,1.6138,8.188,16,[18],zh,0,0,117,Beijing Film Studio
+356692,tt0334892,Aladin and the Magic Lamp,Aladin dan Lampu Wasiat,1982-08-29,1.6136,7.0,3,"[14, 10749]",id,0,0,98,Rapi Films
+560713,tt0490670,Olmaz Olsun,Olmaz Olsun,1982-02-01,1.6102,9.0,1,[18],tr,0,0,80,Kuzey Film
+637615,tt0319505,A Heart of Gold,Ett hjärta av guld,1982-12-26,1.6085,10.0,1,"[10770, 10751]",sv,0,0,56,SVT
+749792,tt13073360,Observatorium,Observatório,1982-01-01,1.6083,5.0,1,[18],pt,0,0,34,
+89710,tt0131359,Dogs of Hell,Dogs of Hell,1982-05-12,1.6082,4.237,19,"[27, 53]",en,0,0,89,E.O. Corporation
+157786,tt0322118,Lovers Lost,道頓堀川,1982-06-12,1.6072,6.462,13,"[18, 10749]",ja,0,0,126,Shochiku
+208446,tt0395225,Nomad Riders,Nomad Riders,1982-01-01,1.6063,7.0,4,"[18, 28]",en,0,0,82,
+341817,tt0477961,Dôra Doralina,Dôra Doralina,1982-05-25,1.606,10.0,1,[18],pt,0,0,0,Embrafilme
+850551,tt10782334,Promises Promises...,Promises Promises...,1982-01-01,1.6057,0.0,0,[99],en,0,0,23,British Transport Films
+420603,tt0082260,Desenfrenos carnales,Desenfrenos carnales,1982-05-03,1.605,4.75,6,[18],es,0,0,0,
+366740,tt0191728,Schoolgirl Chums,Schoolgirl Chums,1982-12-19,1.6046,7.5,2,"[10770, 18]",en,0,0,65,BBC
+205056,tt0491977,Mill Horse,Dolap Beygiri,1982-10-01,1.6036,7.0,37,"[35, 18]",tr,0,0,90,Uzman Film
+239697,tt0083674,The Esophagus Battle,Boj na požiralniku,1982-01-01,1.6034,7.25,2,[18],sl,0,0,104,"Viba film, RTV Ljubljana"
+49240,tt1177949,The Smurfs Christmas Special,The Smurfs Christmas Special,1982-12-13,1.6032,6.4,29,"[16, 10751, 35]",en,0,0,27,"SEPP International, Hanna-Barbera Cartoons"
+424827,tt0492296,Nasıl İsyan Etmem,Nasıl İsyan Etmem,1982-11-07,1.6026,6.0,7,"[28, 18]",tr,0,0,91,
+476257,tt0082409,"Franco, un proceso histórico","Franco, un proceso histórico",1982-01-28,1.6017,10.0,1,"[99, 36]",es,0,0,0,Aldebarán Films
+172075,tt0134743,Daughter of the Jungle,Incontro nell'ultimo paradiso,1982-08-14,1.6011,3.5,8,"[12, 35]",it,0,0,92,"National Cinematografica, Nuova Dania Cinematografica"
+811666,tt0158287,The Tree of Knowledge,The Tree of Knowledge,1982-01-01,1.6004,7.0,2,[99],en,0,0,23,Les Blank Films
+1074141,,"Flowers in the Mirror, Wind and Moon: The Ghost Appears",镜花风月之艳鬼现身,1982-01-01,1.6001,0.0,0,[27],zh,0,0,0,Hung Yang Film Company
+325171,tt0084844,The Unapproachable,Die Unerreichbare,1982-08-01,1.5994,8.0,1,"[18, 10770]",en,0,0,92,"ORF, ZDF, Ziegler Film"
+450879,tt0458902,Piranha de Véu e Grinalda,Piranha de Véu e Grinalda,1982-04-06,1.5975,10.0,1,[35],pt,0,0,0,
+266713,tt0083920,Family Rock,Family Rock,1982-08-04,1.597,6.0,1,[35],en,0,0,85,
+335390,tt0315900,Suspicion,疑惑,1982-09-11,1.5968,7.0,9,"[80, 18, 9648]",ja,0,0,127,"Kiri Production Inc., Shochiku"
+1653935,,Marco Spada,Marco Spada,1982-10-26,1.5965,0.0,0,[],en,0,0,110,
+1551506,tt1344165,Tony,Tony,1982-08-23,1.5961,0.0,0,"[9648, 18]",kn,0,0,123,Chathurbhuja
+601451,tt0083760,The Country Girl,The Country Girl,1982-01-01,1.5956,7.0,1,"[18, 10770]",en,0,0,137,
+966029,,Rhea,Rhea,1982-01-01,1.5943,0.0,0,[],en,0,0,7,
+315273,tt2494868,Miracle Baby,Bayi Ajaib,1982-01-01,1.5939,6.7,3,[27],id,0,0,94,PT Empat Gajah Film
+694151,,Love Stinks,Love Stinks,1982-12-15,1.5925,0.0,0,[],en,0,0,77,
+45962,tt0083930,Fast-Walking,Fast-Walking,1982-05-11,1.5925,5.786,21,"[18, 80, 35]",en,0,0,115,"James B. Harris Productions, Lorimar Productions"
+80761,,OMD - Live at the Theatre Royal Drury Lane,OMD - Live at the Theatre Royal Drury Lane,1982-01-01,1.592,4.2,2,[10402],en,0,0,52,Virgin Films
+87452,tt0083736,The Odd Squad,Ciao nemico,1982-01-01,1.5917,5.625,8,[35],it,0,0,82,Clemi Cinematografica
+155416,tt0083551,Amnesty,Amnestia,1982-11-29,1.5909,7.0,2,[18],pl,0,0,87,"Zespół Filmowy ""Silesia"""
+479463,tt0286851,Ordinary Sentence,Normalsatz,1982-02-16,1.5906,8.0,1,[],de,0,0,105,Pym Films
+1570480,tt0252404,Подых навальніцы,Подых навальніцы,1982-11-29,1.5901,8.0,1,"[10749, 36]",ru,0,0,0,Belarusfilm
+238112,tt2912984,High Pass,Високий перевал,1982-09-13,1.5894,4.8,4,"[18, 10752]",uk,0,0,131,Dovzhenko Film Studios
+296905,tt0082687,Luger,Luger,1982-04-08,1.5875,6.0,2,"[80, 18]",nl,0,0,85,Van Gogh Filmproducties
+1644008,tt0212920,Wild Flesh,Divlje meso,1982-01-01,1.5858,8.0,1,"[10770, 18]",sh,0,0,87,Radiotelevizija Beograd
+808404,tt0171219,A House Divided: Denmark Vesey's Rebellion,A House Divided: Denmark Vesey's Rebellion,1982-02-17,1.5854,7.0,2,"[36, 18, 10770]",en,0,0,90,
+105242,tt0086238,The Sword of the Barbarians,"Sangraal, la spada di fuoco",1982-11-27,1.5851,4.647,17,"[12, 14, 28, 53]",it,0,0,83,"Visione Cinematografica, Filmline, Leader Cinematografica, The Cannon Group"
+428822,,El arresto,El arresto,1982-01-02,1.5845,0.0,0,"[18, 99]",es,0,0,28,
+78407,tt0121410,It's Your Move,It's Your Move,1982-10-18,1.5845,7.875,8,[35],en,0,0,25,Thames Television
+1577685,,Magician,Magician,1982-01-14,1.5834,0.0,0,[16],en,0,0,1,
+83620,tt0083004,Kin,Родня,1982-03-01,1.5829,6.147,34,"[35, 18]",ru,0,0,98,Mosfilm
+708903,tt0084337,Mission Hill,Mission Hill,1982-10-01,1.5808,9.0,1,[18],en,0,0,0,
+489775,tt0084688,"Sister, Sister","Sister, Sister",1982-06-07,1.5803,7.5,2,"[18, 10770]",en,0,0,98,20th Century Fox Television
+277947,tt0267834,Ponnum Poovum,പൊന്നും പൂവും,1982-06-21,1.5798,10.0,1,[18],ml,0,0,142,
+68963,tt0082128,Bankers Also Have Souls,Le Cadeau,1982-03-24,1.5797,4.846,26,[35],fr,0,0,100,"Laser, Les Productions Artistes Associés, Madeleine Films"
+1228665,tt16444342,Jugendwerkhof,Jugendwerkhof,1982-01-01,1.5786,0.0,0,[99],de,0,0,31,DEFA-Studio für Dokumentarfilme
+690786,,Ernie & Rose,Ernie & Rose,1982-01-01,1.5778,0.0,0,[],en,0,0,29,
+323343,tt0196572,Ohnsorg Theater - Eine Frau für den Klabautermann,Ohnsorg Theater - Eine Frau für den Klabautermann,1982-01-01,1.5762,9.0,1,[35],de,0,0,0,
+58790,tt0083661,Blood Tide,Blood Tide,1982-09-24,1.5762,5.085,47,"[12, 27, 28]",en,0,0,82,"Connaught International, Athon"
+192987,tt0084348,Mongrel,Mongrel,1982-08-23,1.5745,5.25,8,[27],en,0,0,88,
+371122,tt0083507,July 13th,13. jul,1982-01-01,1.5741,5.5,6,"[10752, 18]",sh,0,0,110,Zeta Film
+337898,tt0259994,Días de Combate,Días de Combate,1982-09-30,1.5741,6.5,4,"[80, 53, 9648]",es,0,0,93,Conacite Dos
+433371,tt0083784,The Far Sky,Daleko nebo,1982-06-21,1.5727,6.667,3,"[28, 18]",sh,0,0,84,Avala Film
+248188,tt3467570,The Imp N13,Чертёнок №13,1982-01-05,1.5718,6.1,8,[16],ru,0,0,9,Ekran
+29535,tt0084449,The Inconfessable Orgies of Emmanuelle,Las orgías inconfesables de Emmanuelle,1982-01-01,1.5704,5.192,26,[18],es,0,0,83,Golden Films Internacional S.A.
+39547,tt0096467,Centipede Horror,蜈蚣咒,1982-10-29,1.5703,5.158,19,[27],cn,0,0,93,Nikko Int'l Productions & Films (H.K.) Ltd.
+722616,tt0386346,Bus Stop,Bus Stop,1982-08-22,1.5698,10.0,1,"[35, 18, 10770]",en,0,0,105,HBO
+821035,tt0082740,Mężczyzna niepotrzebny!,Mężczyzna niepotrzebny!,1982-10-11,1.5695,8.0,1,[],pl,0,0,0,"Zespół Filmowy ""Silesia"""
+48561,tt0084821,La traviata,La traviata,1982-10-07,1.5692,7.1,27,"[18, 10402]",it,0,0,109,Deutsche Grammophon
+266111,tt0084289,Mae West,Mae West,1982-05-02,1.5688,5.8,4,"[18, 10770]",en,0,0,95,Hill/Mandelker Films
+342000,tt10027960,Bōkō gundan: suke-gari,暴行軍団 スケ狩り,1982-03-01,1.5676,1.7,3,"[53, 80, 18]",ja,0,0,60,Shintoho Pictures
+839643,,Computer Wars ISAMI,パソコンウォーズISAMI,1982-08-13,1.5672,0.0,0,[],ja,0,0,92,
+64306,tt1772890,The Fake Ghost Catchers,鬼畫符,1982-07-30,1.5669,7.0,9,"[27, 28, 35]",cn,0,0,96,Shaw Brothers
+410105,tt0235582,Metti,மெட்டி,1982-01-08,1.5665,7.0,1,[18],ta,0,0,121,
+1121141,tt27605205,Jarocin 82,Jarocin 82,1982-01-01,1.5642,0.0,0,[],pl,0,0,0,Wytwórnia Filmów Dokumentalnych
+66388,tt0429097,Simla Special,சிம்லா ஸ்பெஷல்,1982-04-14,1.5639,6.5,2,[18],ta,0,0,138,Muktha Films
+320585,tt0083753,Computercide,Computercide,1982-08-01,1.5632,7.0,2,"[80, 18, 10749, 53, 10770]",en,0,0,100,"Paramount Television, Culzon Corporation"
+1362342,,Our Winnie,Our Winnie,1982-11-12,1.5631,0.0,0,[],en,0,0,40,
+245438,tt0084420,Not Just Another Affair,Not Just Another Affair,1982-10-01,1.563,5.4,5,"[10749, 10770]",hu,0,0,95,"Ten Four Productions, CBS Entertainment Productions"
+324157,tt0083839,Divorce Wars: A Love Story,Divorce Wars: A Love Story,1982-03-01,1.5628,7.5,2,"[18, 10770]",en,0,0,96,"Warner Bros. Television, Subelectro, Ltd., Wrye-Konigsberg Films, Inc, ABC"
+615518,tt3293426,Fifteen Boys Adrift,十五少年漂流記,1982-08-22,1.5612,6.5,7,"[16, 12, 10751, 10770]",ja,0,0,85,Toei Animation
+480251,tt2958510,Once Upon a Time in Vu Dai Village,Làng Vũ Đại ngày ấy,1982-04-01,1.5611,0.0,0,[18],vi,0,0,89,"Hãng Phim Truyện Việt Nam, Phương Nam Phim"
+790710,,Why?,Why?,1982-01-01,1.5604,0.0,0,[99],ar,0,0,28,
+78722,tt0280820,Kanney Raadha,கண்ணே ராதா,1982-08-14,1.5597,0.0,0,[18],ta,0,0,0,
+368398,tt0082530,The Hot Touch,The Hot Touch,1982-12-10,1.5596,4.75,8,"[18, 80]",en,4700000,0,93,"Trans-Atlantic Enterprises, Astral Bellevue Pathé"
+1293627,,Garb,Garb,1982-01-01,1.5591,0.0,0,[16],pl,0,0,0,Studio Filmów Rysunkowych
+326163,tt0285073,Eunice,Eunice,1982-03-15,1.5572,8.0,3,"[10770, 35]",en,0,0,75,
+369897,tt1019971,Sóley,Sóley,1982-11-25,1.557,5.0,1,"[14, 12]",is,0,0,110,
+1719939,tt31219452,Angan,آنگن,1982-09-03,1.5568,0.0,0,"[10749, 10751, 18]",ur,0,0,99,"Evernew Pictures, Evernew Studios"
+1172704,,Shaman Wars,Shaman Wars,1982-11-18,1.5556,0.0,0,[],en,0,0,19,Shamrock Films
+420833,tt3572548,Grey Area,Grey Area,1982-06-01,1.5551,7.0,1,[18],en,0,0,38,
+3679,tt0270950,Flash Gordon: The Greatest Adventure of All,Flash Gordon: The Greatest Adventure of All,1982-07-16,1.5547,6.5,12,"[16, 878, 28, 12]",en,0,0,95,"King Features Syndicate, Filmation Associates"
+146755,tt0495236,The Police: Around The World,The Police: Around The World,1982-01-01,1.5545,8.333,4,"[99, 10402]",en,0,0,76,
+666694,tt0082238,The Day the Bubble Burst,The Day the Bubble Burst,1982-02-07,1.5533,5.0,3,"[18, 10770]",en,0,0,180,"Tamara Productions, 20th Century Fox Television"
+1176736,,Machine Tool,Obrabiarka,1982-01-01,1.553,0.0,0,[16],pl,0,0,2,Studio Miniatur Filmowych
+920158,,Fade In,Fade In,1982-01-01,1.552,0.0,0,[],ja,0,0,20,
+1489005,,Laurence Olivier: A Life,Laurence Olivier: A Life,1982-10-24,1.5519,10.0,1,[99],en,0,0,155,
+29224,tt0084189,The Jönsson Gang & Dynamite Harry,Jönssonligan & DynamitHarry,1982-09-17,1.551,6.04,75,"[35, 80]",sv,0,0,106,"Nordisk Film Denmark, Papphammar Produktion, Prodekta, SF Studios, Svenska Filminstitutet, Nordisk Tonefilm"
+780513,,Sergeant Hsiung,Sergeant Hsiung,1982-02-08,1.5506,0.0,0,[10752],zh,0,0,0,
+114516,tt0082443,Genocide,Genocide,1982-03-14,1.5506,7.55,20,"[99, 36, 10752]",en,3000000,0,84,"Moriah Films, United Artists"
+1531453,tt0084881,Arcadia of My Youth,わが青春のアルカディア,1982-06-06,1.5501,7.333,9,"[878, 16, 14, 12]",ja,0,0,130,Toei Animation
+469009,tt12845628,The Bartered Bride,Prodaná nevěsta,1982-01-01,1.5487,0.0,1,"[10402, 35, 10770]",cs,0,0,0,Československá televize Praha
+66288,tt0280642,Enkeyo Ketta Kural,எங்கேயோ கேட்ட குரல்,1982-08-14,1.5486,6.667,3,"[18, 10749]",ta,0,0,138,P. A. Art Productions
+129945,tt0084046,The Chorus,همسرایان,1982-01-01,1.5484,6.0,20,[18],fa,0,0,17,Kanoon
+802780,tt0084831,Precious Blood,Precious Blood,1982-03-09,1.5482,8.5,2,"[18, 10770]",en,0,0,60,
+14272,tt0083728,Chan Is Missing,Chan Is Missing,1982-04-24,1.5479,6.697,38,"[18, 9648, 80]",en,0,0,76,Wayne Wang Productions
+1099766,tt0378974,Der vergessene Führer: Aufstieg und Fall des Medienzaren Alfred Hugenberg,Der vergessene Führer: Aufstieg und Fall des Medienzaren Alfred Hugenberg,1982-09-17,1.5478,7.0,1,[99],de,0,0,0,Filmkraftwerk Filmproduktion
+66395,tt0281116,Rani Theni,ராணித் தேனி,1982-10-09,1.5463,9.0,1,[18],ta,0,0,0,
+354327,tt0128766,To Trap a Kidnapper,誘拐報道,1982-09-25,1.5457,7.7,3,"[18, 80]",ja,0,0,134,"Toei Company, Nippon Television Network Corporation"
+43330,tt0082043,Bad Blood,Bad Blood,1982-11-12,1.5446,7.0,10,"[53, 18]",en,0,0,105,
+105714,tt1096946,Shift,Shift,1982-01-01,1.5444,7.3,3,[99],ja,0,0,9,
+291699,tt0081392,A Question of Honor,A Question of Honor,1982-04-28,1.544,8.5,2,"[10770, 80, 18, 28]",en,0,0,134,"EMI Television, Roger Gimbel Productions, Sonny Grosso Productions"
+1147533,,Hotel Calendarium,Hotel Calendarium,1982-01-01,1.5424,0.0,0,[99],pl,0,0,0,Wytwórnia Filmów Dokumentalnych
+330880,tt0146255,Breakdown,Rupture,1982-01-02,1.5418,8.667,3,[18],ar,0,0,105,Office National pour le Commerce et l'Industrie Cinématographique (ONCIC)
+72340,tt0084477,Partners,Partners,1982-04-30,1.5411,5.5,30,"[35, 80]",en,6000000,6100000,93,"Aaron Russo Productions, Paramount Pictures"
+67841,tt0400352,Space Runaway Ideon: Contact,伝説巨神イデオン 接触篇,1982-07-10,1.5411,6.3,12,"[16, 878]",ja,0,0,85,SUNRISE
+122830,tt0083205,Tiger Joe,Fuga dall'arcipelago maledetto,1982-08-12,1.541,5.8,5,"[10752, 28]",it,0,0,96,Flora Film
+88139,tt0084570,Rascals and Robbers: The Secret Adventures of Tom Sawyer and Huck Finn,Rascals and Robbers: The Secret Adventures of Tom Sawyer and Huck Finn,1982-02-27,1.541,5.3,6,"[10751, 10770, 12]",en,0,0,96,CBS Productions
+208370,tt0086056,"Gold, Silver, Death","Oro, Plata, Mata",1982-01-27,1.5399,7.429,14,"[10752, 18]",tl,0,0,194,Experimental Cinema of the Philippines
+922296,,Mona,Mona,1982-08-08,1.5394,0.0,0,"[18, 10770]",en,0,0,51,Granada Television
+186926,tt0084926,My Rebellious Son,小子有種,1982-11-26,1.5392,6.2,5,"[35, 28]",cn,0,0,93,Shaw Brothers
+46522,tt0083526,The Aftermath,The Aftermath,1982-03-22,1.5381,4.149,47,"[28, 12, 878, 27]",en,250000,0,95,The Nautilus Film Company
+300754,tt1344137,Pedda Gedda,Pedda Gedda,1982-01-01,1.5373,0.0,0,"[28, 35, 18]",kn,0,0,132,Dwarakish Chithra
+29450,tt0084302,The Marathon Family,Маратонци трче почасни круг,1982-03-04,1.5369,7.59,105,"[35, 18]",sr,0,0,92,Centar film
+1314285,tt0452505,Great Tailor,Vahva rätsep,1982-03-12,1.5364,8.0,1,[16],et,0,0,9,Tallinnfilm
+277953,tt0253498,Postmortem,പോസ്റ്റുമോർട്ടം,1982-06-21,1.5361,7.0,1,[18],ml,0,0,134,Rajapushpa
+1629397,tt0363503,Catch A Rising Star: 10th Anniversary Special,Catch A Rising Star: 10th Anniversary Special,1982-10-15,1.5359,7.0,1,[],en,0,0,90,
+86068,tt0084096,The House Where Evil Dwells,The House Where Evil Dwells,1982-05-14,1.5358,4.095,42,[27],en,0,0,88,"Cohen, Commercial Credit Holdings, Toei Company, United Artists, Metro-Goldwyn-Mayer"
+434749,tt0183802,Holy Sword,Son Savaşçı,1982-01-01,1.5356,6.571,7,"[12, 28]",tr,0,0,73,1. Ticaretim Film
+46165,tt0499003,Christmas Comes to Pac-land,Christmas Comes to Pac-land,1982-12-16,1.5345,6.8,17,"[16, 10751, 10770, 35]",en,0,0,23,"Namco, Hanna-Barbera Cartoons"
+401122,tt0183002,Dört Yanım Cehennem,Dört Yanım Cehennem,1982-01-01,1.5344,10.0,1,"[18, 80]",tr,0,0,80,Anıt  Film
+210092,tt0084117,If You Could See What I Hear,If You Could See What I Hear,1982-01-07,1.5338,5.0,7,[18],en,0,0,103,Shelter Films
+611659,,No Action,No Action,1982-05-05,1.5312,0.0,0,[],en,0,0,5,
+207284,tt3560296,Tereona galva,Tereona galva,1982-07-12,1.5306,0.0,0,[18],lv,0,0,78,Rīgas kinostudija
+350984,tt0305181,Madame Aema,애마부인,1982-02-06,1.5305,4.625,8,[18],ko,0,0,102,"Yun Bang Films Co., Ltd."
+582872,tt0084916,Working,Working,1982-04-13,1.5303,4.8,5,"[18, 10402]",en,0,0,89,"Thirteen, KCET, Broadway Theatre Archive"
+753034,,Éliclipse,Éliclipse,1982-01-01,1.5297,0.0,0,[],fr,0,0,30,
+314905,tt0083285,Vida/Perra,Vida/Perra,1982-09-29,1.5291,6.0,5,[18],es,0,0,93,Bermúdez de Castro P.C.
+190916,tt0084718,Spring Fever,Spring Fever,1982-12-30,1.5291,3.6,5,"[35, 18]",en,4300000,0,90,"Famous Players, Canadian Film Development Corporation, Amulet Pictures"
+247814,tt0084121,Crazy Jungle Adventure,Im Dschungel ist der Teufel los,1982-10-07,1.5287,6.15,20,"[12, 35]",de,0,0,92,"NDR, Lisa Film, Rapid Film"
+185105,tt0230938,Good Evening to You,Βασικά... Καλησπέρα Σας,1982-10-04,1.5278,6.765,17,[35],el,0,0,90,Giorgos Karagiannis & Co.
+270979,tt0083937,Fighting Back,Fighting Back,1982-06-01,1.5277,7.0,2,[18],en,0,0,100,"Adam Packer Film Productions, Samson Productions"
+411770,tt0084466,Paper Dolls,Paper Dolls,1982-05-24,1.5273,4.5,4,"[18, 10770]",en,0,0,100,
+395043,tt0083270,In the Last Place,В последнюю очередь,1982-07-01,1.5271,7.25,4,"[28, 9648, 10770]",ru,0,0,90,Mosfilm
+266225,tt0084304,Death of Yazdgerd,مرگ یزدگرد,1982-04-01,1.5267,7.962,13,"[36, 18]",fa,0,0,113,I.R.I.B. Channel 1
+1766550,,اثنين على دبوس,اثنين على دبوس,1982-01-01,1.5252,0.0,0,[35],ar,0,0,0,شركة صوت القاهرة للصوتيات والمرئيات
+171408,tt0085737,"Gunan, King of the Barbarians",Gunan il guerriero,1982-09-09,1.5239,5.375,8,"[28, 12]",it,0,0,87,Leader Films
+234113,tt0341606,Lowly Ronin 2: The Spray of Blood,素浪人罷り通る 暁の死闘,1982-10-29,1.5233,8.0,1,"[18, 28, 10770]",ja,0,0,90,"Mifune Productions, Fuji Television Network"
+364453,tt0403957,The Imperial Japanese Empire,大日本帝国,1982-08-07,1.5231,5.5,4,[10752],ja,0,0,180,Toei Company
+256012,tt0238151,Deadly Sunday,Deadly Sunday,1982-01-02,1.5231,8.0,1,"[53, 27]",en,0,0,84,
+1520840,tt0083887,Energy! Energy!,Energy! Energy!,1982-05-01,1.5227,10.0,1,[99],en,1200000,0,27,"Francis Thompson, Inc."
+95733,tt0084318,Melanie,Melanie,1982-02-12,1.5227,7.5,3,"[18, 10749]",en,0,0,95,20th Century Fox
+368408,tt0083915,Robbers Of The Sacred Mountain,Robbers Of The Sacred Mountain,1982-12-18,1.5222,6.8,8,"[12, 10770]",en,1000000,0,0,"Sonesta Productions, Entrepid Productions Inc., Paul Heller Productions, San Vincente Productions"
+1527287,,Salt mortal,Salt mortal,1982-01-01,1.5218,0.0,0,[16],ro,0,0,0,Studioul Cinematografic Animafilm
+385170,tt0082983,Remembrance,Remembrance,1982-10-01,1.5209,4.5,5,[18],en,0,0,117,Channel 4 Television
+263565,tt0083263,An Unsuitable Job for a Woman,An Unsuitable Job for a Woman,1982-02-16,1.5195,5.364,11,"[18, 9648, 53]",en,0,0,94,"Boyd's Company, Carolina Bank, Goldcrest Films International, National Film Finance Corporation"
+19352,tt0084892,We Will Rock You,We Will Rock You,1982-05-03,1.5185,8.122,41,[10402],en,0,2537304,95,
+1378405,,Refrigerator,Refrigerator,1982-01-01,1.5179,0.0,0,"[35, 18]",en,0,0,32,Sinaiko Production
+68327,tt0186241,Iolanthe,Iolanthe,1982-06-01,1.5171,9.0,1,"[10402, 14]",en,0,0,115,
+579180,tt0200402,36 Super Kids,少林寺三十六福星,1982-06-16,1.517,6.125,4,"[12, 10751]",zh,0,0,93,"First Films, Da Da Film Company"
+220252,tt0084579,Regina Roma,Regina Roma,1982-01-01,1.517,4.0,2,[18],en,0,0,86,
+487619,tt0230612,Panic in the Schools,Πανικός στα Σχολεία,1982-11-17,1.5168,5.167,6,"[12, 18]",el,0,0,108,Greka Film
+37501,tt0167479,Vieni avanti cretino,Vieni avanti cretino,1982-04-07,1.5166,6.867,211,[35],it,0,0,98,San Francisco Film
+85193,tt0083793,Dark Sanity,Dark Sanity,1982-01-01,1.5163,3.286,7,[27],en,0,0,88,
+106915,tt0084001,Giggi il bullo,Giggi il bullo,1982-08-20,1.515,5.472,18,[35],it,0,0,88,"Filmes International, Nuova Dania Cinematografica, Medusa Distribuzione"
+25297,tt0083717,Cannery Row,Cannery Row,1982-02-12,1.5149,5.9,49,"[18, 10749]",en,11300000,0,120,"Chai Productions, Metro-Goldwyn-Mayer"
+1498287,tt0601973,Freddy,Freddy,1982-09-06,1.5138,10.0,1,[27],es,0,0,0,
+68656,tt0186896,The Boys in Blue,The Boys in Blue,1982-09-20,1.5135,5.469,16,"[35, 10751]",en,0,0,91,MAM
+1169558,,Figa,Figa,1982-01-01,1.5131,0.0,0,[16],pl,0,0,0,Se-Ma-For
+420483,tt12936328,Galunggung Genie,Jin Galunggung,1982-01-01,1.5125,0.0,0,"[27, 28, 14]",id,0,0,95,PT Daya Istri Film
+1051683,,Renata,Renata,1982-01-01,1.5112,10.0,1,[18],en,0,0,15,"New York University (NYU), Milestone Film"
+280383,tt0345538,Kurukkante Kalyanam,കുറുക്കന്‍റെ കല്യാണം,1982-07-04,1.5111,8.0,1,"[35, 10749]",ml,0,0,141,Riyas Films
+1340980,tt7529940,A Witch Drum,Noitarumpu,1982-02-26,1.5108,0.0,0,"[16, 27]",fi,0,0,10,"YLE, DR, Sveriges Radio, Epidem"
+1513101,,Bottles Again,Tot sticle,1982-01-01,1.5105,0.0,0,[16],ro,0,0,6,Studioul Cinematografic Animafilm
+954411,tt0216117,The Privilege,The Privilege,1982-01-01,1.5103,7.0,1,[18],en,0,0,24,High Road Productions
+86046,tt0083246,La tía de Carlos,La tía de Carlos,1982-03-08,1.5103,6.211,19,[35],es,0,0,99,Filmayer
+258374,tt0084588,The Renegades,The Renegades,1982-08-11,1.5096,6.643,7,"[18, 80, 28, 10770]",en,0,0,95,"Lawrence Gordon Productions, Paramount Television"
+892484,tt44123206,Riverdogs,Riverdogs,1982-01-01,1.5091,0.0,0,[],en,0,0,32,
+398847,tt0084163,The Egg,Jajko,1982-01-04,1.5086,8.5,2,[18],pl,0,0,10,Lodz Film School
+1078439,tt0297027,Bizim Sokak,Bizim Sokak,1982-04-01,1.5082,9.0,1,[35],tr,0,0,0,
+693116,,The Sailing Ships,I Velieri,1982-01-01,1.5082,5.0,1,"[18, 10770]",it,0,0,62,
+813167,,Salomé,Salomé,1982-02-03,1.5081,0.0,0,[],fr,0,0,0,
+279010,tt0084211,Kiss My Grits,Kiss My Grits,1982-06-18,1.508,4.667,6,"[35, 12]",en,0,0,101,"Televicine International, QUI Productions"
+219981,tt0084525,Portrait of a Showgirl,Portrait of a Showgirl,1982-04-09,1.5079,8.667,3,"[10770, 18]",en,0,0,94,Hamner Productions Inc.
+40055,tt0082471,The Big Pardon,Le Grand Pardon,1982-01-27,1.5066,6.2,85,"[80, 18]",fr,0,0,130,"Partner's Productions, Alexandre Films, Odessa Films"
+1174372,,Film animowany,Film animowany,1982-01-01,1.5062,0.0,0,[16],pl,0,0,19,Studio Filmów Animowanych (Kraków)
+358189,tt0084369,"My Body, My Child","My Body, My Child",1982-04-11,1.506,9.0,1,"[18, 10770]",en,0,0,100,
+41125,tt0084893,We of the Never Never,We of the Never Never,1982-11-04,1.5056,5.933,15,"[18, 37]",en,0,0,134,"Adam Packer Film Productions, Film Corporation of Western Australia"
+298427,tt0240159,In the Old Rhythms,В старых ритмах,1982-11-22,1.5047,6.0,3,"[9648, 35]",ru,0,0,90,Lenfilm
+726385,tt20758036,Skittish Brothers,Rozpustilí bráškové,1982-01-01,1.5037,0.0,0,[16],cs,0,0,9,Filmové studio Gottwaldov
+37863,tt0084616,Running on Empty,Running on Empty,1982-08-05,1.5032,5.3,17,"[28, 18]",en,0,0,83,
+59533,tt0084648,The Secret Policeman's Other Ball,The Secret Policeman's Other Ball,1982-03-01,1.5023,6.333,6,"[35, 10402, 10770]",en,0,0,90,Amnesty International
+132086,tt0082954,La próxima estación,La próxima estación,1982-03-05,1.5019,8.0,1,[18],en,0,0,95,
+508182,tt0084218,Knight Rider: Knight of the Phoenix,Knight Rider: Knight of the Phoenix,1982-09-26,1.5016,5.455,11,"[28, 878, 10770]",en,0,0,90,
+225684,tt0083320,The Lite Trap,Der Westen leuchtet!,1982-09-30,1.5012,4.667,6,"[53, 10749]",de,0,0,104,"Visual Filmproduktion, ZDF"
+585283,tt0083529,Aidankaatajat,Aidankaatajat,1982-08-20,1.5009,7.5,2,"[18, 35]",fi,0,0,106,Sateenkaarifilmi
+48313,tt0084756,Tag: The Assassination Game,Tag: The Assassination Game,1982-04-20,1.4992,5.519,27,[53],en,0,0,90,The Antria Group (TAG)
+1146482,,Accident Report,Accident Report,1982-04-11,1.4975,8.0,1,[99],en,0,0,15,"Parker Productions, Inc"
+472833,tt1229782,Deadly Choice,Deadly Choice,1982-01-01,1.4971,1.0,1,[18],en,0,0,55,"Dave Christiano Films, Evangelical Films"
+1245448,,Geschlechtskrankheiten,Geschlechtskrankheiten,1982-01-01,1.497,0.0,0,[99],de,0,0,6,"Deutsches Hygiene-Museum, DEFA-Studio für Dokumentarfilme"
+555351,tt4907828,A Horse Thief's Daughter,Arkliavagio dukte,1982-03-28,1.4962,0.0,0,"[18, 36]",lt,0,0,80,Lithuanian Film Studio
+63215,tt0084808,Toute une nuit,Toute une nuit,1982-10-27,1.4959,6.551,39,"[18, 10749]",fr,0,0,90,"Paradise Films, Avidia Films"
+73752,tt0079899,Brave Archer and His Mate,神鵰俠侶,1982-02-25,1.4944,5.7,9,"[28, 18]",zh,0,0,100,Shaw Brothers
+409985,tt0322448,Grand huit,Grand huit,1982-01-01,1.4942,4.6,5,[],fr,0,0,35,NEF Diffusion
+54498,tt0084184,The Junkman,The Junkman,1982-08-28,1.4936,5.02,25,"[80, 28, 53, 35, 18]",en,1000000,0,96,H.B. Halicki Mercantile Co.
+1400973,,Kapital,Kapital,1982-01-01,1.4931,0.0,0,[],en,0,0,4,
+428681,tt0084496,Piernas arriba,Piernas arriba,1982-12-31,1.4923,8.0,1,[35],es,0,0,0,Brújula Films S.A.
+465212,tt0084187,Deadly Game,Die Jäger,1982-09-03,1.4915,3.5,6,"[9648, 18]",de,0,0,90,"Dieter Geissler Filmproduktion, Popular Filmproduktion, Terra-Filmkunst"
+406709,tt0989648,For Elise,Für Elise,1982-01-01,1.4885,3.5,2,[35],de,0,0,2,Dionysos Film
+1006809,tt0348439,心灵深处,心灵深处,1982-10-01,1.4881,0.0,0,[18],zh,0,0,0,长春电影制片厂
+65452,tt0084485,Penitentiary II,Penitentiary II,1982-04-02,1.4881,4.4,15,"[28, 53, 80, 18]",en,365000,3000000,108,"Bob-Bea Productions, Ideal Films, United Artists, Metro-Goldwyn-Mayer"
+197343,tt0147440,Sesso e volentieri,Sesso e volentieri,1982-10-14,1.4879,4.417,12,[35],it,0,0,101,"Italian International Film, Dean Film"
+119931,tt0084325,The Merry Wives of Windsor,The Merry Wives of Windsor,1982-12-28,1.4878,8.0,3,"[35, 10770]",en,0,0,167,BBC
+960523,,Strip-tease,Strip-tease,1982-01-01,1.4864,6.0,1,[16],sv,0,0,4,Fly-By-Night Productions
+1006826,tt7950610,家务清官,家务清官,1982-11-01,1.4854,0.0,0,[18],zh,0,0,0,长春电影制片厂
+1577827,,Submarine Man,Submarine Man,1982-01-18,1.4841,0.0,0,[16],en,0,0,1,
+280151,tt0083546,The Ambush Murders,The Ambush Murders,1982-01-05,1.4826,8.0,2,"[10770, 18]",en,0,0,100,"David Goldsmith Productions, Charles Fries Productions, CBS"
+92188,tt0131570,From Evening to Noon,С вечера до полудня,1982-02-02,1.4822,5.333,3,"[18, 10749, 10770]",ru,0,0,132,Mosfilm
+1368918,tt0930806,Preview,Preview,1982-01-29,1.4821,0.0,0,"[18, 10770]",en,0,0,0,BBC
+68067,tt0195517,All Summer in a Day,All Summer in a Day,1982-01-01,1.4811,7.042,12,"[10751, 878]",en,0,0,25,Walt Disney Productions
+322713,tt0156895,Pink Triangles,Pink Triangles,1982-01-01,1.4803,3.0,3,[],en,0,0,34,
+399976,tt0082420,Friend or Foe,Friend or Foe,1982-04-01,1.4801,7.5,2,"[10752, 10751]",en,0,0,70,Children's Film Foundation (CFF)
+1534208,tt10876808,Nye,Nye,1982-05-02,1.4799,0.0,0,[],en,0,0,60,BBC Cymru Wales
+28806,tt0089547,Mansion of the Living Dead,La mansión de los muertos vivientes,1982-11-18,1.4797,4.5,36,[27],es,0,0,97,Golden Films Internacional S.A.
+210332,tt0084263,Lonely Fifteen,靚妹仔,1982-04-20,1.4788,5.571,7,[18],cn,0,0,96,Johnny Mak Production
+253067,tt0254983,Balamos,Μπαλαμός,1982-10-07,1.4784,7.227,11,"[12, 18, 14]",el,0,0,82,ERT
+427694,tt0575517,The Tale of the Frog Prince,The Tale of the Frog Prince,1982-09-11,1.4766,5.75,8,"[35, 14, 10770]",en,0,0,55,"Platypus Productions, Gaylord Productions"
+92360,tt0085840,Mercenaries from Hong Kong,猎魔者,1982-12-22,1.4766,6.406,16,"[28, 12]",cn,0,0,90,Shaw Brothers
+980927,,The Rank Charm School,The Rank Charm School,1982-09-21,1.4761,0.0,0,[99],en,0,0,50,BBC
+683537,tt15755974,The Ship of Exile,Le Bateau de l'exil,1982-11-11,1.475,7.8,2,[99],fr,0,0,16,TF1 Production
+49409,tt0084728,Starstruck,Starstruck,1982-04-08,1.4743,5.4,14,"[35, 18, 10402]",en,0,0,96,"Palm Beach Pictures, Australian Film Commission"
+171089,tt0199339,Attenti a quei P2,Attenti a quei P2,1982-03-19,1.4733,5.056,9,[35],it,0,0,96,Clemi Cinematografica
+1701272,tt0083898,Ernie Kovacs: Television's Original Genius,Ernie Kovacs: Television's Original Genius,1982-11-13,1.473,0.0,0,[],en,0,0,96,
+1406314,tt10036702,Apartment Wife's Hole,団地妻　おとし穴,1982-04-01,1.4726,2.0,1,[],ja,0,0,72,Tôkatsu Pro
+245307,tt0084071,The Highest Honour,The Highest Honour,1982-05-15,1.4723,6.6,5,"[18, 10752]",en,0,0,143,"Southern Films International, TOHO, Shin Nippon Eiga"
+277948,tt0246930,Sindoora Sandhyakku Mounam,സിന്ദൂരസന്ധ്യക്ക്‌ മൗനം,1982-06-21,1.472,7.5,2,[18],ml,0,0,120,Marunadan Movies
+300513,tt0492033,The Lake,Göl,1982-02-01,1.4705,6.333,6,"[53, 14]",tr,0,0,85,Alfa Film
+406890,tt0137088,Macumba,Macumba,1982-02-14,1.4702,6.5,2,[18],de,0,0,88,ZDF
+481348,tt0278916,Taras de uma Mulher Casada: O Amor Uniu Dois Corações,Taras de uma Mulher Casada: O Amor Uniu Dois Corações,1982-08-28,1.4684,7.0,1,[],pt,0,0,0,
+374192,tt1288463,The Hat,The Hat,1982-01-01,1.4671,0.0,0,"[10751, 16]",en,0,0,6,"Krátký film Praha, Weston Woods Studios"
+120170,tt0233401,The Flying Pony,El caballito volador,1982-11-11,1.4668,5.444,9,"[10751, 18, 14]",es,0,0,92,Conacite Dos
+421612,tt0404004,E.T. and Friends: Magical Movie Visitors,E.T. and Friends: Magical Movie Visitors,1982-12-24,1.4664,7.6,5,"[99, 10770]",en,0,0,46,"Universal City Studios, Amblin Entertainment, Universal Pictures, CBS"
+138351,tt43667463,VM-krönika 1982,VM-krönika 1982,1982-12-01,1.4663,5.0,2,[99],sv,0,0,89,"SVT, SVT Sport"
+1756651,,Winter Brothers,Winter Brothers,1982-11-24,1.4657,0.0,0,[99],en,0,0,30,KCTS Television
+263065,tt0166593,The Elephant Man,The Elephant Man,1982-01-04,1.4654,5.889,9,"[18, 10770]",en,0,0,90,Marble Arch Productions
+629990,tt0084884,The Wall,The Wall,1982-02-16,1.4641,6.571,7,"[28, 10752, 18, 10770]",en,0,0,135,"Time-Life Television Productions, CBS"
+193257,tt0133356,Alice at the Palace,Alice at the Palace,1982-01-16,1.4639,6.2,4,"[12, 14, 10751, 10770]",en,0,0,72,"New York Shakespeare Festival, Broadway Theatre Archive"
+690035,tt1393023,Transit,Транзит,1982-06-02,1.4637,0.0,0,[18],ru,0,0,0,
+582533,tt0292041,Kaaliya Mardhanam,കാളിയ മർദ്ദനം,1982-08-06,1.4628,8.0,1,[],ml,0,0,125,Evershine
+579453,,Malle Pandiri,Malle Pandiri,1982-04-10,1.4616,0.0,0,"[10749, 35]",te,0,0,123,Kanthi Films
+8777,tt0082988,Requiem,Requiem,1982-02-04,1.4616,4.9,11,[18],hu,0,0,103,Mafilm
+84082,tt0084625,Safari 3000,Safari 3000,1982-05-01,1.4615,5.417,6,[28],en,0,0,92,"Levy-Gardner-Laven, United Artists, Metro-Goldwyn-Mayer"
+1072632,tt0491323,Berduşlar,Berduşlar,1982-01-01,1.461,7.0,1,[35],tr,0,0,0,"Temel Film, Yeni Lale Film"
+1558561,,Snehada Sankole,Snehada Sankole,1982-04-08,1.4607,0.0,0,"[18, 10749]",kn,0,0,130,Mutthu Meenakshi Movies
+329273,tt42457917,Brahim Who?,إبراهيم ياش,1982-01-02,1.4603,0.0,0,"[35, 18]",ar,0,0,90,
+1187395,tt7535356,Oasis,Oasis,1982-01-01,1.4602,6.0,1,[],de,0,0,15,
+939823,,Robo Macabro,Robo Macabro,1982-01-01,1.4598,0.0,0,"[27, 35]",es,0,0,10,
+72981,tt0167472,The Yellow Panther,Vai avanti tu che mi vien da ridere,1982-11-19,1.4581,6.01,52,"[35, 80]",it,0,0,90,Cinemaster
+4051,tt0084946,The Magic Mountain,Der Zauberberg,1982-02-25,1.458,5.833,15,[18],de,0,0,240,"Opera Film Produzione, Gaumont, Franz Seitz Filmproduktion, Iduna Film Produktiongesellschaft, ZDF"
+435604,tt0140797,Gotta Run!,Ajolähtö,1982-02-05,1.4575,6.25,12,[18],fi,0,0,109,National-Filmi
+287800,tt0084705,Something So Right,Something So Right,1982-11-30,1.457,5.857,7,"[35, 10770, 18]",en,0,0,100,"List/Estrin Productions, Tisch/Avnet Productions Inc., CBS"
+129363,tt0083883,En rachâchant,En rachâchant,1982-11-13,1.4565,5.37,23,[35],fr,0,0,7,"Straub-Huillet Films, Diagonale, INA"
+1182827,,Koncert,Koncert,1982-01-01,1.456,0.0,0,"[99, 16]",pl,0,0,0,Studio Filmowe im. Karola Irzykowskiego
+671432,tt0287365,Room of Shame,恥辱の部屋,1982-11-19,1.4556,4.5,4,[18],ja,0,0,68,Nikkatsu Corporation
+487059,tt0354542,Le Voyage de monsieur Perrichon,Le Voyage de monsieur Perrichon,1982-11-11,1.4549,8.0,1,[35],fr,0,0,0,
+470067,tt0139739,William the Conqueror,Wilhelm Cuceritorul,1982-11-02,1.454,7.5,2,"[99, 36, 10752, 28]",fr,0,0,180,"Forum Films, Cine TV Film Production, Europa Films"
+1551721,,Aedniku sügis,Aedniku sügis,1982-02-10,1.4539,0.0,0,[99],et,0,0,19,Eesti Telefilm
+567272,tt0477962,Egungun,Egungun,1982-01-17,1.4556,7.0,1,[99],pt,0,0,99,
+610843,tt0317822,The Red Line,خط قرمز,1982-02-01,1.4532,5.0,2,"[18, 53]",fa,0,0,112,Kargah Azad Film
+86404,tt0083611,La Balance,La Balance,1982-11-10,1.453,6.418,79,"[53, 80, 18]",fr,0,0,103,"Les Films Ariane, Films A2, Acteurs Auteurs Associés (AAA)"
+903783,,Heels,Tacones,1982-01-01,1.4524,0.0,0,[10402],es,0,0,90,
+363406,tt0272202,Mysterious Planet,Mysterious Planet,1982-01-01,1.4507,3.091,11,"[878, 12]",en,0,0,70,Mysterious Planet Productions
+1227830,tt2310204,The Luck of Roaring Camp,The Luck of Roaring Camp,1982-01-01,1.4486,0.0,0,[18],en,0,0,27,Learning Corporation of America
+1425089,,Morning Riders,Ykbal,1982-02-01,1.4484,0.0,0,[36],tk,0,0,66,Turkmenfilm
+162484,tt0252820,Angel,Άγγελος,1982-10-15,1.4471,5.556,9,[18],el,0,0,126,Greek Film Centre
+626705,tt7632528,First Exposure,龍虎雙霸天,1982-01-01,1.4467,0.0,0,[28],zh,0,0,87,
+156081,tt0133192,Farewell to the Land,さらば愛しき大地,1982-04-09,1.4465,4.9,8,[18],ja,0,0,134,GUNRO
+78803,tt0084562,Will the High Salaried Workers Raise Their Hands!,Que les gros salaires lèvent le doigt !,1982-11-03,1.4464,5.5,44,"[35, 18]",fr,0,0,98,
+249572,tt0215376,Yavanika,യവനിക,1982-04-30,1.4461,8.273,11,"[18, 9648]",ml,0,0,147,Carolina Films Pvt Limited
+30049,tt0084796,Time Walker,Time Walker,1982-11-01,1.4461,4.133,45,"[27, 878]",en,750000,0,83,"Wescom Productions, Byzantine Productions, New World Pictures"
+731147,tt13151502,"Hajajú, hajajú","Hajajú, hajajú",1982-02-05,1.4454,0.0,0,[16],cs,0,0,5,Filmové studio Gottwaldov
+818122,tt7583306,Haitian Song,Haitian Song,1982-01-01,1.4452,0.0,0,[99],ht,0,0,51,
+1326605,tt0260389,Sprong naar de liefde,Sprong naar de liefde,1982-09-02,1.4449,8.0,1,"[18, 10749]",nl,0,0,0,
+71051,tt0084716,SportLotto - 82,Спортлото-82,1982-08-02,1.4449,6.814,78,"[35, 12]",ru,0,0,0,Mosfilm
+106425,tt0089614,Monkey War,新西遊記續集 孫悟空大戰飛人國,1982-08-14,1.4426,9.0,1,"[28, 14]",zh,0,0,0,"Lei Men Enterprises, Hanjin Enterprises Company"
+207760,tt0084484,Your Money or Your Life,Pengene eller livet,1982-02-25,1.4421,4.75,4,[18],da,0,0,94,Dagmar Filmproduktion
+1263146,,Scapin the Schemer,Проделки Скапена,1982-01-04,1.4415,0.0,0,"[35, 10770]",ru,0,0,115,Lithuanian Television
+111007,tt0083648,Beyond the Door,Oltre la porta,1982-09-05,1.4407,4.25,12,[18],it,0,0,109,"A Erre Cinematografica, Montoro Productions Ltd."
+307994,tt0229998,Anuraagakkodathi,അനുരാഗക്കോടതി,1982-12-24,1.4405,7.0,1,[18],ml,0,0,161,Arifa Productions
+371978,tt0084347,Money on the Side,Money on the Side,1982-09-29,1.4403,4.444,9,"[10770, 18]",en,0,0,90,"Columbia Pictures Television, ABC, Hal Landers Productions"
+438699,tt0217977,Fifty/Fifty,Fifty/Fifty,1982-08-13,1.4398,5.0,3,"[18, 12, 10402]",no,0,0,87,
+197277,tt0084609,The Royal Romance of Charles and Diana,The Royal Romance of Charles and Diana,1982-09-20,1.4393,5.5,4,"[18, 10749, 10770]",en,0,0,120,
+437629,tt0084002,Gikor,Gikor,1982-05-15,1.4391,5.286,7,"[18, 10751]",hy,0,0,84,Armenia Studio
+1508923,,Jimmy Gallu,Jimmy Gallu,1982-09-20,1.4381,0.0,0,[18],kn,0,0,132,Navanidhi Chithra
+490834,tt0249105,Displaced Person,Razseljena oseba,1982-06-30,1.4372,9.0,1,[18],sl,0,0,90,"Viba film, Vesna Film"
+68329,tt0184871,Ruddigore,Ruddigore,1982-06-01,1.4368,10.0,1,"[10402, 35, 10770]",en,0,0,123,Brent Walker Film Productions
+250754,tt0250601,Woman Temptation,Mulher Tentação,1982-01-01,1.4367,5.833,6,[18],pt,0,0,80,Dacar Produções Cinematográficas
+158876,tt1987649,Raiders of Galaxy,슈퍼 마징가 3,1982-12-18,1.4364,0.0,0,"[16, 28, 878]",ko,0,0,69,Daegwang Planning
+247311,tt0082898,The Personals,The Personals,1982-10-01,1.4348,4.0,5,"[10749, 35]",en,0,0,92,"MPI Home Video, Blueline Productions, Markle Productions"
+161124,tt0184808,Patience,Patience,1982-01-22,1.4348,8.0,1,[10402],en,0,0,117,Brent Walker Film Productions
+901504,,Eux,Eux,1982-01-01,1.4345,0.0,0,[],en,0,0,13,

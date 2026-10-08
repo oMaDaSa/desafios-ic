@@ -1,0 +1,420 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+5698,tt0000439,The Great Train Robbery,The Great Train Robbery,1903-12-07,3.1568,6.982,722,"[37, 80, 28, 12]",en,150,0,12,Edison Manufacturing Company
+1757840,tt2095752,Reichenbach Falls,Reichenbach Falls,1903-01-01,2.5559,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757849,tt2066056,Schwyz Castle,Schwyz Castle,1903-01-01,1.9691,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+937095,,Cervino 1901,Ascent of the Matterhorn,1903-01-01,1.9087,10.0,1,[99],xx,0,0,12,Charles Urban Trading Company
+32673,tt0000465,The Kingdom of the Fairies,Le Royaume des fées,1903-07-25,1.9002,6.9,93,"[12, 14]",fr,0,0,17,Star Film
+1757776,tt2046124,Musical Chairs,Musical Chairs,1903-01-01,1.8897,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+195980,tt1209402,Dagmar Hansen,Dagmar Hansen,1903-09-12,1.8266,4.5,2,[99],en,0,0,1,Peter Elfelt
+321467,,Les Poupées,Les Poupées,1903-01-18,1.7345,0.0,0,[35],fr,0,0,2,Société Lumière
+364435,,Film trichrome,Film trichrome,1903-01-01,1.7179,0.0,0,[99],en,0,0,1,
+1217303,tt23182732,Beautiful Helena,Sköna Helena,1903-06-11,1.5351,0.0,0,"[10402, 99]",sv,0,0,2,Numa Petersons Handels- och Fabriks-AB (SE)
+41278,tt0000420,Alice in Wonderland,Alice in Wonderland,1903-05-19,1.5198,6.026,137,"[14, 10751]",en,0,0,9,Hepworth Picture Plays
+196060,tt1056050,Diving Lucy,Diving Lucy,1903-12-10,1.439,3.9,7,[35],en,0,0,2,Mitchell & Kenyon
+429015,tt0212433,Pocket Boxers,Pocket Boxers,1903-03-05,1.4374,6.4,5,[14],en,0,0,1,Robert W. Paul
+1328528,,Lili,Lili,1903-06-11,1.3345,0.0,0,"[99, 10402]",sv,0,0,1,Numa Petersons Handels- och Fabriks-AB (SE)
+1757881,tt2103252,Stage Coach v. Motor,Stage Coach v. Motor,1903-01-01,1.2561,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757769,tt2085815,Hockey on Skates,Hockey on Skates,1903-01-01,1.2261,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+195945,tt0223213,"Alcofribas, The Master Magician",L’Enchanteur Alcofribas,1903-10-03,1.2237,5.094,16,"[35, 14]",fr,0,0,4,Star Film
+1757918,tt2086945,Tourists Leaving the Hotel,Tourists Leaving the Hotel,1903-01-01,1.2219,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757875,tt2073082,Snow Breaking on the Wengeralp Railway,Snow Breaking on the Wengeralp Railway,1903-01-01,1.2185,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+282143,tt0231483,Adventures of Don Quixote,Aventures de Don Quichotte,1903-08-26,1.2123,5.7,5,"[35, 36]",fr,0,0,8,Pathé Frères
+96701,tt0222874,The Infernal Cake-Walk,Le Cake-Walk Infernal,1903-02-21,0.9761,5.61,50,"[14, 35]",fr,0,0,6,Star Film
+335619,tt0232187,Next!,Next!,1903-11-18,1.1046,5.0,3,[35],en,0,0,1,American Mutoscope and Biograph Company
+195945,tt0223213,"Alcofribas, The Master Magician",L’Enchanteur Alcofribas,1903-10-03,1.2237,5.094,16,"[35, 14]",fr,0,0,4,Star Film
+132378,tt0000436,An Extraordinary Cab Accident,An Extraordinary Cab Accident,1903-11-10,0.869,5.8,24,[35],en,0,0,1,Robert W. Paul
+1757244,tt2042472,Cattle Crossing Grindelwald Eismeer,Cattle Crossing Grindelwald Eismeer,1903-01-01,1.0002,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757292,tt2074379,Herd of Goat at Grimsel,Herd of Goat at Grimsel,1903-01-01,1.1217,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+44449,tt0223755,The Monster,Le Monstre,1903-05-26,0.9028,6.083,66,"[14, 27]",fr,0,0,3,Star Film
+127094,tt0189363,Apparitions,Le Revenant,1903-08-09,0.8556,5.667,33,"[35, 14]",fr,0,0,2,Star Film
+195972,tt0457927,William Tell,Guillaume Tell,1903-10-10,0.8023,5.688,8,[18],fr,0,0,5,Pathé Frères
+282143,tt0231483,Adventures of Don Quixote,Aventures de Don Quichotte,1903-08-26,1.2123,5.7,5,"[35, 36]",fr,0,0,8,Pathé Frères
+1757770,tt2096535,Market Day in Berne,Market Day in Berne,1903-01-01,1.0176,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+148547,tt0000471,Uncle Tom's Cabin,Uncle Tom's Cabin,1903-09-05,1.1486,4.882,34,[18],en,0,0,19,Edison Manufacturing Company
+1758002,tt0442490,Scandinavian Ski Jumping Competition,Scandinavian Ski Jumping Competition,1903-01-01,0.9814,0.0,0,[99],en,0,0,0,Warwick Trading Company
+1757417,tt2115326,Harvesting Hay on Bear Ice Rink,Harvesting Hay on Bear Ice Rink,1903-01-01,1.0446,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+131933,tt0231639,The Gay Shoe Clerk,The Gay Shoe Clerk,1903-08-12,0.9879,5.491,55,"[35, 10749]",en,0,0,1,Edison Manufacturing Company
+1757797,tt2042620,Outing of the Ski Club,Outing of the Ski Club,1903-01-01,0.8377,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757805,tt2066937,Panorama of Interlaken from Steamer,Panorama of Interlaken from Steamer,1903-01-01,1.0446,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757889,tt2073662,Street Scene in Berne,Street Scene in Berne,1903-01-01,1.089,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+937279,tt1720955,Jésus et la samaritaine,Jésus et la samaritaine,1903-05-01,0.7735,0.0,0,[18],fr,0,0,2,Pathé Frères
+1757881,tt2103252,Stage Coach v. Motor,Stage Coach v. Motor,1903-01-01,1.2561,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757910,tt2063841,Tobogganing on the Cresta,Tobogganing on the Cresta,1903-01-01,1.0027,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757244,tt2042472,Cattle Crossing Grindelwald Eismeer,Cattle Crossing Grindelwald Eismeer,1903-01-01,1.0002,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+595892,tt6668862,"Le cake-walk: Nègres, [I]","Le cake-walk: Nègres, [I]",1903-01-01,0.9933,4.3,3,[99],fr,0,0,1,Gaumont
+131933,tt0231639,The Gay Shoe Clerk,The Gay Shoe Clerk,1903-08-12,0.9879,5.491,55,"[35, 10749]",en,0,0,1,Edison Manufacturing Company
+1396874,tt0404512,Trick Donkey,Trick Donkey,1903-01-01,0.9854,10.0,1,[35],en,0,0,1,Lubin Manufacturing Company
+190682,tt0223267,Faust in the Underworld,Faust aux enfers,1903-12-05,0.9853,5.846,26,[14],fr,0,0,7,Star Film
+1758002,tt0442490,Scandinavian Ski Jumping Competition,Scandinavian Ski Jumping Competition,1903-01-01,0.9814,0.0,0,[99],en,0,0,0,Warwick Trading Company
+1757997,tt0441422,Panorama on the St. Gotthard Railway,Panorama on the St. Gotthard Railway,1903-01-01,0.9798,0.0,0,[99],en,0,0,0,Warwick Trading Company
+190728,tt0222761,A Moonlight Serenade,Au clair de la lune ou Pierrot malheureux,1903-12-26,0.9768,5.333,15,"[14, 10749, 35]",fr,0,0,3,Star Film
+96701,tt0222874,The Infernal Cake-Walk,Le Cake-Walk Infernal,1903-02-21,0.9761,5.61,50,"[14, 35]",fr,0,0,6,Star Film
+49273,tt0000455,The Melomaniac,Le Mélomane,1903-05-18,0.969,6.567,97,"[35, 10402]",fr,0,0,3,Star Film
+195974,tt0409414,The Unappreciated Joke,The Unappreciated Joke,1903-08-08,0.9616,5.143,7,[35],en,0,0,1,Edison Manufacturing Company
+195958,tt0454994,Living Sculptures: Film Study for Screen Artist,Akt-Skulpturen. Studienfilm für bildende Künstler,1903-05-22,0.959,5.818,22,[99],de,0,0,4,Messters Projektion GmbH
+526750,tt1056103,Metamorphosis of the King of Spades,Métamorphoses du roi de pique,1903-11-26,0.9552,7.0,1,[35],fr,0,0,4,Pathé Frères
+231938,tt0401316,Chicago-Michigan Football Game,Chicago-Michigan Football Game,1903-10-31,0.9493,5.5,4,[99],xx,0,0,6,Edison Studios
+1757241,tt2063595,"Arrival of the Steamer, Interlaken","Arrival of the Steamer, Interlaken",1903-01-01,0.9432,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+840504,tt0000443,"Hiawatha, the Messiah of the Ojibway","Hiawatha, the Messiah of the Ojibway",1903-09-16,0.9258,3.8,2,[18],en,0,0,15,Urban Trading Company
+190707,tt0300217,Move On,Move On,1903-10-11,0.923,5.188,8,[99],en,0,0,2,Edison Studios
+1757844,tt2063757,Reichenbach Railway and Falls,Reichenbach Railway and Falls,1903-01-01,0.9209,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757811,tt2046127,Panorama of Muerren Range of Alps,Panorama of Muerren Range of Alps,1903-01-01,0.9195,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757804,tt2044835,Panorama of Grimsel Hospice,Panorama of Grimsel Hospice,1903-01-01,1.0841,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757886,tt2079584,Steamer Leaving Interlaken,Steamer Leaving Interlaken,1903-01-01,0.877,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757910,tt2063841,Tobogganing on the Cresta,Tobogganing on the Cresta,1903-01-01,1.0027,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757743,tt2065998,Life at a Simmenthal Cattle Farm,Life at a Simmenthal Cattle Farm,1903-01-01,0.8688,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+16465,tt0135180,The Infernal Cauldron,Le Chaudron infernal,1903-08-01,1.1046,6.329,108,"[14, 27]",fr,0,0,2,Star Film
+143801,tt0000469,The Sick Kitten,The Sick Kitten,1903-12-31,0.8427,5.618,72,[35],en,0,0,1,George Albert Smith Films
+1757289,tt2044781,Fun on the Skating Rink,Fun on the Skating Rink,1903-01-01,0.8991,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757275,tt2043858,Free and Easy Skating on Bear Rink,Free and Easy Skating on Bear Rink,1903-01-01,0.7286,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+190691,tt0232932,What Happened in the Tunnel,What Happened in the Tunnel,1903-11-06,0.7012,5.545,11,[35],en,0,0,1,Edison Manufacturing Company
+1757801,tt2079557,Panorama from the Descending Car on Reichenbach Railway,Panorama from the Descending Car on Reichenbach Railway,1903-01-01,0.8906,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757238,tt2066830,Arrival of Stage Coach at Handeck,Arrival of Stage Coach at Handeck,1903-01-01,0.8343,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757859,tt2073650,Ski Jumping in the Alps,Ski Jumping in the Alps,1903-01-01,0.8458,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757438,tt2102346,Jungfrau Electric Railway,Jungfrau Electric Railway,1903-01-01,0.8817,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1751078,tt2103151,Ascent of the Jungfrau,Ascent of the Jungfrau,1903-09-24,1.1532,0.0,0,[99],en,0,0,11,Charles Urban Trading Company
+1757241,tt2063595,"Arrival of the Steamer, Interlaken","Arrival of the Steamer, Interlaken",1903-01-01,0.9432,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+282142,tt0270726,The Life of a Gamester,La Vie d'un joueur,1903-02-23,0.6886,8.0,1,[80],fr,0,0,9,Pathé Frères
+429010,tt0777914,Lifting a Wagon from a New York Foundation,Lifting a Wagon from a New York Foundation,1903-12-05,0.728,0.0,0,[99],en,0,0,3,
+1216610,,Indian Scene of Procession,Indian Scene of Procession,1903-01-07,0.7856,0.0,0,[99],en,0,0,3,"Pathé Frères, BFI, The British Council"
+231926,tt0384259,Royal Shooting Party on Hveen,Kongejagt paa Hveen,1903-09-12,0.8297,5.0,3,[99],da,0,0,1,Peter Elfelt
+231420,tt1982879,Biskra : une noce indigène,Biskra : une noce indigène,1903-04-01,1.0736,4.2,4,[99],fr,0,0,1,
+1757442,tt2073599,Lace Making at Muerren,Lace Making at Muerren,1903-01-01,0.8578,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757811,tt2046127,Panorama of Muerren Range of Alps,Panorama of Muerren Range of Alps,1903-01-01,0.9195,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757411,tt2063651,Feeding the Handeck Rabbits,Feeding the Handeck Rabbits,1903-01-01,0.8633,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757869,tt2073081,Ski Racing Up and Down Hill,Ski Racing Up and Down Hill,1903-01-01,0.8396,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757248,tt2065902,Circular Panorama of Bear Rink,Circular Panorama of Bear Rink,1903-01-01,1.0481,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+937277,tt1720954,Jésus est présenté au peuple,Jésus est présenté au peuple,1903-01-01,0.631,0.0,0,[18],fr,0,0,2,Pathé Frères
+178703,tt0257186,"Skyscrapers of New York City, from the North River","Skyscrapers of New York City, from the North River",1903-05-20,0.834,5.4,15,[99],en,0,0,3,Edison Studios
+1757821,tt2073631,Panorama of the Alps,Panorama of the Alps,1903-01-01,0.7896,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1757346,tt2066836,Bobsleighing in the Alps,Bobsleighing in the Alps,1903-01-01,0.8187,0.0,0,[99],en,0,0,0,
+183933,tt1422683,The Kiddies' Cakewalk,The Kiddies' Cakewalk,1903-11-01,0.7378,5.0,2,[99],en,0,0,2,Robert W. Paul
+114143,tt0222763,The Inn Where No Man Rests,L’Auberge du bon repos,1903-04-07,0.7736,5.917,24,"[14, 35, 27]",fr,0,0,5,Star Film
+1757771,tt2042605,Motoring on the Hoheweg,Motoring on the Hoheweg,1903-01-01,0.8892,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+937280,tt1720956,Jésus parmi les docteurs,Jésus parmi les docteurs,1903-01-01,0.5611,0.0,0,[18],fr,0,0,2,Pathé Frères
+377881,tt0454099,Puss In Boots,Le Chat botté,1903-11-22,0.8639,5.6,5,[14],fr,0,0,9,Pathé Frères
+1190061,,The Wintry Alps,The Wintry Alps,1903-12-31,0.7657,0.0,0,[99],en,0,0,5,Charles Urban Trading Company
+127098,tt0223509,Extraordinary Illusions,Illusions funambulesques,1903-09-22,0.8817,6.091,33,[35],fr,0,0,2,Star Film
+291058,tt1056139,The Unclean World: The Suburban-Bunkum Microbe-Guyoscope,The Unclean World: The Suburban-Bunkum Microbe-Guyoscope,1903-09-16,0.7767,4.0,1,[35],en,0,0,2,Hepworth
+822543,,Revue du Bardo : commencement du défilé. État-major. Pompiers,Revue du Bardo : commencement du défilé. État-major. Pompiers,1903-04-27,0.7156,0.0,0,[99],fr,0,0,0,
+1757844,tt2063757,Reichenbach Railway and Falls,Reichenbach Railway and Falls,1903-01-01,0.9209,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+231955,tt0472893,Pres. Roosevelt's Fourth of July Oration,Pres. Roosevelt's Fourth of July Oration,1903-07-01,0.6921,7.0,2,[99],en,0,0,3,American Mutoscope & Biograph
+1757945,tt2073704,"Village Street, Meiringen","Village Street, Meiringen",1903-01-01,0.8017,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1205653,,Petticoat Lane,Petticoat Lane,1903-01-01,0.8011,0.0,0,[99],xx,0,0,3,BFI
+1270149,,Edward VII Visits Belfast,Edward VII Visits Belfast,1903-07-24,0.7941,0.0,0,[99],xx,0,0,1,BFI
+821929,,Ligne d’Alger à Koléa : le grand ravin,Ligne d’Alger à Koléa : le grand ravin,1903-04-01,0.7938,2.0,2,[99],fr,0,0,1,Lumière
+1757450,tt2042586,Lake Brienze and Geissbach Falls,Lake Brienze and Geissbach Falls,1903-01-01,0.7913,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+822549,,Entrée du “Charlemagne” à Bizerte,Entrée du “Charlemagne” à Bizerte,1903-04-29,0.7909,0.0,0,[99],fr,0,0,0,
+1757821,tt2073631,Panorama of the Alps,Panorama of the Alps,1903-01-01,0.7896,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1216610,,Indian Scene of Procession,Indian Scene of Procession,1903-01-07,0.7856,0.0,0,[99],en,0,0,3,"Pathé Frères, BFI, The British Council"
+231121,tt1982809,Panorama du port d'Alger,Panorama du port d'Alger,1903-04-01,0.7802,5.0,4,[99],fr,0,0,1,Lumière
+291058,tt1056139,The Unclean World: The Suburban-Bunkum Microbe-Guyoscope,The Unclean World: The Suburban-Bunkum Microbe-Guyoscope,1903-09-16,0.7767,4.0,1,[35],en,0,0,2,Hepworth
+183933,tt1422683,The Kiddies' Cakewalk,The Kiddies' Cakewalk,1903-11-01,0.7378,5.0,2,[99],en,0,0,2,Robert W. Paul
+1506631,,Oscar II jagar hare,Oscar II jagar hare,1903-09-01,0.7746,0.0,0,[99],xx,0,0,1,
+822196,,Le cortège à Pointe-Pescade,Le cortège à Pointe-Pescade,1903-04-16,0.7741,0.0,0,[99],fr,0,0,0,
+1757810,tt2074419,Panorama of Kandersteg,Panorama of Kandersteg,1903-01-01,0.774,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+114143,tt0222763,The Inn Where No Man Rests,L’Auberge du bon repos,1903-04-07,0.7736,5.917,24,"[14, 35, 27]",fr,0,0,5,Star Film
+937279,tt1720955,Jésus et la samaritaine,Jésus et la samaritaine,1903-05-01,0.7735,0.0,0,[18],fr,0,0,2,Pathé Frères
+1757924,tt2044069,Trip Around Lake of the Four Cantons,Trip Around Lake of the Four Cantons,1903-01-01,0.7668,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+822181,,M. le président au palais d’hiver,M. le président au palais d’hiver,1903-04-15,0.7661,0.0,0,[99],fr,0,0,0,
+1190061,,The Wintry Alps,The Wintry Alps,1903-12-31,0.7657,0.0,0,[99],en,0,0,5,Charles Urban Trading Company
+195939,tt0000423,The Mysterious Box,La Boîte à malice,1903-02-27,0.7633,5.472,18,[14],fr,0,0,2,Star Film
+822544,,Revue du Bardo : cavalerie,Revue du Bardo : cavalerie,1903-04-27,0.7431,0.0,0,[99],fr,0,0,0,
+1504273,,Kaiserbesuch in Braunau,Kaiserbesuch in Braunau,1903-06-30,0.7422,0.0,0,[99],de,0,0,3,
+536642,tt0469771,How the Old Woman Caught the Omnibus,How the Old Woman Caught the Omnibus,1903-12-11,0.7408,6.0,2,[35],en,0,0,2,Hepworth
+428896,tt0416078,Jolly Monks,Nos bons moines,1903-03-07,0.7377,5.0,1,[35],fr,0,0,1,Pathé Frères
+1757834,tt2046128,Panoramic View of the Eiger,Panoramic View of the Eiger,1903-01-01,0.7375,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1430741,tt0474709,"He Loves Me, He Loves Me Not","He Loves Me, He Loves Me Not",1903-08-19,0.7359,9.0,1,"[10749, 99]",en,0,0,1,American Mutoscope & Biograph
+1605076,,"Le cake-walk: Nègres, [II]","Le cake-walk: Nègres, [II]",1903-03-15,0.7321,0.0,0,[99],xx,0,0,1,
+147723,tt0136497,A Romance of the Rail,A Romance of the Rail,1903-10-03,0.7297,4.615,26,"[10749, 35]",en,0,0,5,Edison Manufacturing Company
+1757275,tt2043858,Free and Easy Skating on Bear Rink,Free and Easy Skating on Bear Rink,1903-01-01,0.7286,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+429010,tt0777914,Lifting a Wagon from a New York Foundation,Lifting a Wagon from a New York Foundation,1903-12-05,0.728,0.0,0,[99],en,0,0,3,
+195985,tt0312022,White Wings on Review,White Wings on Review,1903-05-22,0.7253,4.667,3,[99],en,0,0,4,Edison Studios
+195948,tt0222836,"Bob Kick, the Mischievous Kid","Bob Kick, l’enfant terrible",1903-09-14,0.7242,4.75,16,[35],fr,0,0,2,Star Film
+193643,tt1982757,Le Bey de Tunis et les personnages de sa suite descendant l'escalier du Bardo,Le Bey de Tunis et les personnages de sa suite descendant l'escalier du Bardo,1903-04-27,0.7205,4.6,11,[99],fr,0,0,1,Lumière
+195988,tt5622462,How Tommy Got a Pull on His Grandpa,How Tommy Got a Pull on His Grandpa,1903-05-23,0.7178,2.5,2,[35],en,0,0,2,American Mutoscope and Biograph Company
+231097,tt1982768,Les Elkes champions du Cake-Walk,Les Elkes champions du Cake-Walk,1903-10-29,0.7165,5.7,3,[99],en,0,0,1,Lumière
+822543,,Revue du Bardo : commencement du défilé. État-major. Pompiers,Revue du Bardo : commencement du défilé. État-major. Pompiers,1903-04-27,0.7156,0.0,0,[99],fr,0,0,0,
+822178,,Arrivée de M. le président sur le terrain de la revue à Alger,Arrivée de M. le président sur le terrain de la revue à Alger,1903-04-16,0.7098,0.0,0,[99],fr,0,0,0,
+1738415,tt0777868,"The Great Fire Ruins, Coney Island","The Great Fire Ruins, Coney Island",1903-11-02,0.7044,0.0,0,[99],en,0,0,3,Edison Studios
+190691,tt0232932,What Happened in the Tunnel,What Happened in the Tunnel,1903-11-06,0.7012,5.545,11,[35],en,0,0,1,Edison Manufacturing Company
+190713,tt0318981,Ameta,Ameta,1903-04-24,0.7001,5.0,5,[99],en,0,0,1,American Mutoscope & Biograph
+417786,tt0780020,Firemen to the Rescue,Firemen to the Rescue,1903-11-09,0.6996,4.0,1,[18],en,0,0,1,Hepworth Manufacturing Company
+195975,tt0472903,A Scrap in Black and White,A Scrap in Black and White,1903-07-08,0.6963,5.286,7,[35],en,0,0,1,Edison Manufacturing Company
+429028,tt1778937,Saluting the Colonel,Voilà le colonel!,1903-06-15,0.6931,4.0,1,[35],fr,0,0,1,Pathé Frères
+231955,tt0472893,Pres. Roosevelt's Fourth of July Oration,Pres. Roosevelt's Fourth of July Oration,1903-07-01,0.6921,7.0,2,[99],en,0,0,3,American Mutoscope & Biograph
+179535,tt0231445,Desperate Poaching Affray,Desperate Poaching Affray,1903-07-30,0.6912,5.588,17,"[80, 28, 18]",en,0,0,3,William Haggar and Sons
+195943,tt0224149,The Witch's Revenge,Le Sorcier,1903-05-05,0.6894,5.133,15,[14],fr,0,0,3,Star Film
+282142,tt0270726,The Life of a Gamester,La Vie d'un joueur,1903-02-23,0.6886,8.0,1,[80],fr,0,0,9,Pathé Frères
+127097,tt0189498,The Enchanted Well,Le Puits fantastique,1903-03-20,0.6867,5.6,30,[14],fr,0,0,3,Star Film
+292376,tt0414063,Grand Review,Grand Review,1903-01-01,0.6866,7.0,1,"[37, 99]",en,0,0,2,
+161504,tt0224317,Misfortune Never Comes Alone,Un malheur n'arrive jamais seul,1903-02-02,0.686,5.567,15,[35],fr,0,0,3,Star Film
+108297,tt0000440,The Marvellous Wreath,La Guirlande merveilleuse,1903-01-18,0.6776,4.7,19,[14],fr,0,0,4,Star Film
+722762,,Le Cake-Walk: Final,Le Cake-Walk: Final,1903-03-15,0.6749,4.0,1,[99],xx,0,0,0,Société Lumière
+352333,tt0474738,In My Lady's Boudoir,In My Lady's Boudoir,1903-07-31,0.6736,9.0,1,[99],en,0,0,1,American Mutoscope & Biograph
+132377,tt0000451,Mary Jane's Mishap,Mary Jane's Mishap,1903-04-04,0.6687,5.729,59,[35],en,0,0,4,George Albert Smith Films
+119983,tt0000432,How Monsieur Takes His Bath,Comment monsieur prend son bain,1903-04-03,0.6669,4.6,14,[35],fr,0,0,1,Société L. Gaumont et compagnie
+195952,tt0223560,Comical Conjuring,Jacques et Jim,1903-10-15,0.6648,5.292,12,[35],fr,0,0,2,Star Film
+822179,,Le cortège,Le cortège,1903-04-15,0.6631,0.0,0,[99],fr,0,0,0,
+1547086,tt1803150,Circulation of the Blood in the Frog’s Foot,Circulation of the Blood in the Frog’s Foot,1903-01-01,0.6559,0.0,0,[99],xx,0,0,0,Charles Urban Trading Company
+822200,,Arrivée de M. le président à Sidi-Bel-Abbès,Arrivée de M. le président à Sidi-Bel-Abbès,1903-04-18,0.6512,0.0,0,[99],fr,0,0,0,
+822190,,La remise des décorations,La remise des décorations,1903-04-15,0.6507,0.0,0,[99],fr,0,0,0,
+142143,tt0000430,A Chess Dispute,A Chess Dispute,1903-08-18,0.6474,5.9,39,[35],en,0,0,1,Robert W. Paul
+822198,,Arrivée de M. le président à Saint-Denis-du-Sig,Arrivée de M. le président à Saint-Denis-du-Sig,1903-04-17,0.6463,0.0,0,[99],fr,0,0,0,
+183615,tt2791346,The Delhi Durbar,The Delhi Durbar,1903-01-24,0.6447,4.5,2,[99],en,0,0,4,Robert W. Paul
+190704,tt0223291,The Mystical Flame,La Flamme merveilleuse,1903-04-19,0.6443,5.107,14,"[35, 14]",fr,0,0,2,Star Film
+1145326,tt0291380,"Dotheboys Hall, or Nicholas Nickleby","Dotheboys Hall, or Nicholas Nickleby",1903-11-21,0.6442,8.0,1,[35],en,0,0,0,Gaumont-British Picture Corporation
+195961,tt0331835,"Alphonse and Gaston, No. 3","Alphonse and Gaston, No. 3",1903-10-27,0.644,4.929,7,[35],en,0,0,1,American Mutoscope and Biograph Company
+822186,,Arrivée à la revue d’Alger de la délégation anglaise,Arrivée à la revue d’Alger de la délégation anglaise,1903-04-15,0.6434,0.0,0,[99],fr,0,0,0,Lumière
+822202,,M. le président se rendant au déjeuner à Sidi-Bel-Abbès,M. le président se rendant au déjeuner à Sidi-Bel-Abbès,1903-04-18,0.639,0.0,0,[99],fr,0,0,0,
+190702,tt0419726,Emigrants Landing at Ellis Island,Emigrants Landing at Ellis Island,1903-08-14,0.6387,5.938,16,[99],en,0,0,2,Edison Studios
+822541,,M. le président descendant l’escalier du Bardo,M. le président descendant l’escalier du Bardo,1903-04-27,0.6375,0.0,0,[99],fr,0,0,0,
+195954,tt0224172,The Drawing Lesson,La Statue animée,1903-04-17,0.6371,4.912,17,[35],fr,0,0,2,Star Film
+231939,tt0332328,"Pres. Roosevelt at the Dedication Ceremonies, St. Louis Exposition","Pres. Roosevelt at the Dedication Ceremonies, St. Louis Exposition",1903-05-06,0.6356,7.5,2,[99],en,0,0,1,Selig Polyscope Company
+195967,tt0000452,The Messenger Boy's Mistake,The Messenger Boy's Mistake,1903-10-14,0.6325,4.2,5,[35],en,0,0,2,Edison Manufacturing Company
+635645,tt2778920,"Carriers Leaving Building, U.S.P.O.","Carriers Leaving Building, U.S.P.O.",1903-09-30,0.6316,4.0,1,[99],en,0,0,1,American Mutoscope & Biograph
+937277,tt1720954,Jésus est présenté au peuple,Jésus est présenté au peuple,1903-01-01,0.631,0.0,0,[18],fr,0,0,2,Pathé Frères
+453866,tt0441387,Native Women Coaling a Ship and Scrambling for Money (West Indies),Native Women Coaling a Ship and Scrambling for Money (West Indies),1903-04-22,0.6294,6.5,2,[99],en,0,0,3,
+190697,tt0232547,Rube and Mandy at Coney Island,Rube and Mandy at Coney Island,1903-08-13,0.6289,5.6,5,[35],en,0,0,12,Edison Manufacturing Company
+751659,tt0345014,"Captain Deasy's Daring Drive, Descent","Captain Deasy's Daring Drive, Descent",1903-01-01,0.6282,6.5,2,[99],en,0,0,1,Deutsche Mutoskop und Biograph
+231947,tt0337053,The President's Carriage,The President's Carriage,1903-06-01,0.6272,4.667,3,[99],en,0,0,2,American Mutoscope & Biograph
+195960,tt0223947,A Spiritualist Photographer,Le Portrait spirituel,1903-05-11,0.6238,5.907,27,[14],fr,0,0,2,Star Film
+231973,tt0492818,"Train Taking Up Mail Bag, U.S.P.O.","Train Taking Up Mail Bag, U.S.P.O.",1903-08-01,0.5995,4.833,3,[99],en,0,0,1,
+455114,tt0793405,"Burning of the Academy of Music, Brooklyn","Burning of the Academy of Music, Brooklyn",1903-12-29,0.5593,5.0,1,[99],en,0,0,2,
+196671,tt1982676,Fort-de-France: Femmes portant des corbeilles,Fort-de-France: Femmes portant des corbeilles,1903-03-11,0.6167,5.2,4,[99],fr,0,0,1,Lumière
+846739,tt1056095,Marie Antoinette,Marie-Antoinette,1903-11-15,0.5768,0.0,0,[18],fr,0,0,8,Pathé Frères
+1738415,tt0777868,"The Great Fire Ruins, Coney Island","The Great Fire Ruins, Coney Island",1903-11-02,0.7044,0.0,0,[99],en,0,0,3,Edison Studios
+1007895,,"Sarnia Tunnel, Grand Trunk Railway","Sarnia Tunnel, Grand Trunk Railway",1903-01-01,0.5202,0.0,0,[99],en,0,0,2,American Mutoscope & Biograph
+205235,tt1856103,Eccentric Waltz,Valse excentrique,1903-07-03,0.5691,6.0,1,[99],fr,0,0,2,Pathé Frères
+764850,tt0497182,Buster's Joke on Papa (I),Buster's Joke on Papa (I),1903-11-07,0.5431,5.0,3,[35],en,0,0,3,Edison Manufacturing Company
+635648,,No Posters Allowed,Défense d'afficher,1903-01-23,0.6118,4.0,1,[35],fr,0,0,1,Pathé Frères
+231947,tt0337053,The President's Carriage,The President's Carriage,1903-06-01,0.6272,4.667,3,[99],en,0,0,2,American Mutoscope & Biograph
+1431876,tt0223281,Beelzebub's Daughters,Les Filles du diable,1903-01-26,0.5867,7.0,1,"[27, 14]",fr,0,0,3,Star Film
+822200,,Arrivée de M. le président à Sidi-Bel-Abbès,Arrivée de M. le président à Sidi-Bel-Abbès,1903-04-18,0.6512,0.0,0,[99],fr,0,0,0,
+731050,tt0000434,Dorothy's Dream,Dorothy's Dream,1903-12-06,0.5724,4.0,2,[14],en,0,0,10,George Albert Smith Films
+634609,tt0335354,Pilot Leaving 'Prinzessen Victoria Luise' at Sandy Hook,Pilot Leaving 'Prinzessen Victoria Luise' at Sandy Hook,1903-04-27,0.6133,8.0,1,[99],en,0,0,1,Edison Studios
+822186,,Arrivée à la revue d’Alger de la délégation anglaise,Arrivée à la revue d’Alger de la délégation anglaise,1903-04-15,0.6434,0.0,0,[99],fr,0,0,0,Lumière
+1320682,tt0347773,The Physical Culture Girl,The Physical Culture Girl,1903-10-03,0.5638,8.0,1,[],en,0,0,3,Edison Manufacturing Company
+822541,,M. le président descendant l’escalier du Bardo,M. le président descendant l’escalier du Bardo,1903-04-27,0.6375,0.0,0,[99],fr,0,0,0,
+195965,tt0448145,The Tarantella from 'Napoli',Tarantellen af 'Napoli',1903-05-20,0.5402,6.591,11,[99],da,0,0,2,Peter Elfelt
+195960,tt0223947,A Spiritualist Photographer,Le Portrait spirituel,1903-05-11,0.6238,5.907,27,[14],fr,0,0,2,Star Film
+232648,tt1697523,Artillery at Jægerspris,Artilleri ved Jægerspris,1903-11-03,0.6157,4.0,2,[99],da,0,0,1,Peter Elfelt
+231952,tt0466917,"Panorama, Union Square, San Francisco","Panorama, Union Square, San Francisco",1903-06-04,0.6031,5.667,3,[99],en,0,0,3,
+179534,tt0132077,A Daring Daylight Burglary,A Daring Daylight Burglary,1903-04-13,0.6023,5.853,17,[80],en,0,0,4,Sheffield Photographic Company
+231927,tt0420719,King Christian IX Receives Grand Duke Friedrich-Franz,Kong Christian IX modtager storhertug Friedrich-Franz,1903-10-31,0.5998,5.0,3,[99],en,0,0,1,
+231973,tt0492818,"Train Taking Up Mail Bag, U.S.P.O.","Train Taking Up Mail Bag, U.S.P.O.",1903-08-01,0.5995,4.833,3,[99],en,0,0,1,
+195951,tt0224268,Jack Jags and Dum Dum,Tom Tight et Dum Dum,1903-09-07,0.5988,4.75,12,[35],fr,0,0,2,Star Film
+1194270,,Carl Neubronner mit Tochter Ilse,Carl Neubronner mit Tochter Ilse,1903-01-01,0.597,0.0,0,[99],de,0,0,1,
+560277,tt1167564,The Revolving Table,The Revolving Table,1903-07-16,0.5949,4.0,1,[35],en,0,0,1,Hepworth Picture Plays
+195944,tt0170536,The Ballet Master's Dream,Le Rêve du maître de ballet,1903-11-10,0.589,5.833,15,"[35, 14]",fr,0,0,2,Star Film
+786520,,Panorama du port d'Alger (suite du précédent),Panorama du port d'Alger (suite du précédent),1903-04-02,0.5871,2.0,1,[99],fr,0,0,1,
+375089,tt0322496,Happy Hooligan Interferes,Happy Hooligan Interferes,1903-06-20,0.5869,5.429,7,[35],en,0,0,1,American Mutoscope and Biograph Company
+1431876,tt0223281,Beelzebub's Daughters,Les Filles du diable,1903-01-26,0.5867,7.0,1,"[27, 14]",fr,0,0,3,Star Film
+822183,,M. le président montant à la tribune pour la revue,M. le président montant à la tribune pour la revue,1903-04-15,0.5845,0.0,0,[99],fr,0,0,0,
+822192,,"M. le président au palais d’été, à Mustapha","M. le président au palais d’été, à Mustapha",1903-04-16,0.5832,0.0,0,[99],fr,0,0,0,
+195963,tt0490127,The Fate of the Artist's Model,The Fate of the Artist's Model,1903-10-26,0.5826,5.75,4,[18],en,0,0,3,American Mutoscope and Biograph Company
+467891,tt0132486,"The Runaway Match, or Marriage by Motor","The Runaway Match, or Marriage by Motor",1903-11-28,0.5816,5.667,3,"[18, 28, 10749]",en,0,0,5,Gaumont-British Picture Corporation
+183612,tt1422631,Coronation Durbar at Delhi,Coronation Durbar at Delhi,1903-01-31,0.5796,4.0,1,[99],en,0,0,2,Robert W. Paul
+196001,tt0447135,Fireboat 'New Yorker' in Action,Fireboat 'New Yorker' in Action,1903-05-22,0.5774,5.333,3,[99],en,0,0,2,Edison Studios
+1431740,tt0223039,The Enchanted Basket,La Corbeille enchantée,1903-01-03,0.5768,8.0,1,"[35, 14]",fr,0,0,3,Star Film
+846739,tt1056095,Marie Antoinette,Marie-Antoinette,1903-11-15,0.5768,0.0,0,[18],fr,0,0,8,Pathé Frères
+773101,,"State Entry into Delhi of Lord Curzon, the Viceroy","State Entry into Delhi of Lord Curzon, the Viceroy",1903-01-31,0.5756,0.0,0,[99],en,0,0,3,"Warwick Trading Company, BFI, The British Council"
+347018,tt0481828,Discovery of Bodies,Discovery of Bodies,1903-09-21,0.5745,5.667,3,[12],en,0,0,2,American Mutoscope and Biograph Company
+1381715,tt0212862,Strictly Fresh Eggs,Strictly Fresh Eggs,1903-07-02,0.5736,9.0,1,[35],en,0,0,1,American Mutoscope and Biograph Company
+453872,tt0231702,The Haymarket,The Haymarket,1903-06-29,0.5733,6.0,3,"[18, 35]",en,0,0,5,American Mutoscope and Biograph Company
+731050,tt0000434,Dorothy's Dream,Dorothy's Dream,1903-12-06,0.5724,4.0,2,[14],en,0,0,10,George Albert Smith Films
+567043,tt0341363,"The Forbidden City, Pekin","The Forbidden City, Pekin",1903-08-19,0.5716,5.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+205235,tt1856103,Eccentric Waltz,Valse excentrique,1903-07-03,0.5691,6.0,1,[99],fr,0,0,2,Pathé Frères
+697011,tt0795562,Outcast and Bride,Outcast and Bride,1903-12-25,0.5667,0.0,0,[18],en,0,0,2,S. Lubin
+190711,tt0232719,Street Car Chivalry,Street Car Chivalry,1903-08-08,0.5659,5.0,3,[35],en,0,0,1,Edison Manufacturing Company
+1631142,,The May Fly Larva,The May Fly Larva,1903-01-01,0.5656,0.0,0,[99],en,0,0,2,Charles Urban Trading Company
+231921,tt0497176,Boat Race,Boat Race,1903-11-11,0.5645,6.5,2,[99],en,0,0,2,
+1320682,tt0347773,The Physical Culture Girl,The Physical Culture Girl,1903-10-03,0.5638,8.0,1,[],en,0,0,3,Edison Manufacturing Company
+1139796,tt1732754,French Types,Types français,1903-09-26,0.5619,0.0,0,[35],fr,0,0,2,Pathé Frères
+1609708,tt0350942,The Honeymoon Trip,Flirt en chemin de fer,1903-02-14,0.5616,8.0,1,"[10749, 35]",fr,0,0,1,Pathé Frères
+937280,tt1720956,Jésus parmi les docteurs,Jésus parmi les docteurs,1903-01-01,0.5611,0.0,0,[18],fr,0,0,2,Pathé Frères
+455114,tt0793405,"Burning of the Academy of Music, Brooklyn","Burning of the Academy of Music, Brooklyn",1903-12-29,0.5593,5.0,1,[99],en,0,0,2,
+1642633,,Murphy's Wake,Murphy's Wake,1903-10-31,0.5591,0.0,0,[],en,0,0,3,Gaumont-British Picture Corporation
+196002,tt0368073,New York Harbor Police Boat Patrol Capturing Pirates,New York Harbor Police Boat Patrol Capturing Pirates,1903-05-09,0.5585,5.0,4,[99],en,0,0,3,Edison Studios
+195979,tt1669183,Manchester to Blackpool Road Race,Manchester to Blackpool Road Race,1903-05-22,0.5573,6.0,1,[99],en,0,0,3,Mitchell & Kenyon
+190695,tt0232181,New York City 'Ghetto' Fish Market,New York City 'Ghetto' Fish Market,1903-05-09,0.5568,5.444,9,[99],en,0,0,3,Edison Studios
+537612,tt0426300,Watermelon Eating Contest,Watermelon Eating Contest,1903-01-01,0.5567,4.333,3,"[35, 99]",en,0,0,2,
+453880,tt0777861,"Fusion, on to Brooklyn!","Fusion, on to Brooklyn!",1903-11-05,0.5521,5.0,1,[35],en,0,0,3,American Mutoscope and Biograph Company
+428890,tt1767326,Cupid Stolen,L'Amour volé,1903-03-11,0.5518,0.0,0,[18],fr,0,0,1,Pathé Frères
+195982,tt0488200,Seeing New York by Yacht,Seeing New York by Yacht,1903-09-22,0.5515,5.3,10,[99],en,0,0,3,American Mutoscope & Biograph
+1431197,,Blackpool North Pier,Blackpool North Pier,1903-01-01,0.5513,0.0,0,[99],en,0,0,3,Mitchell & Kenyon
+773098,,King and Queen Visit Ireland,King and Queen Visit Ireland,1903-09-01,0.5505,0.0,0,[99],en,0,0,1,Hepworth Manufacturing Company
+178720,tt0257686,From Show Girl to Burlesque Queen,From Show Girl to Burlesque Queen,1903-09-01,0.5496,4.967,15,[99],en,0,0,1,American Mutoscope and Biograph Company
+231940,tt0462964,Panorama Water Front and Brooklyn Bridge from East River,Panorama Water Front and Brooklyn Bridge from East River,1903-05-01,0.5493,6.5,2,[99],en,0,0,3,Edison Studios
+195986,tt0232182,New York City Dumping Wharf,New York City Dumping Wharf,1903-05-22,0.5458,4.333,3,[99],en,0,0,2,Edison Studios
+195969,tt0213632,Egyptian Fakir with Dancing Monkey,Egyptian Fakir with Dancing Monkey,1903-06-08,0.5458,4.8,5,[99],en,0,0,1,Edison Studios
+941341,tt0492052,Hooligan in Jail,Hooligan in Jail,1903-10-06,0.5455,7.0,1,[35],en,0,0,1,American Mutoscope and Biograph Company
+195977,tt1669089,Bradford City v Gainsborough Trinity,Bradford City v Gainsborough Trinity,1903-05-22,0.5433,6.0,1,[99],en,0,0,3,Mitchell & Kenyon
+764850,tt0497182,Buster's Joke on Papa (I),Buster's Joke on Papa (I),1903-11-07,0.5431,5.0,3,[35],en,0,0,3,Edison Manufacturing Company
+195993,tt0232682,"Sorting Refuse at Incinerating Plant, New York City","Sorting Refuse at Incinerating Plant, New York City",1903-05-22,0.5416,5.0,3,[99],en,0,0,2,Edison Studios
+195965,tt0448145,The Tarantella from 'Napoli',Tarantellen af 'Napoli',1903-05-20,0.5402,6.591,11,[99],da,0,0,2,Peter Elfelt
+231988,tt0476893,"Tying Up Bags for Train, U.S.P.O.","Tying Up Bags for Train, U.S.P.O.",1903-08-01,0.5389,6.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+231972,tt0336980,Panorama of Beach and Cliff House,Panorama of Beach and Cliff House,1903-09-01,0.537,6.7,5,[99],en,0,0,2,American Mutoscope & Biograph
+1320680,tt0472888,"The Physical Culture Girl, No. 2","The Physical Culture Girl, No. 2",1903-07-21,0.5367,9.0,1,[],en,0,0,1,American Mutoscope and Biograph Company
+190694,tt0223884,Ten Ladies in an Umbrella,Le Parapluie fantastique,1903-08-30,0.5352,6.086,29,[],fr,0,0,3,Star Film
+231151,tt1982758,Le Carrousel: Evolution des quadrilles,Le Carrousel: Evolution des quadrilles,1903-10-29,0.5341,5.5,2,[99],en,0,0,1,
+231922,tt1254747,The Royals on Bicycles in Fredensborg Castle,De kongelige paa cykler i Fredensborg slotsgaard,1903-10-31,0.5339,4.0,2,[99],da,0,0,1,Peter Elfelt
+237864,tt1697587,Indsejlingen til Warnemünde 1903,Indsejlingen til Warnemünde 1903,1903-11-17,0.5324,0.0,0,[99],en,0,0,7,
+195976,tt0472772,Expert Bag Punching,Expert Bag Punching,1903-07-22,0.5317,8.0,2,[99],en,0,0,2,American Mutoscope & Biograph
+740666,tt0475008,Willie's Camera,Willie's Camera,1903-07-06,0.5303,7.0,1,[35],en,0,0,1,American Mutoscope and Biograph Company
+822204,,M. le président se rend au déjeuner en gare de Perrégaux,M. le président se rend au déjeuner en gare de Perrégaux,1903-04-20,0.5291,0.0,0,[99],fr,0,0,0,
+635647,tt0488945,The Animated Poster,The Animated Poster,1903-10-31,0.5284,5.5,2,[35],en,0,0,2,Edison Manufacturing Company
+195966,tt0319392,The Extra Turn,The Extra Turn,1903-10-17,0.5269,4.2,5,[35],en,0,0,2,Edison Manufacturing Company
+324155,tt0232605,A Search for Evidence,A Search for Evidence,1903-08-03,0.526,6.0,3,[18],en,0,0,3,American Mutoscope and Biograph Company
+231925,tt0420843,Princess Marie With Horse,Prinsesse Marie til hest,1903-10-31,0.5251,6.5,2,[99],en,0,0,1,
+696996,tt0778055,A Shocking Accident,A Shocking Accident,1903-11-14,0.5248,4.0,1,[35],en,0,0,1,S. Lubin
+196004,tt0000459,"Panorama of Riker's Island, N.Y.","Panorama of Riker's Island, N.Y.",1903-05-22,0.5233,4.5,4,[99],en,0,0,2,Edison Studios
+453864,tt0441386,"Native Woman Washing a Negro Baby in Nassau, B.I.","Native Woman Washing a Negro Baby in Nassau, B.I.",1903-04-22,0.5229,7.0,2,[99],en,0,0,3,Edison Studios
+751658,tt0345013,"Captain Deasy's Daring Drive, Ascent","Captain Deasy's Daring Drive, Ascent",1903-01-01,0.5225,6.5,2,[99],en,0,0,1,Deutsche Mutoskop und Biograph
+357052,tt2856686,Race for the Grand National,Race for the Grand National,1903-01-02,0.5224,0.0,0,[99],en,0,0,4,
+195138,tt0216627,Comedy Cake Walk,Comedy Cake Walk,1903-05-11,0.5223,4.357,7,[99],en,0,0,1,American Mutoscope & Biograph
+881871,tt1736591,The Bear and the Sentinel,L'Ours et la sentinelle,1903-07-25,0.5213,0.0,0,"[12, 35]",fr,0,0,1,Pathé Frères
+1007895,,"Sarnia Tunnel, Grand Trunk Railway","Sarnia Tunnel, Grand Trunk Railway",1903-01-01,0.5202,0.0,0,[99],en,0,0,2,American Mutoscope & Biograph
+1145307,,"Steeplechase, Coney Island","Steeplechase, Coney Island",1903-06-13,0.5192,0.0,0,[99],en,0,0,1,American Mutoscope & Biograph
+196003,tt0331437,Betsy Ross Dance,Betsy Ross Dance,1903-06-22,0.5173,5.6,4,[99],en,0,0,2,American Mutoscope & Biograph
+699016,tt0795564,The Pajama Dance,The Pajama Dance,1903-12-01,0.5148,0.0,0,[99],en,0,0,1,
+672333,,Cake Walk,Cake Walk,1903-05-11,0.5147,4.0,1,[99],en,0,0,1,American Mutoscope & Biograph
+915330,tt0777934,Man Overboard! 'Indiana',Man Overboard! 'Indiana',1903-11-13,0.5128,0.0,0,[99],en,0,0,1,American Mutoscope and Biograph Company
+634554,tt0465618,Steamscow 'Cinderella' and Ferryboat 'Cincinnati',Steamscow 'Cinderella' and Ferryboat 'Cincinnati',1903-05-27,0.5122,8.0,1,[99],en,0,0,2,Edison Studios
+273114,tt0273420,Alibaba and the Forty Thieves,Alibaba and the Forty Thieves,1903-01-02,0.5098,4.0,2,[],en,0,0,120,
+764852,tt13687998,Buster's Joke on Papa (II),Buster's Joke on Papa (II),1903-12-21,0.5064,3.0,2,[35],en,0,0,3,Edison Manufacturing Company
+453888,tt0485015,Orphans in the Surf,Orphans in the Surf,1903-09-22,0.5063,6.0,2,[99],en,0,0,2,
+1438449,,"Clerks Casing Mail for Bags, U.S.P.O.","Clerks Casing Mail for Bags, U.S.P.O.",1903-08-01,0.5054,0.0,0,[99],en,0,0,1,American Mutoscope & Biograph
+577786,,Autofahrt durch Trier,Autofahrt durch Trier,1903-12-01,0.505,0.0,0,[99],de,0,0,2,
+453883,tt0778141,Tying the Red Light on the Tiger's Tail,Tying the Red Light on the Tiger's Tail,1903-11-05,0.5021,4.5,2,[35],en,0,0,2,American Mutoscope and Biograph Company
+1424633,tt0472887,"The Physical Culture Girl, No. 1","The Physical Culture Girl, No. 1",1903-07-21,0.5013,8.0,1,[],en,0,0,1,American Mutoscope and Biograph Company
+453821,tt0494171,"The Vaidis Sisters, Luna Park","The Vaidis Sisters, Luna Park",1903-10-22,0.5013,5.5,2,[99],en,0,0,1,
+429008,tt2807526,The Great Yarmouth Herring Fisheries,The Great Yarmouth Herring Fisheries,1903-12-05,0.5004,7.0,1,[99],en,0,0,3,
+427465,tt2746038,Danse anglaise,Danse anglaise,1903-11-24,0.4999,0.0,0,[99],en,0,0,1,
+231946,tt0000456,N.Y. Fire Department Returning,N.Y. Fire Department Returning,1903-05-01,0.4991,3.8,4,[99],en,0,0,1,American Mutoscope & Biograph
+190708,tt0462965,Panorama of Blackwell's Island,Panorama of Blackwell's Island,1903-05-09,0.4991,6.5,2,[99],en,0,0,3,Edison Studios
+231987,tt0474599,"Clerks Tying Bags, U.S.P.O.","Clerks Tying Bags, U.S.P.O.",1903-08-01,0.4988,6.0,2,[99],en,0,0,1,American Mutoscope & Biograph
+231967,tt0474580,"Buying Stamps from Rural Wagon, U.S.P.O.","Buying Stamps from Rural Wagon, U.S.P.O.",1903-08-01,0.498,5.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+231958,tt0466915,Over Route of Roosevelt Parade in an Automobile,Over Route of Roosevelt Parade in an Automobile,1903-06-01,0.4969,4.833,3,[99],en,0,0,4,American Mutoscope & Biograph
+1757414,tt2042537,Gemmi Pass and Oeschinen Lake,Gemmi Pass and Oeschinen Lake,1903-01-01,0.4968,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1284785,tt0472723,Blind Man's Bluff,Blind Man's Bluff,1903-03-13,0.4957,10.0,1,[35],en,0,0,0,Alpha Trading Company
+231950,tt0335286,Market Street Before Parade,Market Street Before Parade,1903-06-04,0.4955,5.667,3,[99],en,0,0,2,
+427466,tt2747208,El tango,El tango,1903-11-24,0.4942,0.0,0,[99],en,0,0,2,
+195983,tt0418032,"Opening of New East River Bridge, New York","Opening of New East River Bridge, New York",1903-12-22,0.4937,6.0,2,[99],en,0,0,4,
+453871,tt0441388,"Native Women Coaling a Ship at St. Thomas, D.W.I.","Native Women Coaling a Ship at St. Thomas, D.W.I.",1903-04-22,0.4936,7.0,2,[99],en,0,0,2,
+283475,tt0458213,L'Épopée napoléonienne 1 - Napoléon Bonaparte,L'Épopée napoléonienne 1 - Napoléon Bonaparte,1903-07-11,0.4931,7.0,2,[10752],fr,0,0,14,Pathé Frères
+231152,,The Diabolical Saucepan,La Marmite diabolique,1903-12-12,0.4924,5.333,3,"[35, 14]",fr,0,0,2,Pathé Frères
+147746,tt0223622,The Magic Lantern,La Lanterne magique,1903-10-30,0.4923,5.967,46,[14],fr,0,0,5,Star Film
+1492837,,"TR in San Francisco, 1903","TR in San Francisco, 1903",1903-01-01,0.4917,0.0,0,[99],en,0,0,3,
+284525,tt0403170,Interrupted Crap Game,Interrupted Crap Game,1903-01-01,0.491,8.0,1,[35],en,0,0,1,Selig Polyscope Company
+415551,tt0455114,The Great City Fire,The Great City Fire,1903-01-30,0.4896,9.0,1,[18],en,0,0,5,Warwick Trading Company
+453766,tt0488947,"Arab Act, Luna Park","Arab Act, Luna Park",1903-10-22,0.486,8.0,2,[99],en,0,0,2,
+1485199,tt0475838,"Love Me, Love My Dog","Love Me, Love My Dog",1903-08-28,0.4858,10.0,1,[35],en,0,0,1,American Mutoscope and Biograph Company
+332248,tt0476890,A Total Accident,A Total Accident,1903-07-31,0.4852,10.0,1,[99],en,0,0,1,
+607730,tt0235350,The Divorce,The Divorce,1903-07-13,0.4843,6.333,3,[18],en,0,0,7,American Mutoscope and Biograph Company
+1491864,tt0476908,A Yard of Puppies,A Yard of Puppies,1903-08-28,0.4807,7.0,1,"[35, 99]",en,0,0,1,American Mutoscope and Biograph Company
+455137,tt0466629,'Holy Moses' the Camel,'Holy Moses' the Camel,1903-06-04,0.4807,7.0,2,[99],en,0,0,1,
+195964,tt0308284,"A Frontier Flirtation; or, How the Tenderfoot Won Out","A Frontier Flirtation; or, How the Tenderfoot Won Out",1903-10-01,0.4788,4.625,4,[35],en,0,0,1,American Mutoscope and Biograph Company
+231931,tt0490121,East Side Urchins Bathing in a Fountain,East Side Urchins Bathing in a Fountain,1903-10-31,0.4779,7.5,2,[99],en,0,0,1,
+453218,tt0470959,Washing Clothes at Sicily,Washing Clothes at Sicily,1903-06-20,0.4776,6.5,2,[99],en,0,0,1,
+227101,tt0200600,Eating Macaroni in the Streets of Naples,Eating Macaroni in the Streets of Naples,1903-06-10,0.4763,7.0,2,[99],en,0,0,1,
+232627,tt0795549,The Johnnie and the Telephone,The Johnnie and the Telephone,1903-12-23,0.4753,5.0,1,[35],en,0,0,1,American Mutoscope and Biograph Company
+634543,tt0475796,"'Reliance' vs. 'Shamrock' III, Aug. 20","'Reliance' vs. 'Shamrock' III, Aug. 20",1903-08-27,0.4749,10.0,1,[99],en,0,0,2,American Mutoscope & Biograph
+231964,tt0321739,"Collecting Mail, U.S.P.O.","Collecting Mail, U.S.P.O.",1903-08-01,0.4747,5.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+427502,tt1774312,Up-to-date Burglars,Cambrioleurs modernes,1903-03-17,0.4745,0.0,0,[35],fr,0,0,7,Pathé Frères
+190701,tt0178249,At the Foot of the Flatiron,At the Foot of the Flatiron,1903-11-11,0.4738,5.75,8,[99],en,0,0,2,American Mutoscope & Biograph
+231953,tt0795559,Noon Hour at Hope Webbing Company,Noon Hour at Hope Webbing Company,1903-12-01,0.4729,5.0,1,[99],en,0,0,1,
+231963,tt0321731,"Coach at Rural Post Office, U.S.P.O.","Coach at Rural Post Office, U.S.P.O.",1903-08-01,0.4711,5.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+429024,tt1742055,The Statue Dealer,Le Marchand de statues,1903-07-18,0.471,4.0,1,[35],fr,0,0,2,Pathé Frères
+1751084,tt0481839,A False Alarm in the Dressing Room,A False Alarm in the Dressing Room,1903-09-01,0.4705,0.0,0,[35],en,0,0,0,
+231980,tt0474590,"Carriers at Work, U.S.P.O.","Carriers at Work, U.S.P.O.",1903-08-01,0.4705,5.5,2,[99],en,0,0,2,American Mutoscope & Biograph
+1164551,,"Elevated railroad, New York","Elevated railroad, New York",1903-01-01,0.4704,0.0,0,[99],en,0,0,1,American Mutoscope & Biograph
+231968,tt0475857,"Old Mail Coach at Ford, U.S.P.O.","Old Mail Coach at Ford, U.S.P.O.",1903-08-01,0.4703,7.0,2,[99],en,0,0,1,
+1429911,tt0412752,Fun in an Opium Joint,Fun in an Opium Joint,1903-01-01,0.4698,9.0,1,[35],en,0,0,2,Lubin Manufacturing Company
+428891,tt0375215,Miraculous Shampooing,Lotion miraculeuse,1903-12-27,0.4696,8.0,1,[35],fr,0,0,2,Pathé Frères
+237850,tt0476862,Seashore Frolics,Seashore Frolics,1903-08-26,0.4694,7.0,2,[99],en,0,0,1,
+231966,tt0474587,"Cancelling Machine, U.S.P.O.","Cancelling Machine, U.S.P.O.",1903-08-01,0.4692,5.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+231937,tt0405715,Atlantic City Floral Parade,Atlantic City Floral Parade,1903-01-01,0.4662,9.0,1,[99],en,0,0,2,
+231965,tt0324246,"Throwing Mail Into Bags, U.S.P.O.","Throwing Mail Into Bags, U.S.P.O.",1903-08-01,0.466,8.0,2,[99],en,0,0,1,
+340494,tt1703072,Kaiser Wilhelm arrival to Copenhagen 2.4,Kejser Wilhelms ankomst til Toldboden 2.4,1903-05-15,0.4652,4.0,3,[99],da,0,0,2,
+464381,tt0336701,"Murder Scene from ""King of the Detectives""","Murder Scene from ""King of the Detectives""",1903-08-13,0.4649,9.0,1,"[18, 80]",en,0,0,1,American Mutoscope and Biograph Company
+1690162,,Burlesque Cock Fight,Burlesque Cock Fight,1903-01-01,0.4647,0.0,0,[35],en,0,0,0,
+1144664,,King of Coins,King of Coins,1903-01-01,0.4635,0.0,0,"[35, 99]",xx,0,0,1,
+634589,tt0484954,'Reliance' and 'Shamrock III' Jockeying and Starting in First Race,'Reliance' and 'Shamrock III' Jockeying and Starting in First Race,1903-09-27,0.4632,7.0,1,[99],en,0,0,3,Edison Studios
+231934,tt0441389,"Native Women Washing Clothes at St. Vincent, B.W.I.","Native Women Washing Clothes at St. Vincent, B.W.I.",1903-04-08,0.4631,9.0,1,[99],en,0,0,1,
+292621,tt0442565,West Indian Girls in Native Dance,West Indian Girls in Native Dance,1903-04-08,0.4623,10.0,1,[99],en,0,0,1,
+915331,tt0351578,Startling Pursuit,Poursuite accidentée,1903-08-05,0.4614,9.0,1,[35],fr,0,0,1,Pathé Frères
+356961,,The Launch of HMS Dominion,The Launch of HMS Dominion,1903-01-02,0.4612,0.0,0,[99],en,0,0,2,
+231978,tt0474657,"Exchange of Mail at Rural P.O., U.S.P.O.","Exchange of Mail at Rural P.O., U.S.P.O.",1903-08-01,0.4612,7.0,2,[99],en,0,0,1,
+354910,tt0449997,The Judgment of Paris,Le Jugement de Pâris,1903-02-07,0.4607,5.0,4,[14],xx,0,0,1,Pathé Frères
+231954,tt0492314,Parade of 'Exempt' Firemen,Parade of 'Exempt' Firemen,1903-10-31,0.4607,6.0,2,[99],en,0,0,2,
+1272628,,India by Elephant: Delhi Durbar,India by Elephant: Delhi Durbar,1903-01-01,0.46,9.0,1,[99],en,0,0,1,Mutoscope and Biograph Company of India
+1255687,,Eichhörnchen im Käfig,Eichhörnchen im Käfig,1903-01-01,0.4597,0.0,0,[99],en,0,0,1,
+696999,tt1785320,C'est complet!,C'est complet!,1903-06-10,0.459,3.0,1,[35],fr,0,0,1,Pathé Frères
+930749,tt0494174,Weighing the Baby,Weighing the Baby,1903-10-01,0.4586,9.0,1,[99],en,0,0,0,
+720669,tt2778924,"Carriers Leaving Building, U.S.P.O. (No. 2)","Carriers Leaving Building, U.S.P.O. (No. 2)",1903-07-01,0.4583,0.0,0,[99],en,0,0,1,American Mutoscope & Biograph
+231956,tt0793415,Drill by Providence Police,Drill by Providence Police,1903-12-01,0.458,5.0,1,[99],en,0,0,2,
+237848,tt0465590,Run of N.Y. Fire Department,Run of N.Y. Fire Department,1903-05-17,0.4561,10.0,1,[99],xx,0,0,1,American Mutoscope & Biograph
+629838,tt0470909,Rock Drill at Work in Subway,Rock Drill at Work in Subway,1903-06-09,0.4557,10.0,1,[99],en,0,0,1,American Mutoscope & Biograph
+1089825,tt1056045,The Dwarfs' Cake Walk,Le Cake-walk chez les nains,1903-05-26,0.4554,0.0,0,"[35, 14]",fr,0,0,0,Pathé Frères
+694868,,Postman Picking up Mail,Postman Picking up Mail,1903-01-01,0.4547,0.0,0,[99],en,0,0,1,
+1144411,,A Troupe of Russian Dancers (2),A Troupe of Russian Dancers (2),1903-01-01,0.4545,0.0,0,[99],xx,0,0,1,
+453778,tt0492777,"Slide for Life, Luna Park","Slide for Life, Luna Park",1903-10-22,0.4538,6.5,2,[99],en,0,0,2,
+383252,tt1660569,The Porter's Horrible End,Horrible fin d'un concierge,1903-10-07,0.4522,4.0,3,[35],fr,0,0,1,Pathé Frères
+695523,tt0472728,The Boy In The Barrel,The Boy In The Barrel,1903-07-13,0.4519,6.5,2,[35],en,0,0,1,American Mutoscope and Biograph Company
+1076590,,"Boar Lane, Leeds","Boar Lane, Leeds",1903-01-01,0.4517,0.0,0,"[36, 99]",en,0,0,1,
+749011,tt0465723,The Giddy Dancing Master,The Giddy Dancing Master,1903-06-11,0.4513,6.5,2,[35],en,0,0,1,American Mutoscope and Biograph Company
+417790,tt0476337,The Pickpocket - A Chase Through London,The Pickpocket - A Chase Through London,1903-11-27,0.4511,6.5,2,[80],en,0,0,4,Gaumont-British Picture Corporation
+231982,tt0476858,"Rural Wagon Delivering Mail, U.S.P.O.","Rural Wagon Delivering Mail, U.S.P.O.",1903-08-01,0.4511,6.0,2,[99],en,0,0,1,American Mutoscope & Biograph
+231983,tt0476904,"Wagons Loading Mail, U.S.P.O.","Wagons Loading Mail, U.S.P.O.",1903-08-01,0.4507,6.5,2,[99],en,0,0,1,American Mutoscope & Biograph
+231979,tt0476873,"Special Delivery Messenger, U.S.P.O.","Special Delivery Messenger, U.S.P.O.",1903-08-01,0.4505,6.0,2,[99],en,0,0,1,
+1546348,tt0155655,Delhi Durbar of Lord Curzon,Delhi Durbar of Lord Curzon,1903-01-01,0.4503,10.0,1,[99],xx,0,0,0,
+1144410,,Descente dans la Batterie,Descente dans la Batterie,1903-01-01,0.4502,6.0,1,[99],fr,0,0,1,Lumière
+237815,tt0403250,"Madison Square, New York","Madison Square, New York",1903-11-17,0.45,7.0,1,[99],en,0,0,1,
+1144665,,[Chili: Valparaíso. Arrivée à cheval de M. Rodiguez: la “Zamacueca” — Déjeuner champêtre],[Chili: Valparaíso. Arrivée à cheval de M. Rodiguez: la “Zamacueca” — Déjeuner champêtre],1903-01-01,0.449,0.0,0,[99],xx,0,0,2,
+1144408,,Planche à Rainures,Planche à Rainures,1903-01-01,0.4486,6.0,1,[99],fr,0,0,1,Lumière
+697002,tt0435867,Smashing a Jersey Mosquito,Smashing a Jersey Mosquito,1903-02-25,0.4481,5.333,3,[35],en,0,0,1,Edison Manufacturing Company
+697012,tt0488233,Tub Race,Tub Race,1903-09-25,0.4476,9.0,1,[99],en,0,0,1,Edison Studios
+231338,tt1982674,Exercises de lances,Exercises de lances,1903-10-29,0.4475,6.0,2,[99],en,0,0,1,
+427470,tt2746042,Danse japonaise,Danse japonaise,1903-11-24,0.4466,0.0,0,[99],en,0,0,1,
+300222,tt0445338,The Dude and the Burglars,The Dude and the Burglars,1903-08-13,0.4453,5.0,3,"[28, 80]",en,0,0,1,American Mutoscope and Biograph Company
+231961,tt0472741,Catch-As-Catch-Can Wrestling Bout,Catch-As-Catch-Can Wrestling Bout,1903-07-01,0.4445,5.75,4,[99],en,0,0,2,American Mutoscope & Biograph
+231945,tt0332310,Pawtucket Fire Department,Pawtucket Fire Department,1903-12-05,0.4444,7.5,2,[99],en,0,0,1,
+1310384,tt0332657,Indian Life and Scenes,Indian Life and Scenes,1903-01-01,0.4441,7.0,1,[99],xx,0,0,0,
+710609,,An Atlantic Voyage: Von Hamburg zu den Niagarafällen mit dem Schnelldampfer Kaiser Wilhelm II,An Atlantic Voyage: Von Hamburg zu den Niagarafällen mit dem Schnelldampfer Kaiser Wilhelm II,1903-01-01,0.4441,0.0,0,[99],de,0,0,17,
+427467,tt2746124,Fandango,Fandango,1903-11-24,0.4437,0.0,0,[99],en,0,0,2,
+453771,tt0465717,Down the Bamboo Slide,Down the Bamboo Slide,1903-06-22,0.4428,6.5,2,[99],en,0,0,1,
+1144662,,Naval Cadets on Training Ship,Naval Cadets on Training Ship,1903-01-01,0.442,0.0,0,[99],xx,0,0,3,
+1353528,tt1736634,Partie de canot,Partie de canot,1903-10-17,0.4404,0.0,0,[35],fr,0,0,1,Pathé Frères
+227082,tt0489022,Delivering Mail from Sub-Station (U.S.P.O.),Delivering Mail from Sub-Station (U.S.P.O.),1903-10-10,0.4399,6.0,2,[99],en,0,0,1,
+428915,tt0465731,The Window Cleaner,Le Laveur de devantures,1903-02-05,0.4389,6.5,2,[35],fr,0,0,1,Pathé Frères
+453215,tt0268701,"Tourists Landing at Island of Capri, Italy","Tourists Landing at Island of Capri, Italy",1903-06-19,0.4385,7.0,2,[99],en,0,0,1,
+231981,tt0476859,"Rural Wagon Giving Mail to Branch, U.S.P.O.","Rural Wagon Giving Mail to Branch, U.S.P.O.",1903-08-01,0.4382,5.5,2,[99],en,0,0,1,
+231985,tt0475099,"Loading Mail Car, U.S.P.O.","Loading Mail Car, U.S.P.O.",1903-08-01,0.4372,6.5,2,[99],en,0,0,1,
+231984,tt0475862,"Post Man Delivering Mail, U.S.P.O.","Post Man Delivering Mail, U.S.P.O.",1903-08-01,0.4361,5.5,2,[99],en,0,0,1,
+453223,tt2776496,Balloon Race,Balloon Race,1903-08-22,0.436,5.0,1,[99],en,0,0,1,
+1148335,tt2746054,Working Elephants,Éléphants au travail aux Indes,1903-01-11,0.4359,0.0,0,[99],xx,0,0,2,Pathé Frères
+231975,tt0476891,"Transporting Internal Rev. Stamps, U.S.P.O.","Transporting Internal Rev. Stamps, U.S.P.O.",1903-08-01,0.4349,5.5,2,[99],en,0,0,1,
+1392379,tt0462916,Lehigh Valley Black Diamond Express,Lehigh Valley Black Diamond Express,1903-05-24,0.4338,6.5,2,[99],en,0,0,1,Edison Studios
+231944,tt0474927,"Shooting the Chutes, Luna Park","Shooting the Chutes, Luna Park",1903-07-01,0.4329,6.0,2,[99],en,0,0,2,
+1146223,,Familie Neubronner geht spazieren,Familie Neubronner geht spazieren,1903-01-01,0.4323,0.0,0,[99],de,0,0,0,
+231971,tt0475874,"Routing Mail, U.S.P.O.","Routing Mail, U.S.P.O.",1903-08-01,0.4319,7.5,2,[99],en,0,0,1,
+427464,tt2746034,Danse égyptienne,Danse égyptienne,1903-11-24,0.4315,0.0,0,[99],en,0,0,1,
+270100,tt1982828,Retour du Cortège après le Couronnement: Le Roi,Retour du Cortège après le Couronnement: Le Roi,1903-05-15,0.4315,5.0,2,[99],en,0,0,1,
+417789,tt0807259,"Trout Fishing, Landing Three Pounder","Trout Fishing, Landing Three Pounder",1903-12-12,0.4313,0.0,0,[99],en,0,0,1,
+1579012,tt1721056,Chimneysweep and Pastry Cook,Ramoneur et pâtissier,1903-10-28,0.431,0.0,0,[35],fr,0,0,1,Pathé Frères
+455353,tt0485019,"Parade of Eagles, New York","Parade of Eagles, New York",1903-09-29,0.4298,5.5,2,[99],en,0,0,3,
+1144660,,"Panorama of Tivoli, Italy, Showing Seven Falls","Panorama of Tivoli, Italy, Showing Seven Falls",1903-06-11,0.4295,0.0,0,[99],en,0,0,1,
+1027928,,Scenes in Singapore,Scenes in Singapore,1903-01-01,0.4271,0.0,0,[99],xx,0,0,1,
+163111,tt0402144,Down the Hudson,Down the Hudson,1903-03-22,0.4269,5.5,16,[99],en,0,0,3,American Mutoscope & Biograph
+1690160,,The Mechanical Head,The Mechanical Head,1903-01-01,0.4256,0.0,0,[35],en,0,0,0,
+429026,tt2746698,Panorama de Constantine,Panorama de Constantine,1903-12-05,0.4247,0.0,0,[99],en,0,0,1,
+1342262,tt2746676,"Les Levanni, barristes comiques","Les Levanni, barristes comiques",1903-09-02,0.4242,0.0,0,"[99, 35]",en,0,0,3,Pathé Frères
+325325,tt0492811,Ten Nights in a Barroom,Ten Nights in a Barroom,1903-10-02,0.4207,10.0,1,[18],en,0,0,5,Lubin Manufacturing Company
+944200,,Arrival of the British Court Envoys in Tehran,ورود هیئت فرستاده دربار بریتانیا به تهران,1903-02-02,0.4201,0.0,0,[99],fa,0,0,2,
+357051,tt0232839,Bloodhounds Tracking a Convict,Bloodhounds Tracking a Convict,1903-06-26,0.4192,7.0,1,[18],en,0,0,4,Robert W. Paul
+536644,tt0416942,Lovers Interrupted,Lovers Interrupted,1903-01-01,0.4181,9.0,1,[35],en,0,0,1,Lubin Manufacturing Company
+1146226,,Moren tanzt,Moren tanzt,1903-01-01,0.4177,0.0,0,[99],de,0,0,0,
+231969,tt0476877,"Street Mail Car, U.S.P.O.","Street Mail Car, U.S.P.O.",1903-08-01,0.4163,6.5,2,[99],en,0,0,1,
+227099,tt0490116,"Double Ring Act, Luna Park","Double Ring Act, Luna Park",1903-10-10,0.41,6.5,2,[99],en,0,0,1,
+1724716,,Alter schützt vor Torheit nicht,Alter schützt vor Torheit nicht,1903-01-01,0.4052,0.0,0,[],xx,0,0,2,

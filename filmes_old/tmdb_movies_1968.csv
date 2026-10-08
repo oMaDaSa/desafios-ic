@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+62,tt0062622,2001: A Space Odyssey,2001: A Space Odyssey,1968-04-02,29.5786,8.045,12936,"[878, 9648, 12]",en,12000000,71923560,149,"Stanley Kubrick Productions, Metro-Goldwyn-Mayer"
+335,tt0064116,Once Upon a Time in the West,C'era una volta il West,1968-12-21,17.0215,8.263,5050,"[18, 37]",it,5000000,5380118,166,"Paramount Pictures, Rafran Cinematografica, San Marco"
+871,tt0063442,Planet of the Apes,Planet of the Apes,1968-02-07,13.731,7.657,4109,"[878, 12, 18, 28]",en,5800000,32589624,112,"APJAC Productions, 20th Century Fox"
+805,tt0063522,Rosemary's Baby,Rosemary's Baby,1968-06-12,11.392,7.8,4494,"[18, 27, 53]",en,3200000,33395426,138,William Castle Productions
+10331,tt0063350,Night of the Living Dead,Night of the Living Dead,1968-10-04,10.9396,7.601,2824,"[27, 53, 878]",en,114000,30236452,96,Image Ten
+6003,tt0063518,Romeo and Juliet,Romeo and Juliet,1968-04-02,7.5055,7.4,753,"[18, 10749]",en,0,38901218,138,"Paramount Pictures, DDL Cinematografica, B.H.E. Productions, Verona Produzione"
+3107,tt0063172,Destroy All Monsters,怪獣総進撃,1968-08-01,7.0724,6.9,298,"[878, 28]",ja,0,1568760,89,"TOHO, Tokyo Laboratory"
+8069,tt0062711,Barbarella,Barbarella,1968-10-10,6.9389,5.995,876,"[878, 12, 35]",en,9000000,2500000,98,"DDL Cinematografica, Marianne Productions"
+5721,tt0063787,Vixen!,Vixen!,1968-10-15,6.9176,5.513,112,[18],en,73000,8000000,72,"Goldstein Films, Coldstream Films, Eve Productions"
+916,tt0062765,Bullitt,Bullitt,1968-10-17,6.6057,7.151,1332,"[28, 80, 53]",en,5500000,42300000,113,"Warner Bros.-Seven Arts, Solar Productions"
+4929,tt0061747,Hang 'em High,Hang 'em High,1968-04-12,6.3599,6.867,885,"[37, 18]",en,1800000,6800000,115,"United Artists, Malpaso Productions, Leonard Freeman Production"
+11046,tt0065207,Where Eagles Dare,Where Eagles Dare,1968-12-04,6.3506,7.522,1029,"[12, 10752]",en,7700000,21000000,155,"Jerry Gershwin Productions, Elliott Kastner Productions, Winkast Film Productions, Gershwin-Kastner, Metro-Goldwyn-Mayer"
+99099,tt0059816,Shogun's Joy of Torture,徳川女刑罰史,1968-09-28,6.0153,5.588,40,"[27, 18]",ja,0,0,96,Toei Company
+46498,tt0062776,Candy,Candy,1968-12-17,5.935,5.1,85,"[12, 35, 14]",en,3000000,0,124,"Corona Cinematografica, Dear Film"
+26170,tt0062824,Coogan's Bluff,Coogan's Bluff,1968-10-02,5.7963,6.316,385,"[28, 80, 18, 53]",en,1500000,3110000,94,"Universal Pictures, Malpaso Productions"
+255,tt0062695,Stolen Kisses,Baisers volés,1968-09-04,5.769,7.296,471,"[35, 18, 10749]",fr,350000,1500000,90,"Les Films du Carrosse, Les Productions Artistes Associés"
+30197,tt0063462,The Producers,The Producers,1968-03-18,5.5902,7.059,934,[35],en,947000,0,89,"Crossbow Productions, Springtime Productions, U-M Productions, AVCO Embassy Pictures"
+325972,tt0154915,El mundo de Fructuoso Gelabert,El mundo de Fructuoso Gelabert,1968-01-01,5.5468,6.5,2,[99],es,0,0,19,Teide P.C
+14136,tt0064603,The Love Bug,The Love Bug,1968-12-23,5.5348,6.6,664,"[35, 10751, 14]",en,0,51264022,108,Walt Disney Productions
+11708,tt0062803,Chitty Chitty Bang Bang,Chitty Chitty Bang Bang,1968-12-17,5.4895,6.8,768,"[10751, 12, 14, 35]",en,10000000,7500445,144,"United Artists, Dramatic Features, Warfield"
+286620,tt0172690,Bondage,Kötelék,1968-08-12,4.4075,7.0,1,[],en,0,0,97,
+461601,,The Last Supper,Posledná večera,1968-01-01,4.3067,0.0,0,[99],sk,0,0,16,Československý film Bratislava
+416562,tt0191116,Sin with a Stranger,L'Étrangère,1968-06-21,4.0381,5.5,3,[18],fr,0,0,85,Paris-Cannes Productions
+590633,,O Enfeitiçado,O Enfeitiçado,1968-01-01,3.523,0.0,0,[99],pt,0,0,0,
+30197,tt0063462,The Producers,The Producers,1968-03-18,5.5902,7.059,934,[35],en,947000,0,89,"Crossbow Productions, Springtime Productions, U-M Productions, AVCO Embassy Pictures"
+482505,tt0211455,Kanlı Nigar,Kanlı Nigar,1968-10-21,4.0116,4.0,4,[35],tr,0,0,0,
+1108942,,Saqr alearab,Saqr alearab,1968-04-01,4.0839,0.0,0,[],ar,0,0,0,
+11708,tt0062803,Chitty Chitty Bang Bang,Chitty Chitty Bang Bang,1968-12-17,5.4895,6.84,768,"[10751, 12, 14, 35]",en,10000000,7500445,144,"United Artists, Dramatic Features, Warfield"
+9929,tt0062687,Asterix and Cleopatra,Astérix et Cléopâtre,1968-12-19,5.0465,6.9,1051,"[10751, 16, 12, 35]",fr,0,1090041,72,"Belvision, Dargaud Films"
+18988,tt0063227,The Lion in Winter,The Lion in Winter,1968-08-20,4.4258,7.363,421,"[18, 36]",en,4000000,22300000,134,Haworth Productions
+596841,tt0335133,Gök Bayrak,Gök Bayrak,1968-04-01,4.2973,7.0,1,[],tr,0,0,0,
+782661,tt0344430,3 Hari,3 Hari,1968-03-30,3.866,7.0,1,[28],tl,0,0,0,FPJ Productions
+912,tt0063688,The Thomas Crown Affair,The Thomas Crown Affair,1968-06-26,4.826,6.789,601,"[80, 10749, 18, 53]",en,4300000,14000000,102,"The Mirisch Company, Norman Jewison Productions"
+585953,tt27867593,Acceleration,Akcelerace,1968-01-01,3.5577,0.0,0,[16],cs,0,0,3,Krátký film Praha – Studio animovaných filmů
+654683,,Pinchneck,Pinchneck,1968-01-01,3.3545,0.0,0,[],en,0,0,2,
+300592,tt0061861,Baptism,Keresztelő,1968-04-01,4.0593,9.0,1,[18],hu,0,0,91,
+297817,tt0286657,Graf Öderland,Graf Öderland,1968-12-08,3.9163,7.0,1,[18],de,0,0,0,HR
+370737,tt0062930,Hasty Marriage,Elsietett házasság,1968-09-12,3.6464,8.0,2,"[18, 35]",hu,0,0,76,Mafilm
+16085,tt0062994,Funny Girl,Funny Girl,1968-09-19,3.3313,7.153,443,"[35, 18, 10749]",en,14100000,58707416,155,"Columbia Pictures, Rastar Productions"
+5335,tt0063678,Theorem,Teorema,1968-09-07,3.6534,7.0,460,"[9648, 18]",it,0,0,95,"Aetos Produzioni Cinematografiche, B.R.C. Produzione Film"
+207241,tt2396391,Ceļa zīmes,Ceļa zīmes,1968-07-13,3.7435,0.0,0,[18],lv,0,0,77,Rīgas kinostudija
+12105,tt0063823,Yellow Submarine,Yellow Submarine,1968-07-17,3.7398,7.2,569,"[10402, 16, 12, 35, 14]",en,250000,1273261,90,"Apple Corps, TVC London, United Artists, King Features Syndicate"
+32068,tt0063557,The Scalphunters,The Scalphunters,1968-02-29,3.7367,6.396,125,"[35, 37]",en,0,0,102,"Bristol Films, Norlan Productions"
+17917,tt0063385,Oliver!,Oliver!,1968-09-26,3.6774,7.023,506,"[18, 10751]",en,10000000,37400000,153,"Warwick Film Productions, Romulus Films"
+5335,tt0063678,Theorem,Teorema,1968-09-07,3.6534,7.0,460,"[9648, 18]",it,0,0,95,"Aetos Produzioni Cinematografiche, B.R.C. Produzione Film"
+370737,tt0062930,Hasty Marriage,Elsietett házasság,1968-09-12,3.6464,8.0,2,"[18, 35]",hu,0,0,76,Mafilm
+600323,tt0228584,One Day at Summer's End,濡れた二人,1968-11-30,3.6161,6.5,2,[18],ja,0,0,82,Daiei Film
+16249,tt0062737,Blackbeard's Ghost,Blackbeard's Ghost,1968-02-08,3.6035,6.732,164,"[35, 14, 10751]",en,0,0,106,Walt Disney Productions
+42193,tt0062790,The Charge of the Light Brigade,The Charge of the Light Brigade,1968-04-10,3.5954,6.2,79,"[18, 36, 10752]",en,0,0,139,Woodfall Film Productions
+27983,tt0063829,"Yours, Mine and Ours","Yours, Mine and Ours",1968-04-24,3.5797,6.865,167,[35],en,0,0,111,"Walden Productions, Desilu Productions"
+327558,tt0062834,Cristina Guzmán,Cristina Guzmán,1968-11-11,3.5788,5.5,16,"[53, 18]",es,0,0,105,"Cámara Producciones Cinematográficas S.A., Cesáreo González"
+11573,tt0063135,Inspector Clouseau,Inspector Clouseau,1968-07-19,3.5778,5.034,103,"[35, 80]",en,0,0,96,The Mirisch Company
+585953,tt27867593,Acceleration,Akcelerace,1968-01-01,3.5577,0.0,0,[16],cs,0,0,3,Krátký film Praha – Studio animovaných filmů
+590633,,O Enfeitiçado,O Enfeitiçado,1968-01-01,3.523,0.0,0,[99],pt,0,0,0,
+18333,tt0063759,Hour of the Wolf,Vargtimmen,1968-02-19,3.5156,7.436,573,"[18, 27]",sv,0,0,88,"SF Studios, Cinematograph AB"
+202538,tt0063279,Martín Fierro,Martín Fierro,1968-07-04,3.4545,5.778,9,"[37, 18, 36]",es,0,0,120,Contracuadro
+308782,tt0209127,Stéphane Mallarmé,Stéphane Mallarmé,1968-01-01,3.427,6.714,7,"[99, 10770]",fr,0,0,28,
+11912,tt0063674,The Tattoo,Le Tatoué,1968-08-17,3.3989,6.429,262,[35],fr,0,0,90,"Les Films Copernic, Les Films Corona, Ascot Cineraid"
+14794,tt0063850,if....,if....,1968-12-19,3.3863,7.024,438,[18],en,500000,4600000,112,Memorial Enterprises
+654683,,Pinchneck,Pinchneck,1968-01-01,3.3545,0.0,0,[],en,0,0,2,
+16085,tt0062994,Funny Girl,Funny Girl,1968-09-19,3.3313,7.153,443,"[35, 18, 10749]",en,14100000,58707416,155,"Columbia Pictures, Rastar Productions"
+191366,tt0062754,The Young Animals,The Young Animals,1968-10-01,3.3308,7.0,3,[18],en,0,0,100,American International Pictures
+46570,tt0063379,"Today We Kill, Tomorrow We Die!",Oggi a me... domani a te!,1968-03-28,3.3196,6.1,81,"[37, 53]",it,0,0,95,Produzioni Atlas Consorziate
+22377,tt0063035,The Green Berets,The Green Berets,1968-07-04,3.2867,5.7,195,"[10752, 18]",en,7000000,11000000,142,Batjac Productions
+11356,tt0063374,The Odd Couple,The Odd Couple,1968-05-16,3.2755,7.413,670,[35],en,1200000,44527234,106,Paramount Pictures
+42636,tt0062883,The Detective,The Detective,1968-05-28,3.2754,5.9,79,"[80, 9648, 18]",en,4490000,6500000,114,"Arcola Pictures, 20th Century Fox"
+33564,tt0063663,The Swimmer,The Swimmer,1968-08-09,3.2753,7.348,279,[18],en,0,0,95,"Horizon Pictures, Columbia Pictures"
+63888,tt0064645,Mayerling,Mayerling,1968-10-31,3.2718,6.173,49,"[18, 10749, 36]",en,5000000,0,140,"Winchester Productions, Les Films Corona"
+479848,tt1538456,Anna Böckler,Anna Böckler,1968-10-19,3.2692,0.0,0,[18],de,0,0,0,
+753,tt0062952,Faces,Faces,1968-11-24,3.2611,7.112,224,[18],en,275000,0,130,"Maurice McEndree Productions, Walter Reade Organization Inc., Faces International Films"
+198672,tt0062899,Doctor Glas,Dr. Glas,1968-06-12,3.2561,6.4,12,[18],da,0,0,83,Laterna Film
+374427,tt0063095,Hot Spur,Hot Spur,1968-07-05,3.2509,3.8,12,"[37, 28, 18]",en,0,0,91,"International Theatrical Amusements, Olympic International Films"
+29778,tt0062909,Dracula Has Risen from the Grave,Dracula Has Risen from the Grave,1968-11-07,3.2441,6.7,221,[27],en,0,0,92,Hammer Film Productions
+26372,tt0063611,Shame,Skammen,1968-09-29,3.2378,7.508,247,"[10752, 18]",sv,0,0,104,"SF Studios, Cinematograph AB"
+9028,tt0063032,The Great Silence,Il grande silenzio,1968-11-22,3.2174,7.5,473,"[37, 18]",it,0,500000,107,"Les Films Corona, Adelphia Compagnia Cinematografica"
+391781,tt0402111,Cordiais Saudações,Cordiais Saudações,1968-01-02,3.1976,7.25,2,[99],pt,0,0,11,Cinemateca do MAM
+4993,tt0062626,5 Card Stud,5 Card Stud,1968-07-28,3.1655,6.3,94,"[37, 9648]",en,0,0,103,"Paramount Pictures, Wallis-Hazen Inc."
+269998,tt0061579,Dita Saxová,Dita Saxová,1968-02-23,3.1654,5.9,10,[18],cs,0,0,103,Filmové studio Barrandov
+647336,,Libi 68,Libi 68,1968-01-01,3.131,0.0,0,[],de,0,0,6,
+272600,tt0183368,Köroğlu,Köroğlu,1968-01-01,3.1243,6.87,23,"[36, 12]",tr,0,0,90,Uğur Film
+11874,tt0064860,Ace High,I quattro dell'Ave Maria,1968-10-02,3.101,6.5,223,"[37, 28, 35]",it,0,0,132,"Crono Cinematografica, San Marco"
+1763962,,Strange Tiger,Dziwny tygrys,1968-06-01,3.0458,0.0,0,[16],pl,0,0,10,Studio Miniatur Filmowych
+32969,tt0063456,Pretty Poison,Pretty Poison,1968-07-18,3.0299,6.742,95,"[80, 18, 10749, 53]",en,1300000,2075000,89,"20th Century Fox, Lawrence Turman Productions"
+31938,tt0062886,The Devil's Brigade,The Devil's Brigade,1968-05-15,3.0044,6.349,93,"[28, 18, 10752]",en,0,0,130,Wolper Pictures
+26690,tt0062755,The Boston Strangler,The Boston Strangler,1968-10-08,3.0037,6.643,258,"[18, 80, 53]",en,0,0,116,20th Century Fox
+1719858,,Kuli,قلی,1968-07-07,2.9987,0.0,0,[],ur,0,0,0,"Dossani Films, Leo Films"
+41225,tt0063715,Spirits of the Dead,Histoires extraordinaires,1968-05-16,2.9857,6.242,188,"[27, 9648, 18]",fr,0,0,122,"PEA, Les Films Marceau, Cocinor"
+52686,tt0063668,Horus: Prince of the Sun,太陽の王子ホルスの大冒険,1968-07-24,2.9804,6.4,111,"[12, 18, 16, 14]",ja,0,0,82,Toei Animation
+10794,tt0063415,The Party,The Party,1968-04-04,2.9736,7.29,888,[35],en,1500000,2900000,99,"The Mirisch Company, United Artists"
+99419,tt0063271,Manon 70,Manon 70,1968-02-21,2.9443,5.4,20,"[10749, 18]",fr,0,0,105,"Roxy Film, Les Films Corona, Panda Film"
+27105,tt0062865,Day of the Evil Gun,Day of the Evil Gun,1968-03-01,2.9116,6.207,29,[37],en,0,0,95,Metro-Goldwyn-Mayer
+17657,tt0063121,Ice Station Zebra,Ice Station Zebra,1968-04-04,2.9107,6.386,198,"[53, 12]",en,8000000,4600000,149,"Filmways Pictures, Metro-Goldwyn-Mayer"
+18193,tt0063049,Head,Head,1968-11-06,2.903,6.154,107,"[35, 10402]",en,750000,16111,86,"Columbia Pictures, BBS Productions"
+52168,tt0061518,Corazón salvaje,Corazón salvaje,1968-08-22,2.8943,4.7,11,"[18, 10749, 12]",es,0,0,95,Clasa Films Mundiales
+41294,tt0063446,Por mis pistolas,Por mis pistolas,1968-08-21,2.8813,7.784,88,"[12, 35, 37]",es,0,0,123,POSA Films
+543417,tt0388002,Dolly Story,Dolly Story,1968-04-23,2.8712,8.0,1,"[99, 18]",en,0,0,25,"FBA Productions, Robert Amram Films"
+399400,tt10598188,Organización criminal,Organización criminal,1968-01-01,2.8672,5.0,2,"[28, 80]",es,0,0,0,Caribe Films
+4931,tt0063256,Madigan,Madigan,1968-03-29,2.8637,6.2,91,"[80, 18, 53]",en,0,0,101,Universal Pictures
+42685,tt0065032,The Stalking Moon,The Stalking Moon,1968-12-25,2.8554,5.894,78,[37],en,0,0,109,"National General Pictures, Pakula-Mulligan, National General Production Inc., The Stalking Moon Company"
+48169,tt0063293,The Mercenary,Il mercenario,1968-12-20,2.8494,6.9,166,"[37, 35, 18]",it,0,0,101,"Produzioni Associate Delphos, Profilms 21, PEA"
+86816,tt0063219,The Legend of Lylah Clare,The Legend of Lylah Clare,1968-08-21,2.8452,6.048,31,"[18, 80, 9648]",en,0,0,130,"Metro-Goldwyn-Mayer, The Associates & Aldrich Company"
+68095,tt0061497,White Comanche,Comanche blanco,1968-06-21,2.8402,4.739,23,[37],en,0,0,94,"Producciones Cinematográficas A.B., International Producers Enterprises"
+3054,tt0065225,The Wrecking Crew,The Wrecking Crew,1968-12-30,2.8215,5.689,74,"[28, 35]",en,0,2400000,105,"Columbia Pictures, Meadway-Claude Productions Company"
+42694,tt0063803,Who's That Knocking at My Door,Who's That Knocking at My Door,1968-09-08,2.8162,6.0,224,"[18, 10749]",en,0,0,90,Trimod Films
+286185,tt0062962,The Fatal Shot,Fejlövés,1968-10-02,2.7996,9.0,1,[18],hu,0,0,96,Mafilm
+255929,tt0209111,Louis Lumière,Louis Lumière,1968-01-01,2.7983,7.182,11,[99],fr,0,0,66,"L'Institut Pédagogique National, La Cinémathèque Française, Télévision Scolaire"
+56092,tt0063729,Twisted Nerve,Twisted Nerve,1968-12-20,2.795,6.8,60,"[53, 27]",en,0,0,112,Charter Film Productions
+89653,tt0062819,Commandos,Commandos,1968-11-19,2.7927,5.7,32,"[28, 10752]",it,0,0,112,"Produzione Intercontinentale Cinematografica (PIC), G.G.I. SpA Rome, CCC Filmkunst"
+31965,tt0063285,Witchfinder General,Witchfinder General,1968-05-17,2.791,6.502,273,"[18, 36, 27]",en,83000,1500000,87,Tigon British Film Productions
+509287,tt7322812,Ballett-Film,Ballett-Film,1968-01-01,2.778,5.0,1,[],de,0,0,10,
+32726,tt0063060,Hellfighters,Hellfighters,1968-11-27,2.761,6.312,93,"[28, 12, 10749]",en,0,0,121,Universal Pictures
+85392,tt0063072,Ho !,Ho !,1968-11-04,2.7525,6.256,39,"[28, 18]",fr,0,0,103,"Mega Film, Cocinor, Les Films Marceau, Filmsonor"
+35284,tt0062673,Anzio,Lo sbarco di Anzio,1968-07-24,2.7246,5.647,85,"[10752, 28, 18]",it,0,0,117,"DDL Cinematografica, Columbia Pictures"
+580300,tt2395333,The Times of the Surveyors,Mērnieku laiki,1968-01-01,2.7186,6.0,5,"[18, 36]",lv,0,0,97,
+52959,tt0063642,Star!,Star!,1968-07-18,2.6773,6.926,236,"[18, 10402, 10749]",en,14320000,14000000,176,"Robert Wise Productions, 20th Century Fox"
+90919,tt1255484,The Abduction of the Sun and the Moon,A nap és a hold elrablása,1968-01-01,2.6653,7.8,4,"[16, 14]",hu,0,0,12,"Mafilm, Pannónia Filmstúdió"
+29266,tt0063794,War and Peace,Война и мир,1968-04-28,2.6569,7.6,165,"[36, 18, 10752, 10749]",ru,700000000,14000000,422,Mosfilm
+511160,tt0227288,Population Explosion,Explosion démographique,1968-01-01,2.6394,10.0,1,[16],fr,0,0,14,
+46655,tt0062120,The Little Bather,Le Petit Baigneur,1968-03-22,2.6346,6.62,397,[35],fr,0,0,96,"Les Films Corona, Les Films Copernic, Fono Roma, Selenia Cinematografica"
+42634,tt0063426,Petulia,Petulia,1968-06-10,2.6212,6.0,51,"[18, 10749]",en,0,1600000,105,"Warner Bros.-Seven Arts, Petersham Pictures"
+586498,tt0128982,Cash? Cash!,Cash? Cash!,1968-04-04,2.6124,3.667,3,"[28, 80, 10402]",nl,0,0,75,Collet (Antwerpen)
+378953,tt0366779,Mina Alaska,Mina Alaska,1968-01-01,2.609,7.0,1,[12],es,0,0,0,
+82221,tt0064643,The Libertine,La matriarca,1968-12-23,2.5976,5.3,29,"[18, 35]",it,0,0,94,"Clesi Cinematografica, San Marco"
+2994,tt0062861,Danger: Diabolik,Diabolik,1968-01-24,2.5849,6.3,262,"[28, 35, 80, 53]",it,400000,0,104,"DDL Cinematografica, Marianne Productions"
+55316,tt0062092,Pasha,Le pacha,1968-03-14,2.5843,6.8,116,"[18, 80]",fr,0,0,90,"Gafer, Rizzoli Film, Société Nouvelle des Établissements Gaumont (SNEG)"
+161523,tt0182285,As Libertinas,As Libertinas,1968-12-06,2.5784,6.5,2,[35],pt,0,0,76,"Cia. Cinematográfica Franco-Brasileira, Xanadu Prod. Cin."
+26186,tt0063094,Hot Millions,Hot Millions,1968-09-19,2.5558,6.567,30,"[35, 80]",en,0,0,106,Metro-Goldwyn-Mayer
+29290,tt0064393,The Green Slime,The Green Slime,1968-12-19,2.5526,5.3,104,"[878, 27]",en,0,0,90,"Ram Films Inc., Southern Cross Feature Film Company, Metro-Goldwyn-Mayer, Toei Company"
+427787,,Im KZ,Im KZ,1968-06-06,2.5492,0.0,0,[],de,0,0,7,
+18693,tt0063634,Speedway,Speedway,1968-06-07,2.5468,5.9,41,"[35, 10402, 10749]",en,3000000,2000000,94,Metro-Goldwyn-Mayer
+19383,tt0063671,Targets,Targets,1968-08-13,2.5429,7.096,246,"[53, 80, 18, 27]",en,130000,0,90,"Saticoy Productions, Paramount Pictures"
+46443,tt0062151,"Django, Prepare a Coffin",Preparati la bara!,1968-01-27,2.5218,6.309,115,"[37, 28, 18]",it,0,0,92,B.R.C. Produzione Film
+39891,tt0062885,The Devil Rides Out,The Devil Rides Out,1968-07-20,2.5179,6.551,215,[27],en,0,0,96,Hammer Film Productions
+99329,tt0063268,Mandabi,Mandabi,1968-11-27,2.5166,7.1,50,"[35, 18]",wo,0,0,92,"Comptoir Français du Film Production, Filmi Domirev"
+925756,tt0219291,Second Effort,Second Effort,1968-01-01,2.5128,7.0,1,[],en,0,0,30,Dartnell Training Programs
+124807,tt0063684,They Came to Rob Las Vegas,Las Vegas: 500 millones,1968-02-07,2.5073,5.935,23,"[18, 80]",es,0,0,124,"Franca Films, Capitole Films, Eichberg-Film, Isasi PC"
+77889,tt0062758,Brides of Blood,Brides of Blood,1968-05-29,2.507,4.8,27,"[27, 878]",en,0,0,97,Hemisphere Pictures
+243416,tt0294266,Acéphale,Acéphale,1968-10-07,2.5011,7.429,7,"[9648, 18]",fr,0,0,56,Zanzibar Productions
+370254,tt0235973,Ambición sangrienta,Ambición sangrienta,1968-08-29,2.4874,6.0,5,"[37, 80, 28, 12]",es,0,0,85,Rosas Films S.A.
+483329,tt0062781,Carmilla,Carmilla,1968-12-02,2.4833,8.0,2,[18],sv,0,0,92,Omega Film
+44446,tt0061357,Angelique and the Sultan,Angélique et le Sultan,1968-03-13,2.4741,6.383,124,"[12, 10749, 36]",fr,0,3380555,105,Compagnie Industrielle et Commerciale Cinématographique
+46015,tt0063452,The Power,The Power,1968-02-21,2.4729,6.3,31,"[878, 53]",en,0,0,108,"George Pal Productions, Metro-Goldwyn-Mayer"
+1691943,,Adieu Filippi,Adieu Filippi,1968-01-01,2.4475,0.0,0,[18],nl,0,0,60,"Audicon Films, Cirkus Toni Boltini, Ministerie van Nederlandse Kultuur"
+33228,tt0063260,The Magus,The Magus,1968-10-05,2.4473,5.7,36,"[9648, 18, 14]",en,0,0,117,Blazer Films
+27398,tt0063275,Frankenstein's Bloody Terror,La marca del Hombre Lobo,1968-07-29,2.4417,6.433,30,[27],es,0,0,91,"Maxper Producciones Cinematográficas (Maximiliano Pérez Flórez), HIFI Stereo 70"
+780830,tt0203003,Our Artur,Meie Artur,1968-12-31,2.4309,7.0,1,[99],et,0,0,54,Tallinn television studio
+492702,,Underground New York,Underground New York,1968-01-01,2.4296,0.0,0,[99],en,0,0,51,
+1282736,,Komedie pomyłek,Komedie pomyłek,1968-07-26,2.4277,0.0,0,"[35, 18]",pl,0,0,88,"Zespół Filmowy ""Rytm"", Zespół Filmowy ""Iluzjon"""
+25553,tt0062863,Dark of the Sun,Dark of the Sun,1968-02-08,2.4151,6.6,84,"[10752, 12, 18]",en,2000000,1500000,101,Metro-Goldwyn-Mayer British Studios
+1673140,tt11669728,Toby Dammit,Toby Dammit,1968-04-01,2.395,6.5,4,"[18, 27]",en,0,0,45,"Les Films Marceau, Cocinor, PEA"
+376643,tt0062402,Tute Cabrero,Tute Cabrero,1968-05-22,2.3934,7.0,4,[18],es,0,0,70,Producciones Sur
+32831,tt0062767,"Buona Sera, Mrs. Campbell","Buona Sera, Mrs. Campbell",1968-10-23,2.3929,5.983,30,"[35, 10749]",en,0,0,108,"Connaught Productions, United Artists"
+18686,tt0063231,"Live a Little, Love a Little","Live a Little, Love a Little",1968-10-23,2.3831,5.55,30,"[35, 10402, 10749]",en,3600000,8100000,89,Metro-Goldwyn-Mayer
+88591,tt0064609,Lucía,Lucía,1968-10-01,2.3754,6.4,32,[18],es,0,0,161,ICAIC
+71395,tt0063571,Secret Ceremony,Secret Ceremony,1968-10-23,2.3754,6.1,69,"[18, 9648, 53]",en,3200000,0,109,"World Film Services, Universal Pictures UK"
+32073,tt0063573,The Secret War of Harry Frigg,The Secret War of Harry Frigg,1968-02-29,2.3697,6.198,43,"[35, 10752]",en,0,0,110,Universal Pictures
+125960,tt0270523,The Movie Orgy,The Movie Orgy,1968-01-01,2.3673,6.842,19,"[35, 99, 36]",en,0,0,276,
+1310517,tt2227488,Working Together,Working Together,1968-01-01,2.3613,0.0,0,[99],en,0,0,20,"Films of Scotland Committee, Campbell Harper Films"
+49776,tt0063643,"Stay Away, Joe","Stay Away, Joe",1968-03-08,2.3596,5.5,22,"[37, 10402, 35]",en,0,1500000,102,Metro-Goldwyn-Mayer
+427707,tt7321036,3 Glasses,3 Gläser,1968-01-01,2.3433,0.0,0,[],en,0,0,4,
+385428,tt0426200,Sametka,Sametka,1968-01-01,2.3349,7.0,1,[16],cs,0,0,17,Krátký film Praha – Studio animovaných filmů
+704575,tt0294900,Konto 55: The Weaknesses of the Century,コント55号 世紀の大弱点,1968-11-02,2.3336,10.0,1,[35],ja,0,0,87,TOHO
+292383,tt0063847,Zorro the Fox,El Zorro,1968-11-17,2.3239,5.8,4,"[12, 37]",it,0,0,89,
+233325,tt2377256,Fujo Zansatsu,Fujo Zansatsu,1968-01-01,2.3221,0.0,0,[],ja,0,0,0,"World Film Company, Ltd."
+42622,tt0062974,Finian's Rainbow,Finian's Rainbow,1968-10-09,2.322,5.9,50,"[14, 10749, 10751]",en,3500000,11600000,145,Warner Bros.-Seven Arts
+4191,tt0061955,The Bride Wore Black,La mariée était en noir,1968-03-22,2.3212,7.143,297,"[80, 18, 9648]",fr,747000,9600000,107,"DDL Cinematografica, Les Films du Carrosse, Les Productions Artistes Associés"
+126243,tt0061994,Death Laid an Egg,La morte ha fatto l'uovo,1968-01-09,2.3009,5.7,56,"[53, 27, 80]",it,0,0,89,"Cine Azimut, Summa Cinematografica, Les Films Corona"
+1677473,tt0277778,Kargacı Halil,Kargacı Halil,1968-01-01,2.2913,10.0,1,[],tr,0,0,0,
+18928,tt0062825,"Run, Man, Run",Corri uomo corri,1968-08-29,2.2896,6.5,54,"[37, 35, 12]",it,0,0,120,Alvaro Mancori Produzioni Cinematografica
+121382,tt0063184,Killers Three,Killers Three,1968-11-01,2.2886,4.833,6,[28],en,0,0,88,American International Pictures
+40149,tt0122136,Kuroneko,藪の中の黒猫,1968-02-24,2.2869,7.381,240,"[18, 14, 27]",ja,0,0,100,"Nihon Eiga Shinsha, Kindai Eiga Kyokai"
+56546,tt0062830,The Hotshots,Les Cracks,1968-03-01,2.2827,5.525,40,[35],fr,0,0,110,"SNC, Fides, Regina Films, TC Productions, West Film"
+195065,tt1259772,Adventures of Mowgli: The Kidnapping,Маугли. Похищение,1968-01-01,2.2759,7.792,24,"[12, 16, 10751]",ru,0,0,19,Soyuzmultfilm
+31681,tt0063056,Hell in the Pacific,Hell in the Pacific,1968-12-19,2.2748,7.013,192,"[18, 10752, 12]",en,4150000,3230000,103,Selmur Productions
+394886,tt0201540,Correa Cotto: ¡así me llaman!,Correa Cotto: ¡así me llaman!,1968-04-26,2.2699,7.0,1,"[18, 80]",es,0,0,68,Columbia Pictures
+28279,tt0062032,Succubus,Necronomicon - Geträumte Sünden,1968-04-19,2.2686,5.433,30,[27],de,0,0,84,Aquila Film Enterprises
+10638,tt0063818,The Valley of Death,Winnetou und Shatterhand im Tal der Toten,1968-12-12,2.2631,6.5,87,"[37, 12]",de,0,0,89,"Jadran Film, Super International Pictures, Constantin Film, CCC Filmkunst"
+319984,tt0066760,El amor de María Isabel,El amor de María Isabel,1968-04-30,2.2619,7.143,7,"[10749, 18, 35]",es,0,0,103,"Producciones Guillermo de la Parra, Películas Rodríguez"
+680353,,José Medina,José Medina,1968-01-01,2.2589,0.0,0,[99],pt,0,0,14,
+250520,tt0179282,Lance Maior,Lance Maior,1968-01-02,2.2456,4.929,7,[18],pt,0,0,90,"Paraná Filmes, Produções Cinematográficas Apolo"
+58658,tt0063010,The Day of the Owl,Il giorno della civetta,1968-02-17,2.2443,7.1,128,"[18, 80]",it,0,0,108,"Les Films Corona, Corona Cinematografica, Panda - Società per l'Industria Cinematografica"
+92927,tt0065119,A Quiet Place in the Country,Un tranquillo posto di campagna,1968-11-14,2.2421,6.273,88,"[27, 53]",it,0,0,106,"Les Productions Artistes Associés, PEA"
+424686,,Il bestiario,Il bestiario,1968-03-02,2.2362,0.0,0,[],it,0,0,23,
+84844,tt0062859,A Dandy in Aspic,A Dandy in Aspic,1968-04-02,2.2272,6.946,28,"[53, 18]",en,0,0,107,Columbia British Productions
+457042,tt0417232,A Representative,Ein Vertrauensmann,1968-12-31,2.226,7.0,1,[99],de,0,0,19,DEFA-Studio für Dokumentarfilme
+28073,tt0062833,Curse of the Crimson Altar,Curse of the Crimson Altar,1968-12-01,2.2226,5.23,85,"[27, 9648]",en,0,0,87,"Tigon British Film Productions, American International Pictures"
+410821,tt0257906,Maré Alta,Maré Alta,1968-08-10,2.2201,10.0,1,[18],pt,0,0,95,
+104935,tt0063323,A Black Veil for Lisa,La morte non ha sesso,1968-08-11,2.2187,5.76,25,"[53, 80]",it,0,0,95,"Filmes Cinematografica, PAN Film, Top-Film"
+85765,tt0062751,Boom!,Boom!,1968-05-26,2.2139,5.925,40,"[18, 53, 27]",en,0,0,113,"Moon Lake, Universal Pictures, John Heyman Productions"
+213055,tt0063724,Tower of Screaming Virgins,Der Turm der verbotenen Liebe,1968-09-01,2.2136,5.273,11,"[12, 18]",de,0,0,89,"Rapid Film, Filmes Cinematografica, Films EGE"
+242097,tt0063098,How Sweet It Is!,How Sweet It Is!,1968-08-21,2.2039,6.9,15,[35],en,0,0,99,Cherokee Productions
+42630,tt0063210,Lady in Cement,Lady in Cement,1968-11-19,2.2,6.2,66,"[9648, 80, 53]",en,0,0,93,"Arcola Pictures, 20th Century Fox"
+1453879,tt36192057,The Power,The Power,1968-01-01,2.1987,0.0,0,"[27, 878]",en,0,0,7,Dome Production
+73604,tt0063036,Greetings,Greetings,1968-12-15,2.1945,5.5,113,[35],en,0,0,87,West End Films
+186473,tt0063223,Vibration,Lejonsommar,1968-01-08,2.1942,6.2,5,[18],sv,0,0,86,Nordisk Tonefilm
+385015,tt0267945,Elective Affinities,Spřízněni volbou,1968-11-08,2.1939,5.0,5,[99],cs,0,0,85,Krátký film Praha – Studio dokumentárních filmů
+1606334,tt0062956,The Fanatics,The Fanatics,1968-04-29,2.191,9.0,1,[],en,0,0,88,BBC TV
+134619,tt0061630,Este cura,Este cura,1968-06-06,2.1896,7.0,2,[35],es,0,0,85,"Argentina Sono Film, Cesáreo González"
+42633,tt0063356,No Way to Treat a Lady,No Way to Treat a Lady,1968-03-20,2.1893,6.6,62,"[35, 53]",en,0,3100000,108,"Paramount Pictures, Sol C. Siegel Productions"
+230929,tt0183685,O Quarto,O Quarto,1968-01-01,2.189,6.5,4,[18],pt,0,0,101,Data Filmes
+532936,tt0347261,Exodus,Исход,1968-02-19,2.1858,7.7,3,"[18, 10752, 36]",ru,0,0,84,"Mosfilm, Mongolkino, Luch"
+870834,tt1567331,Ich,Ich,1968-11-06,2.1821,0.0,0,"[18, 35]",de,0,0,45,"HR, Hessisches Staatstheater Kassel"
+31937,tt0063636,The Split,The Split,1968-11-04,2.1816,6.7,35,"[28, 80]",en,0,0,91,Metro-Goldwyn-Mayer
+447816,tt0204202,"Che, OVNI","Che, OVNI",1968-08-07,2.1779,7.0,3,"[878, 35, 10402]",es,0,0,92,"Delfor María Beccaglia, Estudios Delta"
+1007165,,Suvel,Suvel,1968-07-21,2.1776,0.0,0,[10402],et,0,0,15,Tallinn television studio
+344747,tt1839552,Mad Mesh,Mad Mesh,1968-06-14,2.176,0.0,0,[],en,0,0,4,
+20238,tt0063591,The Shakiest Gun in the West,The Shakiest Gun in the West,1968-07-10,2.1744,6.2,50,"[35, 10751, 37]",en,0,0,101,Universal Pictures
+247190,tt0063619,So Much Naked Tenderness,Soviel nackte Zärtlichkeit,1968-07-06,2.1704,4.5,4,"[18, 80]",de,0,0,82,Alpha Cinetel Produktion
+1075203,tt5091300,Etotuku Asha,Etotuku Asha,1968-01-01,2.1571,0.0,0,"[10751, 18]",bn,0,0,120,
+64877,tt0063389,"The One and Only, Genuine, Original Family Band","The One and Only, Genuine, Original Family Band",1968-04-19,2.1557,6.1,26,"[10402, 10751]",en,0,0,110,Walt Disney Productions
+25808,tt0062704,The Bamboo Saucer,The Bamboo Saucer,1968-10-23,2.1512,5.237,19,[878],en,0,0,103,"Harris Associates, National Telefilm Associates, Jerry Fairbanks Productions"
+311063,tt0061449,Dear Caroline,Caroline chérie,1968-01-18,2.1465,4.667,6,[18],fr,0,0,103,"Cineurop, Norddeutsche Filmproduktion"
+42687,tt0063801,Where Were You When the Lights Went Out?,Where Were You When the Lights Went Out?,1968-06-19,2.1392,5.269,13,[35],en,0,7988000,89,Metro-Goldwyn-Mayer
+53654,tt0062760,The Brotherhood,The Brotherhood,1968-12-01,2.139,6.1,26,"[80, 18]",en,0,0,96,"Paramount Pictures, Brotherhood Company"
+38427,tt0063051,Heidi,Heidi,1968-11-01,2.1377,6.3,17,"[18, 10751, 10770]",en,0,0,105,"Studio Hamburg Filmproduktion, Omnibus-Biography Productions"
+1684223,tt1620535,Mahal,Mahal,1968-03-01,2.1342,0.0,0,[18],ur,0,0,0,Crescent Films
+1177938,,The Saints,The Saints,1968-01-01,2.1338,0.0,0,[16],da,0,0,4,"Statens Filmcentral, Det Danske Filminstitut, Kortfilmrådet"
+29722,tt0063013,The Girl on a Motorcycle,The Girl on a Motorcycle,1968-06-21,2.1293,5.654,68,"[18, 10749]",en,0,0,91,"Mid-Atlantic Film, Arès Productions, SNC, British Lion Films"
+1578208,,Non-lieu,Non-lieu,1968-01-01,2.1123,0.0,0,"[18, 14, 36]",fr,0,0,24,RTB
+596141,tt0348179,Where There Is a Long Winter,"Там, где длинная зима",1968-10-21,2.1099,8.0,1,[18],ru,0,0,91,Mosfilm
+509109,tt0061496,Prescription: Murder,Prescription: Murder,1968-02-20,2.1062,7.768,41,"[80, 9648, 18, 10770]",en,0,0,100,Universal Television
+1684242,,A Birch Tale,Березова бувальщина,1968-01-01,2.0995,0.0,0,"[10752, 10749]",uk,0,0,0,Dovzhenko Film Studios
+64628,tt0064243,The Sweet Body of Deborah,Il dolce corpo di Deborah,1968-03-20,2.0971,5.565,23,"[18, 9648, 53, 10749]",it,0,0,95,"Flora Film, Zenith Cinematografica, Lux Compagnie Cinématographique de France"
+67217,tt0063218,Signs of Life,Lebenszeichen,1968-07-05,2.0954,6.608,51,"[18, 10752]",de,0,0,91,Werner Herzog Filmproduktion
+64428,tt0063765,The Vengeance of She,The Vengeance of She,1968-04-14,2.0874,5.344,32,"[12, 14]",en,0,0,97,"Hammer Film Productions, Seven Arts Productions"
+1734491,tt13091364,Förlovningsfesten,Förlovningsfesten,1968-04-23,2.0853,0.0,0,"[18, 10770, 10749]",sv,0,0,80,YLE
+484570,tt0312457,White Clouds,Білі хмари,1968-04-01,2.0828,8.0,5,[18],uk,0,0,68,Dovzhenko Film Studios
+264596,tt0063799,What's So Bad About Feeling Good?,What's So Bad About Feeling Good?,1968-05-24,2.0811,6.667,9,[35],en,0,0,94,Universal Pictures
+41861,tt0062925,Stars of Eger,Egri csillagok,1968-08-12,2.0805,6.923,26,"[10752, 36, 10749, 12]",hu,0,0,145,Mafilm
+12758,tt0062645,Beyond the Law,Al di là della legge,1968-04-10,2.0786,5.8,40,[37],it,0,0,109,"Roxy Film, Sancrosiap"
+163236,tt1441260,Diatoms,Diatomées,1968-01-01,2.0756,6.4,14,[99],fr,0,0,17,
+597356,tt0277590,Azrail Benim,Azrail Benim,1968-04-01,2.0743,10.0,1,"[28, 12, 18]",tr,0,0,73,
+29146,tt0062794,Charly,Charly,1968-09-23,2.0721,6.452,124,"[18, 10749, 878]",en,950000,814666,103,"ABC Pictures, Cinerama Releasing Corporation"
+998369,tt10058696,Autumn Nocturne,Autumn Nocturne,1968-09-20,2.066,2.0,2,[10749],en,0,0,24,
+1739296,tt0293318,Volcano of Station Front Plaza,喜劇 駅前火山,1968-05-25,2.0576,0.0,0,[35],ja,0,0,93,"TOHO, Tokyo Eiga"
+1466584,tt0348328,Come Into My Home,Uyimga kir,1968-09-16,2.0563,0.0,0,[18],uz,0,0,80,Uzbekfilm
+50197,tt0063583,Serafino,Serafino,1968-12-17,2.0535,6.047,86,[35],it,0,0,96,"Rizzoli Film, Francoriz Production, RPA Cinematografica"
+182129,tt0063297,A Midsummer Night's Dream,A Midsummer Night's Dream,1968-09-30,2.0524,6.577,13,"[35, 14, 10749]",en,0,0,124,"Royal Shakespeare Company, Filmways Pictures"
+86302,tt0063246,A Lovely Way to Die,A Lovely Way to Die,1968-04-19,2.0493,4.844,17,"[9648, 80, 18]",en,0,0,103,Universal Pictures
+837205,tt0277982,Raja Bersiong,Raja Bersiong,1968-01-01,2.049,10.0,1,"[14, 36, 53, 27]",ms,0,0,108,Malay Film Productions Ltd.
+756719,tt12717926,Dr. Chicago,Dr. Chicago,1968-01-01,2.048,0.0,0,[],en,0,0,118,
+33736,tt0063534,Salt & Pepper,Salt & Pepper,1968-07-03,2.0466,5.3,26,"[35, 80, 53]",en,0,0,102,"Chrislaw Productions, Trace-Mark Productions"
+42648,tt0063348,The Night They Raided Minsky's,The Night They Raided Minsky's,1968-12-21,2.046,5.5,27,[35],en,0,0,99,Tandem Productions
+536301,tt2318288,Excursion,Excursion,1968-07-15,2.0455,0.0,0,[],en,0,0,5,
+81322,tt0063806,Wolves' Echoes,Wilcze echa,1968-04-14,2.0425,7.4,8,"[37, 10752, 28]",pl,0,0,97,"Zespół Filmowy ""Rytm"""
+162472,tt0060114,Anemone,Anémone,1968-02-13,2.0412,6.0,6,[18],fr,0,0,60,ORTF
+45047,tt0067508,The Seduction of Inga,Någon att älska,1968-10-18,2.0408,4.4,15,[18],sv,0,0,85,"Ejve-Film, Filmmakarna, Unicorn Enterprises"
+874481,tt1144437,On The Set,Na planie,1968-01-01,2.0366,0.0,0,[99],pl,0,0,0,Wytwórnia Filmów Dokumentalnych
+1252531,,The Turn,Posūkis,1968-05-09,2.0341,0.0,0,"[10752, 18, 10751]",lt,0,0,76,Lithuanian Film Studio
+76989,tt0348332,Postmark from Vienna,Viini postmark,1968-01-10,2.0327,5.25,6,[35],et,0,0,79,Tallinnfilm
+169971,tt0062683,Assignment K,Assignment K,1968-02-16,2.0252,6.3,9,"[53, 28, 80, 18]",en,0,0,97,"Mazurka Productions Ltd., Gildor Productions"
+39225,tt0063821,With Six You Get Eggroll,With Six You Get Eggroll,1968-08-07,2.0226,6.352,44,"[35, 10749, 10751]",en,0,0,95,"Arwin Productions, Cinema Center Films"
+339678,tt0063057,The Hell with Heroes,The Hell with Heroes,1968-08-28,2.0214,6.0,6,"[18, 53, 10749]",en,0,0,102,Universal Pictures
+169869,tt0062742,Blue,Blue,1968-05-09,2.0207,5.932,22,"[10749, 37]",en,112,0,113,"Kettledrum Films, Paramount Pictures"
+328683,tt0062938,Escalation,Escalation,1968-02-29,2.0204,6.714,7,[35],it,0,0,89,Cemo Film
+90342,tt0063158,Find a Place to Die,Joe... cercati un posto per morire!,1968-09-21,2.0192,4.767,15,[37],it,0,0,89,"Atlantis Films, Aico Films"
+69065,tt0062868,Deadfall,Deadfall,1968-09-11,2.0162,5.394,33,"[18, 28, 80]",en,0,0,120,Salamander Film Productions
+274412,tt0151113,Feelings,Jausmai,1968-12-28,2.016,6.2,10,"[36, 18, 10752]",lt,0,0,85,Lithuanian Film Studio
+4798,tt0063152,"Je T'Aime, Je T'Aime","Je t'aime, je t'aime",1968-04-24,2.0133,6.551,108,"[18, 878]",fr,0,0,94,"Parc Film, Les Productions Fox Europa"
+602522,,La Partenza,La Partenza,1968-03-01,2.0125,5.0,1,[18],it,0,0,12,
+165264,tt0063618,Smugglers,Smuglere,1968-09-03,2.0119,7.0,1,"[28, 80]",nb,0,0,107,Teamfilm AS
+42635,tt0063483,"Rachel, Rachel","Rachel, Rachel",1968-08-26,2.0103,6.649,74,"[18, 10749]",en,780000,3000000,101,Kayos Productions
+91037,tt0288542,Papa's Pet,Anak Bapak,1968-01-01,2.0093,10.0,1,"[35, 10751]",ms,0,0,110,
+188846,tt0063402,P.J.,P.J.,1968-03-27,2.0036,5.667,15,"[28, 18, 9648, 80]",en,0,0,109,Universal Pictures
+137520,tt0063513,Robby,Robby,1968-08-14,2.0019,5.909,11,"[10751, 12, 18]",en,0,0,57,"Bluewood, Ralph C. Bluemke, Award Films International"
+841836,,Faithful Departed,Faithful Departed,1968-07-02,2.0015,0.0,0,[99],en,0,0,11,B.A.C. Films Ltd.
+462040,tt0282683,La ley del gavilán,La ley del gavilán,1968-01-25,2.0007,5.75,4,"[37, 12, 35, 18]",es,0,0,85,Rosas Films S.A.
+56233,tt0063485,The Girl with a Pistol,La ragazza con la pistola,1968-09-20,2.0002,6.9,153,[35],it,0,0,102,Documento Film
+1490815,tt0061335,After Action,After Action,1968-02-18,1.9967,8.0,1,[80],de,0,0,11,
+783531,tt0132135,Exercis,Exercis,1968-04-22,1.9959,7.0,1,"[18, 10770]",sv,0,0,0,SVT
+47189,tt0063527,Capricious Summer,Rozmarné léto,1968-05-24,1.9952,6.4,34,"[35, 10749]",cs,0,0,74,Filmové studio Barrandov
+57875,tt0063171,The Snow Woman,怪談雪女郎,1968-04-20,1.9946,7.0,35,"[27, 14, 10749]",ja,0,0,79,Daiei Film
+83359,tt0063067,Nobody Runs Forever,Nobody Runs Forever,1968-08-22,1.9941,6.0,24,"[28, 18, 53]",en,0,0,101,"Katzka-Berne Productions, The Rank Organisation"
+155539,tt0062677,How to Kill 400 Duponts,Arrriva Dorellik,1968-03-07,1.9885,5.083,6,[35],it,0,0,96,"Mega Film, Inter Jet Film"
+583168,tt0258189,Someone,Someone,1968-08-20,1.9849,3.667,3,[18],en,0,0,80,Bizarre Productions
+111965,tt0062724,The Diary of an Innocent Boy,Benjamin ou les mémoires d'un puceau,1968-01-12,1.9831,6.0,38,"[35, 10749]",fr,0,0,103,"Paramount Pictures, Marianne Productions, Parc Film"
+80655,tt0063097,Macabre Serenade,Serenata Macabra,1968-05-01,1.9827,4.045,22,"[27, 9648]",es,0,0,89,Filmica Vergara S.A.
+25441,tt0063341,Never a Dull Moment,Never a Dull Moment,1968-06-26,1.9823,6.237,19,"[28, 35, 10751]",en,0,0,99,Walt Disney Productions
+1599844,,Behan Bhai,Behan Bhai,1968-05-24,1.978,0.0,0,[18],ur,0,0,141,Shaheen Films
+106904,tt0235608,The Bat Woman,La mujer murciélago,1968-03-28,1.9779,5.471,51,"[12, 878, 27]",es,0,0,80,Cinematográfica Calderón S.A.
+4578,tt0062979,Flesh,Flesh,1968-12-16,1.9753,5.6,55,[18],en,0,0,89,Factory Films
+5802,tt0064934,Sappho Darling,Sappho Darling,1968-12-25,1.9737,4.0,7,[18],en,0,0,100,Svenska Film
+1745368,tt1653229,Main Kahan Manzil Kahan,میں کہاں منزل کہاں,1968-05-17,1.9674,0.0,0,[18],ur,0,0,0,
+135535,tt6349466,Totò Story,Totò Story,1968-01-01,1.9573,6.4,24,[35],it,0,0,0,Titanus
+410565,tt0459019,Vidas Estranhas,Vidas Estranhas,1968-08-08,1.9554,7.0,1,[18],pt,0,0,0,
+435078,,Trio Film,Trio Film,1968-01-14,1.9539,0.0,0,[18],en,0,0,14,
+32388,tt0063105,Golden Swallow,金燕子,1968-04-03,1.9484,6.4,44,"[28, 12, 10749]",zh,0,0,104,Shaw Brothers
+479200,tt0134198,The Green Widow,Vihreä leski,1968-01-19,1.9415,4.75,4,"[18, 10749]",fi,0,0,76,Filminor
+70591,tt0062985,For Love of Ivy,For Love of Ivy,1968-07-17,1.941,6.2,9,"[35, 10749]",en,0,0,101,"ABC Pictures International, Cinerama Productions, Palomar Pictures International"
+50696,tt0063173,Profound Desires of the Gods,神々の深き欲望,1968-11-22,1.9394,7.41,72,[18],ja,0,0,173,Nikkatsu Corporation
+716428,tt13594284,Zoom - Dokumentation,Zoom - Dokumentation,1968-01-01,1.9355,0.0,0,[],de,0,0,18,
+886361,tt0412655,Длинный день Кольки Павлюкова,Длинный день Кольки Павлюкова,1968-01-01,1.9331,9.0,1,"[18, 10749]",ru,0,0,40,Ekran
+50789,tt0063665,Sympathy for the Devil,Sympathy for the Devil,1968-12-01,1.9328,6.3,65,"[99, 10402]",en,500000,0,115,Cupid Productions
+597536,tt0345653,Menderes Köprüsü,Menderes Köprüsü,1968-04-01,1.9307,7.0,1,[],tr,0,0,0,
+261004,tt0063582,Sardinia Kidnapped,Sequestro di persona,1968-03-14,1.9307,5.714,14,"[53, 80]",it,0,0,95,Clesi Cinematografica
+128415,tt0137897,Kuuma kissa?,Kuuma kissa?,1968-02-16,1.9294,5.571,14,"[18, 10749]",fi,0,0,78,FJ-Filmi
+365061,tt0177406,Examination,Zaliczenie,1968-12-01,1.9282,7.5,2,"[18, 10770]",pl,0,0,28,Studio Filmowe Tor
+322705,,Berlin Not for Sale,Berlin unverkäuflich,1968-01-01,1.9276,0.0,0,[99],de,0,0,15,
+862392,tt0197011,The Teenagers,Les Teenagers,1968-04-24,1.9271,9.0,1,[99],en,0,0,90,Ulysse Productions
+509290,tt7322794,Max Bosshard,Max Bosshard,1968-01-01,1.9263,0.0,0,[99],de,0,0,24,
+17665,tt0063599,The Shoes of the Fisherman,The Shoes of the Fisherman,1968-11-14,1.9261,6.841,88,[18],en,6700000,0,162,Metro-Goldwyn-Mayer
+4930,tt0064448,House of Cards,House of Cards,1968-09-16,1.9256,4.9,15,"[18, 53, 9648]",en,0,0,105,"Universal Pictures, Westward films"
+581950,,Kunst & Revolution,Kunst & Revolution,1968-01-01,1.9214,0.0,0,[99],de,0,0,5,
+1101369,,Nothing,Nothing,1968-01-01,1.913,0.0,0,[],xx,0,0,3,
+1787,tt0062728,Les Biches,Les Biches,1968-03-22,1.9116,6.067,97,"[18, 10749]",fr,0,0,95,Alexandra Films
+260962,tt0065045,Subterfuge,Subterfuge,1968-12-12,1.9113,5.25,4,[53],en,0,0,89,"Intertel, Commonwealth United Entertainment"
+1581194,tt0135499,Κατηγορούμενη απολογήσου,Κατηγορούμενη απολογήσου,1968-01-01,1.9059,7.0,1,[18],el,0,0,0,
+145440,tt0062665,Amsterdam Affair,Amsterdam Affair,1968-06-09,1.9041,10.0,1,"[80, 9648, 53]",en,0,0,0,"London Independent Producers, Trio Film, Group W"
+4934,tt0062975,Firecreek,Firecreek,1968-01-24,1.9036,6.2,83,[37],en,0,0,104,Warner Bros.-Seven Arts
+1532466,,Blue Route,Синий маршрут,1968-01-01,1.9033,0.0,0,[18],ru,0,0,66,Kazakhfilm
+68823,tt0063033,Come Play With Me,"Grazie, zia",1968-04-30,1.8996,5.3,14,[18],it,0,0,94,Doria G. Film
+1730932,,Joe: A Profile of a Mountaineer,Joe: A Profile of a Mountaineer,1968-01-01,1.8932,0.0,0,[99],en,0,0,0,BBC
+615817,,Yes/No,Ja/Nein,1968-04-06,1.8874,0.0,0,[],de,0,0,3,
+1082628,,Muzikālais kokteilis,Muzikālais kokteilis,1968-04-01,1.8872,0.0,0,[10770],lv,0,0,28,Telefilma-Rīga
+63293,tt0062393,Three Poplars on Plyuschikha Street,Три тополя на Плющихе,1968-04-29,1.8824,7.195,41,"[18, 10749]",ru,0,0,79,Gorky Film Studios
+1513911,,Prostie omenească,Prostie omenească,1968-01-01,1.8817,0.0,0,[16],ro,0,0,0,Studioul Cinematografic Animafilm
+217497,tt0063174,The Fight for Rome,Kampf um Rom – 1. Teil,1968-12-17,1.881,5.889,9,"[12, 18, 36]",de,0,0,103,"Studioul Cinematografic București, Documento Film, CCC Filmkunst"
+1405009,,Linearity,Linearity,1968-01-01,1.8809,0.0,0,[],en,0,0,13,
+63100,tt0063469,Psych-Out,Psych-Out,1968-03-06,1.8809,4.9,41,"[18, 53, 10402]",en,0,0,101,"American International Pictures, Dick Clark Productions"
+39861,tt0061520,Corruption,Corruption,1968-07-19,1.8792,5.847,49,[27],en,0,0,91,"Oakshire Productions, Titan International"
+413276,tt0434400,The Hole,Le Trou,1968-01-01,1.8791,6.25,4,[16],fr,0,0,2,
+840603,,El Inmortal,El Inmortal,1968-01-01,1.8778,0.0,0,"[12, 16, 27]",es,0,0,7,
+10977,tt0063254,Zur Hölle mit den Paukern,Zur Hölle mit den Paukern,1968-04-03,1.8768,6.12,25,[35],de,0,0,85,"Franz Seitz Filmproduktion, Constantin Film"
+205245,tt0816461,Chromo sud,Chromo sud,1968-01-01,1.8763,5.167,6,[99],en,0,0,21,
+79863,tt0063161,Journey to Shiloh,Journey to Shiloh,1968-05-10,1.8737,5.429,21,"[18, 10752, 37]",en,0,407500,101,Universal Pictures
+80270,tt0063390,Only When I Larf,Only When I Larf,1968-05-27,1.8694,7.1,5,"[80, 35, 12]",en,0,0,104,Paramount Pictures
+195452,tt0189351,The Amorous Ones,As Amorosas,1968-11-22,1.8665,5.9,6,[18],pt,0,0,100,Kamera Filmes
+82884,tt0063308,"A Minute to Pray, a Second to Die","Un minuto per pregare, un istante per morire",1968-02-08,1.866,5.889,18,[37],it,0,0,118,"Selmur Productions, Documento Film"
+434809,tt0062192,Retour Madrid,Retour Madrid,1968-06-30,1.863,6.4,5,[99],nl,0,0,21,
+421487,tt0060605,Koroshi,Koroshi,1968-11-28,1.8604,8.0,1,"[53, 28, 10770]",ja,0,0,104,ITC Entertainment
+1679110,,Charlie,Charlie,1968-09-18,1.8592,0.0,0,"[18, 10770]",en,0,0,75,BBC
+58188,tt0063288,Be Sick… It's Free,Il medico della mutua,1968-10-24,1.8575,7.0,217,[35],it,0,0,94,"Explorer Film '58, Euro International Films"
+139328,tt0063621,Sol Madrid,Sol Madrid,1968-02-07,1.8545,6.9,5,"[80, 28]",en,0,0,90,"Gershwin-Kastner, Hall Bartlett Pictures Inc., Metro-Goldwyn-Mayer"
+647725,tt0062815,Comanche Crossing,Comanche Crossing,1968-01-01,1.8528,10.0,1,[37],en,0,0,0,
+233328,tt0253673,Sex Secrets,セックスの神秘,1968-10-01,1.8525,7.0,1,[],ja,0,0,66,"World Film Company, Ltd."
+131229,tt0062618,A Sky Full of Stars for a Roof,...e per tetto un cielo di stelle,1968-08-14,1.8525,5.9,30,[37],it,0,0,97,Documento Film
+1150514,tt0256825,Η ζωή ενός ανθρώπου,Η ζωή ενός ανθρώπου,1968-01-01,1.8524,9.0,1,[18],el,0,0,0,
+549757,tt0263507,Kadın Severse,Kadın Severse,1968-01-01,1.8522,7.0,1,"[18, 10749]",tr,0,0,0,
+284155,tt0063444,Noon,Podne,1968-01-01,1.8516,6.2,5,"[10749, 18]",sh,0,0,84,"Dunav Film, Avala Film"
+222535,tt0144671,Vulkan der höllischen Triebe,Vulkan der höllischen Triebe,1968-01-26,1.8501,8.5,2,"[80, 18]",de,0,0,89,Vass & Fischer
+121611,tt0062731,The Biggest Bundle of Them All,The Biggest Bundle of Them All,1968-01-17,1.8489,5.6,17,"[35, 80]",en,0,0,108,Metro-Goldwyn-Mayer
+201579,tt0063376,Oedipus the King,Oedipus the King,1968-06-01,1.8479,6.0,6,[18],en,0,0,97,Crossroads World Film Services
+83122,tt0063568,If You Meet Sartana Pray for Your Death,Se incontri Sartana prega per la tua morte,1968-08-14,1.8461,5.973,75,[37],it,219,2,95,"Paris Étoile Film, Parnass Film"
+664696,tt0182521,Volanie démonov,Volanie démonov,1968-03-14,1.8456,8.5,2,[80],sk,0,0,0,Štúdio hraných filmov Bratislava
+1319374,tt1703080,La Séparation,La Séparation,1968-09-17,1.843,10.0,1,"[18, 10770]",fr,0,0,0,
+95845,tt0063233,I Want Him Dead,Lo voglio morto,1968-06-15,1.8417,6.3,21,[37],it,0,0,87,"Centauro Films, Inducine"
+77173,tt0061411,The Blood Beast Terror,The Blood Beast Terror,1968-02-01,1.8394,5.46,62,"[27, 878]",en,0,0,88,Tigon British Film Productions
+97936,tt0063661,Sweet November,Sweet November,1968-02-08,1.8393,7.045,11,"[10749, 35, 18]",en,0,0,114,"Warner Bros.-Seven Arts, Gina Production"
+70204,tt1523404,Ahmad Albab,Ahmad Albab,1968-01-01,1.837,7.5,2,[35],ms,0,0,107,Merdeka Film Productions
+1745371,,Parosi,پڑوسی,1968-11-08,1.8368,0.0,0,"[18, 10749]",ur,0,0,0,
+76321,tt0063732,Without a Stitch,Uden en trævl,1968-09-02,1.836,5.1,24,"[35, 18]",da,0,0,89,Palladium
+86446,tt0063311,Mission Mars,Mission Mars,1968-07-26,1.8357,4.7,7,[878],en,0,0,95,"Red Ram Productions, Sagittarius Productions"
+715870,tt0225900,The Joke,De grap,1968-01-01,1.8354,7.0,1,[18],nl,0,0,50,W.T. Filmen
+939875,tt0456285,Anbu Vazhi,அன்பு வழி,1968-01-01,1.8328,7.0,1,[18],ta,0,0,143,Pavithra Pictures
+79468,tt0063054,The Helicopter Spies,The Helicopter Spies,1968-05-23,1.8321,5.0,17,"[28, 12, 80, 53]",en,0,0,90,"Arena Productions, Metro-Goldwyn-Mayer"
+373085,,Meurtre,Meurtre,1968-01-01,1.8318,5.0,1,[16],en,0,0,4,ORTF
+70496,tt0063458,Woman in Chains,La Prisonnière,1968-11-20,1.8307,6.981,77,"[18, 10749, 53]",fr,0,0,106,"Fono Roma, Les Films Corona"
+233313,tt8849392,At the Widow's Request: Full-Service Night,夜の本番 未亡人ご指名,1968-01-01,1.8275,0.0,0,[],ja,0,0,0,
+1436277,,Demonstration Movie,Demonstration Movie,1968-02-18,1.8272,0.0,0,[],en,0,0,5,
+1038004,,The Bet,La apuesta,1968-01-01,1.8261,0.0,0,"[18, 12, 10749]",es,0,0,55,CINEPRODUCCIONES COSTARRICENSES S.A.
+993461,,Operasi X,Operasi X,1968-10-17,1.8256,0.0,0,"[18, 28]",id,0,0,116,
+50972,tt0145027,The Notorious Concubines,金瓶梅,1968-09-27,1.8229,4.0,4,"[36, 10749]",ja,0,0,90,"Shochiku, Boxoffice International Pictures (BIP)"
+1420226,,Steinhogging,Steinhogging,1968-01-01,1.8205,0.0,0,[99],no,0,0,12,Norsk Film
+279619,,Si Murai,Si Murai,1968-01-01,1.8197,0.0,0,"[28, 35]",ms,0,0,95,Cathay-Keris Films
+1388827,tt0155049,Los preparativos,Los preparativos,1968-01-01,1.819,9.0,1,[],es,0,0,0,
+207249,tt0064284,Walking,En marchant,1968-10-01,1.8175,6.3,36,[16],fr,0,0,5,ONF | NFB
+27470,tt0063612,Skidoo,Skidoo,1968-12-19,1.811,4.712,26,"[35, 80]",en,0,0,98,"Paramount Pictures, Otto Preminger Films"
+148047,tt0228418,The Idols,Les Idoles,1968-06-14,1.8103,6.25,4,[10402],fr,0,0,105,International Thanos Films
+397615,tt5321718,Coldness of Iron,Sardie Ahan,1968-01-01,1.8065,6.0,4,[],fa,0,0,18,
+806011,,Tierra quemada,Tierra quemada,1968-08-26,1.8059,0.0,0,[37],es,0,0,105,Emelco Chilena
+233366,tt0292918,Nunnery Confidential,尼寺（秘）物語,1968-02-22,1.7968,5.5,4,[],ja,0,0,89,Toei Company
+57879,tt0060777,The Ruthless Four,Ognuno per sé,1968-02-09,1.7964,5.94,25,[37],it,0,0,100,PCM
+134306,tt0345377,Haschisch,Haschisch,1968-09-28,1.7944,7.333,3,[18],fr,0,0,80,Arada Film
+89650,tt0123705,College Girls,College Girls,1968-08-14,1.792,3.75,4,[35],en,0,0,67,Apostolof Film Productions
+1154183,,Selvportræt,Selvportræt,1968-01-01,1.7912,0.0,0,[],da,0,0,2,
+268655,tt0189330,13 Days in France,13 jours en France,1968-09-27,1.79,6.7,10,"[99, 36]",fr,0,0,112,Les Films 13
+124227,tt0062688,Attack on the Iron Coast,Attack on the Iron Coast,1968-06-05,1.7887,5.425,20,[10752],en,0,0,89,"Oakmont Productions, The Mirisch Company"
+333174,tt0063584,Sergeant Ryker,Sergeant Ryker,1968-02-01,1.7836,6.333,9,"[18, 10752]",en,0,0,85,Universal Pictures
+615819,,White,Weiß,1968-04-04,1.7828,0.0,0,[],xx,0,0,2,
+634742,,A corpo,A corpo,1968-10-08,1.7827,0.0,0,[],it,0,0,12,
+463019,tt0176905,Krzysztof Penderecki,Krzysztof Penderecki,1968-06-22,1.78,9.0,1,[99],pl,0,0,35,Wytwórnia Filmów Dokumentalnych
+130620,tt0199128,The Enemies,De vijanden,1968-09-05,1.7791,5.556,9,"[18, 10752]",nl,252000,0,87,"Jan Vrijman Cineproduktie, Ministerie van Nationale Opvoeding en Nederlandse Cultuur (België), Visie Filmproduktie"
+1683807,,Mother,Мама,1968-01-01,1.7777,0.0,0,[18],ru,0,0,20,
+1552922,,Хористка,Хористка,1968-01-01,1.774,0.0,0,[],ru,0,0,10,VGIK
+124597,tt0063195,Genocide,昆虫大戦争,1968-11-09,1.7736,5.1,24,"[27, 878]",ja,0,0,84,Shochiku
+31125,tt0061759,The Hellcats,The Hellcats,1968-05-08,1.7736,2.5,22,"[28, 53]",en,0,0,90,"Gemini American, Crown International Pictures"
+1046844,tt0293570,Destiny,سرنوشت,1968-01-01,1.773,10.0,1,[],fa,0,0,0,Misaghye Studio
+121971,tt0063748,Uptight,Uptight,1968-12-28,1.772,6.8,19,"[18, 53]",en,0,0,104,Marlukin
+401808,tt0185508,Monangambeee,Monangambé,1968-01-01,1.7712,6.8,10,[18],fr,0,0,18,
+81310,tt0063819,Winnie the Pooh and the Blustery Day,Winnie the Pooh and the Blustery Day,1968-12-20,1.7697,7.339,118,"[10751, 16, 10402]",en,0,0,25,Walt Disney Productions
+277744,tt0128377,Nymphs Anonymous,Nymphs Anonymous,1968-05-24,1.7674,5.143,7,[35],en,0,0,87,Great Empire Films Inc
+425483,tt0348451,Yayla Kartalı,Yayla Kartalı,1968-01-01,1.7671,7.0,1,[],tr,0,0,95,Arzu Film
+1388820,tt1144923,Περιφρονημένη αγάπη,Περιφρονημένη αγάπη,1968-01-01,1.7641,0.0,0,"[18, 10749]",el,0,0,0,
+65049,tt0063655,Submarine X-1,Submarine X-1,1968-03-22,1.7608,6.25,16,[10752],en,0,0,89,"The Mirisch Company, Oakmont Productions"
+5147,tt0063240,The Lost Continent,The Lost Continent,1968-06-19,1.759,5.596,57,"[12, 14]",en,0,0,89,"Hammer Film Productions, Seven Arts Productions"
+1363442,,Zelfportret,Zelfportret,1968-01-01,1.7574,0.0,0,[16],en,0,0,6,
+264681,tt0933133,First Pavilion,Pierwszy pawilon,1968-09-02,1.7574,6.0,4,"[878, 10770]",pl,0,0,24,Se-Ma-For
+191686,tt0063807,The Wild Racers,The Wild Racers,1968-03-27,1.7573,3.9,8,"[18, 28]",en,0,0,83,"Filmakers Productions, American International Pictures"
+391414,tt0064178,Suicide Commando,Commando Suicida,1968-10-09,1.7546,6.5,2,"[28, 10752]",it,0,0,98,"Estela Films, R.E.D."
+1261728,,Luxor Garden,Luxor Garden,1968-01-01,1.7542,0.0,0,[],it,0,0,65,
+58293,tt0062671,The Anniversary,The Anniversary,1968-02-07,1.7542,6.625,44,[35],en,0,0,95,"Hammer Film Productions, Seven Arts Productions"
+29790,tt0062446,The Rape of the Vampire,Le Viol du vampire,1968-05-27,1.7515,5.313,48,[27],fr,0,0,95,
+1739555,tt0806987,The Idiot,L'Idiot,1968-01-01,1.7503,0.0,0,[18],fr,0,0,180,Office national de radiodiffusion télévision française
+271197,tt0063537,"Samoa, Queen of the Jungle","Samoa, regina della giungla",1968-03-08,1.7497,4.462,13,"[12, 28]",it,0,0,89,Romana Film
+93630,tt0060270,Curse of the Swamp Creature,Curse of the Swamp Creature,1968-02-01,1.7487,2.8,20,"[27, 878, 10770]",en,0,0,80,Azalea Pictures
+1600968,tt0323181,La manda,La manda,1968-01-01,1.7477,10.0,1,[99],es,0,0,12,
+145002,tt0063439,A Gun for One Hundred Graves,Una pistola per cento bare,1968-08-24,1.7442,5.8,18,[37],it,0,0,81,"Copercines, Tritone Cinematografica"
+353417,tt1491437,The Dean Martin Christmas Show,The Dean Martin Christmas Show,1968-12-19,1.744,7.6,4,"[35, 10402, 10770, 99]",en,0,0,48,NBC Productions
+293366,tt0063038,"Gungala, The Black Panther Girl",Gungala la pantera nuda,1968-05-31,1.744,5.0,8,[12],it,0,0,88,Summa Cinematografica
+106449,tt0063459,The Private Navy of Sgt. O'Farrell,The Private Navy of Sgt. O'Farrell,1968-05-08,1.7425,6.3,5,"[35, 10752]",en,0,0,92,John Beck-Naho Productions
+369216,tt0978752,The Swordsman of All Swordsmen,一代劍王,1968-10-07,1.741,6.0,12,"[28, 36, 18]",zh,0,0,85,Union Film Company
+292331,tt4367376,Lightnin' Les,Lightnin' Les,1968-01-01,1.7395,5.0,1,[],en,0,0,4,
+229146,tt0063675,Tell Me Lies,Tell Me Lies,1968-02-02,1.7378,6.364,11,"[18, 99]",en,0,0,118,
+1689520,tt0601982,La Promesa,La Promesa,1968-01-26,1.7375,0.0,0,"[10770, 27]",es,0,0,0,
+354452,tt1696174,Chinese Firedrill,Chinese Firedrill,1968-03-09,1.7375,8.0,1,[],en,0,0,25,
+38768,tt0061802,I Was Nineteen,Ich war neunzehn,1968-02-01,1.7371,7.5,23,"[18, 36, 10752]",de,0,0,115,"DEFA-Studio für Spielfilme, Künstlerische Arbeitsgruppe ''Babelsberg''"
+71189,tt0063800,"Where Angels Go, Trouble Follows","Where Angels Go, Trouble Follows",1968-04-10,1.7339,6.1,17,[35],en,0,0,93,"William Frye Productions, Columbia Pictures"
+42626,tt0063141,Isadora,Isadora,1968-09-14,1.7335,6.231,39,"[18, 36, 10402]",en,0,0,131,"Universal Pictures, Hakim, Paris Film Production"
+28064,tt0063370,Naked You Die,Nude... si muore,1968-02-20,1.7328,5.649,37,"[9648, 53, 27]",it,0,0,94,"Super International Pictures, BGA"
+644074,tt11204780,Kårhusockupationen,Kårhusockupationen,1968-06-12,1.7316,0.0,0,[99],sv,0,0,68,Sveriges Radio-TV
+68627,tt0061752,Even the Wind Is Afraid,Hasta el viento tiene miedo,1968-05-30,1.7316,7.879,145,"[9648, 27, 18]",es,0,0,88,Tauro Films
+502732,tt0204253,Dei,Dei,1968-09-19,1.7308,10.0,1,[],it,0,0,133,
+129959,tt0062991,Sexy Susan Sins Again,Frau Wirtin hat auch einen Grafen,1968-11-26,1.7279,3.455,11,[35],de,0,0,96,"Aico Films, Hungarofilm, Terra-Filmkunst, Neue Delta Filmproduktion"
+360795,tt1364394,Die Bürger von Calais,Die Bürger von Calais,1968-09-07,1.7264,0.0,0,[18],de,0,0,0,
+42688,tt0063808,Wild in the Streets,Wild in the Streets,1968-05-29,1.7202,5.797,37,"[35, 18, 10402]",en,1000000,0,94,American International Pictures
+610491,tt0062282,Snow Treasure,Snow Treasure,1968-10-04,1.72,7.667,3,"[28, 18, 10752]",en,0,0,95,Sagittarius Productions
+184795,tt0063569,The Sea Gull,The Sea Gull,1968-12-23,1.7197,6.273,11,"[10749, 18]",en,0,0,144,"Warner Bros.-Seven Arts, Sidney Lumet Productions"
+746098,tt0206637,Chucalezna,Chucalezna,1968-01-01,1.7172,6.5,2,[],es,0,0,16,
+74596,tt0061591,"Don't Raise the Bridge, Lower the River","Don't Raise the Bridge, Lower the River",1968-07-12,1.7157,6.611,9,[35],en,0,0,99,Walter Shenson Films
+357088,tt6198138,Tolkien in Oxford,Tolkien in Oxford,1968-03-30,1.7144,0.0,0,"[10770, 99]",en,0,0,26,BBC
+233320,tt8851512,Sex,セックス,1968-03-26,1.7116,3.6,34,[],ja,0,0,0,Okura Pictures
+1401022,,Pink Pop,Pink Pop,1968-03-01,1.7108,0.0,0,[],en,0,0,1,
+806119,tt0175570,Diákszerelem,Diákszerelem,1968-01-01,1.7107,9.0,1,[],it,0,0,0,
+722052,tt0198372,Chao amor,Chao amor,1968-09-19,1.7105,0.0,1,"[10402, 35]",es,0,0,105,Cinchit
+285053,tt0343057,Die Söhne,Die Söhne,1968-11-26,1.7076,9.0,1,[18],de,0,0,0,"WDR, Bavaria Film"
+758522,tt36270047,Some Information,Nekaj informacij,1968-01-01,1.7058,0.0,0,[18],sh,0,0,2,Ana Nuša Dragan
+157258,tt0062684,Assignment to Kill,Assignment to Kill,1968-05-01,1.7039,6.0,8,"[80, 18, 9648]",en,0,0,102,William Conrad Productions
+338433,tt0063658,Black Palm Trees,Svarta palmkronor,1968-09-26,1.7038,6.333,3,"[35, 18]",sv,0,0,104,Sandrews
+20622,tt0063404,Padosan,Padosan,1968-11-29,1.7036,7.1,36,"[35, 10402, 10749]",hi,0,0,157,Mehmood Productions
+146661,tt0151275,LBJ,LBJ,1968-01-01,1.7025,5.857,21,[99],es,0,0,18,ICAIC
+1165434,,Plan Delta,Plan Delta,1968-01-01,1.6982,0.0,0,[99],pl,0,0,0,
+1358097,,Chicago,Chicago,1968-01-01,1.6976,0.0,0,[],en,0,0,0,
+67029,tt0142405,Intervention,Интервенция,1968-12-30,1.6975,5.68,25,"[12, 35, 36]",ru,0,0,102,Lenfilm
+331602,tt0294615,Conquer to Live,الحياة كفاح,1968-01-02,1.697,8.0,1,[],ar,0,0,0,Centre Cinématographique Marocain
+394250,tt0218026,Batouk,Batouk,1968-01-31,1.6961,9.0,2,[99],fr,0,0,0,Gaumont
+1170026,,Coming Down,Coming Down,1968-01-01,1.6936,0.0,0,[],en,0,0,3,
+763505,tt0062674,Aquileo Venganza,Aquileo Venganza,1968-06-14,1.6934,7.0,1,[37],es,0,0,70,"Proa Films, Tiuna Films, Maleza Cine"
+289603,tt0062422,Unruhige Töchter,Unruhige Töchter,1968-01-18,1.6932,4.25,4,[18],de,0,0,86,"Urania Film, Afiba Film"
+261696,tt1440165,Enga Oor Raja,எங்க ஊர் ராஜா,1968-10-21,1.6921,0.0,0,[18],ta,0,0,161,Arun Prasad Movies
+26341,tt0063103,How to Steal the World,How to Steal the World,1968-09-18,1.6911,5.4,16,"[12, 10770]",en,0,0,86,"Arena Productions, Metro-Goldwyn-Mayer"
+1150829,,Było wesele...,Było wesele...,1968-01-01,1.6902,0.0,0,[99],pl,0,0,11,Wytwórnia Filmów Dokumentalnych
+1076749,tt0293383,Majeraye shabe janviyeh,ماجرای شب ژانویه,1968-01-01,1.6897,9.0,1,"[35, 18]",fa,0,0,0,Naghshe Jahan Studio
+1689523,tt0601992,El Trasplante,El Trasplante,1968-03-15,1.6886,0.0,0,"[10770, 27]",es,0,0,0,
+878871,tt0321752,Dispatches from the National Strike Council,Comunicados del Consejo Nacional de Huelga,1968-10-02,1.6864,8.0,1,[99],es,0,0,20,"Centro Universitario de Estudios Cinematográficos (CUEC), Consejo Nacional de Huelga (CNH)"
+707581,tt0164505,El corazón de un bandido,El corazón de un bandido,1968-01-01,1.684,6.5,2,"[16, 18, 12]",es,0,0,8,No-Do
+1446232,tt5568284,Tele-Mack,Tele-Mack,1968-01-01,1.6836,0.0,0,[99],de,0,0,25,
+124730,tt0063853,Dead Men Don't Count,¿Quién grita venganza?,1968-12-11,1.6816,6.1,16,[37],it,0,0,88,"Copercines, Tritone Cinematografica"
+389494,tt0378470,"Near Heaven, Near Earth","Nær himlen, nær jorden",1968-01-01,1.6812,5.0,5,[],en,0,0,26,
+42623,tt0063115,"I Love You, Alice B. Toklas!","I Love You, Alice B. Toklas!",1968-10-18,1.6761,5.053,38,"[35, 10749]",en,0,0,92,Warner Bros.-Seven Arts
+1206998,,Two Faces,Two Faces,1968-01-11,1.6748,3.0,1,[16],en,1000,0,4,
+562094,tt7010618,An Introduction to Ingmar Bergman,An Introduction to Ingmar Bergman,1968-04-14,1.6722,0.0,0,[99],en,0,0,72,"Thirteen, Public Broadcasting Laboratory"
+554734,,New Love,New Love,1968-09-03,1.6717,0.0,0,"[10749, 18, 35]",es,0,0,100,Sud Americana Films
+233327,tt0217586,Bondage of Lust,女色のもつれ,1968-11-01,1.6713,8.0,1,[],ja,0,0,72,Tokyo Art Film Association
+84636,tt0063127,The Immortal Story,The Immortal Story,1968-09-18,1.6703,7.102,98,"[18, 10749, 10770]",en,0,0,58,"Albina Productions, ORTF"
+35166,tt0063493,Reconstruction,Reconstituirea,1968-01-01,1.6693,6.737,38,"[18, 35]",ro,0,0,100,Filmstudio București
+338028,tt0063589,Shadow on the Land,Shadow on the Land,1968-12-04,1.6659,7.667,3,"[878, 28, 18, 10770]",en,0,0,100,Screen Gems Television
+1532621,,Aventura,Aventura,1968-01-01,1.6657,0.0,0,[16],ro,0,0,0,Studioul Cinematografic Animafilm
+359796,tt0378287,Madame Caillaux,Madame Caillaux,1968-08-22,1.6654,8.0,1,"[36, 18]",de,0,0,0,
+45631,tt0062789,Heartbeat,La Chamade,1968-10-30,1.6646,6.352,27,"[18, 10749]",fr,0,0,103,"PEA, Les Films Ariane, Les Productions Artistes Associés"
+286451,tt0061641,The Lost Generation,Falak,1968-02-15,1.6643,7.5,2,[18],hu,0,0,95,Mafilm
+82132,tt0063673,Tarzan and the Jungle Boy,Tarzan and the Jungle Boy,1968-05-01,1.6642,5.154,13,"[12, 18, 28, 10749]",en,0,0,99,Banner Productions
+98193,tt0063198,Death by Hanging,絞死刑,1968-02-02,1.6634,7.483,120,"[35, 18]",ja,0,0,118,"Art Theatre Guild, Sozosha"
+107920,tt0062946,King of Kong Island,"Eva, la Venere selvaggia",1968-09-29,1.6624,3.304,23,"[12, 878]",it,0,0,92,Three Star Films
+597348,,Aslan Bey,Aslan Bey,1968-04-01,1.6575,0.0,0,[],tr,0,0,0,
+42645,tt0063091,The Horse in the Gray Flannel Suit,The Horse in the Gray Flannel Suit,1968-12-16,1.6567,6.88,25,"[18, 10751, 35]",en,0,0,113,Walt Disney Productions
+46776,tt0062739,The Bliss of Mrs. Blossom,The Bliss of Mrs. Blossom,1968-09-11,1.6565,6.786,14,[35],en,0,0,93,Paramount Pictures
+243319,tt0063514,Robert Kennedy Remembered,Robert Kennedy Remembered,1968-08-26,1.6557,6.8,10,[99],en,0,0,30,
+1268817,tt0915362,The Tycoon,The Tycoon,1968-12-30,1.6539,0.0,0,[],en,0,0,0,Anglia Television
+346302,tt0063269,Eat It,Mangiala!,1968-01-01,1.6535,5.0,4,[35],it,0,0,84,Cemo Film
+122829,tt0063816,Windy Day,Windy Day,1968-05-29,1.6529,6.2,12,"[16, 10751, 14]",en,0,0,9,"Hubley Studios, Paramount Pictures"
+489453,tt0210907,Pinocchio,Pinocchio,1968-12-08,1.6526,0.0,0,"[10402, 10751, 14, 10770]",en,0,0,90,
+1683372,tt1653247,Pakeeza,Pakeeza,1968-06-07,1.6497,0.0,0,[10749],ur,0,0,0,Javdan Productions
+1165463,tt0151637,Mount Piney,Mount Piney,1968-01-01,1.6492,7.0,1,[16],en,0,0,5,
+70538,tt0061805,The Zombie Walks,Im Banne des Unheimlichen,1968-04-26,1.6491,6.5,25,[80],de,0,0,90,Rialto Film
+1611597,,Cry Wolf,Cry Wolf,1968-12-07,1.649,0.0,0,[],en,0,0,55,
+132851,tt2040291,Black TV,Black TV,1968-01-01,1.6484,5.4,17,[99],en,0,0,10,
+1496492,tt0295057,Five Gents and a Chinese Merchant,続 社長繁盛記,1968-02-24,1.646,7.0,1,"[35, 18]",ja,0,0,89,TOHO
+33945,tt0063622,Friends at Arms: On a Bear Run,Soldaterkammerater på bjørnetjeneste,1968-08-23,1.645,5.2,8,[35],da,0,0,92,Merry Film
+597372,tt0277958,Nuri the Flea,Pire Nuri,1968-04-01,1.6446,10.0,1,[12],tr,0,0,74,Erler Film
+358815,tt1707200,Black Five,Black Five,1968-01-02,1.6422,0.0,0,[99],en,0,0,22,BFI
+298621,tt0290137,Wall Engravings,Au pan coupé,1968-02-07,1.642,7.5,36,"[18, 10749]",fr,0,0,71,Machafilms
+1644106,tt0285926,The Last of the Stipancics,Poslednji Stipančići,1968-12-05,1.6416,9.0,1,"[10770, 18]",sh,0,0,67,"Televizija Zagreb, Radiotelevizija Beograd"
+1643379,tt0202177,The Flight,Bekstvo,1968-05-11,1.6375,10.0,1,"[10770, 18]",sh,0,0,91,Radiotelevizija Beograd
+911384,tt0177504,Aaja Sanam,Aaja Sanam,1968-01-10,1.6347,7.5,2,"[18, 10749]",hi,0,0,121,"Chandra Bros, Film Field"
+524525,tt1431142,In the Name of the Law,Qanun Naminə,1968-12-01,1.6347,1.0,2,"[18, 80]",az,0,0,97,Azerbaijanfilm
+913460,,Ja Mualim,Ja Mualim,1968-03-13,1.6329,0.0,0,[18],id,0,0,0,"Yayasan Ja Mualim Semarang, PERFINI"
+410820,tt0184988,Os Viciados,Os Viciados,1968-08-10,1.6318,9.0,1,[80],pt,0,0,0,Magnus Filmes
+3545,tt0063638,Trail of the Falcon,Spur des Falken,1968-06-21,1.6317,4.5,17,"[18, 37, 12]",de,0,0,113,"DEFA-Studio für Spielfilme, Georgia-Film"
+1264111,,Gold,Zlato,1968-02-01,1.6314,0.0,0,[99],sh,0,0,9,Dunav Film
+1605213,tt0278165,Öldürmek Hakkımdır,Öldürmek Hakkımdır,1968-01-01,1.6305,10.0,1,"[12, 18, 10752]",tr,0,0,0,Dede Film
+1719075,,A Comedy in Front of the Station: Fortune,赤羽商店街は、今日も価格破壊の東西対抗戦! 駅前開運,1968-02-14,1.6484,0.0,0,[35],ja,0,0,95,TOHO
+609979,tt0967529,Der Monat der fallenden Blätter,Der Monat der fallenden Blätter,1968-03-10,1.6282,0.0,0,[18],de,0,0,110,WDR
+22176,tt0063050,The Heart Is a Lonely Hunter,The Heart Is a Lonely Hunter,1968-07-31,1.6278,7.5,51,[18],en,1000000,0,123,Warner Bros.-Seven Arts
+302378,,Money,Money,1968-06-15,1.6258,0.0,0,[],en,0,0,45,
+34131,tt0063000,Gamera vs. Viras,ガメラ対宇宙怪獣バイラス,1968-03-20,1.6257,5.618,93,"[12, 28, 878, 10751]",ja,56000,0,81,Daiei Film
+122095,tt0062931,The Girl,Eltávozott nap,1968-05-16,1.6236,6.452,21,[18],hu,0,0,81,Mafilm
+1040883,,Ball Bearing,Ball Bearing,1968-01-01,1.6227,0.0,0,[],en,0,0,7,
+269999,tt0173870,Fire!,Fuoco!,1968-09-04,1.6217,6.545,11,"[80, 18]",it,0,0,87,IDI Cinematografica
+29398,tt0063465,Project X,Project X,1968-05-01,1.6165,5.667,19,"[878, 9648]",en,0,0,97,"Paramount Pictures, William Castle Productions"
+1738104,tt0345489,In the name of the Law,Kanun Namına,1968-01-01,1.6154,0.0,0,"[80, 18, 10749]",tr,0,0,0,"Melek Film, Metro Film, Acar Film"
+100546,tt0063580,Death Sentence,Sentenza di morte,1968-01-01,1.6151,6.3,21,[37],it,0,0,90,B.L. Vision
+273597,tt0237161,The Brain-Stealers,諜海花,1968-12-21,1.6132,8.0,1,"[878, 53]",zh,0,0,98,Shaw Brothers
+134217,tt0061510,The Smugglers,Les Contrebandières,1968-12-11,1.6132,6.2,9,"[80, 35]",fr,0,0,76,Les Films Luc Moullet
+593448,tt0064127,The Cannon and the Nightingale,Το Κανόνι και τ' αηδόνι,1968-09-20,1.613,7.0,1,"[35, 18, 10752]",el,0,0,105,
+397576,tt2626372,Der Alte,Der Alte,1968-01-01,1.6124,0.0,0,[],de,0,0,12,
+1218187,,Island of Women,Wyspa kobiet,1968-01-01,1.6123,0.0,0,[99],pl,0,0,0,Wytwórnia Filmów Dokumentalnych
+137460,tt0062094,Panic in the City,Panic in the City,1968-10-01,1.6117,5.5,6,[53],en,0,0,97,
+233204,tt0063429,The Pink Jungle,The Pink Jungle,1968-10-16,1.6116,6.9,7,"[28, 12]",en,0,0,104,Cherokee Productions
+338086,tt0188068,Morire gratis,Morire gratis,1968-03-01,1.6111,8.333,3,"[18, 12]",it,0,0,87,Fedelfilm
+431555,tt0418322,White Christmas,White Christmas,1968-01-01,1.6108,5.7,3,[],de,0,0,4,Deutsche Film- und Fernsehakademie Berlin (DFFB)
+642576,tt0122776,The Vampire,Upiór,1968-02-11,1.6076,7.0,2,"[27, 10749, 10770]",pl,0,0,27,Zespół Filmowy Kadr
+173541,tt0063102,How to Save a Marriage and Ruin Your Life,How to Save a Marriage and Ruin Your Life,1968-01-17,1.6071,5.667,15,"[10749, 35]",en,0,0,102,Nob Hill Productions Inc.
+409972,tt0234497,Portrait: Orson Welles,Portrait d'Orson Welles,1968-06-01,1.6053,6.9,7,[99],fr,0,0,41,"Capricorne Production, Les Films du Prisme"
+18846,tt0063230,The Little Drummer Boy,The Little Drummer Boy,1968-12-19,1.6051,6.57,171,"[16, 18, 10751, 10770]",en,0,0,25,Rankin/Bass Productions
+1323241,,Truly Right,Truly Right,1968-01-01,1.6049,6.0,1,[],en,0,0,0,
+194804,tt0074195,Behind Locked Doors,Behind Locked Doors,1968-12-11,1.6049,2.8,5,[27],en,0,0,80,SHB Productions
+333781,tt0345197,Halil the Bandit,Eşkıya Halil,1968-01-02,1.6025,6.0,2,"[18, 12]",tr,0,0,42,"Sinema Film, Yıldız Film"
+3695,tt0063652,Stuntman,Stuntman,1968-12-31,1.6018,5.5,2,"[28, 35]",en,0,0,98,Marianne Productions
+525857,tt0135412,Apollo Goes on Holiday,Επιχείρηση Απόλλων,1968-02-28,1.6017,5.778,9,"[35, 10749, 10402]",el,0,0,88,"A.B. T.V. S, Th. Damaskinos & V. Michaelides"
+117494,tt0179920,The Killer Likes Candy,Un killer per sua maestà,1968-04-12,1.6006,5.25,4,"[28, 53]",en,0,0,85,"Critérion Film, Eichberg-Film, Franca Film"
+42632,tt0064689,Monterey Pop,Monterey Pop,1968-12-26,1.5999,7.3,96,"[10402, 99]",en,0,0,80,"John Phillips-Lou Adler, Leacock-Pennebaker"
+107900,tt0063831,The Jade Raksha,玉羅剎,1968-11-14,1.5988,6.818,11,"[28, 12]",cn,0,0,91,Shaw Brothers
+279276,tt0062753,Bora Bora,Bora Bora,1968-11-20,1.5985,4.385,13,[18],it,0,0,97,"Franco London Films, Arco Film, Finarco"
+107901,tt0452831,The Land of Many Perfumes,女兒國,1968-01-26,1.5983,6.0,3,"[14, 35, 12, 28, 10402]",zh,0,0,82,Shaw Brothers
+577891,tt0846023,Kulig,Kulig,1968-12-31,1.5981,0.0,0,"[10402, 35, 10770]",pl,0,0,28,Wytwórnia Filmów Dokumentalnych
+493086,tt0345435,İngiliz Kemal,İngiliz Kemal,1968-12-17,1.5959,8.0,2,"[12, 28]",tr,0,0,0,Arzu Film
+422516,tt0165450,Rowan & Martin at the Movies,Rowan & Martin at the Movies,1968-01-01,1.5955,4.5,2,"[99, 35]",en,0,0,11,Metro-Goldwyn-Mayer
+92705,tt0063660,Sweden: Heaven and Hell,"Svezia, inferno e paradiso",1968-09-04,1.5954,5.692,13,[36],it,0,0,90,"Caravel Film, AVCO Embassy Pictures, P.A.C."
+482878,tt7538034,Karjalaisen kulttuurin säilyminen,Karjalaisen kulttuurin säilyminen,1968-10-19,1.595,0.0,0,[99],fi,0,0,38,YLE
+522971,tt0294469,The Compromise,Het compromis,1968-11-14,1.5946,8.0,1,"[18, 10749]",nl,0,0,90,
+1268639,tt0273618,Funeral Games,Funeral Games,1968-08-26,1.5944,10.0,1,[],en,0,0,52,Yorkshire Television
+584748,,Querido Abraham,Querido Abraham,1968-01-01,1.5933,0.0,0,[35],es,0,0,24,EOC
+494257,tt0345529,Kral Kim,Kral Kim,1968-12-23,1.5919,7.0,1,"[12, 28, 80]",tr,0,0,0,Metin Film
+152393,tt0061662,The Fiction Makers,The Fiction Makers,1968-12-08,1.5917,7.2,11,"[80, 28]",en,0,0,100,
+90277,tt0218563,The Little Mermaid,Русалочка,1968-06-19,1.5912,7.149,37,"[16, 14, 10751]",ru,0,0,28,Soyuzmultfilm
+1759674,tt0290781,Muthu Chippi,முத்துச்சிப்பி,1968-09-06,1.5897,0.0,0,[18],ta,0,0,131,Mohan Productions
+449247,tt0314525,Por Exemplo Butantã,Por Exemplo Butantã,1968-03-27,1.5888,8.0,1,[18],pt,0,0,0,
+82460,tt0062768,Bye Bye Braverman,Bye Bye Braverman,1968-02-21,1.5875,6.7,11,"[35, 18]",en,0,0,94,Warner Bros.-Seven Arts
+765493,,Lune,Lune,1968-07-09,1.5874,0.0,0,[],it,0,0,23,
+66798,tt0061516,Coplan Saves His Skin,Coplan sauve sa peau,1968-07-13,1.5873,5.2,29,"[80, 28]",fr,0,0,110,"Comptoir Français du Film Production, Cinesecolo"
+68816,tt0063508,Will Our Heroes Be Able to Find Their Friend Who Has Mysteriously Disappeared in Africa?,Riusciranno i nostri eroi a ritrovare l'amico misteriosamente scomparso in Africa?,1968-12-19,1.5848,6.822,104,"[35, 12]",it,0,0,130,Documento Film
+289310,,Silence,Silence,1968-01-02,1.5835,0.0,0,[16],en,0,0,4,
+109821,tt0063277,El marino de los puños de oro,El marino de los puños de oro,1968-10-07,1.5835,5.667,6,[35],es,0,0,102,Coral Producciones Cinematográficas
+524175,,Western for the SDS,Western für den SDS,1968-02-03,1.5826,4.6,14,[],de,0,0,21,Deutsche Film- und Fernsehakademie Berlin (DFFB)
+44783,tt0296881,Symbiopsychotaxiplasm: Take One,Symbiopsychotaxiplasm: Take One,1968-10-28,1.5815,6.8,64,[99],en,0,0,75,Take One Productions
+102953,tt0062915,Twice a Judas,Due volte giuda,1968-08-30,1.581,5.881,21,[37],it,0,0,96,"Colt Produzioni Cinematografiche, Medusa Produzione, Balcázar"
+286674,tt0283362,The Griller,Der Griller,1968-02-18,1.5782,8.0,1,"[10402, 18, 80, 35]",de,0,0,87,"HR, BR"
+54281,tt0164983,Samaritan Zatoichi,座頭市喧嘩太鼓,1968-12-28,1.5771,6.807,44,"[12, 28, 18]",ja,0,0,84,Daiei Film
+201345,tt2351367,Sorbet '3',Sorbet '3',1968-01-05,1.5767,5.0,7,[],nl,0,0,4,Frans Zwartjes
+240334,tt0210576,BLABLABLÁ,Blablablá,1968-01-01,1.5753,6.846,13,[18],pt,0,0,26,Total Filmes
+442815,tt0061660,Fever Heat,Fever Heat,1968-05-15,1.5742,7.0,1,[18],en,0,0,109,"Paramount Pictures, Heartland Productions"
+1518472,,Dan Năzdrăvan,Dan Năzdrăvan,1968-01-01,1.574,0.0,0,[16],ro,0,0,0,Studioul Cinematografic Animafilm
+434058,tt0217455,The Eunuch,내시,1968-12-10,1.5731,7.3,3,"[18, 36]",ko,0,0,93,Shin Films
+1117652,tt14539228,"Farewell, Lebanon",وداعا يا لبنان,1968-09-09,1.572,0.0,0,[],ar,0,0,100,
+497799,tt0347754,Paydos,Paydos,1968-01-11,1.5718,10.0,1,[18],tr,0,0,0,Hisar Film
+96133,tt0063159,Vengeance,Joko invoca Dio... e muori,1968-04-19,1.5713,6.3,17,"[37, 18]",it,0,0,100,"Arlington International Pictures, Super International Pictures"
+871056,tt0202903,Women's Prison,秘録おんな牢,1968-01-27,1.5694,10.0,1,[],ja,0,0,75,Daiei Film
+1708106,tt0166790,The Shield and the Sword,Щит и меч,1968-08-19,1.5691,0.0,0,"[28, 12, 10752]",ru,0,0,0,"Mosfilm, DEFA-Studio für Spielfilme, Zespół Filmowy ""Start"""
+824462,tt0171428,The Barrel Organ,Katarynka,1968-04-13,1.5689,7.0,2,"[10770, 18]",pl,0,0,27,"Zespół Filmowy ""Rytm"""
+293005,tt1516064,Der Unbestechliche,Der Unbestechliche,1968-01-01,1.5688,0.0,0,[35],de,0,0,0,Bavaria Film
+18628,tt0061343,Very Happy Alexander,Alexandre le bienheureux,1968-02-09,1.5674,6.867,169,[35],fr,0,0,100,"Madeleine Films, Gaumont, CAPAC, Les Films de la Colombe, Les Productions de la Guéville"
+4534,tt0061877,"Kill, Panther, Kill!",Kommissar X - Drei blaue Panther,1968-03-30,1.5653,6.833,6,[80],de,0,0,89,"PEA, Parnass Film, I.P.S., Bosna Film"
+615820,,Cheers,Prost,1968-06-12,1.5644,0.0,0,[],xx,0,0,3,
+423350,tt0293233,Hishakaku and Kiratsune: A Tale of Two Yakuza,人生劇場 飛車角と吉良常,1968-10-25,1.5629,7.0,3,[80],ja,0,0,109,Toei Company
+297706,tt1798136,David Perry,David Perry,1968-01-01,1.5621,0.0,0,[],en,0,0,4,
+3024,tt0062908,The Strange Case of Dr. Jekyll and Mr. Hyde,The Strange Case of Dr. Jekyll and Mr. Hyde,1968-01-07,1.5619,6.667,18,"[53, 10770, 27]",en,900000,0,120,"Dan Curtis Productions, CBC"
+233349,tt0294917,White Pleasure,白い快感,1968-06-01,1.5616,3.667,3,[],ja,0,0,66,"World Film Company, Ltd."
+1675023,tt8694444,Fenegyerekek,Fenegyerekek,1968-04-11,1.5596,0.0,0,[],hu,0,0,0,
+81315,tt0064570,The Doll,Lalka,1968-11-07,1.5595,6.42,24,"[18, 10749, 36]",pl,0,0,152,"Zespół Filmowy ""Kamera"""
+85847,tt0063467,Prudence and the Pill,Prudence and the Pill,1968-05-23,1.5585,5.7,16,"[35, 10749]",en,0,0,92,20th Century Fox
+386217,tt0864931,Exclamation Mark,Wykrzyknik,1968-06-01,1.5577,5.0,3,[16],pl,0,0,5,Se-Ma-For
+73741,tt0062779,Caprice Italian Style,Capriccio all'italiana,1968-04-13,1.5561,6.13,46,[35],it,0,0,79,DDL Cinematografica
+55317,tt0063395,Don't Take God's Children for Wild Geese,Faut pas prendre les enfants du bon Dieu pour des canards sauvages,1968-09-06,1.5557,5.921,57,"[35, 80]",fr,0,0,85,Gaumont International
+341763,tt0139492,A Miracle in the Town,נס בעיירה,1968-01-01,1.5554,6.0,2,"[10751, 10402]",he,0,0,90,
+1642424,,Super Swordsman,Super Swordsman,1968-08-21,1.555,0.0,0,[],zh,0,0,90,
+92798,tt0062917,Duffy,Duffy,1968-09-16,1.5544,6.2,14,"[80, 35]",en,0,0,101,Columbia Pictures
+1090137,tt0293556,Riccardo,ریکاردو,1968-01-01,1.554,9.0,1,[35],fa,0,0,0,"Asretalaei Studio, Asre Talaie"
+919757,tt0062143,Poradnik matrymonialny,Poradnik matrymonialny,1968-03-26,1.5534,3.75,4,[35],pl,0,0,70,"Zespół Filmowy ""Studio"""
+637724,tt0382108,I Am Burning!,Ja gorę!,1968-01-21,1.5532,7.875,4,"[35, 10770, 14]",pl,0,0,27,"Zespół Filmowy ""Studio"""
+121052,tt0062732,The Birthday Party,The Birthday Party,1968-12-09,1.553,6.452,21,"[18, 35, 53]",en,0,0,123,Palomar Pictures International
+1215464,tt0283355,La gelure,La gelure,1968-06-06,1.5525,10.0,1,[],fr,0,0,0,
+270088,tt36163172,Iruya,Iruya,1968-08-08,1.5514,0.0,0,[],es,0,0,19,
+482512,tt0345507,The Clerk,Katip,1968-10-21,1.5512,10.0,2,"[18, 35, 36]",tr,0,0,76,Hisar Film
+105583,tt0196499,"Diaries, Notes, and Sketches","Diaries, Notes, and Sketches",1968-03-01,1.551,7.3,32,[99],en,0,0,180,
+262355,tt0155255,Thamarai Nenjam,தாமரை நெஞ்சம்,1968-05-31,1.5498,7.0,1,"[10749, 18, 10751, 35]",ta,0,0,143,Ayya Films
+537659,tt0063473,Punahilkka,Punahilkka,1968-11-01,1.5482,6.5,4,[18],fi,0,0,79,"FJ-Filmi, Jörn Donner Productions"
+333030,tt0064181,Mission: Africa,Mission: Africa,1968-01-01,1.548,10.0,1,[10752],en,0,0,91,
+1675019,,A mafla,A mafla,1968-01-01,1.5459,0.0,0,"[10770, 18]",hu,0,0,0,Magyar Televízió
+1217417,tt0345475,Kafkas Kartalı,Kafkas Kartalı,1968-01-01,1.5449,7.0,1,[],tr,0,0,0,And Film
+5518,tt0062973,"Finders Keepers, Lovers Weepers!","Finders Keepers, Lovers Weepers!",1968-05-08,1.544,5.143,28,"[80, 18, 35]",en,0,0,71,Eve Productions
+186738,tt0144782,The Red Light Bandit,O Bandido da Luz Vermelha,1968-12-02,1.5433,7.65,70,"[53, 80]",pt,0,0,92,Urano Filmes
+305183,,Grenzen,Grenzen,1968-01-01,1.542,0.0,0,[],en,0,0,15,
+317052,tt0063805,The Wicked Dreams of Paula Schultz,The Wicked Dreams of Paula Schultz,1968-01-03,1.5413,3.857,7,[35],en,0,0,113,Edward small Production
+42557,tt0144667,The SuperVips,"Vip, mio fratello superuomo",1968-10-31,1.5395,7.424,46,"[16, 35]",it,0,0,80,Cineriz
+2389,tt0174227,Sous le signe de Monte-Cristo,Sous le signe de Monte-Cristo,1968-12-11,1.5372,6.8,13,"[12, 36]",fr,0,0,100,P.A.C.
+266229,tt0144187,The Eve of Ivan Kupalo,Вечір на Івана Купала,1968-12-25,1.5368,7.0,21,"[18, 14, 9648]",uk,0,0,71,Dovzhenko Film Studios
+1375283,tt1106804,The Chicken Stealers,Kokošari,1968-01-29,1.5365,0.0,0,"[10770, 10752]",sh,0,0,76,Televizija Zagreb
+1145274,tt0447240,Küçük Hanımefendi,Küçük Hanımefendi,1968-12-30,1.5353,6.667,3,"[35, 10749]",tr,0,0,0,
+117507,tt0062862,Daring Game,Daring Game,1968-03-19,1.5351,6.5,2,[18],en,0,0,100,Paramount Pictures
+791639,tt13322494,The Hunt,Vânătoarea,1968-01-01,1.5347,6.0,1,"[53, 18]",ro,0,0,11,"Universitatea Nationala de Arta Teatrala si Cinematografica ""I.L. Caragiale"""
+77304,tt0756316,Junior and Karlson,Малыш и Карлсон,1968-10-09,1.5347,6.959,110,"[12, 16, 10751]",ru,0,0,18,Soyuzmultfilm
+1135929,,"Early on Sunday, I Dug a Potion",У неділю рано зілля копала,1968-01-01,1.5329,0.0,0,"[10770, 18, 10749]",uk,0,0,0,Ukrtelefilm
+1641969,tt0345772,Parmaksız Salih,Parmaksız Salih,1968-01-01,1.5328,10.0,1,"[18, 10751]",tr,0,0,68,"And Film, Erman Film"
+295426,tt0063711,Tragödie auf der Jagd,Tragödie auf der Jagd,1968-05-27,1.5322,10.0,1,[18],de,0,0,0,WDR
+422636,tt5556776,Vernal Equinox,Vernal Equinox,1968-10-24,1.5298,0.0,0,[],en,0,0,30,
+71921,tt0063063,Here We Go Round the Mulberry Bush,Here We Go Round the Mulberry Bush,1968-01-22,1.5297,5.8,20,[35],en,0,0,96,Giant Film Production
+282299,tt0380490,Das Käthchen von Heilbronn,Das Käthchen von Heilbronn,1968-05-11,1.5282,9.0,1,[36],de,0,0,0,ZDF
+187048,tt0062764,Buckskin,Buckskin,1968-05-01,1.5275,5.55,10,[37],en,0,0,97,Paramount Pictures
+18567,tt0063304,Magic in Town,Min søsters børn vælter byen,1968-10-11,1.5256,6.25,8,"[10751, 35]",da,0,0,95,Saga Studio
+1260014,tt9821956,Mackintosh,Mackintosh,1968-01-01,1.5253,7.0,1,[99],en,0,0,34,"Films of Scotland Committee, The Scottish Arts Council"
+145377,tt0063548,Sartana Does Not Forgive,Sonora,1968-10-25,1.5253,6.4,8,[37],es,0,0,92,"Balcázar, Fida Cinematografica"
+179029,tt0445508,Summer Heat,狂戀時,1968-08-31,1.5252,9.0,0,"[18, 10749]",zh,0,0,91,Shaw Brothers
+118872,tt0063654,The Subject Was Roses,The Subject Was Roses,1968-10-13,1.5252,6.091,22,[18],en,0,0,107,Metro-Goldwyn-Mayer
+274845,tt0307509,Still A Brother: Inside the Negro Middle Class,Still A Brother: Inside the Negro Middle Class,1968-01-02,1.5243,7.0,1,[99],en,0,0,90,
+1542344,tt1114649,Eveline,Eveline,1968-06-03,1.5229,0.0,0,[],en,0,0,30,
+1179248,,Total,Total,1968-01-01,1.5229,0.0,0,[],xx,0,0,33,
+550924,,"Red, White, and Zero","Red, White, and Zero",1968-01-30,1.5229,5.0,1,"[35, 10402, 18]",en,0,0,98,"Holly Films, Woodfall Film Productions"
+258131,tt0063361,Nobody's Perfect,Nobody's Perfect,1968-01-12,1.5218,6.333,3,"[35, 10752]",en,0,0,103,
+639956,,Dart 68',Dart 68',1968-01-01,1.5207,0.0,0,[],sv,0,0,6,Svenska Filminstitutet
+1312205,,Tardigrada,Niesporczaki,1968-01-01,1.5203,0.0,0,[99],pl,0,0,11,WFO Film Studio
+288563,tt1496475,The Last Day of Hsianyang,血城,1968-01-01,1.5201,0.0,0,[],zh,0,0,99,
+670690,tt37232000,Foundling-Bird,Fundevogel,1968-01-01,1.5198,0.0,0,"[18, 99]",de,0,0,22,Hochschule für Gestaltung Ulm
+291434,tt0061698,Gavotte,Gavotte,1968-06-01,1.5195,6.3,6,"[35, 18]",fr,0,0,11,Pantaléon Films
+481268,tt1225845,Der Nachruf,Der Nachruf,1968-08-12,1.5194,0.0,0,[18],de,0,0,0,
+768730,tt0130911,"Now You See It, Now You Don't","Now You See It, Now You Don't",1968-11-11,1.5186,7.0,1,"[35, 80, 10770]",en,0,0,96,Universal Television
+135337,tt0062981,The Girls,Flickorna,1968-09-16,1.5182,6.0,33,"[18, 35]",sv,0,0,100,Sandrews
+641372,tt0443192,Pockpicket - Recollections of a Helsinki Bourgeois Youth,Pockpicket eli katkelmia helsinkiläisen porvarisnuoren elämästä,1968-01-29,1.5176,7.0,2,"[35, 18]",fi,0,0,17,Maisala & Co.
+22937,tt0062782,Carry On Up the Khyber,Carry On Up the Khyber,1968-02-12,1.5171,6.4,93,"[12, 35]",en,0,0,88,"Peter Rogers Productions, The Rank Organisation"
+223734,tt0159577,Morning,Morning,1968-01-01,1.5165,10.0,1,[],en,0,0,5,
+256170,tt0063475,Perils of Problemina,Putiferio va alla guerra,1968-01-02,1.5156,6.2,4,[16],it,0,0,91,"Gamma Film, Rizzoli Film, Saba Cinematografica"
+290909,tt0062888,Diamonds for Breakfast,Diamonds for Breakfast,1968-12-01,1.5151,6.2,8,"[35, 80]",en,0,0,102,"ABC Pictures, Bridge Films, Paramount Pictures"
+4569,tt0063704,Jerry Cotton: Death in the Red Jaguar,Jerry Cotton - Der Tod im roten Jaguar,1968-08-14,1.5149,6.05,10,[80],de,0,0,91,"Cinematografica Associati, Allianz Filmproduktion, Constantin Film"
+377035,tt0163746,"Messages, Messages","Messages, Messages",1968-02-27,1.5142,6.833,6,[14],en,0,0,24,
+1436311,tt30477934,Snemanden,Snemanden,1968-02-18,1.5138,0.0,0,[],da,0,0,0,Svend Aage Lorentz
+744196,tt0490975,Himmel hoch,Himmel hoch,1968-11-26,1.5138,4.667,3,[],de,0,0,10,
+3483,tt0062741,The Blood of Fu Manchu,The Blood of Fu Manchu,1968-08-23,1.5138,4.4,37,"[12, 80]",en,0,0,92,"Ada Films, Udastex Films, Towers of London Productions, Commonwealth United Entertainment, Terra-Filmkunst, Taurus Film, Constantin Film"
+1323795,,Language Lesson,Nyelvlecke,1968-01-01,1.5125,0.0,0,[16],hu,0,0,8,
+765248,,Abirbhab,Abirbhab,1968-04-12,1.5119,0.0,0,[],en,0,0,117,
+577849,tt0255706,Yakshi,യക്ഷി,1968-08-30,1.5103,7.0,2,"[27, 53]",ml,0,0,140,Manjilas
+125784,tt0062951,The Face of Eve,The Face of Eve,1968-07-19,1.51,4.2,5,"[12, 53]",en,0,0,97,"Hispamer Films, Ada Films, Harold Goldman Associates"
+73740,tt0063479,Johnny Hamlet,Quella sporca storia nel west,1968-03-22,1.5098,6.458,24,[37],it,0,0,91,"Daiano Film, Leone Film"
+190215,tt0147855,Aashirwad,Aashirwad,1968-06-18,1.5091,8.25,4,"[18, 10751]",hi,0,0,146,Film Enterprises
+27701,tt0061806,Castle of the Creeping Flesh,Im Schloß der blutigen Begierde,1968-07-25,1.5089,4.462,13,[27],de,0,0,85,Aquila Film Enterprises
+987996,,Portrét,Portrét,1968-06-03,1.5081,0.0,0,[],cs,0,0,0,Československá televize Ostrava
+169946,tt0062099,OSS 117 Murder for Sale,Niente rose per OSS 117,1968-07-27,1.5081,5.714,21,"[28, 80]",it,0,0,105,"Da.Ma. Cinematografica, P.A.C."
+11389,tt0063386,The Olsen Gang,Olsen-banden,1968-10-11,1.5065,7.0,63,"[10751, 35, 80]",da,145076,0,80,Nordisk Film Denmark
+593410,tt8946530,Chemical Architecture,Chemical Architecture,1968-12-31,1.506,0.0,0,[],en,0,0,3,
+36530,tt0063790,Voyage to the Planet of Prehistoric Women,Voyage to the Planet of Prehistoric Women,1968-10-01,1.5039,3.2,55,"[12, 878]",en,0,0,80,"Roger Corman Productions, The Filmgroup"
+11043,tt0063849,Zum Teufel mit der Penne,Zum Teufel mit der Penne,1968-12-11,1.5009,5.5,20,[35],de,0,0,99,"Terra-Filmkunst, Rialto Film"
+358818,tt0061503,1001 Ways to Love,Comment les séduire,1968-04-26,1.5002,6.0,4,[18],fr,0,0,80,Les Films d'Octobre
+472479,tt0062142,Pop' game,Pop' game,1968-02-01,1.4996,8.0,2,[18],fr,0,0,90,Neyrac Films
+258049,tt0145528,Mother Earth,Ama Lur,1968-10-10,1.4988,7.0,3,[99],eu,0,0,104,Frontera Films Irun
+842028,tt0063672,Tarzan and the Four O'Clock Army,Tarzan and the Four O'Clock Army,1968-03-01,1.4981,7.0,1,"[12, 28]",en,0,0,88,Banner Productions
+263677,tt0250683,Ragasiya Police 115,ரகசிய போலீஸ் 115,1968-01-11,1.4976,7.0,2,[18],ta,0,0,143,Padmini Pictures
+121313,tt0155678,Don Chisciotte e Sancio Panza,Don Chisciotte e Sancio Panza,1968-08-24,1.4961,6.5,14,[35],it,0,0,101,Claudia Cinematografica
+402060,tt0214196,Thulabharam,തുലാഭാരം,1968-01-04,1.4951,8.0,1,[18],ml,0,0,152,Supriya Pictures
+1495998,tt0294905,Five Gents and Karate Grandpa,社長繁盛記,1968-01-14,1.4949,9.0,1,"[35, 18]",ja,0,0,87,TOHO
+84945,tt0131985,Brand of Shame,Brand of Shame,1968-07-19,1.4948,3.583,12,[37],en,0,0,73,Avis Film
+203763,tt0062676,Arizona Bushwhackers,Arizona Bushwhackers,1968-03-01,1.4946,4.333,6,[37],en,0,0,87,"A.C. Lyles Productions, Paramount Pictures"
+86472,tt0065997,A Long Ride from Hell,Vivo per la tua morte,1968-04-05,1.4942,5.3,13,"[28, 37]",it,0,0,95,B.R.C. Produzione Film
+485161,tt0219359,The Funeral Racket,とむらい師たち,1968-11-04,1.4941,7.0,1,[18],ja,0,0,89,Daiei Film
+273235,tt0063858,Summer,L'Été,1968-11-30,1.4934,7.5,14,[18],fr,0,0,66,
+1248869,tt3531998,The Cinema,A Mozi,1968-01-01,1.4933,0.0,0,[16],hu,0,0,2,
+572872,tt4687092,Puķu Ansis,Puķu Ansis,1968-01-15,1.4931,7.0,1,"[16, 10751]",lv,0,0,9,Rīgas kinostudija
+1216924,,Sears Sox,Sears Sox,1968-01-01,1.4929,0.0,0,[],en,0,0,4,
+522969,tt0150442,A Matrimony,Eine Ehe,1968-10-29,1.4923,7.5,2,[18],de,0,0,109,
+364110,tt0211256,Billabong,Billabong,1968-09-19,1.4923,7.0,2,[],en,0,0,9,
+1238720,tt33044417,Strip Strip,Strip Strip,1968-09-01,1.4907,0.0,0,[],en,0,0,4,Bizarre Productions
+268537,tt0310606,Alaska,Alaska,1968-11-12,1.4901,8.0,6,[],de,0,0,18,
+24563,tt0060672,Mars Needs Women,Mars Needs Women,1968-08-24,1.4884,3.909,22,"[878, 10770]",en,0,0,83,Azalea Pictures
+45486,tt0090647,Anna,Anna,1968-04-18,1.4879,5.8,25,"[10749, 10402, 35, 10770]",fr,0,0,87,ORTF
+162389,tt0063318,Moment,Moment,1968-01-01,1.4871,6.333,3,[99],en,0,0,13,
+80614,tt0062401,Tuset Street,Tuset Street,1968-09-16,1.4848,4.5,2,"[18, 10402]",es,0,0,92,Proesa
+928814,tt0201803,The Two Bodyguards,二匹の用心棒,1968-08-24,1.4836,8.0,1,"[28, 18]",ja,0,0,88,Daiei Film
+532957,tt0175106,Wake Mukhin Up!,Разбудите Мухина!,1968-10-21,1.4829,6.778,9,"[18, 35, 14]",ru,0,0,79,Gorky Film Studios
+196182,tt0061354,Andrea,Andrea - Wie ein Blatt auf nackter Haut,1968-10-24,1.4826,3.6,5,[18],de,0,0,90,"HIFI Stereo 70, Metrostar"
+249586,tt0347307,The Stone Cross,Камінний хрест,1968-03-07,1.4823,6.5,12,"[18, 36]",uk,0,0,76,Dovzhenko Film Studios
+255262,tt0063124,"If He Hollers, Let Him Go!","If He Hollers, Let Him Go!",1968-10-08,1.482,5.6,9,"[80, 18]",en,0,0,106,"Cinerama Productions, Cinerama Releasing Corporation"
+75947,tt0062792,Charlie Bubbles,Charlie Bubbles,1968-02-11,1.4817,6.6,20,"[35, 18]",en,0,0,89,"Memorial Enterprises, Universal Pictures"
+1061563,,B-29,B-29,1968-01-01,1.4805,0.0,0,[],en,0,0,0,
+1592793,,Lasery,Lasery,1968-01-01,1.48,0.0,0,[99],pl,0,0,0,WFO Film Studio
+295146,tt0064157,Bloody Che Contra,El ''Che'' Guevara,1968-01-01,1.4794,7.813,8,[36],en,0,0,88,Inducine
+119115,tt0063065,Red Peony Gambler: Gambler's Obligation,緋牡丹博徒 一宿一飯,1968-11-22,1.4789,7.2,10,"[18, 80]",ja,0,0,95,Toei Company
+330765,tt0294863,When the Dates Ripen,Quand mûrissent les dattes?,1968-01-02,1.4787,9.0,1,[],en,0,0,0,
+286302,tt2575420,Rohfilm,Rohfilm,1968-01-02,1.4783,5.9,7,[18],de,0,0,20,
+1173812,tt0345842,Raka,Raka,1968-07-12,1.478,8.0,1,[],af,0,0,0,Sven Persson Films
+478082,tt1436361,Der Heiratsgegner,Der Heiratsgegner,1968-06-28,1.478,0.0,0,[35],de,0,0,0,
+935729,,Botafogo,Botafogo,1968-01-01,1.4778,0.0,0,"[10751, 14, 10402]",sk,0,0,0,Československá televízia Bratislava
+576991,tt0312711,Desire,갈망,1968-03-20,1.4744,10.0,1,[18],ko,0,0,0,Shin Films
+341330,tt1458756,Madame Sans-Gêne - Die schöne Wäscherin,Madame Sans-Gêne - Die schöne Wäscherin,1968-09-11,1.4734,0.0,0,[35],de,0,0,0,
+987402,tt0203042,Hotsprings Holiday,Onsen gerira dai shogeki,1968-02-14,1.47,10.0,1,[28],ja,0,0,90,Shochiku
+271710,tt0063843,Zita,Tante Zita,1968-01-12,1.4685,5.05,10,[18],fr,0,0,105,Société Nouvelle de Cinématographie
+258656,tt0063609,The Sixth Side of the Pentagon,La Sixième Face du Pentagone,1968-08-26,1.4672,6.813,16,"[99, 36]",fr,0,0,28,"Societe pour le Lancement des Oeuvres Nouvelles (SLON), France Opera Film, Les Films de la Pléiade"
+813299,,Jangleflex,Jangleflex,1968-01-01,1.4624,0.0,0,[],en,0,0,9,
+110823,tt0064329,A Fine Pair,Ruba al prossimo tuo,1968-09-27,1.4612,4.5,6,"[12, 35, 80, 10749]",it,0,0,108,Vides Cinematografica
+54575,tt0063185,The Killing of Sister George,The Killing of Sister George,1968-09-01,1.4583,6.2,64,"[35, 18]",en,0,0,138,"The Associates & Aldrich Company, Palomar Pictures International, Cinerama Releasing Corporation"
+890827,tt0399817,"People, Let's Assemble",Únete Pueblo,1968-10-02,1.4568,7.0,1,[99],es,0,0,20,Consejo Nacional de Huelga (CNH)
+1868,tt0062686,Ankle Bone,L'Astragale,1968-12-19,1.4567,4.933,15,"[80, 18]",fr,0,0,103,"Les Films de la Pléiade, CCC Filmkunst"
+144737,tt0162244,May God Forgive You... But I Won't,Chiedi perdono a Dio... non a me,1968-08-13,1.4566,6.308,13,[37],it,0,0,88,Cio Film
+77158,tt0061345,All the Sins of Sodom,All the Sins of Sodom,1968-06-17,1.4558,5.636,22,[18],en,0,0,88,
+811166,,Osaín,Osaín,1968-01-01,1.455,0.0,0,[16],en,0,0,11,ICAIC
+721142,tt0063635,Split Second to an Epitaph,Split Second to an Epitaph,1968-09-26,1.4547,9.0,1,"[80, 18, 10770]",en,0,0,120,"Harbour Productions, Universal Television"
+79254,tt0060515,The Man in the Buick,L'Homme à la Buick,1968-01-12,1.4542,6.4,20,"[35, 80, 10749]",fr,0,0,93,Gafer
+1066576,tt0290670,Intimate Report,Intim-Report,1968-05-01,1.4533,9.0,1,[99],de,0,0,82,Hermes Synchron
+531000,tt0983911,Satisfaction,Satisfaction,1968-01-01,1.2989,9.5,1,[18],de,0,0,10,"Viennese Actionism, Institute for Direct Art"
+233323,tt0292998,In Labour,分娩　異色性風俗史,1968-12-01,1.4526,9.0,1,[],ja,0,0,73,Youth Art Film Association
+148827,tt0063539,San Francisco,San Francisco,1968-12-31,1.4526,5.267,15,[],en,0,0,15,
+309983,tt0126691,Tamara,Tamara,1968-01-26,1.4521,8.0,1,[80],de,0,0,95,Modern Art Film
+1538479,,Víctor Millán,Víctor Millán,1968-01-01,1.5237,0.0,0,[99],es,0,0,25,
+480117,tt0063104,Countess Cosel,Hrabina Cosel,1968-09-06,1.4513,7.0,5,"[36, 10749]",pl,0,0,140,"Zespół Filmowy ""Iluzjon"""
+847334,tt0817509,Mitzi,Mitzi,1968-10-14,1.4502,0.0,0,"[10402, 35]",en,0,0,54,"Green Isle Enterprises, NBC Studios"
+395942,tt1013665,"Good Night, Dear","Nat, skat",1968-05-11,1.4501,5.0,14,[80],en,0,0,2,
+1232035,,Still Life,Still Life,1968-01-01,1.449,0.0,0,[],en,0,0,12,
+747375,tt0270643,Shogun,Shogun,1968-01-01,1.4477,9.5,2,[18],nl,0,0,18,
+1214536,,Was tun?,Was tun?,1968-01-01,1.4469,0.0,0,[99],de,0,0,37,Hochschule für Gestaltung Ulm
+483867,tt0060670,Il marito è mio e l'ammazzo quando mi pare,Il marito è mio e l'ammazzo quando mi pare,1968-02-08,1.4467,7.5,2,[35],it,0,0,98,Clesi Cinematografica
+147249,tt0142001,The Year of the Sex Olympics,The Year of the Sex Olympics,1968-07-29,1.446,5.2,5,"[18, 878, 10770]",en,0,0,105,BBC
+145381,tt0062403,Go For Broke,Tutto per tutto,1968-03-27,1.4456,6.875,4,[37],it,0,0,88,"PEA, Estela Films"
+265667,tt0181773,Before the Truth,Pre istine,1968-01-01,1.4444,6.4,7,[18],sh,0,0,78,"Kino Klub Beograd, Zeta Film"
+127839,tt0062503,Work Is a 4-Letter Word,Work Is a 4-Letter Word,1968-09-15,1.4443,6.0,2,[35],en,0,0,93,
+144597,tt0209942,Black Panthers,Black Panthers,1968-12-01,1.4437,7.1,101,[99],fr,0,0,28,Ciné-Tamaris
+987704,,Hotel Majestic,Hotel Majestic,1968-04-08,1.4436,0.0,0,"[80, 9648]",cs,0,0,0,Československá televize Ostrava
+1460312,tt0347619,Restless,Непоседы,1968-06-17,1.4391,8.0,1,"[35, 10751]",ru,0,0,67,Dovzhenko Film Studios
+210173,tt0381269,If There Weren't Any Blacks You'd Have to Invent Them,If There Weren't Any Blacks You'd Have to Invent Them,1968-08-03,1.4388,9.0,1,[18],en,0,0,55,LWT
+598785,tt0217988,Alevli Yıllar,Alevli Yıllar,1968-04-02,1.4386,10.0,1,[],tr,0,0,0,
+4572,tt0062919,Jerry Cotton: Death and Diamonds,Jerry Cotton - Dynamit in grüner Seide,1968-02-23,1.4377,8.0,4,[80],de,0,0,91,"Cinematografica Associati, Allianz Filmproduktion, Constantin Film"
+125601,tt2210497,"Birds, One","Birds, One",1968-01-01,1.4372,5.3,6,[],nl,0,0,4,
+1311051,,"The President, April 1968","The President, April 1968",1968-04-01,1.4363,0.0,0,[99],en,0,0,46,Naval Photographic Center
+144734,tt0062736,Black Jack,Black Jack - Un uomo per 5 vendette,1968-10-24,1.4354,6.364,11,[37],it,0,0,99,"Ronbi International Films, Cinematografica Mercedes"
+1420665,tt0452245,Gear Wheel,Hammasratas,1968-01-01,1.4347,8.0,1,[16],et,0,0,10,Tallinnfilm
+117499,tt0062681,Asfalttilampaat,Asfalttilampaat,1968-12-19,1.4345,5.8,10,"[18, 10749]",fi,0,0,78,FJ-Filmi
+1011834,tt0158652,Heerer Prajapati,Heerer Prajapati,1968-08-01,1.4344,8.0,1,[18],bn,0,0,77,
+158068,tt0063822,Admiral Yamamoto,連合艦隊司令長官 山本五十六,1968-08-14,1.4316,8.5,9,"[10752, 18]",ja,0,0,130,TOHO
+322323,tt0264144,Veeranjaneya,వీరాంజనేయ,1968-04-05,1.4313,8.0,1,[18],te,0,0,0,
+826853,tt0452124,Fips the Monkey,Ahvipoeg Fips,1968-06-07,1.4309,7.0,1,[16],et,0,0,9,Tallinnfilm
+25361,tt0063694,Thunderbird 6,Thunderbird 6,1968-08-03,1.4305,5.967,46,"[12, 10751, 878, 16]",en,0,0,89,"Century 21 Productions, Associated Television"
+962404,,Boga Sisters,Surorile Boga,1968-02-01,1.4304,0.0,0,[18],ro,0,0,111,TVR
+321195,tt0062970,Filmmaker,Filmmaker,1968-12-01,1.4291,7.313,8,[99],en,12,0,32,"Lucasfilm Ltd., American Zoetrope"
+1425818,tt1119931,Gareth,Gareth,1968-12-15,1.4279,0.0,0,"[18, 10770]",en,0,0,51,LWT
+1655966,,Paristan,Paristan,1968-09-20,1.4271,0.0,0,"[9648, 14]",ur,0,0,146,
+233346,tt0255277,Female Body Quicksand,女体の泥沼,1968-07-30,1.4271,9.0,1,[],ja,0,0,69,Okura Pictures
+1212692,,Die Wichtelmänner,Die Wichtelmänner,1968-01-01,1.4264,0.0,0,"[16, 14]",de,0,0,15,"Institut für Film und Bild in Wissenschaft und Unterricht, Gebrüder Diehl-Filmproduktion"
+690797,,Pursued,Pursued,1968-01-01,1.4263,0.0,0,[27],en,0,0,10,
+186629,tt0063464,The Prophet,Il Profeta,1968-02-15,1.426,5.405,21,[35],it,0,0,93,Fair Film
+1302123,tt0062670,Anjaam,Anjaam,1968-01-01,1.4259,9.0,1,"[28, 12, 18]",hi,0,0,133,Sargam Chitra
+368741,tt1394181,Ein Bürger von Calais,Ein Bürger von Calais,1968-04-11,1.4256,0.0,0,[18],de,0,0,0,
+202485,tt0062357,Hell in Normandy,Testa di sbarco per otto implacabili,1968-08-13,1.4252,5.045,11,"[18, 10770, 10752]",it,0,0,90,"Rhodes Internacional, Alcinter, S.P.A."
+65902,tt0154509,Franciscan of Bourges,Le Franciscain de Bourges,1968-04-29,1.4249,6.393,14,"[35, 18]",fr,0,0,108,"S.O.P.A.C., Société Nouvelle des Établissements Gaumont (SNEG)"
+12796,tt0063570,Sebastian,Sebastian,1968-01-24,1.4247,6.4,13,"[18, 10749, 35]",en,0,0,100,"Paramount Pictures, Paramount British Pictures"
+1753685,tt0250206,Amma,ಅಮ್ಮ,1968-09-17,1.4245,0.0,0,[18],kn,0,0,182,Padmini Pictures
+927181,tt0284365,Of Mice and Men,Of Mice and Men,1968-01-31,1.4245,9.0,2,"[18, 10770]",en,0,0,120,"Talent Associates, ABC"
+603428,tt0864828,Madina-Boe,Madina-Boe,1968-11-01,1.4245,0.0,0,[99],en,0,0,40,
+1092168,tt0155531,The Golden Sparrow,Bangaru Pichika,1968-09-14,1.4224,9.0,1,"[35, 18]",te,0,0,118,Sri Ganesh Pictures
+78457,tt0192534,Rocky Road to Dublin,Rocky Road to Dublin,1968-09-30,1.4209,7.0,7,[99],en,0,0,67,
+262107,,Professor Öveges - My favorite experiments,Öveges professzor - Legkedvesebb kísérleteim,1968-01-01,1.4202,0.0,0,[99],hu,0,0,71,
+512402,,SKMP2,SKMP2,1968-12-21,1.4199,0.0,0,[],it,0,0,30,
+170347,tt0062183,Red and Blue,Red and Blue,1968-08-08,1.4199,7.5,2,[10402],en,0,0,36,"Holly Films, EMC Films"
+91268,tt0066451,This Man Can't Die,I lunghi giorni dell'odio,1968-04-05,1.4199,4.8,15,"[37, 80]",it,0,0,90,Mercurio Film
+508322,tt1475407,Sabina Englender,Sabina Englender,1968-09-04,1.4193,0.0,0,[18],de,0,0,0,
+352225,tt0062866,Dayton's Devils,Dayton's Devils,1968-10-01,1.419,4.0,2,[80],en,0,0,103,Madison Productions Inc.
+1433971,tt1528767,Katzenschule,Katzenschule,1968-04-26,1.4183,0.0,0,[16],de,0,0,13,DEFA-Studio für Trickfilme
+79969,tt0063306,The Mini-Skirt Mob,The Mini-Skirt Mob,1968-05-23,1.4178,4.75,8,"[28, 53]",en,0,0,86,American International Pictures
+268643,tt0056380,Profesor Zazul,Profesor Zazul,1968-08-27,1.4175,6.857,7,"[10770, 878]",pl,0,0,22,Se-Ma-For
+137207,tt2238893,Puthisen and Lady Kong Rey,ពុទិសែន នាងកង្រី,1968-01-01,1.4159,5.2,2,"[14, 27]",km,0,0,100,Runteas Pich
+283115,tt0067694,The Russians Are Coming,Die Russen kommen,1968-02-02,1.4153,5.722,9,"[18, 10752]",de,0,0,92,DEFA-Studio für Spielfilme
+262846,tt0062033,Negresco,Negresco - Eine tödliche Affäre,1968-08-22,1.4153,4.875,8,"[10749, 80, 18]",de,0,0,95,FIOR Film GmbH
+155455,tt0063338,Negatives,Negatives,1968-09-05,1.4146,6.1,9,[18],en,0,0,98,
+615814,,"Snip, Snip",Schnippschnapp,1968-07-05,1.4145,0.0,0,[],de,0,0,2,
+835449,tt0431485,Zehirli Hayat,Zehirli Hayat,1968-01-08,1.414,10.0,1,"[18, 12]",tr,0,0,0,"Erler Film, Acar Film"
+400639,tt1777001,The New Cinema,The New Cinema,1968-01-01,1.4132,0.0,0,"[10770, 99]",en,0,0,26,P&P Production
+280453,tt0062253,Criminal Affair,7 uomini e un cervello,1968-10-17,1.4131,5.333,3,[35],it,0,0,106,"Chiara Film Internazionali, Lam Pie Film"
+1754443,,Sìng-lī-tsiá,勝利者,1968-10-29,1.4127,0.0,0,[],zh,0,0,0,
+1738818,tt0294801,Hot Vacation,お熱い休暇,1968-12-07,1.4118,0.0,0,"[28, 35]",ja,0,0,81,"TOHO, Tokyo Eiga"
+89681,tt0063084,The Hour of the Furnaces,La hora de los hornos,1968-09-30,1.4118,6.9,32,[99],es,0,0,260,Grupo Cine Liberación
+163445,tt0064906,The Day the Hot Line Got Hot,Le rouble à deux faces,1968-01-01,1.4115,5.5,4,[35],fr,0,0,96,"Intercontinental Productions, Balcázar"
+584082,tt6924220,Úřad,Úřad,1968-01-03,1.4114,0.0,0,[18],cs,0,0,0,
+530960,tt0234541,Punnapra Vayalar,പുന്നപ്ര വയലാർ,1968-07-12,1.4106,7.5,2,[],ml,0,0,139,"Excel Productions, Udaya Studios"
+263675,,Pudhiya Boomi,Pudhiya Boomi,1968-06-27,1.4104,5.0,1,[18],en,0,0,0,
+71397,tt0165803,Wicked Priest,極悪坊主,1968-08-14,1.4088,6.2,7,"[28, 35]",ja,0,0,90,Toei Company
+662319,tt0063697,Forbidden Ground,Tiltott terület,1968-01-01,1.4086,7.0,1,[18],hu,0,0,83,Mafilm
+404823,tt0294714,Me casé con un cura,Me casé con un cura,1968-11-13,1.4081,5.667,3,[35],es,0,0,85,"Producciones Fernando J. Cortés, Las Americas International Productions"
+503524,,Laguna,Laguna,1968-02-06,1.4075,0.0,0,[99],it,0,0,0,
+767714,tt13551692,Carla,Carla,1968-10-01,1.4073,0.0,0,[],de,0,0,5,
+1619355,tt0263709,Manchi Kutumbam,మంచి కుటుంబం,1968-03-15,1.4072,10.0,1,[18],te,0,0,151,
+104938,tt0063441,"Run, Psycho, Run","Più tardi Claire, più tardi...",1968-05-01,1.4065,5.8,4,"[53, 9648]",it,0,0,93,Bianconero Film
+149180,tt0063763,Taste of Vengeance,I vigliacchi non pregano,1968-04-02,1.4062,6.6,5,[37],it,0,0,119,"Copercines, Metheus Film"
+325240,tt0063625,Something for a Lonely Man,Something for a Lonely Man,1968-11-26,1.4061,7.6,9,"[37, 10770]",en,0,0,120,Universal Television
+89642,tt0063576,Black Jesus,Seduto alla sua destra,1968-05-16,1.4054,5.154,13,[18],it,0,0,89,Ital-Noleggio Cinematografico
+1248317,,The Spirit of the Times,De tijdgeest,1968-01-01,1.404,0.0,0,[],nl,0,0,43,
+406533,,Kontiki Kids,Kontiki Kids,1968-01-01,1.4032,0.0,0,[],en,0,0,0,Children's Film Foundation (CFF)
+391855,tt1594547,Sich selbst der Nächste,Sich selbst der Nächste,1968-11-03,1.4026,0.0,0,[18],de,0,0,0,
+101029,tt0060092,The Alley Tramp,The Alley Tramp,1968-06-12,1.4012,4.364,11,[18],en,0,0,69,United Pictures Organization
+84360,tt0064369,The Ghastly Ones,The Ghastly Ones,1968-09-06,1.4009,4.175,20,[27],en,0,0,81,ASA Productions
+260634,tt0135123,Love and Blood,Αγάπη Και Αίμα,1968-01-01,1.4003,6.0,5,[18],el,0,0,105,Finos Film
+56369,tt0063650,Torture Me But Kill Me with Kisses,Straziami ma di baci saziami,1968-10-04,1.4002,6.715,65,[35],it,0,0,104,"Les Productions Jacques Roitfeld, Fida Cinematografica"
+1519917,,The Legend of Robin Hood,The Legend of Robin Hood,1968-02-18,1.3994,0.0,0,[12],en,0,0,90,
+321639,tt0062619,One Swedish Summer,...som havets nakna vind,1968-11-08,1.3986,3.7,10,"[10749, 35, 18]",sv,0,0,105,"Swedish Film Production, Rialto Film"
+202399,tt0062983,Flying Circus,Flying Circus,1968-09-13,1.3984,5.0,3,"[16, 35, 10752]",en,0,0,6,Warner Bros.-Seven Arts
+1437291,tt0126883,The Stolen Feast,Eftermiddagsgæsten,1968-05-31,1.3982,10.0,1,[35],da,0,0,28,Camera Film
+466041,tt0064766,Operation Belgrade,Operacija Beograd,1968-09-20,1.3956,5.25,8,"[53, 10752]",sh,0,0,86,Filmska Radna Zajednica (FRZ)
+1089874,tt5615050,Solo,Solo,1968-01-01,1.3939,0.0,0,[10402],en,0,0,8,British Film Institute Production Board
+186632,tt0173203,Dismissed on His Wedding Night,Sissignore,1968-11-14,1.3918,5.8,10,[35],it,0,0,105,Fair Film
+1600433,,S/Título #2,S/Título #2,1968-06-01,1.3916,0.0,0,[],pt,0,0,3,
+127681,tt0061574,God Made Them... I Kill Them,Dio li crea... Io li ammazzo!,1968-04-29,1.3909,5.5,10,[37],it,0,0,90,Cineriz
+285060,tt0063728,A Twist of Sand,A Twist of Sand,1968-10-09,1.3908,4.889,9,[12],en,0,0,90,Christina Films
+297505,tt0063421,The Black Sheep,La pecora nera,1968-11-09,1.3898,6.2,5,[35],it,0,0,110,Fair Film
+322565,tt0351130,Legends,전설따라 삼천리,1968-03-01,1.3896,8.0,1,"[28, 18, 27]",ko,0,0,0,
+33744,tt0063128,The Impossible Years,The Impossible Years,1968-12-05,1.3896,5.6,8,"[35, 18]",en,0,0,92,Marten Pictures
+29166,tt0062682,Deadly Inheritance,Omicidio per vocazione,1968-01-01,1.3894,5.3,12,"[27, 9648, 53]",it,0,0,79,Semafilm
+1125392,,Tucci-Ucci,Tucci-Ucci,1968-05-11,1.3891,0.0,0,[],it,0,0,20,
+1701243,tt0236408,Λάουρα,Λάουρα,1968-01-01,1.3883,0.0,0,[18],el,0,0,0,
+3148,tt0063303,Madigan's Millions,Un dollaro per 7 vigliacchi,1968-05-30,1.3883,4.0,10,"[28, 35, 80]",it,0,0,93,"Hercules Cinematografica, Lacy Internacional Films, Westside International Films, L.M. Films"
+1670,tt0061795,The Horror of Blackwood Castle,Der Hund von Blackwood Castle,1968-01-18,1.3878,6.5,29,"[80, 27, 53]",de,0,0,92,Rialto Film
+1118725,tt0483888,A Romantic Thief,多情妙賊,1968-05-01,1.3877,7.0,1,[35],cn,0,0,81,Golden Dragon Production
+145383,tt0063742,One After Another,Uno dopo l'altro,1968-11-13,1.3864,6.1,6,[37],it,0,0,102,
+307702,tt0206715,A Knight for Vasoula,Ένας Ιππότης για τη Βασούλα,1968-11-16,1.385,6.333,18,"[10402, 35]",el,0,0,94,Finos Film
+902924,tt0063081,The Rainbow,虹,1968-07-11,1.3845,7.0,1,[18],zh,0,0,109,Shaw Brothers
+1669374,,Ban Tae Girl,สาวบ้านแต้,1968-11-02,1.3842,0.0,0,[10749],th,0,0,143,Sasithorn Film
+42686,tt0063693,Three in the Attic,Three in the Attic,1968-12-20,1.3824,4.643,14,"[18, 35]",en,0,5,90,"Hermes, American International Pictures"
+202407,tt0148279,Highway Hecklers,Highway Hecklers,1968-09-01,1.3815,10.0,1,"[16, 35]",en,0,0,6,Walter Lantz Productions
+1745365,tt5724684,Tum Mere Ho,Tum Mere Ho,1968-04-12,1.3812,0.0,0,"[18, 10749]",ur,0,0,0,
+284467,tt0063155,Jigsaw,Jigsaw,1968-06-05,1.3812,7.0,2,"[53, 9648]",en,0,0,97,Universal Pictures
+47069,tt0062426,Up the Junction,Up the Junction,1968-01-25,1.3808,6.2,16,[18],en,0,0,119,"B.H.E. Productions, Crasto"
+399582,tt0322571,Historia de un gángster,Historia de un gángster,1968-01-01,1.3807,6.667,3,"[80, 28]",es,0,0,105,Caribe Films
+381538,tt0462557,Stella,Stella,1968-06-19,1.3806,7.0,2,"[18, 10770]",en,0,0,25,Rediffusion
+526136,,Sightseeing,Sightseeing,1968-01-01,1.3802,0.0,0,"[99, 10752]",sv,0,0,10,SVT
+204182,tt0063316,Modiga mindre män,Modiga mindre män,1968-10-12,1.3799,7.0,1,[10751],sv,0,0,85,SF Studios
+245786,tt0063131,Inadmissible Evidence,Inadmissible Evidence,1968-06-23,1.3798,7.0,4,[18],en,0,0,94,Paramount Pictures
+1649027,,Against the Equations,Вопреки уравнениям,1968-07-01,1.3795,0.0,0,"[10749, 878, 10770]",ru,0,0,95,Leningrad Television
+634728,,"Good Morning, Michelangelo",Buongiorno Michelangelo,1968-03-12,1.3792,0.0,0,[],it,0,0,18,
+256513,tt0490783,Aggression,Aggressionen,1968-12-01,1.379,5.6,5,[18],de,0,0,22,
+217602,tt0155415,Spray of the Days,L'Écume des jours,1968-04-21,1.3789,4.9,14,"[35, 18, 14]",fr,0,0,110,"S.E.P.I.C., Chaumiane"
+144983,tt0063044,Wrath of God,L'ira di Dio,1968-08-24,1.3788,4.333,6,[37],it,0,0,96,"Atlántida Films, Daiano Film, Leone Film"
+115242,tt0063651,Stress Is Three,Stress-es tres-tres,1968-11-04,1.3788,6.0,16,[18],es,0,0,94,Elías Querejeta PC
+130562,tt0061833,Inga,Jag - en oskuld,1968-04-13,1.3787,4.56,25,[18],en,0,0,81,"The Cannon Group, Inskafilm, Cinemation Industries"
+705826,,Embu,Embu,1968-01-01,1.3775,0.0,0,[18],pt,0,0,0,
+615818,,The Act of Thinking,Denkakt,1968-03-07,1.3775,0.0,0,[],de,0,0,3,
+634730,,La vestizione,La vestizione,1968-03-12,1.3771,0.0,0,[],it,0,0,26,
+363682,tt3819686,Europe 1900,Europa 1900,1968-01-01,1.3771,5.3,7,[99],sv,0,0,25,
+150602,tt0063393,Operation Mata Hari,Operación Mata Hari,1968-04-14,1.3767,6.8,5,[35],es,0,0,93,Ízaro Films
+145382,tt0062637,One by One,Uno a uno sin piedad,1968-08-24,1.3765,5.654,12,[37],es,0,0,88,"Cooperativa Cinematográfica, Nike Cinematografica, Copercines"
+395889,tt44322714,Everything or Nothing,Sve ili ništa,1968-01-01,1.3764,0.0,0,[18],sh,0,0,11,Kino Klub Split
+306592,tt0065048,The Girl Who Couldn't Say No,Tenderly,1968-09-26,1.3758,7.0,1,[35],en,0,0,94,Ital-Noleggio Cinematografico
+233324,tt0210117,Abnormal Sex Crimes,恐怖のサディスト　異常性犯罪,1968-04-01,1.3738,8.0,1,[],ja,0,0,70,Kokuei Company
+149476,tt0063011,Gangsters '70,Gangsters '70,1968-04-29,1.3738,7.333,6,[80],it,0,0,110,Bema Film
+1177933,,Psychedille,Psychedille,1968-01-01,1.3735,0.0,0,[16],da,0,0,4,"Det Danske Filminstitut, Kortfilmrådet, Statens Filmcentral"
+68195,tt0062079,Operation 'Trust',Операция «Трест»,1968-05-22,1.3731,5.889,9,"[12, 36, 10770]",ru,0,0,288,Mosfilm
+1183822,tt0291840,Thousand Thoughts,දහසක් සිතුවිලි,1968-09-20,1.3724,7.0,1,[18],si,0,0,120,
+141955,tt0062978,A Flea in Her Ear,A Flea in Her Ear,1968-11-27,1.3721,6.5,6,[35],en,0,0,94,20th Century Fox
+719336,tt0461193,Dear Mr. Gable,Dear Mr. Gable,1968-03-05,1.3707,10.0,1,[99],en,0,0,52,
+237380,tt0062903,The Door,The Door,1968-06-01,1.37,7.667,3,[16],en,0,0,6,Warner Bros. Cartoons
+154656,tt0131042,Surface Tension,Surface Tension,1968-12-31,1.3698,5.542,24,[],en,0,0,10,
+94662,tt0063157,Joanna,Joanna,1968-11-24,1.3694,5.421,19,"[35, 10402, 18]",en,0,0,108,Laughlin
+145993,tt0062535,The Great Chase,À tout casser,1968-10-02,1.3669,4.2,5,"[35, 28, 80]",fr,0,0,88,"Compagnie Commerciale Française Cinématographique (CCFC), Consortium Financier de Production de Films (CFPF), Finistère Films, United Pictures"
+14497,tt0063380,"Through Fire, Water and... Brass Pipes","Огонь, вода и медные трубы",1968-12-12,1.3658,6.1,36,"[14, 10751]",ru,0,0,86,Gorky Film Studios
+104442,tt0175755,The Human Bullet,肉弾,1968-10-22,1.365,6.0,15,"[35, 18, 10752]",ja,0,0,116,Art Theatre Guild
+95600,tt0062804,Chronicle of Anna Magdalena Bach,Chronik der Anna Magdalena Bach,1968-02-03,1.3646,6.322,45,"[10402, 18]",de,0,0,94,"IDI Cinematografica, Franz Seitz Filmproduktion, Neue Filmkunst Walter Kirchner, HR"
+452061,tt0236514,From Mother to Daughter,De mère en fille,1968-01-01,1.3641,3.333,3,"[99, 18]",fr,86000,0,76,ONF | NFB
+206669,tt0063699,Kingdom in the Clouds,Tinerețe fără bătrânețe,1968-06-06,1.3636,6.2,8,"[10751, 14]",ro,0,0,87,Filmstudio București
+155459,tt0063647,The Strange Affair,The Strange Affair,1968-08-22,1.3627,5.063,8,[18],en,0,0,106,Paramount Pictures
+198945,tt0062734,Black Butterfly,女俠黑蝴蝶,1968-03-06,1.3609,6.5,5,"[28, 12]",zh,0,0,105,Shaw Brothers
+422031,tt13434782,On the Other Island,En la otra isla,1968-01-01,1.36,8.0,2,[99],es,0,0,41,ICAIC
+239276,tt2351143,A Fan,A Fan,1968-01-01,1.36,3.3,5,[],en,0,0,6,Frans Zwartjes
+152096,tt0222410,Holy Sand,Sveti pesak,1968-01-01,1.3599,7.1,5,[18],sh,0,0,68,Neoplanta Film
+1417343,,Nenny,Nenny,1968-04-10,1.3567,0.0,0,[18],id,0,0,0,
+138275,tt0062998,Galileo,Galileo,1968-09-07,1.3563,6.3,30,[36],it,0,0,90,"Fenice Cinematografica, Rizzoli Film, Kinozenter"
+144981,tt0058936,I Do Not Forgive... I Kill!,Fedra West,1968-05-05,1.3561,7.5,2,[37],es,0,0,90,"Trébol Films C.C., United Pictures"
+119112,tt0142737,Hot Springs Geisha,温泉 あんま芸者,1968-06-28,1.356,3.4,5,[18],ja,0,0,92,Toei Company
+1003833,tt4411750,O komínku zedníky laškovně nakřivo postaveném aneb Souboj pantátův se zedníky,O komínku zedníky laškovně nakřivo postaveném aneb Souboj pantátův se zedníky,1968-12-20,1.3555,0.0,0,"[10402, 35]",cs,0,0,0,Krátký film Praha – Studio animovaných filmů
+382884,tt0062451,Love in the Night,Vivre la nuit,1968-06-10,1.3555,6.0,2,[18],fr,0,0,95,"Filmsonor, Les Films Marceau, Spéva Films"
+430466,tt0248088,The Prodigal Son,El hijo pródigo,1968-07-02,1.3549,6.0,5,"[18, 80, 9648]",es,0,0,102,Cima Films
+141758,tt0060379,The Scapular,El escapulario,1968-01-18,1.354,8.291,43,"[18, 27, 9648]",es,0,0,85,"Producciones Yanco, Películas Mexicanas (Peli-Mex)"
+1767658,tt38049943,Æv! August,Æv! August,1968-08-20,1.3539,0.0,0,"[10751, 10402]",da,0,0,31,Danmarks Radio (DR)
+1110005,,La Scala,La Scala,1968-04-07,1.4721,0.0,0,[],it,0,0,6,
+315986,tt0130141,The Cat Has Nine Lives,Neun Leben hat die Katze,1968-10-12,1.3536,4.781,16,[18],de,0,0,86,Hochschule für Gestaltung Ulm
+47586,tt0205905,Broadcast,Η Εκπομπή,1968-09-18,1.3532,7.182,11,[18],el,0,0,21,
+402521,tt33382123,Acceleration,Ubrzanje,1968-06-17,1.3531,0.0,0,[18],sh,0,0,8,Filmski Autorski Studio
+297713,tt1840962,Tobias Icarus Age Four,Tobias Icarus Age Four,1968-01-01,1.3524,0.0,0,[],en,0,0,4,
+212400,tt0062902,Man Only Cries for Love,Donne... botte e bersaglieri,1968-07-27,1.3505,3.8,5,"[35, 10402]",it,0,0,94,Fida Cinematografica
+129606,tt0062391,A Train for Durango,Un treno per Durango,1968-01-06,1.3502,5.219,16,"[35, 37]",it,0,0,96,"Tecisa Film, M.C.M., Selenia Cinematografica"
+329780,tt0123812,The Two Magnificent Fresconi,I due magnifici fresconi,1968-12-23,1.3498,5.25,6,[35],it,0,0,92,
+898705,tt0187068,Scoundrel,極道,1968-03-05,1.3496,7.0,3,"[80, 18]",ja,0,0,91,Toei Company
+600384,tt0345125,Dertli Pınar,Dertli Pınar,1968-05-01,1.3493,8.5,2,[18],tr,0,0,0,Kemal Film
+1724467,tt0473209,An Evolutionary Mistake,Greška evolucije,1968-01-01,1.3482,0.0,0,[35],sh,0,0,35,Radiotelevizija Beograd
+1183003,,Loss of Bearings,Rătăcire,1968-01-01,1.3476,0.0,0,[],ro,0,0,10,"Universitatea Nationala de Arta Teatrala si Cinematografica ""I.L. Caragiale"""
+42631,tt0063414,Partner,Partner,1968-10-25,1.347,5.839,31,[18],it,0,0,105,"Red Film, Ministero del Turismo e dello Spettacolo"
+367586,tt0124774,Sex and the Law,Det kære legetøj,1968-07-28,1.3469,4.75,8,[99],da,0,0,91,Axel Films
+194784,tt0137552,For Single Swingers Only,For Single Swingers Only,1968-01-01,1.3464,3.6,5,[],en,0,0,71,Hollywood Cinema Associates
+115651,tt0063596,The Sword of Swords,神刀,1968-08-23,1.3459,5.889,9,"[28, 12]",cn,0,0,106,Shaw Brothers
+202405,tt0063614,Skyscraper Caper,Skyscraper Caper,1968-03-09,1.3452,6.0,8,"[16, 35]",en,0,0,6,Warner Bros.-Seven Arts
+618965,tt0378820,Suhaag Raat,Suhaag Raat,1968-01-01,1.3449,5.25,4,[],hi,0,0,139,
+291275,tt0431147,Inquiring Nuns,Inquiring Nuns,1968-11-01,1.3429,8.0,1,[99],en,0,0,60,Kartemquin Films
+1301868,,Vive Torbay,Vive Torbay,1968-08-22,1.3426,0.0,0,[99],en,0,0,8,British Pathé
+65667,tt0312381,Wagtail's Army Fighting Again,Армия «Трясогузки» снова в бою,1968-12-23,1.3413,6.5,6,"[28, 12, 10751]",ru,0,0,85,Rīgas kinostudija
+1677051,tt0482827,Sangdil,سنگدل,1968-01-02,1.341,8.0,1,"[10751, 18]",en,0,0,120,Shah Noor Studios
+116614,tt0062249,The Sex of Angels,Il sesso degli angeli,1968-02-24,1.3401,5.143,7,"[18, 53]",it,0,0,110,"Sargon Film, Filmes, Franz Seitz Filmproduktion"
+545397,,Black Days,Čierne dni,1968-01-01,1.34,0.0,0,[99],sk,0,0,30,Československý film Bratislava
+337328,tt0063590,Shaggy Dog,Shaggy Dog,1968-11-10,1.34,6.667,3,"[18, 10770]",en,0,0,51,LWT
+514129,tt1516061,Das Veilchen,Das Veilchen,1968-03-17,1.3393,0.0,0,[35],de,0,0,0,
+144283,tt0063034,Great Catherine,Great Catherine,1968-11-29,1.339,5.889,10,[35],en,0,0,99,"Keep Films, Warner Bros.-Seven Arts"
+423509,tt0350231,Treffpunkt Genf,Treffpunkt Genf,1968-01-28,1.338,8.0,0,[80],de,0,0,150,"Fernsehen der DDR, DEFA-Studio für Spielfilme"
+923042,tt0063561,Schichtwechsel,Schichtwechsel,1968-09-29,1.3375,8.0,1,[18],de,0,0,0,
+5849,tt0062680,The Doctor of St. Pauli,Der Arzt von St. Pauli,1968-09-20,1.3373,6.1,7,"[80, 18]",de,0,0,101,Terra-Filmkunst
+185050,tt0062461,Gates to Paradise,Gates to Paradise,1968-05-31,1.3365,5.8,15,"[36, 18]",en,0,0,89,"Avala Film, Jointex Films Ltd."
+911626,,Cram-Cram,Cram-Cram,1968-01-01,1.3356,0.0,0,[],fr,0,0,0,"Centre National de la Recherche Scientifique (CNRS), Comité du film Éthnographique"
+1073354,,Huang Feihong: The Invincible Lion Dancer,Huang Feihong: The Invincible Lion Dancer,1968-04-02,1.3354,0.0,0,[],cn,0,0,0,
+96570,tt0063126,Immer Ärger mit den Paukern,Immer Ärger mit den Paukern,1968-10-18,1.3845,6.6,5,[35],de,0,0,76,Lisa Film
+381541,tt0462568,Thief,Thief,1968-07-24,1.334,10.0,1,"[18, 10770]",en,0,0,26,Rediffusion
+707353,tt0293273,Gambling Den's Master Clan,いかさま博奕,1968-09-03,1.3338,7.0,1,[],ja,0,0,92,Toei Company
+847603,tt0061026,Star Spangled Salesman,Star Spangled Salesman,1968-02-09,1.3336,8.0,2,[99],en,0,0,18,U.S. Department of Treasury
+811358,tt13818392,Thavory Meas Bong,ថាវរីមាសបង,1968-01-01,1.3334,0.0,0,"[18, 10749]",km,0,0,109,Korng Chak Production
+145369,tt0063528,Requiem for a Gringo,Réquiem para el gringo,1968-08-23,1.3323,5.071,14,[37],es,0,0,98,"Prodimex Film, Hispamer Films"
+1114367,tt0063706,Toggle,Toggle,1968-01-03,1.3322,10.0,1,[10770],en,0,0,0,
+63213,tt0063080,The Man Who Lies,L'Homme qui ment,1968-03-27,1.331,6.7,43,"[9648, 18, 10752]",fr,0,0,97,"Štúdio hraných filmov Bratislava, Lux Compagnie Cinématographique de France, Como Films"
+104263,tt0063281,Maryjane,Maryjane,1968-02-01,1.3309,3.833,6,[18],en,0,0,95,American International Pictures
+793920,,Zpověď,Zpověď,1968-01-01,1.3302,0.0,0,"[99, 18]",cs,0,0,0,Štúdio dokumentárnych filmov Bratislava
+502840,tt0063545,The Sarajevo Assassination,Sarajevski atentat,1968-01-01,1.33,7.25,4,[],sh,0,0,88,Filmska Radna Zajednica (FRZ)
+80244,tt0166367,A Very Old Story,"Старая, старая сказка",1968-12-31,1.3299,6.4,22,"[10751, 14]",ru,0,0,90,Lenfilm
+1711830,,Annabelle Lee,Annabelle Lee,1968-01-01,1.3286,0.0,0,[],es,0,0,0,
+139338,tt0063041,Hammerhead,Hammerhead,1968-09-07,1.3281,5.7,11,[53],en,0,0,100,Irving Allen Productions
+54280,tt0063835,Zatoichi and the Fugitives,座頭市果し状,1968-08-10,1.3273,7.038,39,"[12, 28, 18]",ja,0,0,82,Daiei Film
+1076877,,錢四腳人兩腳,錢四腳人兩腳,1968-03-16,1.3268,0.0,0,[],zh,0,0,0,天祥
+885691,tt1649391,Parempaan asumiseen,Parempaan asumiseen,1968-01-02,1.3264,0.0,0,[99],fi,0,0,19,Filminor
+499213,tt0062837,The Iron Cross,A Cruz de Ferro,1968-08-03,1.3262,9.5,2,[18],pt,0,0,146,"Fundo do Cinema Nacional, Tobis Portuguesa"
+240054,tt0193127,"Edu, Coração de Ouro","Edu, Coração de Ouro",1968-01-22,1.3261,7.0,1,[35],pt,0,0,81,
+725106,tt0063178,Khilari,Khilari,1968-01-01,1.3259,7.0,1,[28],hi,0,0,139,
+306472,tt0180637,Desesperato,Desesperato,1968-03-17,1.3235,7.0,2,[18],pt,0,0,74,
+1579589,,Atabapo,Atabapo,1968-01-01,1.3232,0.0,0,[99],es,0,0,15,"Departamento de Cine de la Universidad de Los Andes, Sociedad Venezolana de Antropología"
+612052,tt0306480,Aşka Tövbe,Aşka Tövbe,1968-05-05,1.3227,9.0,1,[18],tr,0,0,0,Erler Film
+264637,tt0498510,An Island for Miguel,Una isla para Miguel,1968-01-01,1.3225,6.2,6,[99],es,0,0,22,ICAIC
+54221,tt0063683,Therese and Isabelle,Therese and Isabelle,1968-05-14,1.3223,3.893,14,"[18, 10749]",en,0,0,118,"Radley Metzger Production, Amsterdam Film Corporation, Audubon Films, Berolina-Film"
+830677,,Brothers'Code - The Back Relation,兄弟仁義 逆縁の盃,1968-08-27,1.3213,0.0,0,"[80, 18]",ja,0,0,90,Toei Company
+912672,tt0294775,The Neon Taiheiki,経営学入門より ネオン太平記,1968-04-13,1.3212,9.0,1,"[35, 18]",ja,0,0,92,Nikkatsu Corporation
+322355,tt0290772,Moondrezhuthu,மூன்றெழுத்து,1968-01-01,1.3212,0.0,0,[80],ta,0,0,0,
+129820,tt0061536,Silence and Cry,Csend és kiáltás,1968-06-12,1.3203,7.087,23,[18],hu,0,0,72,Mafilm
+128051,tt0262663,One of the Missing,One of the Missing,1968-12-02,1.3199,7.1,10,[10752],en,0,0,26,British Film Institute Production Board
+906455,,La Souris,La Souris,1968-01-01,1.3198,10.0,1,[],ar,0,0,49,"Radiodiffusion Télévision Algérienne (RTA), Centre Algérien de Développement du Cinéma"
+382447,tt0062283,Sofi,Sofi,1968-03-26,1.3196,7.667,3,[18],en,0,0,96,
+205648,tt0063700,"Twinkle, Twinkle, Little Pink","Twinkle, Twinkle, Little Pink",1968-06-30,1.3189,7.0,5,"[16, 35, 10751, 878]",en,0,0,6,DePatie-Freleng Enterprises
+968889,,Albufeira,Albufeira,1968-01-01,1.3188,0.0,0,[99],pt,0,0,28,
+446506,tt0182404,Salut Berthe !,Salut Berthe !,1968-08-20,1.3183,4.875,8,[35],fr,0,0,90,Les Films Fernand Rivers
+307285,tt0180717,Mermaids for Love,Γοργόνες και Μάγκες,1968-12-02,1.3177,6.0,20,"[35, 10402]",el,0,0,92,Finos Film
+42649,tt0063477,The Queen,The Queen,1968-06-17,1.3173,6.351,37,[99],en,0,0,68,"Vineyard Film, MDH, Si Litvinoff Film Production"
+281761,tt0290234,A Little Of What You Fancy,A Little Of What You Fancy,1968-01-01,1.3163,8.0,2,[],en,0,0,75,
+93758,tt0063594,She Mob,She Mob,1968-05-17,1.3162,3.853,17,"[18, 80, 27]",en,0,0,81,
+170126,tt0064053,Les Aventures de Lagardère,Les Aventures de Lagardère,1968-04-04,1.3161,6.9,7,[28],fr,0,0,52,ORTF
+627105,tt0135543,Ο μεγάλος διχασμός,Ο μεγάλος διχασμός,1968-01-01,1.3144,8.0,1,[18],el,0,0,80,
+258051,tt0342979,Sexperiencias,Sexperiencias,1968-12-31,1.3142,5.75,4,[18],es,0,0,91,
+108789,tt0189844,Hate Thy Neighbor,Odia il prossimo tuo,1968-07-26,1.3139,5.0,17,"[37, 28, 18]",it,0,0,86,
+347285,tt0063305,La mini tía,La mini tía,1968-04-28,1.3134,8.0,1,[35],es,0,0,0,IFI Producción S.A.
+1114019,tt0063302,Mille Miglia,Mille Miglia,1968-08-05,1.3131,8.0,1,[10770],en,0,0,0,
+521566,tt4338826,Revenge,Pomsta,1968-01-02,1.3131,0.0,0,"[16, 14, 27]",cs,0,0,14,Krátký film Praha – Studio Bratři v triku
+1113220,tt0496244,"A Bit of Crucifixion, Father","A Bit of Crucifixion, Father",1968-10-30,1.3129,8.0,1,[10770],en,0,0,0,
+202394,tt0062800,Chimp & Zee,Chimp & Zee,1968-10-11,1.3128,5.0,4,"[16, 35, 10751]",en,0,0,6,Warner Bros.-Seven Arts
+581567,,Wharf,Wharf,1968-10-17,1.3118,0.0,0,[],xx,0,0,8,
+440018,tt0289269,LSD: Trip to Where?,LSD: Trip to Where?,1968-02-17,1.3103,8.5,2,[18],en,0,0,45,"The Petersen Company, United States Navy"
+1446036,,Carla Salomé,Carla Salomé,1968-01-01,1.3101,0.0,0,[],fr,0,0,0,
+1280311,tt0208723,The Beatles Mod Odyssey,The Beatles Mod Odyssey,1968-12-10,1.3101,7.0,1,[99],en,0,0,7,
+280134,tt0063662,The Sweet Ride,The Sweet Ride,1968-06-12,1.3098,5.125,8,[18],en,1935000,2600000,110,20th Century Fox
+128340,tt0065155,To Hell and Back,Uno di più all'inferno,1968-08-17,1.3094,5.9,5,[37],it,0,0,87,"Devon Film, Flora Film"
+953761,tt0413276,Skindeep,Skindeep,1968-01-01,1.3089,4.0,4,[18],en,0,0,37,
+1181651,,The Landing Operation,Desant,1968-01-01,1.3079,0.0,0,[16],pl,0,0,0,Se-Ma-For
+464967,tt0063249,Lucrezia,Lucrezia,1968-07-07,1.3067,3.667,3,"[12, 18]",it,0,0,98,"Dorer, Denwer Film"
+612230,,Chinnari Papalu,Chinnari Papalu,1968-06-21,1.3065,0.0,0,[],te,0,0,0,
+144736,tt0188483,Cry of Death,Carogne si nasce,1968-11-21,1.3064,4.333,3,[37],it,0,0,89,"Pegaso Cinematografica, Silpal Cinematografica"
+507462,tt0255286,Kadal,കടൽ,1968-08-15,1.3061,9.0,1,[18],ml,0,0,127,"Neela Productions, Merryland Studios"
+768724,tt0063046,Cocoon,Cocoon,1968-09-20,1.3055,7.667,3,"[80, 18, 9648, 10770]",en,0,0,97,"Leonard Freeman Production, CBS"
+400414,tt13679606,"Soñar no cuesta nada, jóven","Soñar no cuesta nada, jóven",1968-01-01,1.3047,5.0,1,"[35, 18]",es,0,0,0,Huertas Enterprise
+243691,tt0062964,Fenomenal and the Treasure of Tutankamen,Fenomenal e il tesoro di Tutankamen,1968-03-04,1.3046,4.8,6,[878],it,0,0,95,Industrie Cinematografiche Artistiche Romane (I.C.A.R.)
+278892,tt0174470,An Unusual Exhibition,არაჩვეულებრივი გამოფენა,1968-12-15,1.3038,6.5,10,"[18, 35, 10752]",ka,0,0,89,Georgia-Film
+347285,tt0063305,La mini tía,La mini tía,1968-04-28,1.3134,8.0,1,[35],es,0,0,0,IFI Producción S.A.
+321195,tt0062970,Filmmaker,Filmmaker,1968-12-01,1.4291,7.313,8,[99],en,12,0,32,"Lucasfilm Ltd., American Zoetrope"
+119242,tt0142921,Tokugawa: Woman's Genealogy,徳川女系図,1968-05-19,1.3236,5.7,8,[18],ja,0,0,90,Toei Company
+81789,tt0062291,Sor Ye-yé,Sor Ye-yé,1968-03-09,1.1715,5.063,16,"[35, 10402]",es,0,202551,103,"Ízaro Films, Filmex, Aspa"
+198945,tt0062734,Black Butterfly,女俠黑蝴蝶,1968-03-06,1.3609,6.5,5,"[28, 12]",zh,0,0,105,Shaw Brothers
+424673,,Book of Saints of Eternal Rome,Libro di Santi di Roma eterna,1968-11-15,1.2262,0.0,0,[],it,0,0,16,
+665521,tt0061707,The Mona Lisa Without a Smile,Gioconda fără surîs,1968-05-03,1.1245,7.2,5,[18],ro,0,0,92,Studioul Cinematografic București
+584082,tt6924220,Úřad,Úřad,1968-01-03,1.4114,0.0,0,[18],cs,0,0,0,
+685294,tt0063116,Sleep is Lovely,Sleep is Lovely,1968-09-01,1.2274,9.0,1,[],en,0,0,89,"Oakhurst Productions, Telstar Productions Limited"
+1636691,,Felicita Colombo,Felicita Colombo,1968-04-06,1.1233,0.0,0,"[35, 10402]",it,0,0,0,
+415045,tt0062697,Gambler's Farewell,博徒解散式,1968-02-09,1.1644,8.0,2,"[18, 80]",ja,0,0,91,Toei Company
+173541,tt0063102,How to Save a Marriage and Ruin Your Life,How to Save a Marriage and Ruin Your Life,1968-01-17,1.6071,5.667,15,"[10749, 35]",en,0,0,102,Nob Hill Productions Inc.
+101029,tt0060092,The Alley Tramp,The Alley Tramp,1968-06-12,1.4012,4.364,11,[18],en,0,0,69,United Pictures Organization
+204182,tt0063316,Modiga mindre män,Modiga mindre män,1968-10-12,1.3799,7.0,1,[10751],sv,0,0,85,SF Studios
+148086,tt0063407,Death Knows No Time,Pagó cara su muerte,1968-03-05,1.2613,4.7,3,[37],es,0,0,102,"Estela Films, Nike Cinematografica"
+1690464,,Chekhov,Chekhov,1968-01-01,1.2811,0.0,0,[18],en,0,0,0,
+471531,tt0063734,Улыбнись соседу,Улыбнись соседу,1968-01-17,1.2385,5.0,1,"[35, 10402]",ru,0,0,0,Ekran
+280453,tt0062253,Criminal Affair,7 uomini e un cervello,1968-10-17,1.4131,5.333,3,[35],it,0,0,106,"Chiara Film Internazionali, Lam Pie Film"
+82460,tt0062768,Bye Bye Braverman,Bye Bye Braverman,1968-02-21,1.5875,6.7,11,"[35, 18]",en,0,0,94,Warner Bros.-Seven Arts
+512402,,SKMP2,SKMP2,1968-12-21,1.4199,0.0,0,[],it,0,0,30,

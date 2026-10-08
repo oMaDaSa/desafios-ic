@@ -1,0 +1,28 @@
+{
+  "baseline_mean": 0.5803887446721395,
+  "baseline_std": 0.010760563396891801,
+  "selected_mean": 0.5619986852010092,
+  "selected_std": 0.011688540859187363,
+  "paired_gain_mean": 0.01839005947113037,
+  "paired_gain_std": 0.008184782580449015,
+  "relative_gain_pct": 3.168576172427134,
+  "paired_values": [
+    0.022552788257598877,
+    0.008960604667663574,
+    0.023656785488128662
+  ],
+  "unstable_peak_grad": 0.8996703624725342,
+  "unstable_peak_step": 1640,
+  "unstable_peak_val_mse": 11392.4423828125,
+  "baseline_peak_grad": 1.3007540156468858,
+  "selected_peak_grad": 1.396387871550975,
+  "runs": 51,
+  "total_train_seconds": 131.04480690000128,
+  "divergent_runs": 0,
+  "diagnostic_clipped_fraction_logged": 0.0,
+  "diagnostic_first_rho": 4.448365246667236,
+  "baseline_first_rho": 0.0044483533134578,
+  "diagnostic_first_grad": 0.2815535805233425,
+  "training_source_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc",
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157"
+}

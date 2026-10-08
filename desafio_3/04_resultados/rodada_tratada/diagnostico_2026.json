@@ -1,0 +1,24 @@
+{
+  "validation": {
+    "n": 1274,
+    "target_mean": 6.529365062713623,
+    "prediction_mean": 6.4753546714782715,
+    "bias_prediction_minus_target": -0.054010868072509766,
+    "mae": 0.5308592319488525
+  },
+  "test_2026": {
+    "n": 395,
+    "target_mean": 6.761260759493672,
+    "original": {
+      "prediction_mean": 6.459573407848101,
+      "bias_prediction_minus_target": -0.30168735164556965,
+      "mae": 0.7255551892706329
+    },
+    "tratada": {
+      "prediction_mean": 6.420776034430381,
+      "bias_prediction_minus_target": -0.3404847250632911,
+      "mae": 0.7265383477173165
+    }
+  },
+  "interpretation": "Descritivo após avaliação única; não usado para alterar receita. Mudança de distribuição é hipótese, não causa comprovada."
+}

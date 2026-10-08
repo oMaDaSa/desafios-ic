@@ -1,0 +1,133 @@
+{
+  "old_validation_mae": 0.5619986852010092,
+  "new_validation_mae": 0.529291033744812,
+  "new_validation_std": 0.0027517893219414125,
+  "gain_over_original": {
+    "mean": 0.032707651456197105,
+    "std": 0.013220227646442678,
+    "values": [
+      0.017645597457885742,
+      0.03808802366256714,
+      0.04238933324813843
+    ]
+  },
+  "gain_data_only": {
+    "mean": 0.029835820198059082,
+    "std": 0.010663438059908447,
+    "values": [
+      0.017578959465026855,
+      0.036982059478759766,
+      0.034946441650390625
+    ]
+  },
+  "gain_optimizer_new_baseline": {
+    "mean": 0.00870807965596517,
+    "std": 0.01067629786742299,
+    "values": [
+      -0.0028742551803588867,
+      0.018155813217163086,
+      0.010842680931091309
+    ]
+  },
+  "gain_over_fixed_recipe_with_duration": {
+    "mean": 0.002871831258138021,
+    "std": 0.00399261746277589,
+    "values": [
+      6.663799285888672e-05,
+      0.001105964183807373,
+      0.007442891597747803
+    ]
+  },
+  "relative_reduction_pct": 5.819880422762664,
+  "selected_optimizer": "adamw",
+  "selected_schedule": "warmup_cosine",
+  "lr": 0.01,
+  "features": [
+    "year_z",
+    "month_sin",
+    "month_cos",
+    "genre_12",
+    "genre_14",
+    "genre_16",
+    "genre_18",
+    "genre_27",
+    "genre_28",
+    "genre_35",
+    "genre_36",
+    "genre_37",
+    "genre_53",
+    "genre_80",
+    "genre_99",
+    "genre_878",
+    "genre_9648",
+    "genre_10402",
+    "genre_10749",
+    "genre_10751",
+    "genre_10752",
+    "genre_10770",
+    "genre_missing",
+    "genre_unknown",
+    "lang_cn",
+    "lang_cs",
+    "lang_da",
+    "lang_de",
+    "lang_en",
+    "lang_es",
+    "lang_fr",
+    "lang_hi",
+    "lang_it",
+    "lang_ja",
+    "lang_ko",
+    "lang_nl",
+    "lang_pl",
+    "lang_pt",
+    "lang_ru",
+    "lang_sv",
+    "lang_tr",
+    "lang_zh",
+    "lang_other",
+    "runtime_log_z",
+    "runtime_missing"
+  ],
+  "new_run_count": 75,
+  "old_test_2023_2025_reevaluated": false,
+  "new_test_2026": {
+    "n": 395,
+    "n_in_date_window_before_vote_filter": 597,
+    "date_min": "2026-01-01",
+    "date_max": "2026-06-30",
+    "scores": {
+      "original": {
+        "mae": 0.7255551815032959,
+        "rmse": 0.9057328701019287
+      },
+      "tratada": {
+        "mae": 0.7265383005142212,
+        "rmse": 0.9064309000968933
+      },
+      "mediana": {
+        "mae": 0.8577646613121033,
+        "rmse": 1.061354637145996
+      }
+    },
+    "mae_improvement_same_films": -0.000983119010925293,
+    "relative_reduction_pct": -0.13549886155982568,
+    "zero_shared_ids_with_all_prior_splits": true,
+    "no_retuning_after_test": true,
+    "seed": 17,
+    "plan_sha256": "2676860754e2b7bdc74fee9edb8ce43bce06aee342e81ec830f68a8304b6f634",
+    "frozen_recipe_sha256": "c195e4067f2d3856533d1aa9b2549e9944ce31d9ce701ab9a37b6cc6869900e1",
+    "missing_runtime": 10,
+    "notes": "Um novo teste temporal em 2026, não nova coleta. Mesmo snapshot retrospectivo e amostra por popularidade."
+  },
+  "historical_window_gain": {
+    "mean": 0.038607279459635414,
+    "std": 0.01694946542531936,
+    "values": [
+      0.05720651149749756,
+      0.02403169870376587,
+      0.03458362817764282
+    ]
+  },
+  "source_preparation_sha256": "371618375031367787eacebb349e861060ab2ef92e57fe1616fcb00f3f13707b"
+}

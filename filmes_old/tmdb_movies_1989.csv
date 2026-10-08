@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+207,tt0097165,Dead Poets Society,Dead Poets Society,1989-06-02,30.0945,8.297,12963,[18],en,16400000,235860116,129,"A Steven Haft Production, Witt/Thomas Productions, Silver Screen Partners IV, Touchstone Pictures"
+10144,tt0097757,The Little Mermaid,The Little Mermaid,1989-11-17,25.724,7.354,8564,"[16, 10751, 14]",en,40000000,211343479,83,"Silver Screen Partners IV, Walt Disney Feature Animation"
+165,tt0096874,Back to the Future Part II,Back to the Future Part II,1989-11-22,20.4115,7.784,14281,"[12, 35, 878]",en,40000000,332000000,108,"Universal Pictures, Amblin Entertainment"
+89,tt0097576,Indiana Jones and the Last Crusade,Indiana Jones and the Last Crusade,1989-05-24,19.4678,7.855,11349,"[12, 28]",en,48000000,474171806,127,"Paramount Pictures, Lucasfilm Ltd."
+268,tt0096895,Batman,Batman,1989-06-21,17.3897,7.234,8798,"[14, 28, 80]",en,35000000,411348924,126,"Warner Bros. Pictures, Polygram Pictures, The Guber-Peters Company"
+16859,tt0097814,Kiki's Delivery Service,魔女の宅急便,1989-07-29,15.9112,7.839,4733,"[16, 10751, 14]",ja,6900000,4493017,103,"Studio Ghibli, Tokuma Shoten, Nippon Television Network Corporation, Yamato Transport"
+2978,tt0097428,Ghostbusters II,Ghostbusters II,1989-06-16,15.8763,6.604,4988,"[35, 14]",en,37000000,215394738,108,Columbia Pictures
+942,tt0097733,Lethal Weapon 2,Lethal Weapon 2,1989-07-07,14.0719,7.047,3871,"[28, 53, 80]",en,25000000,227853986,114,"Silver Pictures, Warner Bros. Pictures"
+709,tt0097742,Licence to Kill,Licence to Kill,1989-06-13,13.9243,6.439,2243,"[12, 28, 53]",en,32000000,156167015,133,"EON Productions, Estudios Churubusco Azteca, United Artists"
+639,tt0098635,When Harry Met Sally...,When Harry Met Sally...,1989-07-12,11.9988,7.407,4739,"[35, 10749, 18]",en,16000000,92823546,96,"Castle Rock Entertainment, Nelson Entertainment"
+2604,tt0096969,Born on the Fourth of July,Born on the Fourth of July,1989-12-20,11.8045,7.004,1944,"[18, 10752]",en,14000000,161001698,145,"Universal Pictures, A. Kitman Ho Productions, Ixtlan Productions"
+8913,tt0098084,Pet Sematary,Pet Sematary,1989-04-21,10.0226,6.655,2461,[27],en,11500000,57500000,103,Paramount Pictures
+9354,tt0097523,"Honey, I Shrunk the Kids","Honey, I Shrunk the Kids",1989-06-23,9.8189,6.334,3430,"[12, 35, 10751, 878]",en,18000000,222724172,93,"Walt Disney Pictures, Silver Screen Partners III"
+5203,tt0100934,Wild Orchid,Wild Orchid,1989-12-22,9.7681,5.268,306,"[18, 10749]",en,7000000,11060485,105,Vision P.D.G.
+2756,tt0096754,The Abyss,The Abyss,1989-08-09,9.7416,7.359,3595,"[12, 53, 878]",en,43000000,90000098,140,"20th Century Fox, Pacific Western"
+9618,tt0098439,Tango & Cash,Tango & Cash,1989-12-22,9.6148,6.511,2216,"[28, 80, 35, 53]",en,55000000,63408614,104,"Warner Bros. Pictures, The Guber-Peters Company"
+5825,tt0097958,National Lampoon's Christmas Vacation,National Lampoon's Christmas Vacation,1989-11-30,9.5046,7.234,2791,[35],en,27000000,74542088,97,"Hughes Entertainment, Warner Bros. Pictures"
+172,tt0098382,Star Trek V: The Final Frontier,Star Trek V: The Final Frontier,1989-06-09,8.1024,5.7,1353,"[878, 28, 12, 53]",en,33000000,63000000,106,Paramount Pictures
+2616,tt0098554,Uncle Buck,Uncle Buck,1989-08-16,7.89,6.817,1406,"[35, 18, 10751]",en,15000000,79300000,100,Hughes Entertainment
+9665,tt0097441,Glory,Glory,1989-12-15,7.6817,7.493,1869,"[18, 36, 10752]",en,18000000,26800000,122,"Freddie Fields Productions, TriStar Pictures"
+172,tt0098382,Star Trek V: The Final Frontier,Star Trek V: The Final Frontier,1989-06-09,8.1024,5.7,1353,"[878, 28, 12, 53]",en,33000000,63000000,106,Paramount Pictures
+10860,tt0098384,Steel Magnolias,Steel Magnolias,1989-11-15,6.3522,7.188,768,"[18, 35]",en,15000000,95904091,117,"Rastar Productions, TriStar Pictures"
+9494,tt0097778,Look Who's Talking,Look Who's Talking,1989-10-12,7.6068,6.291,2532,"[35, 10749]",en,7500000,296999813,96,"Management Company Entertainment Group (MCEG), Hollywood Licensing Group, TriStar Pictures"
+8491,tt0098627,Weekend at Bernie's,Weekend at Bernie's,1989-07-05,7.4999,6.4,1176,"[35, 80]",en,6500000,30218387,98,Gladden Entertainment
+8867,tt0098141,The Punisher,The Punisher,1989-10-05,7.4538,5.8,713,"[28, 80, 18]",en,9000000,0,89,"New World Pictures, Robert Mark Kamen Productions"
+10134,tt0097138,Cyborg,Cyborg,1989-04-07,6.9475,5.667,857,"[878, 28, 53, 12]",en,500000,10166459,86,"The Cannon Group, Golan-Globus Productions"
+1412,tt0098724,"sex, lies, and videotape","sex, lies, and videotape",1989-08-04,7.485,6.965,1081,[18],en,1200000,24741667,101,Outlaw Productions
+11361,tt0097474,Halloween 5: The Revenge of Michael Myers,Halloween 5: The Revenge of Michael Myers,1989-10-12,6.8732,5.309,1379,"[27, 53]",en,3000000,11642254,98,"Magnum Pictures, Trancas International Films, Galaxy International Releasing"
+223319,tt0161637,Lucky Sky Diamond,LSD -ラッキースカイダイアモンド-,1989-03-11,6.5632,4.0,11,"[27, 878]",ja,0,0,58,"Japan Home Video, Ogura Office"
+37606,tt0098575,Valmont,Valmont,1989-11-17,6.2779,6.716,310,"[18, 10749]",en,33000000,1132112,137,"Timothy Burrill Productions, Renn Productions"
+2323,tt0097351,Field of Dreams,Field of Dreams,1989-04-21,7.3113,7.119,1751,"[18, 14]",en,15000000,84431625,105,"Universal Pictures, Gordon Company, Carolco Pictures"
+2028,tt0098258,Say Anything...,Say Anything...,1989-04-14,6.6949,7.003,1164,"[10749, 35, 18]",en,16000000,20036737,100,"Gracie Films, 20th Century Fox"
+12150,tt0098273,Sea of Love,Sea of Love,1989-09-15,6.4955,6.601,708,"[80, 18, 10749]",en,19000000,110879513,113,Universal Pictures
+925,tt0097216,Do the Right Thing,Do the Right Thing,1989-06-14,7.0888,7.771,2077,[18],en,6500000,37300000,120,"Universal Pictures, 40 Acres and a Mule Filmworks"
+1648,tt0096928,Bill & Ted's Excellent Adventure,Bill & Ted's Excellent Adventure,1989-02-17,6.8278,6.85,2184,"[12, 35, 878]",en,10000000,40510984,90,"DEG, Nelson Entertainment, Interscope Communications, Soisson/Murphy Productions"
+2640,tt0097493,Heathers,Heathers,1989-03-31,7.0831,7.259,1941,"[35, 80]",en,3000000,1166207,103,"New World Pictures, Cinemarque Entertainment, Trans Atlantic Entertainment"
+11974,tt0096734,The 'Burbs,The 'Burbs,1989-02-17,6.6167,6.755,1423,"[35, 27, 53]",en,18000000,49101993,102,"Universal Pictures, Imagine Entertainment, Rollins-Morra-Brezner Productions"
+4105,tt0096933,Black Rain,Black Rain,1989-09-22,5.8355,6.572,1286,"[18, 28, 53]",en,30000000,134212055,125,"Pegasus Film Partners, Paramount Pictures, Jaffe-Lansing, Michael Douglas Productions"
+11497,tt0096787,All Dogs Go to Heaven,All Dogs Go to Heaven,1989-11-17,6.6887,6.82,1176,"[18, 16, 10751, 35, 14]",en,13800000,27100027,84,"Goldcrest Films International, Don Bluth Entertainment, Don Bluth Ireland"
+10495,tt0097647,The Karate Kid Part III,The Karate Kid Part III,1989-06-16,6.7714,5.922,1899,"[28, 10751, 18, 12]",en,12500000,38956288,112,"Columbia Pictures, Weintraub International Group, Jerry Weintraub Productions"
+10344,tt0097368,The Fly II,The Fly II,1989-02-10,6.8655,5.8,755,"[27, 878]",en,16500000,38900000,105,Brooksfilms
+19124,tt0096945,Blind Fury,Blind Fury,1989-08-17,5.8799,6.514,519,"[28, 53, 18]",en,20000000,2700000,86,"Interscope Communications, TriStar Pictures, Daniel Grodnik Productions"
+10283,tt0097388,Friday the 13th Part VIII: Jason Takes Manhattan,Friday the 13th Part VIII: Jason Takes Manhattan,1989-07-28,6.4643,4.94,1251,"[27, 53]",en,5000000,14343976,100,Paramount Pictures
+9972,tt0097770,Lock Up,Lock Up,1989-08-04,5.7839,6.799,1366,"[28, 80, 18, 53]",en,24000000,22099847,109,"Carolco Pictures, White Eagle, Gordon Company"
+403,tt0097239,Driving Miss Daisy,Driving Miss Daisy,1989-12-13,6.0147,7.228,1861,[18],en,7500000,145793296,99,"Warner Bros. Pictures, Majestic Films International, Allied Filmmakers, The Zanuck Company"
+9942,tt0097815,Major League,Major League,1989-02-16,6.1192,6.911,911,[35],en,11000000,75000000,107,"Mirage Enterprises, Morgan Creek Entertainment"
+249,tt0098621,The War of the Roses,The War of the Roses,1989-12-08,5.3934,6.9,1290,"[35, 18]",en,26000000,160188546,116,"20th Century Fox, Gracie Films"
+10222,tt0097659,Kickboxer,Kickboxer,1989-04-20,6.1747,6.843,1626,"[28, 53]",en,1500000,50000000,98,"Kings Road Entertainment, The Cannon Group"
+765806,tt13999206,Another Future,Otro Futuro,1989-12-31,5.237,0.0,0,[],es,0,0,152,
+6951,tt0098536,Turner & Hooch,Turner & Hooch,1989-07-28,5.0593,6.324,1480,"[28, 35, 53, 80, 10751]",en,13000000,71079915,99,"Silver Screen Partners III, Touchstone Pictures"
+39002,tt0097987,No Holds Barred,No Holds Barred,1989-06-02,5.775,4.7,120,"[28, 18]",en,8000000,16093651,93,New Line Cinema
+11185,tt0098282,"See No Evil, Hear No Evil","See No Evil, Hear No Evil",1989-05-12,5.9774,6.761,1121,"[35, 80]",en,18000000,46900000,102,TriStar Pictures
+9085,tt0097481,Harlem Nights,Harlem Nights,1989-11-17,5.947,6.073,368,"[35, 80, 18]",en,30000000,60864870,116,"Paramount Pictures, Eddie Murphy Productions"
+10160,tt0097981,A Nightmare on Elm Street: The Dream Child,A Nightmare on Elm Street: The Dream Child,1989-08-11,6.8228,5.4,1481,"[27, 53]",en,8000000,22168359,89,"New Line Cinema, Heron Communications, Smart Egg Pictures"
+11895,tt0098105,Police Academy 6: City Under Siege,Police Academy 6: City Under Siege,1989-03-09,6.4061,5.145,978,"[35, 80]",en,15000000,33200000,84,Warner Bros. Pictures
+11342,tt0098622,Warlock,Warlock,1989-06-01,5.4192,6.314,459,"[27, 14, 28]",en,7000000,9094451,103,New World Pictures
+238751,tt0096913,Best of the Best,Best of the Best,1989-11-10,7.404,6.48,355,"[28, 18]",en,5000000,14100000,97,"The Movie Group, SVS Films"
+10493,tt0097162,Dead Calm,Dead Calm,1989-04-07,5.5097,6.556,856,"[53, 18, 27]",en,10400000,7825000,96,"Kennedy Miller Productions, Warner Bros. Pictures"
+7091,tt0098577,Vampire's Kiss,Vampire's Kiss,1989-06-02,5.587,5.956,506,"[35, 27, 14]",en,2000000,725131,104,"Magellan Pictures, Hemdale Film Corporation"
+28609,tt0142235,Dragon Ball Z: Dead Zone,ドラゴンボールＺ オラの悟飯をかえせッ!!,1989-07-15,5.0186,6.845,634,"[16, 28, 14]",ja,0,9060335,41,"Toei Animation, Toei Company"
+18289,tt0097444,Godzilla vs. Biollante,ゴジラvsビオランテ,1989-12-16,5.2897,7.36,315,"[28, 27, 878]",ja,5000000,7000000,105,Toho Pictures
+10142,tt0097027,Casualties of War,Casualties of War,1989-08-18,5.5466,7.162,1044,"[18, 36, 10752]",en,22500000,18671317,113,Columbia Pictures
+25074,tt0098019,Miracles: The Canton Godfather,奇蹟,1989-06-15,4.8549,7.1,187,"[80, 28, 35, 18]",cn,0,4343604,126,"Golden Way Films, Paragon Films, Orange Sky Golden Harvest"
+7452,tt0097108,"The Cook, the Thief, His Wife & Her Lover","The Cook, the Thief, His Wife & Her Lover",1989-10-13,5.0963,7.3,743,"[80, 18]",en,2300000,7724701,124,"Allarts, Elsevier-Vendex Film Beheer, Allarts Cook, Erato Films, Film"
+41428,tt0096251,Tetsuo: The Iron Man,鉄男,1989-07-01,4.8589,6.973,735,"[27, 878]",ja,55500,0,67,Kaijyu Theater
+10345,tt0097637,K-9,K-9,1989-04-28,4.7288,6.172,1085,"[28, 35, 80]",en,17000000,78247647,101,"Gordon Company, Universal Pictures"
+49982,tt0096908,A City of Sadness,悲情城市,1989-10-21,4.56,7.497,160,"[18, 36]",zh,0,0,158,"ERA International, 3-H Films"
+11937,tt0097443,The Gods Must Be Crazy II,The Gods Must Be Crazy II,1989-07-01,5.4789,7.063,577,"[28, 35]",en,7500000,9600000,98,"Elrina Investment, Weintraub Entertainment Group"
+48624,tt0108461,Urotsukidōji: Legend of the Overfiend,超神伝説 うろつき童子,1989-03-18,4.5208,5.992,123,"[16, 28, 27, 14]",ja,0,0,105,"JAVN, West Cape"
+31608,tt0098471,Three Fugitives,Three Fugitives,1989-01-27,4.8957,6.663,341,"[35, 80]",en,15000000,40600000,96,"Silver Screen Partners IV, Touchstone Pictures"
+11157,tt0098309,She-Devil,She-Devil,1989-12-08,4.3171,5.967,441,[35],en,20000000,15400000,99,Orion Pictures
+1552,tt0098067,Parenthood,Parenthood,1989-07-31,4.334,6.655,747,"[35, 18]",en,20000000,126297830,124,"Universal Pictures, Imagine Entertainment"
+26953,tt0098143,Puppetmaster,Puppetmaster,1989-10-12,4.5907,5.857,406,[27],en,0,0,88,Full Moon Entertainment
+14372,tt0097737,Leviathan,Leviathan,1989-03-17,4.7131,5.973,585,"[12, 27, 53, 878]",en,25000000,15704614,98,"Gordon Company, Filmauro, Metro-Goldwyn-Mayer, Leviathan Produzione"
+3064,tt0097044,Chances Are,Chances Are,1989-03-10,4.6648,6.6,287,"[14, 35, 10749]",en,16000000,16300000,108,TriStar Pictures
+10135,tt0098206,Road House,Road House,1989-05-19,4.7345,6.769,1590,"[28, 53]",en,15000000,30100000,114,"United Artists, Star Partners II, Silver Pictures"
+266145,,Lambada,Lambada,1989-04-22,3.75,1.0,1,[18],tr,230000,654000,106,Erler Film
+11305,tt0097940,Mystery Train,Mystery Train,1989-09-06,4.6029,7.331,534,[35],en,2800000,1544973,106,"Mystery Train, JVC"
+31606,tt0098051,The Package,The Package,1989-08-25,4.4353,6.128,286,"[53, 28]",en,16000000,10647219,108,Orion Pictures
+467473,tt0438958,88.9 Radio Redfern,88.9 Radio Redfern,1989-09-20,2.7075,5.0,2,[99],en,0,0,54,Film Australia
+11625,tt0096842,Asterix and the Big Fight,Astérix et le Coup du menhir,1989-10-04,4.5202,6.307,686,"[10751, 16, 12, 35]",fr,0,0,81,"Gaumont, Extrafilm Produktion, Dargaud Films"
+5971,tt0098625,We're No Angels,We're No Angels,1989-06-02,4.4573,6.167,562,"[35, 80]",en,20000000,0,106,Paramount Pictures
+31606,tt0098051,The Package,The Package,1989-08-25,4.4353,6.128,286,"[53, 28]",en,16000000,10647219,108,Orion Pictures
+11562,tt0097123,Crimes and Misdemeanors,Crimes and Misdemeanors,1989-10-13,4.4175,7.421,973,"[35, 18, 80]",en,19000000,18254702,104,"Orion Pictures, Jack Rollins & Charles H. Joffe Productions"
+476,tt0097240,Drugstore Cowboy,Drugstore Cowboy,1989-10-20,4.3534,7.08,636,"[18, 80]",en,2500000,4700000,102,Avenue Pictures
+1552,tt0098067,Parenthood,Parenthood,1989-07-31,4.334,6.655,747,"[35, 18]",en,20000000,126297830,124,"Universal Pictures, Imagine Entertainment"
+11157,tt0098309,She-Devil,She-Devil,1989-12-08,4.3171,5.967,441,[35],en,20000000,15400000,99,Orion Pictures
+12236,tt0098369,Speed Zone,Speed Zone,1989-04-21,4.3091,4.5,97,"[35, 28]",en,18000000,3077361,94,"Entcorp Communications, Orion Pictures"
+41244,tt0098691,A Better Tomorrow III: Love and Death in Saigon,英雄本色3：夕阳之歌,1989-10-20,4.2946,6.42,163,"[28, 80, 53, 18]",cn,0,2364222,118,"Film Workshop, Golden Princess Film Productions"
+22611,tt0104740,Little Nemo: Adventures in Slumberland,NEMO/ニモ,1989-07-15,4.2935,6.872,184,"[12, 16, 10751, 14]",ja,0,0,95,Tokyo Movie Shinsha
+183,tt0098663,The Wizard,The Wizard,1989-12-15,4.2746,6.043,359,"[12, 35, 18, 10751]",en,6000000,14278900,100,"Universal Pictures, Finnegan/Pinchuk Productions"
+30666,tt0098385,Stepfather 2,Stepfather 2,1989-11-03,4.2719,5.522,127,"[27, 53]",en,1500000,1519796,93,"Part II Productions, Millimeter Films, ITC Entertainment"
+20006,tt0098097,Pink Cadillac,Pink Cadillac,1989-05-26,4.239,5.474,269,"[28, 12, 35, 10749, 80]",en,19000000,12100000,122,"Malpaso Productions, Warner Bros. Pictures"
+32059,tt0097613,The January Man,The January Man,1989-01-13,4.177,5.027,183,"[80, 9648, 53, 35]",en,1,4,97,Metro-Goldwyn-Mayer
+15138,tt0097758,Little Monsters,Little Monsters,1989-08-25,4.1233,5.818,222,"[12, 14, 35, 10751]",en,7000000,793775,102,"Davis Entertainment, Licht/Mueller Film Corporation, Vestron Pictures"
+27418,tt0097967,Next of Kin,Next of Kin,1989-10-20,4.0993,5.93,258,"[28, 80, 18, 53]",en,12000000,15942628,108,"Lorimar Film Entertainment, Barry & Enright Productions"
+30711,tt0099187,Buried Alive,Buried Alive,1989-09-01,4.0786,4.3,23,"[27, 53]",en,0,0,92,"Breton Film Productions, The Movie Group"
+11607,tt0097179,DeepStar Six,DeepStar Six,1989-01-13,4.0606,5.5,357,"[28, 27, 53, 878]",en,8000000,8143225,99,"TriStar Pictures, Carolco Pictures"
+362865,tt0092520,"11 Days, 11 Nights Part 3",Pomeriggio caldo,1989-03-16,4.0429,4.184,19,[18],it,0,0,93,Filmirage
+9686,tt0097965,New York Stories,New York Stories,1989-03-10,4.0384,6.223,421,"[35, 18, 10749]",en,15000000,10763469,124,"Touchstone Pictures, Jack Rollins & Charles H. Joffe Productions"
+16269,tt0097244,God of Gamblers,賭神,1989-12-14,3.9747,7.244,199,"[28, 35, 18]",cn,0,4762337,126,"Win's Movie Productions, Nova Media"
+24739,tt0097889,Miracle Mile,Miracle Mile,1989-05-19,3.9713,6.861,332,"[878, 53, 35, 10749]",en,3700000,1145404,88,"Miracle Mile Productions Inc., Hemdale"
+31051,tt0834581,"Lupin the Third: Bye Bye, Lady Liberty",ルパン三世 バイバイ・リバティー・危機一発!,1989-04-01,3.947,6.4,63,"[28, 16, 35, 10770, 80]",ja,0,0,97,"Nippon Television Network Corporation, Tokyo Movie Shinsha"
+17362,tt0097790,Loverboy,Loverboy,1989-04-28,3.8796,6.066,182,"[35, 10749]",en,0,3960327,99,"TriStar Pictures, Crescent Film Enterprises"
+45225,tt0096926,The Big Picture,The Big Picture,1989-09-15,3.8527,5.923,110,"[35, 10749, 18]",en,5000000,117463,100,"Aspen Film Society, Columbia Pictures"
+14550,tt0097235,The Dream Team,The Dream Team,1989-04-07,3.7555,6.129,263,"[35, 80, 53]",en,14000000,28890240,113,"Universal Pictures, Imagine Entertainment"
+21512,tt0094764,The Blood of Heroes,The Blood of Heroes,1989-10-19,3.751,5.837,166,"[28, 12, 878]",en,0,882290,100,"Handistom Investment, Kings Road Entertainment, Kamisha Corporation"
+266145,,Lambada,Lambada,1989-04-22,3.75,1.0,1,[18],tr,230000,654000,106,Erler Film
+438789,tt0374103,Ôrí,Ôrí,1989-09-28,3.7288,8.6,5,[99],pt,0,0,100,"Transvideo, Angra Filmes, Fundação do Cinema Brasileiro"
+11828,tt0097289,Erik the Viking,Erik the Viking,1989-09-01,3.7282,5.934,259,"[12, 14, 35]",en,0,1932642,107,"SF Studios, Prominent Features, Erik the Viking Film Productions"
+14628,tt0097366,Fletch Lives,Fletch Lives,1989-03-17,3.7223,6.011,349,"[35, 80, 9648]",en,8000000,35150960,95,"Universal Pictures, Vincent Pictures, Cornelius Productions"
+462414,tt0217704,Oh Babylon,Oh Babylon,1989-06-13,3.7055,7.0,2,[],en,0,0,90,
+17819,tt0097500,Her Alibi,Her Alibi,1989-02-03,3.6749,5.4,147,"[35, 80]",en,0,0,94,Warner Bros. Pictures
+31769,tt0135037,Venus Wars,ヴイナス戦記,1989-03-11,3.6616,6.729,70,"[28, 16, 878]",ja,0,0,102,"Bandai Visual, Triangle Staff, Kugatsusha, Gakken Co. Ltd., Shochiku"
+31583,tt0097662,Kill Me Again,Kill Me Again,1989-10-27,3.6368,6.154,140,"[18, 28, 53, 80]",en,4000000,0,94,"Propaganda Films, PolyGram Filmed Entertainment, Metro-Goldwyn-Mayer"
+10551,tt0097328,Family Business,Family Business,1989-12-06,3.6366,5.672,291,"[80, 18, 35]",en,0,12195695,110,"TriStar Pictures, Gordon Company, Regency International Pictures, The A. Milchan Investment Group"
+22102,tt0098519,Troop Beverly Hills,Troop Beverly Hills,1989-03-24,3.634,5.7,187,"[10751, 12, 35]",en,18000000,8500000,106,"Weintraub Entertainment Group, Fries Entertainment, Avanti Films"
+497384,,Boeing Boeing,Boeing Boeing,1989-01-01,3.6073,6.0,1,[35],fr,0,0,0,
+11718,tt0098645,Who's Harry Crumb?,Who's Harry Crumb?,1989-02-03,3.5686,5.966,370,"[35, 80, 9648]",en,0,11000000,94,"Frostbacks, TriStar Pictures, NBC Productions, Arnon Milchan Productions"
+19236,tt0098253,Santa Sangre,Santa Sangre,1989-11-24,3.566,7.177,523,"[27, 18, 53]",en,787000,0,122,"Productora Fílmica Real, Produzioni Intersound"
+30711,tt0099187,Buried Alive,Buried Alive,1989-09-01,4.0786,4.3,23,"[27, 53]",en,0,0,92,"Breton Film Productions, The Movie Group"
+19236,tt0098253,Santa Sangre,Santa Sangre,1989-11-24,3.566,7.177,523,"[27, 18, 53]",en,787000,0,122,"Productora Fílmica Real, Produzioni Intersound"
+29185,tt0097579,An Innocent Man,An Innocent Man,1989-10-06,3.5382,6.156,157,"[80, 18, 53]",en,0,20047604,113,"Touchstone Pictures, Interscope Communications, Silver Screen Partners IV"
+45225,tt0096926,The Big Picture,The Big Picture,1989-09-15,3.8527,5.923,110,"[35, 10749, 18]",en,5000000,117463,100,"Aspen Film Society, Columbia Pictures"
+337878,tt0098545,Stand off,Túsztörténet,1989-04-29,3.1683,9.0,1,[18],hu,0,0,110,Mafilm
+14628,tt0097366,Fletch Lives,Fletch Lives,1989-03-17,3.7223,6.011,349,"[35, 80, 9648]",en,8000000,35150960,95,"Universal Pictures, Vincent Pictures, Cornelius Productions"
+82706,tt0097888,Minnamurra,Minnamurra,1989-08-17,2.8058,5.444,9,"[12, 18, 28, 37, 10749]",en,4961920,0,93,
+24739,tt0097889,Miracle Mile,Miracle Mile,1989-05-19,3.9713,6.861,332,"[878, 53, 35, 10749]",en,3700000,1145404,88,"Miracle Mile Productions Inc., Hemdale"
+14550,tt0097235,The Dream Team,The Dream Team,1989-04-07,3.7555,6.129,263,"[35, 80, 53]",en,14000000,28890240,113,"Universal Pictures, Imagine Entertainment"
+37433,tt0185481,Neo Tokyo,迷宮物語,1989-04-15,2.8419,6.705,132,"[878, 16, 12]",ja,0,0,50,"Project Team Argos, Madhouse, KADOKAWA Shoten, KADOKAWA"
+11828,tt0097289,Erik the Viking,Erik the Viking,1989-09-01,3.7282,5.934,259,"[12, 14, 35]",en,0,1932642,107,"SF Studios, Prominent Features, Erik the Viking Film Productions"
+11625,tt0096842,Asterix and the Big Fight,Astérix et le Coup du menhir,1989-10-04,4.5202,6.307,686,"[10751, 16, 12, 35]",fr,0,0,81,"Gaumont, Extrafilm Produktion, Dargaud Films"
+16560,tt0098442,Tap,Tap,1989-02-12,3.2446,6.617,30,"[18, 10402]",en,0,9114702,111,"TriStar Pictures, Beco Films"
+43478,tt0978955,Dog City,Dog City,1989-05-05,3.2372,8.1,8,"[10751, 80, 35, 10770]",en,0,0,40,The Jim Henson Company
+374039,tt0135013,Free and Easy 2,釣りバカ日誌2,1989-12-27,2.7203,8.667,3,[],ja,0,0,96,
+364556,tt0097461,The Village of Widows,寡妇村,1989-01-01,2.8152,7.0,1,[],zh,0,0,83,珠江电影制片
+824240,,The Orange Angel,Oranžais eņģelis,1989-01-01,3.2384,0.0,0,[99],lv,0,0,10,
+83088,tt0326101,Saint Seiya: Warriors of the Final Holy Battle,聖闘士星矢 最終聖戦の戦士たち,1989-03-18,3.2193,7.4,265,"[28, 16, 14]",ja,0,0,45,Toei Animation
+65015,tt0098725,Sweetie,Sweetie,1989-09-28,3.1308,6.1,121,"[18, 35]",en,0,0,100,"New South Wales Film Corp., Arenafilm, New South Wales Film & Television Office"
+21291,tt0097142,Dad,Dad,1989-10-27,3.358,6.368,114,[18],en,19000000,19738015,117,"Universal Pictures, Amblin Entertainment"
+8216,tt0097858,Meet the Feebles,Meet the Feebles,1989-08-12,3.3805,6.334,329,"[35, 10402, 14]",en,750000,80000,93,WingNut Films
+953900,tt0225711,Felicity,Félicité,1989-01-02,3.0479,8.0,1,[16],en,0,0,10,ONF | NFB
+343560,tt5998136,My Family,Моя семья,1989-06-07,2.8046,7.0,2,"[16, 35]",ru,0,0,7,Kyivnaukfilm
+12622,tt0098360,Violent Cop,その男、凶暴につき,1989-08-12,3.2361,7.23,422,"[80, 53, 28, 18]",ja,0,0,103,"Bandaï Media Department, Shochiku-Fuji Company"
+19118,tt0097731,Let It Ride,Let It Ride,1989-08-18,3.3734,6.311,103,[35],en,18000000,4900000,90,Paramount Pictures
+410124,tt0097595,Truants,Iskolakerülők,1989-09-14,3.2441,5.0,5,[18],hu,0,0,93,"Budapest Filmstúdió, Mokép"
+30666,tt0098385,Stepfather 2,Stepfather 2,1989-11-03,4.2719,5.522,127,"[27, 53]",en,1500000,1519796,93,"Part II Productions, Millimeter Films, ITC Entertainment"
+314784,tt0254493,Khovanshchina,Khovanshchina,1989-01-03,2.5188,9.0,2,[10402],en,0,0,173,"Wiener Staatsoper, RM Arts"
+11959,tt0098546,UHF,UHF,1989-07-21,3.1291,6.667,430,[35],en,5000000,6157157,97,"Cinecorp, Orion Pictures, Imaginary Entertainment"
+21512,tt0094764,The Blood of Heroes,The Blood of Heroes,1989-10-19,3.751,5.837,166,"[28, 12, 878]",en,0,882290,100,"Handistom Investment, Kings Road Entertainment, Kamisha Corporation"
+10705,tt0097499,Henry V,Henry V,1989-10-05,3.3329,7.1,420,"[10752, 18, 36]",en,9000000,10161211,137,"BBC Film, Renaissance Films, Curzon Film Distributors"
+4228,tt0098238,The French Revolution,La Révolution française,1989-05-10,3.1962,7.508,64,"[18, 10752, 36]",fr,50000000,4800000,335,"Films A2, Laura Films, Les Films Ariane, Antea Cinematografica, Alliance Films"
+1507913,tt0456720,El viaje,El viaje,1989-01-01,2.5087,9.0,1,[],es,0,0,0,
+55059,tt0097478,Happy Together,Happy Together,1989-05-04,3.2695,5.9,76,"[35, 10749]",en,0,75657,102,Apollo Productions
+41952,tt0097125,Criminal Law,Criminal Law,1989-04-28,3.0082,5.614,140,"[18, 53]",en,5000000,9974446,114,"Hemdale Film Corporation, Northwood Productions"
+793361,,Cloister,Cloister,1989-01-01,2.6538,0.0,0,[],en,0,0,31,
+540835,tt2866410,Eros Erosion,Eros Erosion,1989-01-01,2.9099,0.0,0,[],en,0,0,41,
+21799,tt0097136,Cutting Class,Cutting Class,1989-04-24,3.2959,5.037,136,"[27, 35, 9648]",en,0,0,91,"April Productions, Gower Street Pictures, april films"
+265465,tt0178213,Fright House,Fright House,1989-10-16,2.7345,3.4,5,[27],en,0,0,110,
+26883,tt0098512,The Trial of the Incredible Hulk,The Trial of the Incredible Hulk,1989-05-07,2.9581,6.408,152,"[12, 14, 18, 28, 878, 10770]",en,0,0,95,New World Television
+31004,tt0097880,The Mighty Quinn,The Mighty Quinn,1989-02-17,3.1711,6.045,144,"[28, 80, 18, 9648, 53]",en,0,13239000,98,"Star Partners II, A&M Films, Metro-Goldwyn-Mayer"
+10875,tt0097322,The Fabulous Baker Boys,The Fabulous Baker Boys,1989-10-13,3.4035,6.609,380,"[35, 18, 10402, 10749]",en,13000000,18428904,114,"Gladden Entertainment, Mirage Enterprises"
+125121,tt0233886,Highest Jump,Hoppa högst,1989-03-23,2.6219,5.8,4,"[10751, 35]",sv,0,0,28,"SVT Drama, SF Studios"
+32761,tt0098327,The Seventh Continent,Der siebente Kontinent,1989-10-20,2.9129,7.471,373,[18],de,0,0,107,Wega Film
+1134918,,Al-waratha,Al-waratha,1989-12-02,2.4438,0.0,0,[35],ar,0,0,0,
+67350,tt0098690,Vampire vs. Vampire,一眉道人,1989-07-26,3.0082,6.2,32,"[28, 35, 27]",zh,0,0,90,"Paragon Films, Orange Sky Golden Harvest, Diagonal Pictures"
+282924,tt0098367,Der Spatzenmörder,Der Spatzenmörder,1989-01-01,2.7029,8.0,1,[],de,0,0,0,
+24951,tt0098115,Prancer,Prancer,1989-11-17,2.8725,6.124,113,"[10751, 18, 14]",en,0,0,99,"Raffaella Productions, Cineplex-Odeon Films, Nelson Entertainment"
+1185185,,For Axel,Für Axel,1989-01-01,2.9288,0.0,0,[],en,0,0,17,
+14571,tt0100339,Patlabor: The Movie,機動警察パトレイバー 劇場版,1989-07-15,2.937,6.928,194,"[28, 16, 878, 9648]",ja,0,0,100,"Studio Deen, TFC, Bandai"
+92694,tt0098505,Hell's Trap,Trampa infernal,1989-10-01,2.7327,5.1,36,"[18, 28, 53, 27]",es,0,0,76,"Galmex Films, Grupo Galindo, Televicine"
+810132,tt9697960,Nommara 17,නොම්මර 17,1989-07-21,2.3677,0.0,0,"[28, 18]",si,0,0,107,Weeraratne Enterprises
+19157,tt0096870,Going Overboard,Going Overboard,1989-05-11,3.2748,2.4,164,[35],en,200000,0,97,"Theater Technologies, L.A. Dreams Productions"
+12521,tt0098320,Shocker,Shocker,1989-03-23,2.6739,5.572,473,"[27, 53]",en,5000000,16554699,111,"Alive Films, Universal Pictures, Carolco Pictures"
+31583,tt0097662,Kill Me Again,Kill Me Again,1989-10-27,3.6368,6.154,140,"[18, 28, 53, 80]",en,4000000,0,94,"Propaganda Films, PolyGram Filmed Entertainment, Metro-Goldwyn-Mayer"
+27461,tt0097336,Fat Man and Little Boy,Fat Man and Little Boy,1989-10-20,3.1573,6.168,170,"[18, 36, 10752]",en,0,0,127,"Paramount Pictures, Lightmotive"
+388010,tt1772889,Großer Frieden,Großer Frieden,1989-12-15,2.4603,0.0,0,[18],de,0,0,0,
+263034,tt0097354,The Final Days,The Final Days,1989-10-29,2.2049,6.9,8,"[36, 10770, 18]",en,0,0,150,"Poochie Productions, Samuels Film Company"
+513569,,Mobile Suit SD Gundam's Counterattack,機動戦士SDガンダムの逆襲,1989-07-15,2.3208,6.1,15,"[16, 28, 35, 14, 878]",ja,0,0,24,"SUNRISE, Sotsu"
+2263,tt0100211,Music Box,Music Box,1989-12-22,2.8919,7.142,187,"[18, 53, 9648]",en,0,6263883,124,"Carolco Pictures, Winkler Films"
+1003426,tt12545888,Ximen Family,西门家族,1989-12-01,2.4459,0.0,0,[18],zh,0,0,0,长春电影制片厂
+31674,tt0097116,Cousins,Cousins,1989-02-10,3.3021,6.0,67,"[35, 10749]",en,13000000,22030000,109,Paramount Pictures
+1686505,tt0161987,Stage Fright,Stage Fright,1989-12-12,2.5164,0.0,0,[18],en,0,0,71,
+262581,tt0097704,Lady Chatterley's Passions,La storia di Lady Chatterley,1989-06-08,2.6522,3.833,21,"[18, 10749]",it,0,0,87,"New Pentax Film, Union"
+37533,tt0097995,White Wedding,Noce blanche,1989-11-08,3.0454,6.603,131,"[18, 10749]",fr,0,0,92,"Les Films du Losange, La Sept Cinéma, La Sorcière Rouge"
+318622,tt1220564,The Birth of New China,开国大典,1989-09-21,2.3987,6.1,9,"[36, 18]",zh,0,0,163,长春电影制片厂
+550987,tt1493103,Dirty Movie,Prljavi film,1989-02-17,2.3848,0.0,0,[18],sh,0,0,79,Avala Film
+11465,tt0097457,Great Balls of Fire!,Great Balls of Fire!,1989-06-30,3.372,6.264,351,"[18, 36, 10402]",en,17000000,13741060,108,Orion Pictures
+32261,tt0098260,Scandal,Scandal,1989-03-03,3.0478,6.0,105,"[18, 36, 10749]",en,0,8800000,115,"British Screen Productions, Palace Pictures, Miramax, British Satellite Broadcasting"
+679340,tt0382212,Operación asesinato,Operación asesinato,1989-01-01,2.1268,6.333,3,[],es,0,0,80,
+39854,tt0097539,In the Line of Duty 4,皇家師姐IV直擊證人,1989-07-21,3.0547,6.968,62,"[28, 80, 53]",cn,0,0,94,D & B Films
+41946,tt0098194,The Return of the Musketeers,The Return of the Musketeers,1989-04-12,2.9195,6.2,162,"[35, 28, 12]",en,0,0,102,"Fildebroc, Ciné 5, Sofica Sofinergie, Investimage, Timothy Burrill Productions, Iberoamericana Films Produccion"
+463559,tt0092509,El acto,El acto,1989-12-29,2.533,8.0,1,[18],es,0,0,0,
+679385,tt0382905,Picardía nacional,Picardía nacional,1989-01-01,2.3595,3.667,6,[35],es,0,0,90,Maremme Films
+342375,tt2104870,Groper Train Hurry Up And Come,痴漢電車 早くイッてよ!,1989-10-01,3.0793,3.0,3,[80],ja,0,0,60,"Shintoho Pictures, Tantan-Sha Company"
+793359,,Drop,Drop,1989-01-01,2.6443,0.0,0,[],en,0,0,4,
+27072,tt0093593,On the Silver Globe,Na Srebrnym Globie,1989-02-10,3.0569,7.682,184,"[878, 18]",pl,0,0,165,"Zespół Filmowy ""Pryzmat"", Zespół Filmowy Kadr"
+434761,tt0098636,When He's Not a Stranger,When He's Not a Stranger,1989-11-06,3.4143,4.6,5,"[18, 10770]",en,0,0,100,"Ohlmeyer Communications Company, World International Network, CBS"
+38084,tt0097527,The Horror Show,The Horror Show,1989-04-28,2.7498,5.375,172,"[27, 53, 14]",en,0,1738897,95,"Sean S. Cunningham Films, United Artists, Metro-Goldwyn-Mayer"
+41944,tt0098160,The Rachel Papers,The Rachel Papers,1989-05-12,2.9976,5.149,37,"[35, 10749]",en,0,0,95,"Longfellow Pictures, Initial Film and Television, Virgin Vision"
+1681315,,Ciudad Dorada,Ciudad Dorada,1989-01-01,2.2033,0.0,0,[],es,0,0,0,
+393141,tt0498365,Liberté,Liberté,1989-04-16,2.0987,7.0,1,[99],fr,0,0,82,
+25199,tt0098453,Teen Witch,Teen Witch,1989-04-28,2.9852,6.0,195,"[35, 14, 10749]",en,0,27843,94,Trans World Entertainment
+83524,tt0097584,Intergirl,Интердевочка,1989-01-21,2.6952,6.51,51,"[18, 10749]",ru,0,0,143,"Mosfilm, Filmstallet"
+468771,tt0097040,Chameleons,Chameleons,1989-12-20,2.6872,7.0,1,"[35, 28, 10770]",en,0,0,90,Glen A. Larson Productions
+39787,tt0097607,Jacknife,Jacknife,1989-10-05,2.8425,6.4,140,"[18, 10752]",en,0,0,102,"Cineplex-Odeon Films, Kings Road Entertainment, Sandollar-Schaffel Productions"
+25682,tt0096804,American Ninja 3: Blood Hunt,American Ninja 3: Blood Hunt,1989-02-24,2.8611,4.833,195,"[28, 12, 18]",en,0,902152,89,"The Cannon Group, Breton Film Productions"
+933429,tt0148196,Future Past,Future Past,1989-01-06,2.2411,10.0,1,"[878, 35]",en,0,0,84,"Somerset Film Productions, Cine-Funds Limited"
+782823,tt8020844,Epiphanies,Epiphanies,1989-02-01,2.6597,0.0,0,[],en,0,0,7,
+19142,tt0098193,The Return of Swamp Thing,The Return of Swamp Thing,1989-05-11,3.4928,5.468,266,"[27, 878]",en,4000000,192816,84,Lightyear Entertainment
+322656,tt0152419,The Shooters,The Shooters,1989-01-01,2.303,4.0,4,[35],en,0,0,87,Action International Pictures
+35192,tt0163554,Black Past,Black Past,1989-01-01,2.2693,5.5,25,[27],de,10000,0,83,IMAS Filmproduktion
+468959,tt0470580,Our Children,Unsere Kinder,1989-11-30,2.3824,9.5,2,[99],de,0,0,88,DEFA-Studio für Dokumentarfilme
+303238,tt0100806,Toxic Effect,Toxic Effect,1989-01-01,2.2083,6.0,2,[53],en,0,0,86,
+20423,tt0097372,For All Mankind,For All Mankind,1989-11-01,2.5184,7.78,164,"[99, 36]",en,0,770132,80,"Apollo Associates, FAM Productions, National Geographic"
+1424249,,My Paradise,Mana paradīze,1989-01-01,2.5985,0.0,0,[16],lv,0,0,20,Rīgas kinostudija
+408848,tt0126358,Intimo profondo,Intimo profondo,1989-10-10,2.5237,7.7,3,[18],it,0,0,99,Cassandra Cinematografica
+578561,tt0097015,Miss Marple: A Caribbean Mystery,Miss Marple: A Caribbean Mystery,1989-12-25,3.0467,6.651,43,"[9648, 80, 10770]",en,0,0,104,"BBC, A+E Global Media, Seven Network, Agatha Christie"
+55377,tt0096808,Amityville: The Evil Escapes,Amityville: The Evil Escapes,1989-05-12,2.5573,4.6,143,"[27, 10770]",en,3000000,0,95,"Spectacor Films, Steve White Productions"
+201368,tt0094706,Dancing in the Dust,Bal Poussière,1989-06-20,2.4827,7.611,9,[35],fr,0,0,91,Focale 13
+47045,tt0098308,She's Out of Control,She's Out of Control,1989-04-14,2.9669,5.248,123,"[35, 10749]",en,0,12065892,97,Weintraub Entertainment Group
+1380,tt0097438,Gleaming the Cube,Gleaming the Cube,1989-01-13,2.6457,6.0,147,"[80, 53, 28]",en,10000000,2777280,106,"Gladden Entertainment, The Turman-Foster Company"
+67394,tt0098257,Savage Beach,Savage Beach,1989-10-01,2.5772,4.492,66,"[28, 53]",en,0,0,92,Malibu Bay Films
+1322313,tt0353605,Kalpana House,Kalpana House,1989-04-26,2.479,7.0,1,[27],ml,0,0,106,Super Good Films
+279781,tt0098721,Silence Like Glass,Zwei Frauen,1989-07-06,2.2498,7.0,9,[18],de,0,0,102,"Roxy Films, Bavaria Film, Lisa Film, BR"
+666098,tt0415779,Erdély Aranykora,Erdély Aranykora,1989-02-01,2.2055,9.0,1,[36],hu,0,0,0,Magyar Televízió (MTV) Művelődési Főszerkesztőség
+41938,tt0098093,Physical Evidence,Physical Evidence,1989-01-27,2.3328,5.119,59,"[53, 80]",en,17000000,3560932,99,Columbia Pictures
+1129930,tt3096010,The Full Circle,Der Kreis,1989-01-01,2.2681,0.0,0,[16],de,0,0,3,DEFA-Studio für Trickfilme
+528406,tt0200619,The Eternal Light,Amžinoji šviesa,1989-01-16,2.1335,9.0,1,[18],lt,0,0,89,Lithuanian Film Studio
+32075,tt0097243,A Dry White Season,A Dry White Season,1989-09-20,2.4581,6.697,117,"[18, 53]",en,0,0,107,"Davros Films, Star Partners II, Sundance Productions"
+679376,tt0381934,Brillo Mortal,Brillo Mortal,1989-01-01,2.5372,6.333,3,[],es,0,0,73,
+121888,tt0157412,Bloody Psycho,Bloody Psycho,1989-01-01,2.1873,4.85,10,[27],it,0,0,90,Cine Duck
+77780,tt0096321,Twister,Twister,1989-06-30,2.6429,5.633,45,"[18, 35]",en,0,33856,94,Vestron Pictures
+108969,tt0098659,Winter People,Winter People,1989-04-14,2.808,5.597,36,"[18, 10749]",en,0,0,110,"Nelson Entertainment, Castle Rock Entertainment"
+430538,tt0408577,Das Birnenmädchen,Das Birnenmädchen,1989-11-10,2.3072,8.0,1,[16],de,0,0,22,DEFA-Studio für Trickfilme
+306747,tt6278694,Dead Silence,Dead Silence,1989-01-01,2.0293,0.0,0,"[27, 53]",en,0,0,62,
+1288087,,Tren Gaucho,Tren Gaucho,1989-01-01,2.3657,10.0,2,[],es,0,0,21,
+28169,tt0098502,The Toxic Avenger Part III: The Last Temptation of Toxie,The Toxic Avenger Part III: The Last Temptation of Toxie,1989-11-24,3.2112,4.952,155,"[28, 35, 27, 878]",en,500000,363561,102,Troma Entertainment
+77674,tt0097445,Goku: Midnight Eye,MIDNIGHT EYE　ゴクウ,1989-01-27,2.6888,6.189,45,"[16, 28, 53]",ja,0,0,50,"Toei Animation, Madhouse"
+41939,tt0098204,Rikyu,利休,1989-09-15,2.3509,7.543,35,[18],ja,0,0,135,Teshigahara Productions
+36068,tt0097839,Marquis,Marquis,1989-04-26,2.4898,6.453,54,"[16, 35]",fr,0,0,83,"Tchin Tchin Productions, Aligator Producciones"
+201368,tt0094706,Dancing in the Dust,Bal Poussière,1989-06-20,2.4827,7.611,9,[35],fr,0,0,91,Focale 13
+1322313,tt0353605,Kalpana House,Kalpana House,1989-04-26,2.479,7.0,1,[27],ml,0,0,106,Super Good Films
+65157,tt0097053,Cheetah,Cheetah,1989-08-18,2.463,6.152,46,"[18, 10751]",en,5000000,8153677,83,"Walt Disney Pictures, Silver Screen Partners III"
+388010,tt1772889,Großer Frieden,Großer Frieden,1989-12-15,2.4603,0.0,0,[18],de,0,0,0,
+1455819,tt0225081,Anniversary Vignette,Anniversary Vignette,1989-01-01,2.4588,7.0,1,[16],en,0,0,1,ONF | NFB
+32075,tt0097243,A Dry White Season,A Dry White Season,1989-09-20,2.4581,6.697,117,"[18, 53]",en,0,0,107,"Davros Films, Star Partners II, Sundance Productions"
+83200,tt0100821,Tummy Trouble,Tummy Trouble,1989-06-23,2.4557,6.7,80,"[35, 16]",en,0,0,7,"Amblin Entertainment, Walt Disney Feature Animation, Walt Disney Pictures"
+2199,tt0097938,My Mom's a Werewolf,My Mom's a Werewolf,1989-05-11,2.4511,4.8,42,"[35, 27]",en,750000,0,88,"Hairy Productions, Crown International Pictures"
+1134918,,Al-waratha,Al-waratha,1989-12-02,2.4438,0.0,0,[35],ar,0,0,0,
+135305,tt0230915,Ultraman: The Adventure Begins,Ultraman: The Adventure Begins,1989-04-28,2.44,6.417,12,"[28, 12, 16, 878, 10770]",en,0,0,78,"Hanna-Barbera Cartoons, Tsuburaya Productions, Ashi Productions, TOHO"
+39195,tt0098375,Spontaneous Combustion,Spontaneous Combustion,1989-05-11,2.4271,4.7,89,"[27, 878]",en,0,0,97,"Black Owl Productions, VOSC"
+71373,tt0099143,Black Rainbow,Black Rainbow,1989-12-05,2.4259,5.867,49,"[9648, 53, 27]",en,7000000,0,103,Goldcrest Films International
+34870,tt0095607,Medea,Medea,1989-08-08,2.4078,6.5,82,"[18, 10770]",da,0,0,76,DR
+487861,tt0097207,Dirty Games,Dirty Games,1989-12-12,2.4014,5.0,3,"[28, 12, 53]",en,0,0,100,August Entertainment
+318622,tt1220564,The Birth of New China,开国大典,1989-09-21,2.3987,6.1,9,"[36, 18]",zh,0,0,163,长春电影制片厂
+28892,tt0096522,Etoile,Étoile,1989-03-17,2.3971,5.8,33,"[14, 9648, 10749, 53, 27]",it,0,0,101,"Reteitalia, Gruppo Bema"
+80477,tt0100778,Iron Angels 3,Tian shi xing dong III mo nu mo ri,1989-09-14,2.3969,5.9,18,"[28, 80, 18]",cn,0,0,92,Molesworth Limited Production
+4296,tt0097883,Millennium,Millennium,1989-08-25,2.3851,5.39,154,"[878, 53]",en,0,5777079,105,Gladden Entertainment
+550987,tt1493103,Dirty Movie,Prljavi film,1989-02-17,2.3848,0.0,0,[18],sh,0,0,79,Avala Film
+468959,tt0470580,Our Children,Unsere Kinder,1989-11-30,2.3824,9.5,2,[99],de,0,0,88,DEFA-Studio für Dokumentarfilme
+18683,tt0098319,Shirley Valentine,Shirley Valentine,1989-08-30,2.3743,6.341,113,"[10749, 35]",en,0,0,108,"Paramount Pictures, Paramount British Pictures"
+425782,tt3599290,Boy's Vacation,Chlapská dovolenka,1989-05-30,2.3739,8.0,2,"[35, 10751]",sk,0,0,45,"Československá televízia Bratislava, Krátký film Praha – Studio Prometheus"
+810132,tt9697960,Nommara 17,නොම්මර 17,1989-07-21,2.3677,0.0,0,"[28, 18]",si,0,0,107,Weeraratne Enterprises
+37146,tt0098073,Penn & Teller Get Killed,Penn & Teller Get Killed,1989-09-22,2.3664,5.592,38,[35],en,0,0,89,Lorimar Film Entertainment
+35632,tt0099978,Laser Mission,Laser Mission,1989-11-01,2.3661,3.854,82,"[53, 28, 12]",en,0,0,84,"Karat Film, Karat Film International, Interfilm L.A., IMV Vertieb Media, Azimuth"
+1288087,,Tren Gaucho,Tren Gaucho,1989-01-01,2.3657,10.0,2,[],es,0,0,21,
+964178,tt14344214,Great SFX Adventure: Take Me to 'Sweet Home',SFX大冒険 スウィートホームへ連れてって,1989-04-01,2.3614,4.2,2,[99],ja,0,0,83,"TV Man Union, Itami Productions"
+44283,tt0099733,Happily Ever After,Happily Ever After,1989-06-30,2.3606,5.825,60,"[10751, 16, 14]",en,6800000,3299382,75,"Kel Air Productions, Filmation Associates"
+679385,tt0382905,Picardía nacional,Picardía nacional,1989-01-01,2.3595,3.667,6,[35],es,0,0,90,Maremme Films
+1220605,,Deliciously Dangerous,Deliciosamente Peligrosa,1989-01-01,2.3539,0.0,0,[18],es,0,0,90,
+41939,tt0098204,Rikyu,利休,1989-09-15,2.3509,7.543,35,[18],ja,0,0,135,Teshigahara Productions
+72096,tt0096953,Bloodhounds of Broadway,Bloodhounds of Broadway,1989-11-03,2.3432,5.679,28,"[18, 35, 10749]",en,4000000,43671,93,"American Playhouse, Columbia Pictures"
+12468,tt0098287,Death of a Tea Master,千利休 本覺坊遺文,1989-10-07,2.3426,5.607,14,"[18, 36]",ja,0,0,107,Seiyu
+453049,tt0097170,Deadly Spygames,Deadly Spygames,1989-01-01,2.3388,2.75,4,[28],en,0,0,85,
+14776,tt0097531,How to Get Ahead in Advertising,How to Get Ahead in Advertising,1989-05-05,2.3342,6.263,114,"[14, 35, 18]",en,0,418053,95,"Virgin Films, Handmade Films"
+41938,tt0098093,Physical Evidence,Physical Evidence,1989-01-27,2.3328,5.119,59,"[53, 80]",en,17000000,3560932,99,Columbia Pictures
+348731,,Yesterdays Glue,Yesterdays Glue,1989-01-01,2.3294,0.0,0,[],en,0,0,14,
+47070,tt0096978,Brenda Starr,Brenda Starr,1989-05-15,2.3223,4.7,24,"[12, 14, 35, 10749]",en,16000000,67878,93,"New World Pictures, AM/PM Entertainment, Tribune Entertainment"
+513569,,Mobile Suit SD Gundam's Counterattack,機動戦士SDガンダムの逆襲,1989-07-15,2.3208,6.1,15,"[16, 28, 35, 14, 878]",ja,0,0,24,"SUNRISE, Sotsu"
+12774,tt0097714,Last Exit to Brooklyn,Last Exit to Brooklyn,1989-07-26,2.554,6.455,121,[18],en,0,1730005,103,"Bavaria Film, Allied Filmmakers, Constantin Film"
+453049,tt0097170,Deadly Spygames,Deadly Spygames,1989-01-01,2.3388,2.75,4,[28],en,0,0,85,
+306250,,Sayang Ibu,Sayang Ibu,1989-01-01,2.0502,0.0,0,[18],ms,0,0,83,
+1363335,,555-Fake,555-Fake,1989-01-01,1.7264,0.0,0,[35],en,0,0,1,
+83200,tt0100821,Tummy Trouble,Tummy Trouble,1989-06-23,2.4557,6.7,80,"[35, 16]",en,0,0,7,"Amblin Entertainment, Walt Disney Feature Animation, Walt Disney Pictures"
+1637593,,Changak,Changak,1989-02-08,2.6792,0.0,0,[18],uz,0,0,0,Uzbekkino
+612566,tt2801742,Nishi Trishna,Nishi Trishna,1989-01-01,2.2061,0.0,0,"[18, 27]",bn,0,0,108,
+35632,tt0099978,Laser Mission,Laser Mission,1989-11-01,2.3661,3.854,82,"[53, 28, 12]",en,0,0,84,"Karat Film, Karat Film International, Interfilm L.A., IMV Vertieb Media, Azimuth"
+1155685,tt0096809,Amor América,Amor América,1989-02-13,2.1615,8.0,1,[99],de,0,0,107,Max Film Wolfgang Pfeiffer Filmproduktion
+1220605,,Deliciously Dangerous,Deliciosamente Peligrosa,1989-01-01,2.3539,0.0,0,[18],es,0,0,90,
+662539,tt11616674,Porn Freak,夜幕下的黄色幽灵,1989-01-01,2.0455,0.0,0,[80],zh,0,0,100,
+431382,,Longshot,Longshot,1989-01-01,2.1253,0.0,0,[18],en,0,0,60,
+482916,tt0334738,Beauty Head of the Haunted House,凶宅美人头,1989-01-01,2.0263,5.5,2,"[878, 27]",zh,0,0,0,Xi'an Film Studio
+25964,tt0097700,L.A. Takedown,L.A. Takedown,1989-08-27,2.9708,5.454,65,"[80, 53, 10770]",en,0,0,94,"World International Network, Ajar Inc., Compañía Iberoamericana de TV, Movies Film Productions"
+28165,tt0098503,The Toxic Avenger Part II,The Toxic Avenger Part II,1989-07-15,2.8241,5.412,204,"[28, 35, 27, 878]",en,2500000,792966,95,"Troma Entertainment, Lorimar Film Entertainment"
+59201,tt0097670,Kinjite: Forbidden Subjects,Kinjite: Forbidden Subjects,1989-02-03,2.2326,5.55,111,"[28, 18, 53]",en,5000000,3416846,97,"Golan-Globus Productions, The Cannon Group"
+719019,,Vestmannaeyjar,Vestmannaeyjar,1989-01-01,2.1693,0.0,0,[99],is,0,0,20,
+935570,,Maškarný ples,Maškarný ples,1989-01-01,2.0141,0.0,0,[35],sk,0,0,0,Československá televízia Bratislava
+102059,tt0097081,Collision Course,Collision Course,1989-04-27,2.5042,4.158,38,"[28, 35, 80]",en,13000000,0,100,"Interscope Communications, DEG, Howard W. Koch Productions"
+1615835,tt14810048,Karma Express,Karma Express,1989-06-07,2.3062,0.0,0,[35],en,0,0,5,"Red Hat Productions, Columbia University School of the Arts"
+1659685,tt0095105,Erebos,Erebos,1989-02-17,2.1451,8.0,1,"[10770, 18]",de,0,0,89,Von Vietinghoff Filmproduktion
+28892,tt0096522,Etoile,Étoile,1989-03-17,2.3971,5.8,33,"[14, 9648, 10749, 53, 27]",it,0,0,101,"Reteitalia, Gruppo Bema"
+47070,tt0096978,Brenda Starr,Brenda Starr,1989-05-15,2.3223,4.7,24,"[12, 14, 35, 10749]",en,16000000,67878,93,"New World Pictures, AM/PM Entertainment, Tribune Entertainment"
+278823,tt0176283,Blessed Misfortune!,Verflixtes Mißgeschick!,1989-07-02,2.1501,8.0,1,[10751],de,0,0,71,DEFA-Studio für Spielfilme
+41289,tt0140859,Bloodfight,Bloodfight,1989-06-24,2.2117,5.938,24,[28],en,0,0,100,Kurata Film Company
+14776,tt0097531,How to Get Ahead in Advertising,How to Get Ahead in Advertising,1989-05-05,2.3342,6.263,114,"[14, 35, 18]",en,0,418053,95,"Virgin Films, Handmade Films"
+355832,tt0136743,"Peace Conference, or the Century Lasts Until Thursday","Béketárgyalás, avagy az évszázad csütörtökig tart",1989-08-23,2.0793,3.6,5,[18],hu,0,0,89,
+4296,tt0097883,Millennium,Millennium,1989-08-25,2.3851,5.39,154,"[878, 53]",en,0,5777079,105,Gladden Entertainment
+1190569,,Einmeterfünfzig westwärts,Einmeterfünfzig westwärts,1989-04-24,2.054,0.0,0,[10751],de,0,0,11,Futureffects Filmproduktion
+65157,tt0097053,Cheetah,Cheetah,1989-08-18,2.463,6.152,46,"[18, 10751]",en,5000000,8153677,83,"Walt Disney Pictures, Silver Screen Partners III"
+5333,tt0094667,Apartment Zero,Apartment Zero,1989-09-02,2.1632,6.7,63,"[53, 18, 27]",en,4000000,670774,124,"Producers Representative Organization, The Summit Company"
+20307,tt0098188,Renegades,Renegades,1989-06-02,2.5568,5.282,103,"[28, 80, 53]",en,16000000,9015164,105,"Morgan Creek Entertainment, Interscope Communications"
+333219,tt0126639,Burning Memory,רסיסים,1989-01-02,1.7667,7.0,1,[],he,0,0,90,Israeli Film Fund
+954370,tt9664076,People Power,People Power,1989-11-09,1.9726,0.0,0,"[99, 18]",en,0,0,53,"Channel 4 Television, IKONdocs, Maryknoll Films, Tamouz Media, WDR, The Fellowship of Reconciliation"
+40353,tt0097557,"I, Madman","I, Madman",1989-04-07,2.2418,5.813,115,"[27, 53]",en,0,151203,89,"Sarliu/Diamant, Trans World Entertainment"
+160399,tt0160523,Megazone 23 III - Part 1 - The Awakening of Eve,メガゾーン23 III イブの目覚め／解放の日,1989-09-28,2.696,6.278,27,"[16, 878]",ja,0,0,52,"Idol Company, Victor Entertainment, Studio Boston, ARTMIC, Anime International Company"
+40944,tt0094735,Beyond Gravity,Beyond Gravity,1989-09-09,1.8817,5.333,6,[10749],en,0,0,50,"James Wallace Productions, New Zealand Film Commission"
+126075,tt0415728,CreepTales,CreepTales,1989-01-01,2.1943,5.222,9,"[35, 14, 27]",en,0,0,105,"Third Stone Productions, Silver Creek Pictures"
+262604,tt0094617,Affäre Nachtfrost,Affäre Nachtfrost,1989-03-20,2.12,7.0,1,"[53, 18]",de,0,0,0,
+204679,tt0097977,Nightbreaker,Nightbreaker,1989-03-08,1.8656,6.688,8,"[18, 10770]",en,0,0,99,
+487861,tt0097207,Dirty Games,Dirty Games,1989-12-12,2.4014,5.0,3,"[28, 12, 53]",en,0,0,100,August Entertainment
+20713,tt0097334,Farewell to the King,Farewell to the King,1989-03-03,2.3175,5.994,80,"[10752, 12]",en,16000000,2420917,117,"Orion Pictures, Cine Location Services, David Hannay Productions, Film Plan Financing Number 1, Ruddy Morgan Productions, Southeast Asia Film Location Services Sdn. Bhd."
+74972,tt0098106,Polly,Polly,1989-11-12,2.3056,8.219,16,"[10751, 10402]",en,0,0,100,Walt Disney Productions
+1154088,tt0489537,Ο παραχαράκτης,Ο παραχαράκτης,1989-01-01,2.1693,0.0,0,"[35, 18, 10749]",el,0,0,0,
+455330,tt0099084,Back Home,Back Home,1989-07-23,1.9417,6.25,4,"[18, 10751, 10770]",en,0,0,103,
+271439,tt0216803,Heritage Africa,Heritage Africa,1989-01-02,1.9356,6.2,5,[18],en,0,0,110,
+1647417,,Σκωρία φωτός,Σκωρία φωτός,1989-01-01,2.2115,0.0,0,[],el,0,0,0,"Middlesex University, Greek Film Centre"
+266418,tt0096208,Tabataba,Tabataba,1989-02-22,1.8897,7.0,7,[18],mg,0,0,85,"La Sept Cinéma, La Secae, CNC, Les Films du Volcan, Minazara Productions"
+810140,tt1207763,Naughty One,Si Badung,1989-09-01,1.9104,0.0,0,[18],id,0,0,120,PT Kanta Indah Film
+634932,,Bakımsız Tarzan,Bakımsız Tarzan,1989-09-11,1.8102,0.0,0,[],tr,0,0,0,
+11718,tt0098645,Who's Harry Crumb?,Who's Harry Crumb?,1989-02-03,3.5686,5.966,370,"[35, 80, 9648]",en,0,11000000,94,"Frostbacks, TriStar Pictures, NBC Productions, Arnon Milchan Productions"
+1644454,tt0471281,Nina,Nina,1989-01-01,2.0111,9.0,1,[99],es,0,0,0,Centro de Capacitación Cinematográfica (CCC)
+442700,tt0095586,Manöver,Manöver,1989-08-03,2.245,7.0,1,[35],de,0,0,103,Helma Sanders-Brahms Filmproduktion
+815073,tt14510646,Ribnitz-Damgarten,Ribnitz-Damgarten,1989-01-02,2.0043,0.0,0,[99],de,0,0,22,DEFA-Studio für Dokumentarfilme
+684758,tt0331998,Dolce vita,Dolce vita,1989-12-01,1.9511,7.5,2,[18],it,0,0,9,Visjoner
+530496,tt1204328,Boundless Night,Sahilsiz Gecə,1989-06-12,1.9441,2.0,1,[18],az,0,0,66,"Azerbaijanfilm, Gosteleradio USSR"
+145832,tt0098127,Princess Warrior,Princess Warrior,1989-10-22,1.8922,2.7,9,"[878, 28]",en,0,0,83,Vista Street Entertainment
+1751151,tt29045397,Segment,Segment,1989-01-01,1.8937,0.0,0,[18],sk,0,0,0,Československá televízia Bratislava
+1696284,,Agnipravesham,അഗ്നിപ്രവേശം,1989-10-20,2.0728,0.0,0,"[18, 28]",ml,0,0,0,
+468949,tt5253182,Cat Killer Silver,Кошкодав Сильвер,1989-04-01,2.0665,6.3,3,"[18, 14]",ru,0,0,79,Belarusfilm
+1779,tt0098213,Roger & Me,Roger & Me,1989-09-01,1.9538,7.097,326,"[99, 36, 35]",en,160000,6706368,91,"Dog Eat Dog Films, Warner Bros. Pictures"
+115739,tt0095933,Puta misèria!,Puta misèria!,1989-05-25,1.9762,4.6,5,"[35, 18]",ca,0,0,93,"Mare Nostrum Produccions S.A., Els Films de la Rambla S.A., TVE"
+256068,tt0098056,The Reincarnation of Golden Lotus,潘金蓮之前世今生,1989-08-04,2.2048,5.7,17,"[18, 14]",cn,0,0,99,"Friend Cheers Limited, Paragon Films"
+1559385,tt0307691,Trap,Cursa,1989-01-01,1.8715,10.0,1,"[18, 10752]",ro,0,0,91,Moldova-Film
+413806,tt0098030,Ono,Оно,1989-12-01,1.9372,5.0,12,"[18, 35, 36]",ru,0,0,124,Lenfilm
+80606,tt0098312,The Inspector Wears Skirts II,神勇飛虎霸王花,1989-01-28,2.0994,6.0,14,"[28, 35]",cn,0,0,96,"Golden Way Films, Paragon Films"
+2199,tt0097938,My Mom's a Werewolf,My Mom's a Werewolf,1989-05-11,2.4511,4.8,42,"[35, 27]",en,750000,0,88,"Hairy Productions, Crown International Pictures"
+1649691,tt39311234,Grimpeur Étoile,Grimpeur Étoile,1989-01-01,1.8632,10.0,1,"[35, 10402]",fr,0,0,24,"Antenne 2, Cinétévé, Audiovisuel Multimedia International Production (AMIP), Image Connection"
+636518,,"Бывший папа, бывший сын","Бывший папа, бывший сын",1989-11-04,1.8994,0.0,0,[18],ru,0,0,0,
+216930,tt0190335,"Crying Freeman 2: Shades of Death, Part 1",Crying フリーマン2 風声鶴唳,1989-08-01,2.6463,5.727,11,"[16, 28]",ja,0,0,50,"Aies, Toei Animation"
+40364,tt0094860,The Church,La chiesa,1989-03-10,2.0315,6.06,259,[27],it,3500000,0,102,"Reteitalia, Cecchi Gori Group Tiger Cinematografica, ADC Films"
+38043,tt0098300,Shag,Shag,1989-04-14,2.0524,6.2,63,"[35, 18, 10749]",en,0,0,98,Palace Pictures
+270965,tt1431343,Mind the Steps!,Vigyázat Lépcső!,1989-01-01,1.9226,7.0,10,[16],hu,0,0,6,"Pannónia Filmstúdió, Mafilm"
+26369,tt0094834,Cannibal Women in the Avocado Jungle of Death,Cannibal Women in the Avocado Jungle of Death,1989-03-15,2.6696,4.444,80,"[27, 35, 12, 10749, 28]",en,0,0,89,"Beyond Infinity, Gaucamolle Pictures, Phantom Productions, Full Moon Entertainment"
+741782,tt0226496,The Studio,L'atelier,1989-06-06,1.9883,6.333,3,[16],en,0,0,10,ONF | NFB
+1171916,,Tracking Revenge,Melacak dendam,1989-01-01,2.0518,0.0,0,[27],id,0,0,84,PT Andalas Kencana Film
+316411,,Les brigands,Les brigands,1989-01-01,2.1167,0.0,0,[],fr,0,0,122,
+807112,tt0452346,Noblesse Oblige,Noblesse oblige,1989-01-01,1.9212,7.5,2,[16],xx,0,0,10,Tallinnfilm
+288907,tt0096845,Atlantic Rhapsody,Atlantic Rhapsody - 52 myndir úr Tórshavn,1989-11-01,2.1167,6.4,7,"[18, 35]",fo,0,0,75,Kaleidoskop
+251412,tt0097980,Nightlife,Nightlife,1989-08-23,2.3104,4.667,9,"[35, 27, 10770]",en,0,0,93,"Cine Enterprises, MCA Television Entertainment"
+60413,tt0097059,The Chilling,The Chilling,1989-01-01,2.1505,3.9,27,"[27, 878]",en,0,0,90,
+370428,tt0098267,Schwarzbunt Märchen,Schwarzbunt Märchen,1989-10-28,1.9244,8.0,1,[99],de,0,0,11,Deutsche Film- und Fernsehakademie Berlin (DFFB)
+55699,tt0097314,The Experts,The Experts,1989-01-13,2.2098,4.629,51,"[28, 35]",en,13000000,169203,94,Paramount Pictures
+27607,tt0098068,Parents,Parents,1989-01-27,2.0995,5.905,198,"[27, 35]",en,3000000,870532,82,"Vestron Pictures, Great American Films Limited Partnership"
+1070036,tt14051104,Zlodarov les,Zlodarov les,1989-01-01,1.848,0.0,0,"[10751, 14, 10770]",sk,0,0,0,Československá televízia Bratislava
+928112,,Clown Ministry,Clown Ministry,1989-12-25,1.8325,10.0,1,[99],en,0,0,92,
+24077,tt0098436,The Tall Guy,The Tall Guy,1989-02-01,2.1786,5.717,83,"[35, 10749]",en,0,0,92,"LWT, Virgin Vision, Working Title"
+45507,tt0098708,Casino Raiders,至尊無上,1989-06-29,2.2798,6.5,29,"[28, 18, 53]",cn,0,0,125,Win's Movie Productions
+29521,tt0100551,Satanic Attraction,Atração Satânica,1989-08-04,1.9019,5.833,3,[27],pt,0,0,102,
+59487,tt0095985,Return from the River Kwai,Return from the River Kwai,1989-04-07,2.1707,5.0,29,[10752],en,15000000,0,101,Roadshow Productions
+472819,,Chuva de Cérebros,Chuva de Cérebros,1989-01-01,2.0738,0.0,0,[35],pt,0,0,0,Zeitgeist Video
+34312,tt0096119,Sleepaway Camp III: Teenage Wasteland,Sleepaway Camp III: Teenage Wasteland,1989-08-04,3.044,5.386,245,"[35, 27]",en,465000,0,79,Double Helix Films
+705813,tt7605524,Virtuti,Virtuti,1989-09-20,2.2973,6.0,1,[10752],pl,0,0,0,Centralna Wytwórnia Programów i Filmów Telewizyjnych Poltel
+215110,tt0098640,White Hot,White Hot,1989-02-01,2.0949,3.75,4,[18],en,0,0,95,"The Jubran Group, Rebo High Definition Studio"
+2648,tt0098681,Aces Go Places V: The Terracotta Hit,新最佳拍檔,1989-01-28,2.1694,5.4,32,"[28, 35, 80]",cn,0,2552034,103,Cinema City Company Limited
+298696,tt0237153,Desperation Rising,Desperation Rising,1989-01-01,1.8048,9.0,1,"[80, 28]",en,0,0,90,
+15142,tt0097236,Dream a Little Dream,Dream a Little Dream,1989-03-03,2.6158,5.8,149,"[14, 35, 10749]",en,0,5552441,115,"Lightning Pictures, Vestron Pictures"
+59585,tt0097567,Immediate Family,Immediate Family,1989-10-27,1.8167,5.9,36,"[35, 18]",en,0,0,95,"Columbia Pictures, Sanford/Pillsbury Productions"
+254509,,Hero,Hero,1989-01-01,1.9224,8.8,2,[35],en,0,0,93,
+844864,tt14926750,July Thunderstorms: Strike,Липневі грози: Страйк,1989-01-01,1.8891,0.0,0,[99],uk,0,0,82,Ukrainian Newsreel and Documentary Film Studio
+1723112,,Orellana Ceramista,Orellana Ceramista,1989-03-23,2.068,0.0,0,[99],es,0,0,10,
+699111,tt0097491,Heartland,Heartland,1989-02-21,1.7816,6.5,2,"[18, 10770]",en,0,0,98,First Reel Film Productions
+390420,tt0246207,The Reception,La réception,1989-11-30,1.9645,6.75,4,"[9648, 53]",fr,0,0,77,Coop Vidéo de Montréal
+1099218,,Im Nikolaiviertel,Im Nikolaiviertel,1989-01-01,2.0367,0.0,0,[99],de,0,0,17,DEFA-Studio für Dokumentarfilme
+13928,tt0097674,Knick Knack,Knick Knack,1989-11-23,2.2291,7.0,630,"[16, 35, 10751]",en,0,123967,4,Pixar
+634936,,Çaylar Şirketten,Çaylar Şirketten,1989-09-05,2.2417,0.0,0,[],tr,0,0,0,
+425782,tt3599290,Boy's Vacation,Chlapská dovolenka,1989-05-30,2.3739,8.0,2,"[35, 10751]",sk,0,0,45,"Československá televízia Bratislava, Krátký film Praha – Studio Prometheus"
+1598043,tt4064674,Écoutez Mouna,Écoutez Mouna,1989-10-25,2.0893,10.0,1,[99],fr,0,0,86,Productions Bernard Baissat
+131056,tt0095086,The Midas Touch,Eldorádó,1989-02-09,1.7187,6.875,8,[18],hu,0,0,104,Hunnia Filmstúdió
+451354,tt0099482,Ecstasy,Ecstasy,1989-01-01,2.1901,5.417,6,[18],it,0,0,0,
+405784,tt0098119,The Preppie Murder,The Preppie Murder,1989-09-24,2.09,5.6,8,"[18, 10770]",en,0,0,96,
+702681,tt5419042,Death of Metalosaurus,Smrt Metalosaurusa,1989-01-01,1.8387,0.0,0,[99],sh,0,0,3,Igor M. Toholj
+18614,tt0084548,Interrogation,Przesłuchanie,1989-12-13,1.8867,7.1,77,"[18, 53, 80]",pl,0,0,118,"Zespół Filmowy ""X"""
+419002,,Solo,Solo,1989-01-01,1.938,5.0,1,[18],fr,0,0,4,
+796695,,Happy World,快乐世界,1989-01-01,1.7117,0.0,0,[],zh,0,0,87,Tianshan Film Studio
+14916,tt0097911,Moontrap,Moontrap,1989-04-28,2.1981,4.8,127,"[27, 878]",en,0,0,92,"Magic Films, Shapiro-Glickenhaus Entertainment"
+3406,tt0322327,Frankenstein's Grandson Moses - Version Changes,O Frankenstein de Moisés Neto - Versão Muda,1989-06-22,2.0102,8.0,1,[27],pt,0,0,40,Ilusionistas
+679338,tt0382939,Los relajos,Los relajos,1989-01-01,1.9521,5.667,3,[],es,0,0,80,
+323381,tt0125695,Christian,Christian,1989-09-01,1.8492,9.0,1,[18],da,0,0,105,"Chrysalide Film, Ellepi Films, Victoria Film"
+78253,tt0091192,Hell High,Hell High,1989-05-12,2.1139,4.9,42,[27],en,0,0,84,"DGS Productions, Castle Hill Productions"
+1642667,tt3865384,Go Blue!,"Plavi, plavi!",1989-09-23,2.0347,0.0,0,"[10770, 35, 18]",sh,0,0,51,Radiotelevizija Beograd
+1056344,,Owl Moon,Owl Moon,1989-01-01,2.0342,0.0,0,[10751],en,0,0,9,
+269611,tt0093124,Guarapo,Guarapo,1989-05-19,2.0318,5.8,5,"[18, 36]",es,0,0,100,Ríos Producciones
+40364,tt0094860,The Church,La chiesa,1989-03-10,2.0315,6.06,259,[27],it,3500000,0,102,"Reteitalia, Cecchi Gori Group Tiger Cinematografica, ADC Films"
+105401,tt0095002,Desert Warrior,Desert Warrior,1989-04-18,2.0311,4.2,8,"[28, 878]",en,0,0,89,Silver Star Film Corporation
+306747,tt6278694,Dead Silence,Dead Silence,1989-01-01,2.0293,0.0,0,"[27, 53]",en,0,0,62,
+1691690,tt16303718,Fosforlu,Fosforlu,1989-01-01,2.0277,0.0,0,"[28, 18]",tr,0,0,0,"Artuğ Film, Rüzgar Film"
+482916,tt0334738,Beauty Head of the Haunted House,凶宅美人头,1989-01-01,2.0263,5.5,2,"[878, 27]",zh,0,0,0,Xi'an Film Studio
+116014,tt0097276,"Enemies, a Love Story","Enemies, a Love Story",1989-12-13,2.0256,6.2,44,"[35, 18, 10749]",en,9500000,7754571,119,Morgan Creek Entertainment
+1571934,,Creepy Tales,Creepy Tales,1989-01-01,2.0252,0.0,0,[27],en,0,0,9,
+497827,tt0098117,Precious Bane,Precious Bane,1989-01-02,2.0249,7.5,2,"[10749, 10770, 18]",en,0,0,120,"GBH, BBC"
+108221,tt0097303,Everybody's Baby: The Rescue of Jessica McClure,Everybody's Baby: The Rescue of Jessica McClure,1989-05-21,2.0237,5.985,34,"[18, 28, 10751, 10770]",en,0,500,100,"Interscope Communications, Campbell Soup Company, Dick Berg-Stonehenge Productions"
+51110,tt0094986,Decalogue IV,"Dekalog, cztery",1989-05-16,2.0192,7.772,162,"[18, 10770]",pl,0,0,55,"Sender Freies Berlin, Telewizja Polska, Studio Filmowe Tor"
+501159,tt0326499,Angel Voices,Angel Voices,1989-01-15,2.016,9.0,1,"[10770, 18]",en,0,0,73,BBC
+935570,,Maškarný ples,Maškarný ples,1989-01-01,2.0141,0.0,0,[35],sk,0,0,0,Československá televízia Bratislava
+1644454,tt0471281,Nina,Nina,1989-01-01,2.0111,9.0,1,[99],es,0,0,0,Centro de Capacitación Cinematográfica (CCC)
+1487856,,Tödliches Erbe,Tödliches Erbe,1989-01-01,2.0104,0.0,0,[99],de,0,0,20,DEFA-Studio für Dokumentarfilme
+3406,tt0322327,Frankenstein's Grandson Moses - Version Changes,O Frankenstein de Moisés Neto - Versão Muda,1989-06-22,2.0102,8.0,1,[27],pt,0,0,40,Ilusionistas
+1185424,,The Spinner,Prząśniczka,1989-12-21,2.0089,0.0,0,"[16, 10402]",pl,0,0,2,Telewizyjne Studio Filmów Animowanych w Poznaniu
+815073,tt14510646,Ribnitz-Damgarten,Ribnitz-Damgarten,1989-01-02,2.0043,0.0,0,[99],de,0,0,22,DEFA-Studio für Dokumentarfilme
+177977,,Awang Spanar,Awang Spanar,1989-01-01,1.8918,0.0,0,[35],ms,0,0,0,
+1213258,tt0325798,Martín Fierro,Martín Fierro,1989-01-01,2.0453,9.0,1,"[16, 12]",es,0,0,70,Isabel Eugenia Lettner Producciones
+1236093,,Ultima Thule,Ultima Thule,1989-10-27,1.9924,0.0,0,[],de,0,0,53,Deutsche Film- und Fernsehakademie Berlin (DFFB)
+1017640,tt0249931,Sach,Sach,1989-06-22,1.7927,10.0,1,[18],hi,0,0,0,
+1169339,tt1654781,Berlin-Tour,Berlin-Tour,1989-04-28,1.9232,0.0,0,[],de,0,0,12,Carsten Krüger Film
+1185424,,The Spinner,Prząśniczka,1989-12-21,2.0089,0.0,0,"[16, 10402]",pl,0,0,2,Telewizyjne Studio Filmów Animowanych w Poznaniu
+1186644,,Latina,Latina,1989-10-13,1.9375,0.0,0,[],es,0,0,13,
+86408,tt0097756,Listen to Me,Listen to Me,1989-05-05,2.0715,5.391,23,"[10749, 18]",en,0,4299023,107,Weintraub Entertainment Group
+4611,tt0097414,Money,Geld,1989-03-15,1.7471,5.5,2,[35],de,0,0,90,"ZDF, OLGA FILM"
+72096,tt0096953,Bloodhounds of Broadway,Bloodhounds of Broadway,1989-11-03,2.3432,5.679,28,"[18, 35, 10749]",en,4000000,43671,93,"American Playhouse, Columbia Pictures"
+1642667,tt3865384,Go Blue!,"Plavi, plavi!",1989-09-23,2.0347,0.0,0,"[10770, 35, 18]",sh,0,0,51,Radiotelevizija Beograd
+354401,tt0097124,Criminal Act,Criminal Act,1989-05-10,1.8628,5.2,10,"[53, 27, 80]",en,0,0,93,"Film Ventures International, Prism Entertainment Corporation"
+248995,tt8142284,Knights of Heaven,Рыцари поднебесья,1989-01-01,1.8504,5.0,1,"[27, 878, 14, 18]",ru,0,0,20,
+185139,tt0286026,Abnormal Excitement: Nao Saejima,冴島奈緒　異常昂奮,1989-10-13,1.6989,4.0,3,"[53, 14]",ja,0,0,64,"Cinema Ark, Xces Film"
+941262,,NANA,NANA,1989-01-01,1.8533,0.0,0,[],ja,0,0,74,
+170924,tt0095562,Macho Dancer,Macho Dancer,1989-01-18,2.2788,6.8,18,[18],tl,0,0,136,"Viva Films, Award Films, Special People Productions"
+281257,tt0098653,Wild Zone,Wild Zone,1989-01-01,1.9397,3.667,3,[28],en,0,0,100,
+285922,tt1473128,The Marbles,The Marbles,1989-01-01,1.5828,0.0,0,[18],en,0,0,14,"Goldsmiths' College, Greek Film Centre"
+55149,tt0096744,84 Charlie Mopic,84 Charlie Mopic,1989-03-22,2.1472,6.2,44,[10752],en,500000,156264,90,"The Charlie Mopic Company, Charlie Mopic"
+1691690,tt16303718,Fosforlu,Fosforlu,1989-01-01,2.0277,0.0,0,"[28, 18]",tr,0,0,0,"Artuğ Film, Rüzgar Film"
+711584,,Bandini,বন্দিনী,1989-02-16,1.7851,0.0,0,[],bn,0,0,131,
+206097,tt0097597,Island,Island,1989-09-09,1.7401,5.6,5,[18],en,0,0,93,
+151662,tt0230597,Oru Vadakkan Veeragatha,ഒരു വടക്കൻ വീരഗാഥ,1989-04-14,1.7386,7.0,34,"[18, 28]",ml,0,0,168,Kalpaka Films
+319021,tt0096634,Der Leibwächter,Der Leibwächter,1989-03-19,2.0911,7.0,2,"[18, 80, 53]",de,0,0,207,"UFA Fernsehproduktion, Technisonor, WDR"
+30352,tt0097211,Disorganized Crime,Disorganized Crime,1989-04-14,2.0419,5.37,46,"[28, 35, 80]",en,0,7723506,98,Touchstone Pictures
+86093,tt0097109,Cookie,Cookie,1989-08-02,2.2699,5.6,27,"[35, 80]",en,0,1869180,94,Lorimar Film Entertainment
+133110,tt0097882,Mike Hammer: Murder Takes All,Mike Hammer: Murder Takes All,1989-05-21,1.9672,5.538,13,"[28, 80, 10770]",en,0,0,92,
+108221,tt0097303,Everybody's Baby: The Rescue of Jessica McClure,Everybody's Baby: The Rescue of Jessica McClure,1989-05-21,2.0237,5.985,34,"[18, 28, 10751, 10770]",en,0,500,100,"Interscope Communications, Campbell Soup Company, Dick Berg-Stonehenge Productions"
+1515092,,Pájaros Desmayados,Pájaros Desmayados,1989-01-01,1.8447,0.0,0,[],es,0,0,0,
+573224,tt9739386,Kınalı Hanzo,Kınalı Hanzo,1989-01-01,1.661,0.0,0,"[10751, 35]",tr,0,0,0,"Bizim Film, Yeni Film Stüdyo, Kısmet Film"
+1487856,,Tödliches Erbe,Tödliches Erbe,1989-01-01,2.0104,0.0,0,[99],de,0,0,20,DEFA-Studio für Dokumentarfilme
+33545,tt0098328,The Siege of Firebase Gloria,The Siege of Firebase Gloria,1989-01-27,2.1771,5.637,62,"[28, 10752]",en,0,0,97,"International Film Management, Fries Entertainment, Eastern Film Management Corporation, Bancannia Holdings Pty. Ltd."
+282915,tt3296930,Riki-Oh: The Wall of Hell,RIKI-OH 力王 等括地獄,1989-06-25,2.1832,7.0,25,"[28, 16, 18, 14]",ja,0,0,48,Magic Bus
+56521,tt0098055,Palombella rossa,Palombella rossa,1989-09-15,2.0588,7.161,286,"[35, 18]",it,0,0,89,"Sacher Film, Palmyre Productions, RAI, So. Fin. A."
+98308,tt0096239,Teen Vamp,Teen Vamp,1989-05-01,1.9899,3.441,17,"[35, 27]",en,0,0,90,Jim McCullough Productions
+41585,tt0097870,Mary Forever,Mery per sempre,1989-05-04,2.1503,7.438,243,"[80, 18]",it,0,0,102,Numero Uno International
+497827,tt0098117,Precious Bane,Precious Bane,1989-01-02,2.0249,7.5,2,"[10749, 10770, 18]",en,0,0,120,"GBH, BBC"
+322216,,Nanjundi Kalyana,Nanjundi Kalyana,1989-02-06,2.1017,0.0,0,"[10749, 18]",kn,0,0,153,Poornima Enterprises
+1486909,tt0332297,Orphans,Orphans,1989-05-01,1.7581,9.0,1,[18],en,0,0,15,New York University (NYU)
+44796,tt0101366,Arena,Arena,1989-03-29,1.9459,5.286,77,"[878, 28]",en,0,0,94,"Altar Productions, Empire Pictures, Trans World Entertainment"
+96466,tt0098147,A Terra-Cotta Warrior,秦俑,1989-12-18,1.9137,6.6,31,"[12, 35, 14, 10749]",zh,0,0,106,Art & Talent Groupe Inc.
+223905,tt0097442,Glory! Glory!,Glory! Glory!,1989-09-25,2.1143,8.0,2,"[35, 18]",en,0,0,206,"Orion Television, HBO"
+281372,tt0318297,Anbu Kattalai,அன்புக்கட்டளை,1989-10-28,1.6482,7.0,1,[18],ta,0,0,129,Sri Gayathri Cine Arts
+238376,tt0253873,Utharam,ഉത്തരം,1989-05-04,1.8256,7.1,6,"[9648, 53]",ml,0,0,123,Srudhi Combines
+761167,tt0333449,Angry Lone Island,愤怒的孤岛,1989-01-01,1.796,10.0,1,[10752],zh,0,0,0,Xiaoxiang Film Studio
+1741739,tt13727992,Barón,Barón,1989-06-12,1.9159,0.0,0,"[18, 36]",sk,0,0,0,Československá televízia Bratislava
+1071380,tt1595290,The Attractions,The Attractions,1989-07-26,1.7703,0.0,0,"[18, 10770]",en,0,0,55,
+20847,tt0097561,The Needle,Игла,1989-02-13,1.7757,6.791,91,"[18, 53, 9648]",ru,0,0,76,Kazakhfilm
+28774,tt0097100,Communion,Communion,1989-11-10,2.2644,5.35,197,"[18, 27, 878, 53]",en,5000000,1919653,103,"The Picture Property Company, Allied Vision, Pheasantry Films"
+21789,tt0097845,Massacre,Massacre,1989-10-27,2.1427,4.5,13,[27],it,0,0,89,
+582778,tt1503724,Cherry Blossoms,桜の樹の下で,1989-05-13,2.0641,5.0,5,"[10749, 18]",ja,0,0,109,Toei Company
+1658994,tt0201546,Cranium Command,Cranium Command,1989-10-19,1.8744,9.0,1,"[10751, 35, 16]",en,0,0,17,Buena Vista Pictures
+1281169,,Pasians,Pasians,1989-01-01,1.8847,0.0,0,[18],sk,0,0,0,Československá televízia Bratislava
+252867,tt0097588,L'Invité surprise,L'Invité surprise,1989-08-23,1.7034,4.429,7,"[35, 28]",fr,0,0,80,"Gaumont Production, TF1 Films Production"
+570369,tt0098076,Pentimento,Pentimento,1989-12-13,1.7646,7.0,1,[35],fr,0,0,90,"France 3 Cinéma, Téléma"
+192823,tt0206290,Shocktroop,Shocktroop,1989-05-11,1.7973,7.0,2,[28],en,0,0,117,
+570201,tt0341561,Sans défense,Sans défense,1989-07-12,1.4967,3.75,4,[],fr,0,0,87,"Studios de Puteaux, C.E.P, Odessa Films"
+43983,tt0096833,Marriage of the Blessed,عروسی خوبان,1989-02-01,1.8938,6.5,16,"[10752, 18, 80]",fa,0,0,75,Open City Entertainment
+51110,tt0094986,Decalogue IV,"Dekalog, cztery",1989-05-16,2.0192,7.772,162,"[18, 10770]",pl,0,0,55,"Sender Freies Berlin, Telewizja Polska, Studio Filmowe Tor"
+886419,,Konina,Konina,1989-10-18,1.8747,0.0,0,[99],sk,0,0,0,
+767724,tt0098138,Pueblo I,Pueblo I,1989-10-19,1.6139,7.0,1,[99],de,0,0,90,
+71200,tt0100645,Snake Eater,Snake Eater,1989-02-22,1.8593,5.382,51,"[28, 53]",en,0,0,94,Cinépix Film Properties (CFP)
+75892,tt0098251,Blood and Sand,Sangre y arena,1989-09-22,2.5236,5.0,32,"[18, 10749]",de,0,0,113,20th Century Fox
+74287,tt0094351,Just Heroes,義膽群英,1989-09-14,2.184,6.6,28,"[28, 80]",cn,0,1012054,97,"Magnum Films Limited, Golden Princess Film Productions"
+524752,tt0249900,Foreign Currency,پول خارجی,1989-02-01,1.9113,8.0,2,[35],fa,0,0,83,Hedayat Film
+569186,,Chassés-croisés,Chassés-croisés,1989-04-18,1.9992,0.0,0,[],fr,0,0,9,
+40644,tt0202152,Zatoichi: Darkness Is His Ally,座頭市,1989-02-04,1.8892,6.45,50,"[28, 18, 12]",ja,0,0,116,"Katsu Production, Shochiku"
+41947,tt0096416,War Requiem,War Requiem,1989-01-06,1.99,6.283,23,"[10752, 18]",en,0,0,90,"Liberty Film Sales, Anglo International Films, BBC, Don Boyd Productions"
+44283,tt0099733,Happily Ever After,Happily Ever After,1989-06-30,2.3606,5.825,60,"[10751, 16, 14]",en,6800000,3299382,75,"Kel Air Productions, Filmation Associates"
+419676,,Magic Implants,Susuk,1989-01-01,1.961,0.0,0,[27],id,0,0,77,
+965325,,Voix off,Voix off,1989-01-01,1.805,0.0,0,[],fr,0,0,36,"Wallonie Image Production, Vidéographe"
+929226,tt1319100,Idu Saadhya,ಇದು ಸಾಧ್ಯ,1989-01-01,1.7451,0.0,0,[27],kn,0,0,90,Chamundeshwari Studio
+1143587,tt2396679,Stranger,Svešais,1989-04-14,1.9325,0.0,0,"[18, 10770]",lv,0,0,66,Rīgas kinostudija
+843228,tt7787004,"Lu Ping, the Chivalrous Thief",侠盗鲁平,1989-01-01,1.8756,0.0,0,"[80, 53]",zh,0,0,94,Shanghai Film Studio
+27984,tt0097332,Far from Home,Far from Home,1989-06-30,2.0469,5.5,46,[53],en,0,11859,86,"Lightning Pictures, Planet Productions"
+33787,tt0097423,"Get Smart, Again!","Get Smart, Again!",1989-02-26,1.9032,5.5,39,"[28, 35, 10751, 10770, 878]",en,0,0,96,"IndieProd Company Productions, Phoenix Entertainment Group (PEG)"
+1642510,tt2325933,On Sale,Rasprodaja,1989-02-27,1.7351,0.0,0,"[10770, 18]",sh,0,0,0,Televizija Zagreb
+421003,,Snake Lady,แม่เบี้ย,1989-01-01,1.6866,0.0,0,[27],th,0,0,120,
+501239,,My Sister My Lover,Adikku Kekasihku,1989-01-27,1.9881,0.0,0,"[10749, 18]",id,0,0,89,
+108101,tt0092577,Arabella: Black Angel,Arabella l'angelo nero,1989-09-08,2.072,5.516,31,"[53, 80, 27]",it,0,0,86,Arpa International
+1749957,,Lakomý Marko,Lakomý Marko,1989-01-01,1.812,0.0,0,"[10751, 14]",sk,0,0,0,Československá televízia Bratislava
+1293007,tt5558506,Újmagyar siralom,Újmagyar siralom,1989-05-21,1.7951,0.0,0,[99],hu,0,0,178,
+29014,tt0098155,Pedicab Driver,群龍戲鳳,1989-02-11,2.1196,6.9,44,"[28, 35, 18, 10749]",cn,0,0,95,Bojon Films Company Ltd.
+326562,tt0097956,Nasty Boys,Nasty Boys,1989-09-22,2.1422,7.3,3,"[80, 10770]",en,0,0,100,
+468079,tt0097327,False Witness,False Witness,1989-10-23,1.6252,9.0,2,"[80, 18]",en,0,0,100,New World Television
+1749177,,Krajina Dživiben,Krajina Dživiben,1989-01-01,1.944,0.0,0,"[10751, 14]",sk,0,0,0,Československá televízia Bratislava
+47674,tt0095332,The House of Usher,The House of Usher,1989-04-13,1.8493,4.8,14,[27],en,0,0,92,Breton Film Productions
+108107,tt0096966,Battle of Kosovo,Бој на Косову,1989-06-12,1.709,6.607,14,"[18, 36, 10752]",sh,0,0,117,"Radiotelevizija Beograd, Centar film, TRZ Feniks Film"
+589872,tt1171505,Street Storm,Badai Jalanan,1989-01-01,1.816,0.0,0,[28],id,0,0,82,Budiana Film
+61496,tt0097639,Brenda Brave,Kajsa Kavat,1989-02-25,1.7918,6.4,5,[10751],sv,0,0,34,
+56669,tt0097503,Hider in the House,Hider in the House,1989-05-13,1.9282,5.914,58,[53],en,0,0,108,"Precision Films, Vestron Pictures"
+129573,tt0095462,The End of the World,Koniec świata,1989-11-01,1.5569,7.0,3,[18],pl,0,0,57,"Zespół Filmowy ""Oko"""
+584089,,Rubbish Heap,Rubbish Heap,1989-06-01,1.9872,0.0,0,[99],en,0,0,37,
+78592,tt0097043,Chanakyan,ചാണക്യൻ,1989-09-01,1.7923,6.667,3,[53],ml,0,0,145,Navodaya Studio
+737096,,Warrant - Dirty Rotten Filthy Stinking Rich Live,Warrant - Dirty Rotten Filthy Stinking Rich Live,1989-02-02,2.0687,0.0,0,[],en,0,0,0,
+1432061,tt0189059,Routed,Routed,1989-04-29,1.6961,8.0,1,"[10751, 18]",en,0,0,29,David Ullendorff Productions
+1454378,,Attack!,Attack!,1989-01-01,1.8784,0.0,0,[99],en,0,0,20,
+1685014,tt0287183,Zwerfsters,Zwerfsters,1989-04-20,1.6377,0.0,0,[18],nl,0,0,0,
+368213,tt0311955,Unexplained Laughter,Unexplained Laughter,1989-04-25,1.8466,10.0,1,"[18, 10770]",en,0,0,83,BBC
+897161,tt5745732,Forever - 19,Навеки - 19,1989-01-01,1.9225,0.0,0,"[10752, 18, 10770]",ru,0,0,0,Odessa Film Studio
+40448,tt0122037,The Dead Pit,The Dead Pit,1989-10-01,2.1054,5.242,93,[27],en,350000,0,102,Cornerstone Production Company
+568648,tt0098191,The Knight of Justice,Retfærdighedens rytter,1989-12-08,1.7295,5.333,6,[10751],da,0,0,45,"Det Danske Filmstudie, Fortuna Film"
+1102419,,Honey,Honey,1989-12-01,1.7742,0.0,0,[],en,0,0,7,
+1164389,tt9686244,Zlý záber,Zlý záber,1989-09-20,1.935,0.0,0,[18],sk,0,0,0,Československá televízia Bratislava
+324084,tt1316626,Stray Dogs,Псы,1989-01-01,1.4558,4.455,11,"[9648, 27, 53]",ru,0,0,96,Panorama Studio
+638775,,Tragedi Bintaro,Tragedi Bintaro,1989-10-12,1.5377,3.0,1,[18],id,0,0,93,PT Safari Sinar Sakti Film
+76257,tt0098694,All About Ah-Long,阿郎的故事,1989-03-16,1.8498,7.3,56,[18],cn,0,3955669,95,Cinema City Company Limited
+1302506,tt0207416,Valley of the Ancestors,Долина предков,1989-06-01,1.9761,7.0,1,[28],ru,0,0,66,Kirghizfilm
+292105,tt0097401,The Fulfillment of Mary Gray,The Fulfillment of Mary Gray,1989-02-19,1.9772,5.833,6,[],en,0,0,94,
+37146,tt0098073,Penn & Teller Get Killed,Penn & Teller Get Killed,1989-09-22,2.3664,5.592,38,[35],en,0,0,89,Lorimar Film Entertainment
+406286,,Cyclops,Cyclope,1989-01-01,1.8831,0.0,0,"[35, 27, 53]",fr,0,0,4,"Sinfonia Films, Clara Films, Manitou Productions, CNC, Canal+"
+129428,tt0098060,Supporting Roles,Papeles secundarios,1989-11-16,1.6206,6.8,5,[18],es,0,0,103,"ICAIC, TVE"
+159597,tt0098971,Saga of the Phoenix,阿修羅,1989-12-19,2.2383,5.8,8,"[14, 28, 12]",cn,0,1000000,93,"Orange Sky Golden Harvest, Paragon Films"
+219359,tt0096417,Warbirds,Warbirds,1989-04-01,1.8227,3.8,6,[28],en,0,0,88,
+476337,tt1934365,Girlfriend,Подружка,1989-01-01,1.7602,5.2,5,[16],ru,0,0,10,Soyuzmultfilm
+988162,,Songs of Pasta'ay,矮人祭之歌,1989-01-01,1.6106,0.0,0,[99],zh,0,0,58,
+35826,tt0098649,Wicked Stepmother,Wicked Stepmother,1989-02-03,1.9017,4.64,43,"[35, 14]",en,2500000,0,93,"Larco Productions, Metro-Goldwyn-Mayer"
+405485,tt0096141,The Lead,سرب,1989-02-01,1.8479,6.0,6,"[28, 36, 53]",fa,0,0,130,
+1751235,tt11714366,Semafórová rozprávka,Semafórová rozprávka,1989-01-01,1.8392,0.0,0,"[10751, 14]",sk,0,0,0,Československá televízia Bratislava
+1630970,tt0353233,Bhadrachitta,Bhadrachitta,1989-10-06,1.5997,7.0,1,[18],ml,0,0,0,
+42036,tt0097824,The Man in the Brown Suit,The Man in the Brown Suit,1989-01-04,1.9582,5.833,15,"[9648, 53, 10770]",en,0,0,95,"Alan Shayne Productions, Warner Bros. Television"
+135305,tt0230915,Ultraman: The Adventure Begins,Ultraman: The Adventure Begins,1989-04-28,2.44,6.417,12,"[28, 12, 16, 878, 10770]",en,0,0,78,"Hanna-Barbera Cartoons, Tsuburaya Productions, Ashi Productions, TOHO"
+219878,tt0097482,The Haunting of Sarah Hardy,The Haunting of Sarah Hardy,1989-05-31,1.8569,4.75,16,"[27, 10770, 9648]",en,0,0,92,"Millenium Pictures, Wilshire Court Productions, USA Network"
+518946,tt0099258,China Lake,China Lake,1989-01-01,1.6452,7.0,1,[18],en,0,0,94,Cairo Cinemafilms
+73764,tt0097872,My Nights Are More Beautiful Than Your Days,Mes nuits sont plus belles que vos jours,1989-04-19,1.8896,6.087,69,"[18, 10749]",fr,0,0,110,Saris
+648890,,Utthama Purushan,உத்தம புருஷன்,1989-09-01,1.6425,0.0,0,[],ta,0,0,0,
+788025,tt1034399,The Nutcracker,Casse Noisette,1989-01-01,1.5785,6.0,1,"[10770, 10402]",fr,0,0,93,"SFP, La Sept-Arte, FR3, NVC Arts"
+93922,tt0099648,Getting Lucky,Getting Lucky,1989-12-31,1.7404,4.6,17,"[35, 14]",en,0,0,85,Vista Street Entertainment
+1702104,tt11552536,Rátanie havranov,Rátanie havranov,1989-04-22,1.6743,0.0,0,"[10751, 35]",sk,0,0,0,"Filmové studio Gottwaldov, Československá televízia Bratislava"
+965950,tt1143911,Sérénité,Sérénité,1989-09-15,1.5095,0.0,0,"[18, 10770]",pl,0,0,59,"Wytwórnia Filmów Fabularnych we Wrocławiu, Zespół Filmowy ""Perspektywa"""
+150768,tt0353935,Ramji Rao Speaking,റാംജിറാവ് സ്പീക്കിങ്ങ്,1989-08-04,1.7003,7.313,32,"[18, 35]",ml,0,0,150,"Century Films, Swargachitra"
+814959,,Jampang,Jampang,1989-10-20,1.7887,0.0,0,[28],id,0,0,79,PT Kanta Indah Film
+709805,tt0250126,Zombie Party,Zombie Party,1989-07-11,1.7483,7.0,1,"[27, 35]",en,0,0,12,
+38954,tt0097067,City Hunter: .357 Magnum,シティーハンター 愛と宿命のマグナム,1989-06-17,1.8887,6.445,55,"[16, 28, 80, 35]",ja,0,0,80,"SUNRISE, Yomiuri Telecasting Corporation"
+304218,tt0288513,Enna Petha Raasa,என்னெப் பெத்த ராசா,1989-01-27,1.4873,7.0,2,"[18, 35]",ta,0,0,137,
+167662,tt0098620,War Story,War Story,1989-09-27,1.65,5.867,15,"[99, 10752, 16, 35]",en,0,0,6,Aardman
+568797,tt0097055,Cher frangin,Cher frangin,1989-04-12,1.5636,8.0,1,[18],fr,0,0,90,"Stéphan Films, Productions Bleu Blanc Rouge, Lamy Films"
+55374,tt0098202,Riding Bean,ライディング・ビーン,1989-02-22,1.9114,6.557,44,"[16, 28, 80]",ja,0,0,45,"Toshiba EMI, Bandai Visual, ARTMIC, Youmex, Anime International Company"
+1506158,tt0246260,Sura Sundaranga,Sura Sundaranga,1989-03-31,2.1047,7.0,1,[],kn,0,0,140,
+68348,tt0098559,The Architecture of Doom,Undergångens arkitektur,1989-10-13,2.1484,7.364,33,[99],sv,0,0,119,"Poj Filmproduktion AB, SVT Drama, Sandrews, Svenska Filminstitutet"
+368213,tt0311955,Unexplained Laughter,Unexplained Laughter,1989-04-25,1.8466,10.0,1,"[18, 10770]",en,0,0,83,BBC
+46821,tt0098252,Blood,O Sangue,1989-12-07,1.8458,7.0,29,"[18, 9648]",pt,0,0,95,"RTP, Tropico Filmes, Instituto Português de Cinema (IPC), Fundação Calouste Gulbenkian"
+34375,tt0159443,The Five Star Stories,ファイブスター物語,1989-03-11,1.8456,6.3,35,"[878, 28, 16, 18]",ja,0,0,65,"SUNRISE, TOHO, KADOKAWA"
+1515092,,Pájaros Desmayados,Pájaros Desmayados,1989-01-01,1.8447,0.0,0,[],es,0,0,0,
+616705,tt0258079,Los rateros,Los rateros,1989-10-12,1.8416,4.333,6,[35],es,0,0,80,
+733501,tt8595850,Pancasona,Pancasona,1989-01-01,1.8411,0.0,0,[28],id,0,0,78,PT Kanta Indah Film
+76202,tt0098615,"Wait Until Spring, Bandini","Wait Until Spring, Bandini",1989-11-01,1.8395,6.222,18,[18],en,0,0,100,"Lux Compagnie Cinématographique de France, American Zoetrope, Intermédias, Compagnie Française Cinématographique (CFC), Dusk Motion Pictures (Brussel), Basic Cinematografica"
+1688240,,Animatógrafo,Animatógrafo,1989-11-02,1.8394,0.0,0,[16],es,0,0,10,
+1751235,tt11714366,Semafórová rozprávka,Semafórová rozprávka,1989-01-01,1.8392,0.0,0,"[10751, 14]",sk,0,0,0,Československá televízia Bratislava
+1494167,,Icare,Icare,1989-01-01,1.8392,0.0,0,"[16, 14]",fr,0,0,6,"La Fabrique, Agence du Court Métrage"
+1426259,,El regalo,El regalo,1989-01-01,1.8392,7.0,1,[18],es,0,0,20,Departamento de Cine de la Universidad de Los Andes
+702681,tt5419042,Death of Metalosaurus,Smrt Metalosaurusa,1989-01-01,1.8387,0.0,0,[99],sh,0,0,3,Igor M. Toholj
+1154572,,Small Stress,Mały stres,1989-01-02,1.8378,0.0,0,[99],pl,0,0,12,Wytwórnia Filmów Dokumentalnych i Fabularnych
+316880,tt0097791,The Dull-Ice Flower,魯冰花,1989-08-26,1.8367,8.3,10,"[18, 10751]",zh,0,0,100,Cos Group
+697924,tt0233631,The Edge,The Edge,1989-08-23,1.8359,4.0,4,"[18, 10770]",en,0,0,75,
+144610,tt0099614,City Cops,妙探雙龍,1989-11-18,1.8338,5.6,20,"[28, 80, 35]",cn,0,0,100,Movie Impact Ltd
+45318,tt0097564,Isle of Flowers,Ilha das Flores,1989-09-06,1.8333,8.186,237,[99],pt,0,0,13,Casa de Cinema de Porto Alegre
+170798,tt6047232,Haunting Soul from the Dark Building,黑楼孤魂,1989-04-27,1.8331,5.5,8,"[27, 9648]",zh,0,0,93,深圳电影制片厂
+101135,tt0097104,A Connecticut Yankee in King Arthur's Court,A Connecticut Yankee in King Arthur's Court,1989-12-18,1.833,6.7,10,"[12, 35, 10751]",en,0,0,96,"Schaefer/Karpf Productions, Consolidated Productions"
+928112,,Clown Ministry,Clown Ministry,1989-12-25,1.8325,10.0,1,[99],en,0,0,92,
+27307,tt0097530,How I Got Into College,How I Got Into College,1989-05-19,2.0622,5.965,43,"[35, 10749]",en,0,1642239,86,20th Century Fox
+1232375,,Justement Schubert,Justement Schubert,1989-09-13,1.4539,0.0,0,[],fr,0,0,12,Dialem Films
+1649878,tt0383035,La venganza,La venganza,1989-01-01,1.8126,9.0,1,[],es,0,0,0,
+305261,tt0097107,Continental,Continental,1989-11-24,1.6701,3.8,5,"[80, 53]",es,2595182,288486,96,Javier Villaverde y Asociados
+16182,tt0098672,The Woman in Black,The Woman in Black,1989-12-24,1.9921,6.895,147,"[27, 9648, 10770]",en,0,0,100,"Capglobe, Central Films Limited, Granada Television"
+32330,tt0098678,Worth Winning,Worth Winning,1989-10-27,1.9914,5.3,45,"[35, 10749]",en,0,0,103,"A&M Films, 20th Century Fox"
+217238,tt0170236,Maggie,Меги,1989-10-02,1.5202,8.0,1,[18],bg,0,0,86,Boyana Film
+105401,tt0095002,Desert Warrior,Desert Warrior,1989-04-18,2.0311,4.2,8,"[28, 878]",en,0,0,89,Silver Star Film Corporation
+1712267,,Mandela,Mandela,1989-01-01,1.74,0.0,0,[99],es,0,0,8,Grupo Experimental de Cine Universitario
+257695,tt0177254,Oldtimer,Stara mašina,1989-03-02,1.5022,7.0,1,"[10770, 35, 18]",sh,0,0,81,RTV Ljubljana
+74646,tt0095740,Nightmare Beach,Nightmare Beach,1989-07-14,1.8696,5.505,108,"[27, 53]",en,0,0,90,"Elpico Cinematografica, Laguna Films, Overseas FilmGroup"
+366653,tt43721705,Postcards,Razglednice,1989-01-01,1.6641,0.0,0,[99],sl,0,0,28,UL AGRFT
+1296951,,Three,Тройка,1989-11-27,1.7396,0.0,0,"[18, 10770]",ru,0,0,85,Central Television USSR
+304082,tt0096896,Batwara,Batwara,1989-07-14,1.8003,8.875,4,"[28, 18]",hi,0,0,181,
+110928,tt0098407,Twisted Obsession,El sueño del mono loco,1989-09-05,1.7596,5.533,30,"[53, 9648]",en,0,0,108,"French Productions, Iberoamericana Films Produccion, Sofica Valor"
+680778,tt0098169,The Ranch,The Ranch,1989-07-27,1.6234,8.0,1,[35],en,800000,0,97,
+89535,tt0100254,Night Visitor,Night Visitor,1989-05-12,1.9167,4.3,30,"[27, 53]",en,0,0,93,"Premiere Pictures Corporation, United Artists, Metro-Goldwyn-Mayer"
+270368,tt0121287,A Dance for Heroes,Finzan,1989-11-01,1.5788,5.857,7,[18],bm,0,0,107,"C.N.P.C., Kora Films, ZDF"
+685792,tt0435459,Strange Encounters,Todesvisionen - Geisterstunde,1989-04-01,1.7273,8.0,1,"[27, 53]",de,0,0,93,Hochschule für Fernsehen und Film München
+80477,tt0100778,Iron Angels 3,Tian shi xing dong III mo nu mo ri,1989-09-14,2.3969,5.9,18,"[28, 80, 18]",cn,0,0,92,Molesworth Limited Production
+59864,tt0098185,A Fool and His Money,A Fool and His Money,1989-11-18,1.9461,4.3,30,"[10749, 35]",en,6000000,0,81,
+32079,tt0097074,Cohen and Tate,Cohen and Tate,1989-01-27,2.001,6.531,64,"[80, 53, 28, 18]",en,0,64227,86,"Tate Productions, Nelson Entertainment, New Galactic"
+58879,tt0098322,Shogun's Shadow,将軍家光の乱心 激突,1989-01-14,1.6379,6.9,25,"[36, 28]",ja,0,0,114,Toei Company
+642299,,The Falcon,獵鷹,1989-01-01,1.5456,0.0,0,[28],zh,0,0,88,
+284502,tt0122450,Eye of the Hurricane,در مسیر تندباد,1989-07-05,1.671,7.0,2,"[36, 10752]",fa,0,0,116,
+326802,,Millowitsch Theater - Bei uns im Viertel,Millowitsch Theater - Bei uns im Viertel,1989-07-10,1.7809,0.0,0,[35],de,0,0,0,"WDR, Millowitsch-Theater"
+854736,tt9485574,Stray Dogs,Stray Dogs,1989-05-12,1.7685,9.0,1,"[18, 12, 80]",en,0,0,23,"New York University (NYU), Tisch School of the Arts (NYU)"
+1245407,,The Carriage And The Horse,العربة والحصان,1989-03-27,1.5646,0.0,0,[35],ar,0,0,90,دائرة السينما والمسرح
+1641370,tt0827730,An Ordinary Story,Obična priča,1989-10-30,1.9695,0.0,0,"[10770, 18]",sh,0,0,51,Televizija Sarajevo
+118663,tt0094985,Decalogue III,"Dekalog, trzy",1989-05-16,2.0477,7.104,163,"[18, 10770, 10749]",pl,0,0,56,"Sender Freies Berlin, Telewizja Polska, Studio Filmowe Tor"
+1036439,tt28028588,READY! LADY,レディ! レディ READY! LADY,1989-11-18,1.7345,0.0,0,[],ja,0,0,102,ARGO PICTURES
+1512391,,The Son,Ogul,1989-11-10,1.6059,0.0,0,"[10752, 18]",ru,0,0,90,Turkmenfilm
+1686056,tt0213233,A Sentimental Story,Sentimentalna priča,1989-01-01,1.7087,0.0,0,"[10770, 18, 10749]",sh,0,0,58,Radiotelevizija Beograd
+142527,tt1147511,Doraemon: Nobita and the Birth of Japan,映画ドラえもん のび太の日本誕生,1989-03-11,1.9876,6.7,35,"[16, 12, 10751, 14, 878]",ja,0,31400000,100,Shin-Ei Animation
+508307,,Ellame En Thangachi,எல்லாமே என் தங்கச்சி,1989-03-03,1.6044,0.0,0,"[35, 10749, 18]",ta,0,0,122,Sri Dhandapani Creations
+1162756,tt0096906,Bei Ewald,Bei Ewald,1989-04-24,1.5564,10.0,1,"[27, 35]",de,0,0,4,
+11480,tt0098220,Romuald & Juliette,Romuald et Juliette,1989-03-22,2.1475,6.7,73,[35],fr,0,0,108,"Eniloc Films, Sofinergie Films, FR3 Cinéma"
+160778,tt4930540,Goku II: Midnight Eye,MIDNIGHT EYE　ゴクウII,1989-12-22,1.9725,6.705,22,"[53, 28, 16]",ja,0,0,53,"Toei Animation, Madhouse"
+87704,tt0094929,Curse II: The Bite,Curse II: The Bite,1989-06-27,1.7649,5.11,50,[27],en,0,0,98,"Towa Productions, VIVA Entertainment, Trihoof Investments, Trans World Entertainment"
+419701,,Inheritance,Warisan,1989-01-01,1.9805,0.0,0,"[53, 28, 27]",id,0,0,95,
+316231,tt0235683,Pooram,പൂരം,1989-01-06,1.6392,9.0,1,[18],ml,0,0,124,
+170798,tt6047232,Haunting Soul from the Dark Building,黑楼孤魂,1989-04-27,1.8331,5.5,8,"[27, 9648]",zh,0,0,93,深圳电影制片厂
+1589952,,Yellow Poppies,Sárga pipacsok,1989-01-01,1.5182,0.0,0,[18],en,0,0,62,
+165401,tt0099790,For Better or for Worse,Honeymoon Academy,1989-12-01,1.7498,5.222,18,"[35, 80]",en,0,0,100,"Fidelity Productions, Emerald Films International, Epic Productions, Paul Maslansky Productions, Sarlui / Diamant Production, Trans World Entertainment"
+66664,tt0098321,Shocking Dark,Terminator 2,1989-03-17,1.7387,4.538,78,"[28, 878, 27]",it,0,0,90,Flora Film
+450826,tt1032152,The High Song,Augstā dziesma,1989-01-10,1.5639,6.0,1,"[99, 10751]",lv,0,0,10,Rīgas kinostudija
+63587,tt0098112,Powwow Highway,Powwow Highway,1989-02-24,1.9042,6.776,29,"[18, 35]",en,0,0,91,Handmade Films
+479419,tt0140319,Laura Ley,Laura Ley,1989-03-16,1.5096,7.0,1,[18],nl,0,0,0,
+67317,tt0095060,Dr. Alien,Dr. Alien,1989-10-12,1.6809,5.1,33,"[35, 878]",en,0,0,90,"Beyond Infinity, Empire Pictures, Phantom Productions"
+137420,tt0097698,L.A. Bounty,L.A. Bounty,1989-09-15,2.2584,4.25,20,"[18, 53]",en,3000000,0,85,"International Video Entertainment (IVE), Adventuress Productions International, Leighton & Hilpert Productions"
+234164,tt0098339,Site 2,Site 2,1989-11-16,1.4634,8.0,1,[99],en,0,0,92,
+1110434,,"Kader, Gaël","Kader, Gaël",1989-04-08,1.4556,0.0,0,[],fr,0,0,4,
+147498,tt0098667,Triads: The Inside Story,我在黑社會的日子,1989-08-03,1.6338,6.1,19,"[18, 80]",cn,0,1796418,95,"Cinema City Company Limited, Golden Princess Amusement Co., Ltd."
+377000,tt0300138,Life Under Water,Life Under Water,1989-04-12,1.9509,5.571,7,"[10770, 18]",en,0,0,56,American Playhouse
+195489,tt0096909,Belladonna,Belladonna,1989-05-22,1.7246,8.0,1,[],en,0,0,12,
+401195,tt0097536,Ghost Busting,嘩鬼有限公司,1989-09-11,1.711,6.2,5,"[35, 27]",cn,0,0,95,Grand March Movie Production Company Ltd.
+185987,tt0097694,Black Rain,黒い雨,1989-05-13,1.7068,7.595,137,"[18, 36]",ja,0,0,123,"Hayashibara Group, Imamura Productions, TFC"
+369654,tt0096148,Souvenir,Souvenir,1989-01-06,1.7372,6.0,3,[18],en,0,0,93,
+1521349,tt0183015,The Drift,The Drift,1989-01-01,1.656,10.0,1,[18],en,0,0,80,
+305924,tt1138148,In Manila,Sa Maynila,1989-01-01,1.5068,0.0,0,[99],tl,0,0,7,Mowelfund Film Institute
+28495,tt0096379,Vice Academy,Vice Academy,1989-06-08,1.9653,4.486,36,"[28, 35]",en,0,0,90,Rick Sloane Productions
+323281,tt9626840,Mercy,Mercy,1989-01-01,1.5022,5.0,3,[],en,0,0,10,
+22379,tt0098350,Slipstream,Slipstream,1989-06-22,1.5169,4.292,65,"[878, 12]",en,0,0,102,Entertainment Film
+430933,tt0126629,ANNA,Racconto immorale,1989-01-01,1.9549,5.0,3,[18],it,0,0,97,Cassandra Cinematografica
+280298,tt0291871,Douthyam,ദൗത്യം,1989-01-31,1.7374,10.0,1,[53],ml,0,0,106,
+1744484,,Dupond Durand,Dupond Durand,1989-05-10,1.8644,0.0,0,[],fr,0,0,0,Pauvres mais beaux
+124124,tt0097456,Grave Secrets,Grave Secrets,1989-07-14,1.7735,4.308,26,[27],en,0,0,89,Planet Productions
+1554648,,The Maiden,The Maiden,1989-01-01,1.6876,0.0,0,[14],en,0,0,4,Wizardworks
+510382,,Manidhan Marivittan,மனிதன் மாறிவிட்டான்,1989-08-11,1.5404,0.0,0,"[80, 18]",ta,0,0,128,Kamala Jothi Combines
+525688,tt2154691,The Story of Mystery,魔界怪譚,1989-01-01,1.5242,0.0,0,"[28, 14]",zh,0,0,87,Gordon Co. Ltd
+33449,tt0096520,Aarhus by Night,Århus by night,1989-01-27,1.5942,5.615,13,[18],da,0,0,95,Per Holst Filmproduktion
+254734,tt0124029,Notes on Love,Notater om kærligheden,1989-10-09,1.5011,5.0,6,"[99, 18]",da,0,0,90,"Columbus Film, Jørgen Leth Film"
+58801,tt0228182,Dark Heritage,Dark Heritage,1989-01-01,1.3868,4.167,6,[27],en,0,0,83,Sterling Pictures
+30452,tt0099496,Elves,Elves,1989-10-24,1.7096,4.798,62,[27],en,0,0,89,"Triangle Film Corporation, Fitzgerald Film Corporation"
+1625361,,Rush,Frka,1989-06-25,1.5311,0.0,0,"[28, 35, 10749]",sh,0,0,12,
+679386,tt0382908,Pilas Calientes,Pilas Calientes,1989-01-01,1.8001,6.667,3,[35],es,0,0,90,
+263036,tt0098212,Roe vs. Wade,Roe vs. Wade,1989-05-15,1.5489,5.958,12,"[10770, 18]",en,0,0,100,"The Mannheim Company, NBC Productions, NBC"
+507455,tt8160050,Be-Boy Kidnapp'n Idol,Be-Boy Kidnapp'n Idol,1989-12-22,1.9015,4.958,12,"[16, 18, 10749]",ja,0,0,26,"Anime International Company, Youmex, Sôshin Eizô"
+43990,tt0097782,Lost Angels,Lost Angels,1989-05-05,1.8696,6.4,15,[18],en,0,1247946,116,
+897175,tt5748962,Sofia Petrovna,Софья Петровна,1989-01-01,1.5723,7.0,2,"[18, 10770]",ru,0,0,89,Mosfilm
+53524,tt0097152,Danny the Champion of the World,Danny the Champion of the World,1989-07-28,1.8068,6.1,25,"[18, 10770, 10751]",en,0,0,99,"Children's Film Foundation (CFF), Thames Television, Portobello Pictures"
+478024,tt0096898,Baywatch: Panic at Malibu Pier,Baywatch: Panic at Malibu Pier,1989-04-29,1.8147,7.563,24,"[10770, 53, 18]",en,0,0,91,GTG Entertainment
+222323,tt0097781,Lords of the Deep,Lords of the Deep,1989-06-02,2.1644,3.341,45,"[878, 53, 12]",en,0,0,77,New Concorde
+1505850,tt0316045,Jacoba,Jacoba,1989-02-12,1.5462,8.0,1,[99],en,0,0,65,"Nederlandse Omroepstichting (NOS), SNG Film (Studio Nieuwe Gronden)"
+374382,tt0100679,Inner State,Stan wewnętrzny,1989-08-25,1.7345,9.0,1,[18],pl,0,0,84,"Zespół Filmowy ""X"""
+1571996,tt7223772,Πράσινες Μασέλες,Πράσινες Μασέλες,1989-01-01,1.6598,0.0,0,[35],el,0,0,0,
+78402,tt0143338,Killer Crocodile,Killer Crocodile,1989-07-30,1.9972,5.508,59,[27],en,0,0,92,Fulvia Film
+448848,tt6206358,Three from Pankivka,Три Паньки,1989-01-01,1.3253,0.0,0,[16],uk,0,0,10,Kyivnaukfilm
+50295,tt0097119,Crack House,Crack House,1989-11-10,2.0846,5.5,12,"[28, 18]",en,0,0,90,"Silverman Entertainment, The Cannon Group"
+1154572,,Small Stress,Mały stres,1989-01-02,1.8378,0.0,0,[99],pl,0,0,12,Wytwórnia Filmów Dokumentalnych i Fabularnych
+119159,tt0244786,Sexbomb,Sexbomb,1989-11-28,1.812,4.125,8,"[27, 35]",en,0,0,86,
+748784,,Savannah Bay,Savannah Bay,1989-04-01,1.3755,0.0,0,[],de,0,0,14,"Hochschule für Musik und darstellende Kunst, Wien"
+1216982,,Faroe Islands,Faroe Islands,1989-01-01,1.5187,0.0,0,[16],en,0,0,1,"Ian Single Film Co Ltd., Whale and Dolphin Conservation Society"
+34375,tt0159443,The Five Star Stories,ファイブスター物語,1989-03-11,1.8456,6.3,35,"[878, 28, 16, 18]",ja,0,0,65,"SUNRISE, TOHO, KADOKAWA"
+701063,tt5657362,Ina Mina Dika,इना मिना डिका,1989-01-01,1.6771,4.0,1,[],mr,0,0,0,
+539682,tt3239162,Wonderland USA,Wonderland USA,1989-01-01,1.4308,6.0,1,[18],en,0,0,6,
+772952,tt10201710,Dzieci śmieci,Dzieci śmieci,1989-12-05,1.6942,0.0,0,[18],pl,0,0,56,Studio Filmowe Tor
+56346,tt0098631,Welcome Home,Welcome Home,1989-09-29,1.476,6.6,7,[18],en,0,0,96,"The Rank Organisation, Columbia Pictures"
+80874,tt0097800,Mack the Knife,Mack the Knife,1989-11-01,1.8704,6.6,7,"[35, 80, 10402, 10749]",en,9000000,0,122,Golan-Globus Productions
+120518,tt0098283,See You in the Morning,See You in the Morning,1989-04-14,2.2535,6.0,19,"[10749, 35]",en,0,4795009,119,Lorimar Film Entertainment
+55036,tt0097172,Dealers,Dealers,1989-11-03,2.1841,5.6,7,[18],en,0,0,87,"The Rank Organisation, Euston Films"
+904444,tt0135633,Rose Bluelight,Lambada Blu,1989-07-06,1.7138,4.571,7,[18],it,0,0,80,"Ely Cinematografica, Panam International Cinematografica"
+435090,tt5462072,Guandong Heroine,关东女侠,1989-08-16,1.8808,0.0,0,"[18, 28, 10752]",zh,0,0,90,长春电影制片厂
+456333,tt0286865,Deed Undone,Ongedaan gedaan,1989-05-25,1.8169,6.25,4,[18],nl,0,0,73,
+116014,tt0097276,"Enemies, a Love Story","Enemies, a Love Story",1989-12-13,2.0256,6.2,44,"[35, 18, 10749]",en,9500000,7754571,119,Morgan Creek Entertainment
+731221,,Myší kočičiny,Myší kočičiny,1989-12-01,1.6473,5.0,1,[16],cs,0,0,8,Filmové studio Gottwaldov
+363028,tt0343509,The Hole,Buža,1989-05-19,1.9974,7.667,3,"[35, 10770]",sh,0,0,70,"Televizija Zagreb, Hrvatska Radiotelevizija"
+453317,tt1779370,Der Schlüssel zum Glück,Der Schlüssel zum Glück,1989-09-24,1.7059,0.0,0,[35],de,0,0,0,
+1573071,tt14575636,Raslantı,Raslantı,1989-01-01,1.5161,0.0,0,[],tr,0,0,0,
+304781,tt0320165,Ninaivu Chinnam,நினைவு சின்னம்,1989-05-05,1.4617,10.0,1,[18],ta,0,0,150,
+887133,tt33981625,Réminiscences carnivores,Réminiscences carnivores,1989-01-01,1.9633,0.0,0,[18],fr,0,0,19,
+17190,tt0097458,Gross Anatomy,Gross Anatomy,1989-10-20,1.7173,5.672,60,"[35, 18, 10749]",en,8500000,11604598,109,"Touchstone Pictures, Sandollar Productions"
+27909,tt0096785,Alien from the Deep,Alien degli abissi,1989-10-15,1.4882,4.0,32,"[27, 878]",it,0,0,91,"National Cinematografica, Dania Film, Gico Cinematografica S.r.L., VIP International Films, Reteitalia"
+225460,tt0098079,Perfect Profile,Perfect Profile,1989-01-01,2.0761,4.333,3,"[35, 10749]",en,0,0,87,
+32767,tt0098219,Romero,Romero,1989-08-12,2.1254,7.0,46,"[18, 36]",en,0,0,105,Paulist Productions
+135643,tt0096951,Blood Red,Blood Red,1989-08-18,1.8718,4.933,15,[37],en,0,15510,91,"Hemdale, Kettledrum-Lownes Productions"
+278014,tt0235160,Adikkurippu,അടിക്കുറിപ്പ്,1989-03-03,1.4673,6.417,6,"[9648, 53]",ml,0,0,145,Suriya Films
+100819,tt0098604,Visions of Ecstasy,Visions of Ecstasy,1989-09-18,1.5748,5.37,27,"[27, 53]",en,0,0,20,Axel Films Ltd.
+254268,tt0777905,Club of the Discarded,Klub odložených,1989-01-01,1.6589,6.647,17,"[16, 14, 27]",cs,0,0,25,Krátký film Praha – Studio Jiřího Trnky
+1496993,tt5273866,Megazone 23 III - Part 2 - Day of Liberation,メガゾーン23 III,1989-12-22,2.1349,5.25,4,"[16, 878]",ja,0,0,50,"ARTMIC, Anime International Company"
+1426259,,El regalo,El regalo,1989-01-01,1.8392,7.0,1,[18],es,0,0,20,Departamento de Cine de la Universidad de Los Andes
+344913,tt0098104,The Kidnapping of a Wizard,Похищение чародея,1989-01-01,1.5783,4.7,10,"[36, 878]",ru,0,0,105,Sverdlovsk Film Studio
+43980,tt0096894,"Bashu, the Little Stranger",باشو غریبهٔ کوچک,1989-02-13,1.6246,7.4,38,"[18, 10752]",fa,0,0,120,Kanoon
+172735,tt0097867,Funny Ghost,猛鬼撞鬼,1989-06-01,1.5701,6.25,8,"[27, 35]",cn,0,0,100,D & B Films
+46786,tt0097521,Homer and Eddie,Homer and Eddie,1989-08-17,1.9322,5.6,57,"[35, 80, 9648]",en,0,0,100,Kings Road Entertainment
+102783,tt0097353,The 15 Year Old Girl,La Fille de 15 ans,1989-09-13,1.7177,4.762,21,"[18, 10749]",fr,0,0,86,"Sofimage, Lolafilms"
+70874,tt0271082,Do Not Leave...,Не покидай...,1989-12-25,1.7297,6.625,8,"[35, 10751, 10749]",ru,0,0,140,Belarusfilm
+69276,tt0097982,Nightwish,Nightwish,1989-12-05,1.9616,4.71,62,"[27, 878]",en,0,0,96,"ZIV International, Channel Communications, Wild Street Pictures"
+93502,tt0096867,They Came to Rob Hong Kong,八寶奇兵,1989-02-23,1.6694,6.375,8,"[28, 80, 35]",cn,0,0,98,Cinema City Company Limited
+493440,tt0395814,Working Stiffs,Working Stiffs,1989-01-01,1.566,7.5,2,"[27, 35]",en,0,0,61,Sideshow Cinema
+966427,,Six Fifty,Six Fifty,1989-01-01,1.7223,0.0,0,[],en,0,0,22,
+167083,tt0097887,Ministry of Vengeance,Ministry of Vengeance,1989-11-03,1.9282,3.8,5,[28],en,0,0,96,Concorde Pictures
+11475,tt0097728,Leningrad Cowboys Go America,Leningrad Cowboys Go America,1989-03-24,1.9162,7.0,214,"[35, 10402]",fi,0,0,79,"Villealfa Filmproductions, Finnkino, Megamania, Esselte Video"
+69828,tt0096976,Breaking In,Breaking In,1989-10-13,1.853,5.727,33,"[28, 12, 35, 80]",en,0,0,94,"Act III Productions, The Samuel Goldwyn Company"
+59798,tt0099664,Girlfriend from Hell,Girlfriend from Hell,1989-04-24,1.8176,5.0,20,"[35, 27]",en,0,0,92,Live Entertainment
+355645,tt0308563,Mazhavilkavadi,മഴവില്‍കാവടി,1989-12-25,1.4905,7.4,5,"[10749, 18]",ml,0,0,0,Kokers Films
+1369604,tt20603622,From Canto to Tango,Kantodan Tangoya,1989-01-01,1.4741,0.0,0,"[18, 10770]",tr,0,0,0,
+672357,tt1130039,SI ROY,SI ROY,1989-02-13,1.431,0.0,0,"[18, 10749]",id,0,0,0,PT Andalas Kencana Film
+553937,,Äta Pärlor,Äta Pärlor,1989-11-30,1.6684,0.0,0,[18],sv,0,0,55,SVT
+35927,tt0096869,Babar: The Movie,Babar: The Movie,1989-07-28,1.7609,5.82,50,"[12, 16, 10751, 14]",en,0,0,70,"Astral Films, Forum Distribution, Nelvana, Ellipse Programme, The Clifford Ross Company"
+173638,tt0098638,When the Whales Came,When the Whales Came,1989-03-28,1.8627,6.4,17,[18],en,0,0,100,"American Continental Corp., Golden Swan, ITV Central"
+8415,tt0097410,Gunhed,ガンヘッド,1989-07-22,1.7284,4.824,34,"[878, 28]",ja,14000000,0,100,"Bandai Namco Entertainment, Toho Pictures, SUNRISE, KADOKAWA Shoten, IMAGICA, TOHO, Toho Eizo Bijutsu"
+32279,tt0263065,Arabesque,Arabesk,1989-02-01,1.6604,7.338,77,"[35, 14, 10402, 18]",tr,0,0,105,"Arzu Film, Erler Film"
+1421771,tt0102935,Siri Medura,සිරි මැදුර,1989-06-05,1.7476,10.0,1,"[18, 9648, 53]",si,0,0,0,
+269974,tt0126359,Isolde,Isolde,1989-03-17,1.5472,10.0,1,[18],da,0,0,92,Nordisk Film Denmark
+331849,tt42457942,Komany,Komany,1989-01-02,1.7222,0.0,0,[],ar,0,0,90,
+310954,tt0145013,Juke-Bar,Juke-Bar,1989-01-01,1.6831,5.8,5,"[16, 35]",en,0,0,11,ONF | NFB
+128578,tt0098674,The Women of Brewster Place,The Women of Brewster Place,1989-03-19,1.876,6.81,21,"[18, 36]",en,1200000,100000,178,
+482335,tt2674160,Wohi Bhayanak Raat,वही भयानक रात,1989-01-01,1.5255,0.0,0,[27],hi,0,0,82,
+454561,tt0097447,Extracurricular Activity: Rape!,課外授業　暴行,1989-06-24,1.4048,5.2,4,[80],ja,0,0,63,Kokuei Company
+158601,tt0249591,Hyper Space,Hyper Space,1989-04-01,1.5985,4.0,2,"[53, 878]",en,0,0,81,"Silver Star Film Corporation, Consortium Entertainment Group Inc."
+86326,tt0098089,Phantom of the Mall: Eric's Revenge,Phantom of the Mall: Eric's Revenge,1989-12-01,1.7453,5.218,55,[27],en,3000000,0,91,Fries Entertainment
+70856,tt0094734,Beverly Hills Vamp,Beverly Hills Vamp,1989-06-28,1.7023,3.8,20,"[35, 27]",en,0,0,88,"American Independent Productions, Austin Enterprises"
+1174276,tt0274058,Robichaud,Robichaud,1989-08-01,1.578,7.0,1,[99],fr,0,0,58,ONF | NFB
+949335,tt14355736,En sommerforelskelse,En sommerforelskelse,1989-09-07,1.7542,1.0,2,[],en,0,0,47,
+201870,tt0097338,Fatal Exposure,Fatal Exposure,1989-01-01,1.6802,5.364,11,"[80, 27]",en,0,0,84,Circle Communications
+1725159,tt38627360,Indrajith,Indrajith,1989-06-12,1.7528,0.0,0,"[28, 18]",kn,0,0,134,Manthralaya Chithra
+78033,tt0093944,My Heart Is That Eternal Rose,殺手蝴蝶夢,1989-04-20,2.1124,7.3,36,"[28, 80, 18, 10749]",cn,0,0,91,Maverick Films
+306404,tt0319356,Enga Ooru Maappilai,எங்க ஊரு மாப்பிள்ளை,1989-04-14,1.3933,10.0,1,[],ta,0,0,0,
+114524,tt0097099,Common Threads: Stories from the Quilt,Common Threads: Stories from the Quilt,1989-12-01,1.791,6.895,19,"[36, 99]",en,0,0,80,"Sandollar Productions, New Yorker Films"
+676467,tt0153056,Thrilling Love,Thrilling Love,1989-02-23,1.4494,4.0,5,"[18, 10749]",en,0,0,91,Commercialscambio
+476770,tt1424047,Blondie & Dagwood: Second Wedding Workout,Blondie & Dagwood: Second Wedding Workout,1989-11-01,1.6264,0.0,0,"[16, 35]",en,0,0,30,"Hearst Entertainment Productions, Marvel Productions"
+672403,tt5250982,The Hunted,The Hunted,1989-01-01,1.3975,0.0,0,[28],en,0,0,89,Davian International Ltd.
+29383,tt0098437,The Winter War,Talvisota,1989-11-30,1.6152,6.905,100,"[18, 10752]",fi,4414000,0,189,National-Filmi
+360620,tt0213793,Lal Americayil,ലാൽ അമേരിക്കയിൽ,1989-09-05,1.6729,5.667,3,[18],ml,0,0,0,
+265710,tt0098710,Seven Warriors,忠義群英,1989-06-24,1.594,6.7,10,"[28, 80, 18, 10752]",cn,0,0,95,Maverick Films
+210746,tt0252626,Mean Barbara,Lakomá Barka,1989-07-01,1.6955,8.2,5,[16],cs,0,0,16,Krátký film Praha – Studio Jiřího Trnky
+911354,tt36984360,Scarlet Demon,朱鷺色怪魔,1989-04-20,1.5814,4.0,1,"[16, 27]",ja,0,0,80,Mushi Production
+421100,tt0311639,Carmen Horrendum,Carmen Horrendum,1989-10-12,1.6072,10.0,1,[18],lv,0,0,96,Rīgas kinostudija
+25028,tt0094962,The Dead Next Door,The Dead Next Door,1989-11-10,1.9685,4.9,76,"[27, 28, 53]",en,75000,0,84,"Suburban Tempe Company, Amsco Studios"
+1211784,,Carmela Campo,Carmela Campo,1989-01-01,1.8066,0.0,0,[18],it,0,0,24,NFTS
+143783,tt0097931,Murder on the Moon,Murder on the Moon,1989-05-09,1.7764,3.833,12,"[9648, 878, 10770, 28]",en,3500000,0,100,"Viacom Productions, LWT, Warner Bros. Home Entertainment"
+643305,tt0261837,The Moment of Truth,Momentul adevărului,1989-05-18,1.6112,7.3,3,[18],ro,0,0,181,
+15727,tt0097939,My Name Is Bill W.,My Name Is Bill W.,1989-04-30,1.8684,6.5,24,"[18, 10770]",en,0,0,100,"Garner-Duchow Productions, Hallmark Hall of Fame Productions, Warner Bros. Television"
+93625,tt0408472,Gilles Deleuze from A to Z,L'Abécédaire de Gilles Deleuze,1989-01-01,1.422,8.0,7,"[10770, 99]",fr,0,0,450,
+697924,tt0233631,The Edge,The Edge,1989-08-23,1.8359,4.0,4,"[18, 10770]",en,0,0,75,
+1572331,tt2523648,Hoşçakal,Hoşçakal,1989-01-01,1.6345,0.0,0,[],tr,0,0,0,
+488787,tt0354467,Coming Out,Coming Out,1989-01-24,1.4656,8.0,1,[99],en,0,0,63,Counterproductions Inc.
+206699,tt0097978,NightClub,NightClub,1989-03-15,1.7334,4.5,8,[35],it,0,0,91,
+363022,tt0097264,Eeshwar,Eeshwar,1989-02-24,1.647,7.0,4,"[18, 10751]",hi,0,0,147,
+350354,,Selling Body Part II,매춘 2,1989-09-09,1.6769,0.0,0,"[18, 10749]",ko,0,0,106,Chun-woo Movie
+193611,tt0097718,The Laughing Dead,The Laughing Dead,1989-01-01,1.6767,3.333,18,[27],en,0,0,91,Skouras Pictures
+166553,tt0097720,Border Shootout,Border Shootout,1989-12-31,1.6764,4.625,8,[28],en,0,0,96,
+1702104,tt11552536,Rátanie havranov,Rátanie havranov,1989-04-22,1.6743,0.0,0,"[10751, 35]",sk,0,0,0,"Filmové studio Gottwaldov, Československá televízia Bratislava"
+360620,tt0213793,Lal Americayil,ലാൽ അമേരിക്കയിൽ,1989-09-05,1.6729,5.667,3,[18],ml,0,0,0,
+246836,tt0097699,L.A. Heat,L.A. Heat,1989-02-18,1.6726,5.2,5,[28],en,175000,0,85,PM Entertainment Group
+326391,tt31608950,Dorami-chan: Mini-Dora SOS!!,ドラミちゃん ミニドラSOS！！！,1989-03-11,1.6724,6.3,11,[16],ja,0,0,40,Shin-Ei Animation
+70831,tt0096459,The Wolves of Willoughby Chase,The Wolves of Willoughby Chase,1989-12-15,1.6721,5.688,16,"[18, 10751, 14, 878]",en,5000000,0,93,"Atlantic Entertainment Group, Zenith Entertainment"
+284502,tt0122450,Eye of the Hurricane,در مسیر تندباد,1989-07-05,1.671,7.0,2,"[36, 10752]",fa,0,0,116,
+238760,tt0097022,The Case of the Hillside Stranglers,The Case of the Hillside Stranglers,1989-04-02,1.6706,6.474,19,"[18, 80, 53, 10770]",en,0,0,90,"Fries Entertainment, Kenwood Productions"
+305261,tt0097107,Continental,Continental,1989-11-24,1.6701,3.8,5,"[80, 53]",es,2595182,288486,96,Javier Villaverde y Asociados
+93502,tt0096867,They Came to Rob Hong Kong,八寶奇兵,1989-02-23,1.6694,6.375,8,"[28, 80, 35]",cn,0,0,98,Cinema City Company Limited
+553937,,Äta Pärlor,Äta Pärlor,1989-11-30,1.6684,0.0,0,[18],sv,0,0,55,SVT
+366653,tt43721705,Postcards,Razglednice,1989-01-01,1.6641,0.0,0,[99],sl,0,0,28,UL AGRFT
+281371,tt0320611,Thangamana Raasa,தங்கமான ராசா,1989-10-20,1.6637,0.0,0,[18],ta,0,0,135,
+41069,tt0097745,Devil Hunters,獵魔群英,1989-08-10,1.6625,6.781,16,[28],cn,0,0,90,Jia's Motion Picture (H.K.) Co.
+213559,tt0097933,Murderers Among Us: The Simon Wiesenthal Story,Murderers Among Us: The Simon Wiesenthal Story,1989-04-22,1.6622,5.857,7,"[18, 10752, 10770]",en,0,0,157,
+71201,tt0102950,Snake Eater II: The Drug Buster,Snake Eater II: The Drug Buster,1989-10-01,1.6619,5.0,38,"[28, 35]",en,0,0,93,Cinépix Film Properties (CFP)
+576180,tt2261451,Night of Horror,Dehşet Gecesi,1989-01-01,1.6618,0.0,0,"[28, 12, 80, 18, 10749]",tr,0,0,0,Erler Film
+100819,tt0098604,Visions of Ecstasy,Visions of Ecstasy,1989-09-18,1.5748,5.37,27,"[27, 53]",en,0,0,20,Axel Films Ltd.
+573224,tt9739386,Kınalı Hanzo,Kınalı Hanzo,1989-01-01,1.661,0.0,0,"[10751, 35]",tr,0,0,0,"Bizim Film, Yeni Film Stüdyo, Kısmet Film"
+32279,tt0263065,Arabesque,Arabesk,1989-02-01,1.6604,7.338,77,"[35, 14, 10402, 18]",tr,0,0,105,"Arzu Film, Erler Film"
+1571996,tt7223772,Πράσινες Μασέλες,Πράσινες Μασέλες,1989-01-01,1.6598,0.0,0,[35],el,0,0,0,
+262986,tt0097427,Ghost Writer,Ghost Writer,1989-12-07,1.6594,4.467,15,[35],en,0,0,94,
+254268,tt0777905,Club of the Discarded,Klub odložených,1989-01-01,1.6589,6.647,17,"[16, 14, 27]",cs,0,0,25,Krátký film Praha – Studio Jiřího Trnky
+64183,tt0098066,Parent Trap III,Parent Trap III,1989-04-09,1.657,5.9,28,"[35, 10751, 10770, 10749]",en,0,0,86,Walt Disney Television
+1575246,,Violetta Clean,Violetta Clean,1989-04-27,1.6569,0.0,0,[99],de,0,0,30,HR
+1752486,,Sarvabhoumudu,Sarvabhoumudu,1989-09-01,1.6567,0.0,0,"[28, 10751]",te,0,0,132,
+1521349,tt0183015,The Drift,The Drift,1989-01-01,1.656,10.0,1,[18],en,0,0,80,
+195752,tt0098444,Tarzan in Manhattan,Tarzan in Manhattan,1989-04-15,1.6549,3.955,22,"[10770, 28, 12]",en,0,0,94,"American First Run Studios, Keller Entertainment Group"
+273258,tt0124189,Untamagiru,ウンタマギルー,1989-10-07,1.6544,4.6,5,"[18, 35, 14]",ja,0,0,120,PARCO
+281381,,Raaja Raajathan,ராஜா ராஜாதான்,1989-08-11,1.653,0.0,0,[18],ta,0,0,137,
+301089,tt0353280,Chakkikotha Chankaran,ചക്കിയ്ക്കൊത്ത ചങ്കരൻ,1989-08-18,1.6529,7.6,5,"[10751, 35]",ml,0,0,130,
+167662,tt0098620,War Story,War Story,1989-09-27,1.65,5.867,15,"[99, 10752, 16, 35]",en,0,0,6,Aardman
+910396,,Naughty Mom,Неслухняна мама,1989-01-01,1.6491,7.0,1,"[16, 10770]",uk,0,0,9,Kyivnaukfilm
+569321,tt0263349,La Folle Journée ou Le Mariage de Figaro,La Folle Journée ou Le Mariage de Figaro,1989-09-20,1.6483,7.5,2,"[35, 18]",fr,0,0,164,
+281372,tt0318297,Anbu Kattalai,அன்புக்கட்டளை,1989-10-28,1.6482,7.0,1,[18],ta,0,0,129,Sri Gayathri Cine Arts
+731221,,Myší kočičiny,Myší kočičiny,1989-12-01,1.6473,5.0,1,[16],cs,0,0,8,Filmové studio Gottwaldov
+1636984,tt5663968,Παράξενο Σαββατοκύριακο,Παράξενο Σαββατοκύριακο,1989-01-01,1.6471,0.0,0,"[18, 10749]",el,0,0,0,
+363022,tt0097264,Eeshwar,Eeshwar,1989-02-24,1.647,7.0,4,"[18, 10751]",hi,0,0,147,
+59160,tt0862646,Arms and the Man,Arms and the Man,1989-04-16,1.6464,9.5,2,"[35, 10770]",en,0,0,105,BBC
+518946,tt0099258,China Lake,China Lake,1989-01-01,1.6452,7.0,1,[18],en,0,0,94,Cairo Cinemafilms
+360864,,Mamathala Kovela,Mamathala Kovela,1989-05-28,1.6446,0.0,0,"[18, 10751]",te,0,0,0,
+1508876,,Save Alchi,Save Alchi,1989-07-16,1.644,0.0,0,[99],de,0,0,30,
+1116999,tt6597220,Frida,Frida,1989-03-11,1.6435,6.0,1,[],no,0,0,40,
+276957,tt0097661,Mobile Suit Gundam 0080: War in the Pocket,機動戦士ガンダム 0080 ポケットの中の戦争,1989-03-25,1.6435,7.7,13,"[28, 16, 18, 878, 10752]",ja,0,0,180,"SUNRISE, Bandai Visual"
+58984,tt0097167,Deadly Embrace,Deadly Embrace,1989-04-05,1.643,4.2,12,"[18, 53]",en,0,0,84,"Cinema Home Video Productions, Filmtrust"
+52794,tt0094713,Baxter,Baxter,1989-01-18,1.6429,6.4,94,"[27, 18, 35]",fr,0,0,82,"Partner's Productions, Alicéléo, Christian Bourgois Productions, Gérard Mital Productions, ISSA"
+648890,,Utthama Purushan,உத்தம புருஷன்,1989-09-01,1.6425,0.0,0,[],ta,0,0,0,
+244710,tt0097057,The Childeater,The Childeater,1989-01-01,1.6422,7.667,3,[18],en,0,0,13,
+111027,tt0098237,The Ryan White Story,The Ryan White Story,1989-01-16,1.6415,6.478,23,"[18, 10770]",en,0,0,102,"Landsburg Company, Saban International"
+1680361,tt0647066,Miami Vice: Freefall,Miami Vice: Freefall,1989-05-21,1.6403,0.0,0,[],en,0,0,96,
+27796,tt0098399,Stripped to Kill 2: Live Girls,Stripped to Kill 2: Live Girls,1989-01-13,1.6397,5.1,16,"[53, 27, 35]",en,0,0,85,
+316231,tt0235683,Pooram,പൂരം,1989-01-06,1.6392,9.0,1,[18],ml,0,0,124,
+484722,tt0169781,The Donator,Donator,1989-06-13,1.6388,4.571,7,[18],sh,0,0,104,"Meteor Film, Jadran Film"
+118662,tt0094982,Decalogue I,"Dekalog, jeden",1989-05-16,1.6388,8.129,272,"[18, 10770]",pl,0,0,53,"Sender Freies Berlin, Telewizja Polska, Studio Filmowe Tor"
+160492,tt0095115,Esquilache,Esquilache,1989-01-29,1.6387,5.786,7,"[18, 36]",es,0,0,100,Sabre Films
+58879,tt0098322,Shogun's Shadow,将軍家光の乱心 激突,1989-01-14,1.6379,6.9,25,"[36, 28]",ja,0,0,114,Toei Company
+1685014,tt0287183,Zwerfsters,Zwerfsters,1989-04-20,1.6377,0.0,0,[18],nl,0,0,0,
+222202,tt0309227,WCW Halloween Havoc 1989,WCW Halloween Havoc 1989,1989-10-28,1.6376,6.8,8,[28],en,0,0,170,"World Championship Wrestling, National Wrestling Alliance"
+130506,tt0096964,Peasant Psalm,Boerenpsalm,1989-03-16,1.6373,5.5,9,"[18, 36]",nl,0,0,100,"Visie Filmproduktie, Belgische Radio en Televisie"
+691962,,红房间、白房间、黑房间,红房间、白房间、黑房间,1989-07-20,1.6359,0.0,0,[18],zh,0,0,0,长春电影制片厂
+1080156,tt0263153,Boutique,Boutique,1989-01-01,1.6351,8.0,1,"[18, 10749]",it,0,0,0,
+1572331,tt2523648,Hoşçakal,Hoşçakal,1989-01-01,1.6345,0.0,0,[],tr,0,0,0,
+223841,tt0097861,Melancholia,Melancholia,1989-05-19,1.6341,6.0,3,[18],en,0,0,87,"BFI, Lichtblick Film- und Fernsehproduktion (I)"
+147498,tt0098667,Triads: The Inside Story,我在黑社會的日子,1989-08-03,1.6338,6.1,19,"[18, 80]",cn,0,1796418,95,"Cinema City Company Limited, Golden Princess Amusement Co., Ltd."
+62736,tt0096891,Baoh: The Visitor,バオー来訪者,1989-11-01,1.6334,6.202,47,"[27, 16, 878, 28]",ja,0,0,50,"Pierrot, TOHO"
+39197,tt0097892,Miss Firecracker,Miss Firecracker,1989-04-28,1.6331,5.768,28,[35],en,0,0,102,"Guadalupe Productions, Corsair Pictures, Firecracker Company"
+120637,tt0098153,Queen of Hearts,Queen of Hearts,1989-10-01,1.633,6.5,14,"[35, 10749]",en,0,0,112,"Enterprise Pictures, TVS Films"
+780960,tt12007916,Year of the Dragon,Draakoni aasta,1989-02-01,1.6322,0.0,0,[99],et,0,0,58,Tallinnfilm
+319195,tt0097395,Lost Souls,富貴開心鬼,1989-08-09,1.6295,6.8,8,"[35, 14]",cn,0,0,88,Paragon Films
+997567,,Arrowhead,Arrowhead,1989-01-01,1.6291,10.0,1,"[99, 12]",fr,0,0,28,M6 Films
+134831,tt0159677,Project A-Ko 4: Final,プロジェクトA子 - 完結篇,1989-10-06,1.6265,5.3,5,"[16, 878]",ja,0,0,53,Studio Fantasia
+476770,tt1424047,Blondie & Dagwood: Second Wedding Workout,Blondie & Dagwood: Second Wedding Workout,1989-11-01,1.6264,0.0,0,"[16, 35]",en,0,0,30,"Hearst Entertainment Productions, Marvel Productions"
+274579,tt0097362,The First Emperor of China,The First Emperor of China,1989-01-01,1.6259,5.25,4,"[18, 36, 99]",en,0,0,40,"China Film Co-Production, ONF | NFB, Xi'an Film Studio"
+42392,tt0098614,Bail Out,Bail Out,1989-09-22,1.6256,3.947,19,"[12, 28, 35]",en,0,0,87,The Movie Group
+468079,tt0097327,False Witness,False Witness,1989-10-23,1.6252,9.0,2,"[80, 18]",en,0,0,100,New World Television
+78745,tt0215308,Varusham Padhinaaru,வருஷம் 16,1989-02-17,1.6252,6.667,3,"[10749, 18]",ta,0,0,152,
+1625427,tt1369617,Ζήτημα χρόνου,Ζήτημα χρόνου,1989-01-01,1.6249,0.0,0,"[18, 53]",el,0,0,0,
+68168,tt0100764,Terminal Force,Terminal Force,1989-08-01,1.6248,3.571,8,"[12, 28, 53, 878]",de,0,0,84,"Austin Enterprises, American Independent Productions"
+43980,tt0096894,"Bashu, the Little Stranger",باشو غریبهٔ کوچک,1989-02-13,1.6246,7.4,38,"[18, 10752]",fa,0,0,120,Kanoon
+680778,tt0098169,The Ranch,The Ranch,1989-07-27,1.6234,8.0,1,[35],en,800000,0,97,
+530819,tt2235962,The Diversion,Təxribat,1989-02-18,1.6233,0.0,0,"[18, 53, 9648]",az,0,0,95,Azerbaijanfilm
+152284,tt0098217,The Romancing Star III,精裝追女仔之3狼之一族,1989-12-21,1.6227,5.1,9,[35],cn,0,0,93,Win's Movie Productions
+396463,tt0233675,Extreme Vengeance,Extreme Vengeance,1989-01-01,1.621,4.3,5,"[18, 28, 53]",en,0,0,94,Filmtown International
+129428,tt0098060,Supporting Roles,Papeles secundarios,1989-11-16,1.6206,6.8,5,[18],es,0,0,103,"ICAIC, TVE"
+402668,tt0358213,"Thrash, Altenessen","Thrash, Altenessen",1989-01-01,1.6198,8.3,3,[99],de,0,0,88,"Odyssee-Film, Südwestfunk"
+273038,tt0097725,Polonaise,Leedvermaak,1989-10-05,1.619,7.0,2,[18],nl,0,0,92,
+60014,tt0096884,Il bambino e il poliziotto,Il bambino e il poliziotto,1989-12-20,1.6185,5.972,88,"[35, 10751]",it,0,0,106,"Cecchi Gori Group Tiger Cinematografica, Reteitalia"
+72127,tt0098168,Ram Lakhan,Ram Lakhan,1989-01-27,1.6176,6.583,24,"[28, 18]",hi,0,0,174,"Mukta Arts Ltd, Suneha Arts"
+274025,tt0098092,The Phone Call,The Phone Call,1989-12-30,1.6173,4.0,4,"[27, 18, 10770]",en,0,0,90,
+537129,tt0098034,Original Sin,Original Sin,1989-02-20,1.6171,4.75,4,"[53, 10770]",en,0,0,100,"Larry Thompson Organization, NBC, New World Television"
+29383,tt0098437,The Winter War,Talvisota,1989-11-30,1.6152,6.905,100,"[18, 10752]",fi,4414000,0,189,National-Filmi
+767724,tt0098138,Pueblo I,Pueblo I,1989-10-19,1.6139,7.0,1,[99],de,0,0,90,
+115386,tt0098222,Rooftops,Rooftops,1989-03-17,1.6138,4.8,18,"[28, 80]",en,0,0,98,"Koch Company, Mark/Jett Productions, New Visions Pictures"
+116517,tt0097077,Cold Front,Cold Front,1989-09-29,1.6123,5.125,8,[80],en,0,0,96,"Atlantis Films, Beacon Group, British Columbia Film, Cold Front Productions, Immigration Canada, Shapiro-Glickenhaus Entertainment, Téléfilm Canada, Venture Capital"
+696902,tt0134188,Stolen Meeting,Varastatud kohtumine,1989-06-05,1.6119,4.5,8,[18],et,0,0,97,Tallinnfilm
+30522,tt0097844,Masque of the Red Death,Masque of the Red Death,1989-10-27,1.6113,4.769,13,"[18, 14, 27]",en,0,0,85,
+643305,tt0261837,The Moment of Truth,Momentul adevărului,1989-05-18,1.6112,7.3,3,[18],ro,0,0,181,
+988162,,Songs of Pasta'ay,矮人祭之歌,1989-01-01,1.6106,0.0,0,[99],zh,0,0,58,
+229081,tt0098083,Perry Mason: The Case of the Musical Murder,Perry Mason: The Case of the Musical Murder,1989-04-09,1.6096,6.5,13,"[80, 18, 9648, 10770]",en,0,0,100,"Dean Hargrove Productions, Fred Silverman Company, Viacom Productions"
+385905,tt0097658,Kick That Habit,Kick That Habit,1989-01-01,1.6088,9.0,1,"[99, 10402]",xx,0,0,42,"Peter Liechti Filmproduktion, Balzli & Fahrer Filmproduktion"
+1751595,tt0489536,Παγίδες,Παγίδες,1989-01-01,1.6083,0.0,0,"[18, 80, 28]",el,0,0,0,
+421100,tt0311639,Carmen Horrendum,Carmen Horrendum,1989-10-12,1.6072,10.0,1,[18],lv,0,0,96,Rīgas kinostudija
+288421,tt0199741,Making 'Do the Right Thing',Making 'Do the Right Thing',1989-11-03,1.6065,6.9,8,[99],en,0,0,60,"The Chamba Organization, 40 Acres and a Mule Filmworks"
+48793,tt0098616,Walter and Carlo in America,Walter og Carlo: I Amerika,1989-11-24,1.6064,6.0,5,[35],da,0,0,80,Egmont Film
+1512391,,The Son,Ogul,1989-11-10,1.6059,0.0,0,"[10752, 18]",ru,0,0,90,Turkmenfilm
+1640851,tt0450005,The Guilt,Krivda,1989-05-18,1.605,9.0,1,"[10770, 18]",sh,0,0,73,Televizija Sarajevo
+886050,tt0437957,Delima Gang,Delima Gang,1989-08-16,1.6047,3.667,3,"[28, 18]",tl,0,0,104,Bonanza Films
+508307,,Ellame En Thangachi,எல்லாமே என் தங்கச்சி,1989-03-03,1.6044,0.0,0,"[35, 10749, 18]",ta,0,0,122,Sri Dhandapani Creations
+38525,tt0157667,Fratelli d'Italia,Fratelli d'Italia,1989-11-23,1.6044,5.594,138,[35],it,0,0,92,Gruppo Bema
+562613,tt0795366,David Macaulay: Pyramid,David Macaulay: Pyramid,1989-01-04,1.6029,0.0,0,"[99, 36]",en,0,0,57,Unicorn Projects
+786682,tt0305295,Scourge of God,Бич божий,1989-08-01,1.602,4.75,4,[18],ru,0,0,0,Dovzhenko Film Studios
+1022756,tt0097787,Love and Betrayal,Love and Betrayal,1989-04-16,1.6018,10.0,1,"[18, 10770]",en,0,0,100,"Gross-Weston Productions, ITC Entertainment"
+1630970,tt0353233,Bhadrachitta,Bhadrachitta,1989-10-06,1.5997,7.0,1,[18],ml,0,0,0,
+87302,tt0101296,Alien Space Avenger,Alien Space Avenger,1989-08-01,1.5991,4.267,15,"[878, 27, 35]",en,0,0,80,Flick Productions
+4840,tt0098114,Ein Prachtexemplar,Ein Prachtexemplar,1989-01-01,1.599,8.0,1,[35],de,0,0,90,Radio Bremen
+158601,tt0249591,Hyper Space,Hyper Space,1989-04-01,1.5985,4.0,2,"[53, 878]",en,0,0,81,"Silver Star Film Corporation, Consortium Entertainment Group Inc."
+103569,tt0097402,Full Exposure: The Sex Tapes Scandal,Full Exposure: The Sex Tapes Scandal,1989-02-05,1.5977,4.833,9,"[10770, 53]",en,0,0,90,"Von Zerneck Sertner Films, NBC"
+69141,tt0094849,Celia,Celia,1989-05-18,1.5974,6.296,49,"[18, 14, 27]",en,1450000,50000,103,Seon Film Productions
+1536573,tt0346544,The Big Blue Adventure,L'Aventure du Grand Bleu,1989-01-01,1.5969,10.0,5,"[99, 10770]",fr,0,0,97,"Gaumont, Les Films du Loup"
+48524,tt0098520,Too Beautiful for You,Trop belle pour toi,1989-10-21,1.5955,6.322,121,"[18, 10749, 35]",fr,0,0,91,"Ciné Valse, DD Productions, Orly Films, Societé d'Exploitation et de Distribution de Films (SEDIF), TF1 Films Production"
+33449,tt0096520,Aarhus by Night,Århus by night,1989-01-27,1.5942,5.615,13,[18],da,0,0,95,Per Holst Filmproduktion
+265710,tt0098710,Seven Warriors,忠義群英,1989-06-24,1.594,6.7,10,"[28, 80, 18, 10752]",cn,0,0,95,Maverick Films
+174589,tt0098578,Vanille fraise,Vanille fraise,1989-11-29,1.5939,5.237,19,"[35, 10749, 12]",fr,0,0,110,"Cristaldifilm, Films A2, G Films, Les Films Ariane"
+58187,tt0097051,What Time Is It?,Che ora è,1989-09-27,1.5936,7.4,148,"[35, 18]",it,0,0,92,"Cecchi Gori Group Tiger Cinematografica, Studio El, Gaumont"
+287183,tt4193138,İkili Oyunlar,İkili Oyunlar,1989-01-01,1.5917,5.0,1,[18],tr,0,0,80,
+837285,tt13250192,Οι 3 ½ Tσαμπουκάδες,Οι 3 ½ Tσαμπουκάδες,1989-01-01,1.5904,2.0,1,"[28, 80, 10751]",el,0,0,90,
+280300,tt0291709,Adhipan,അധിപൻ,1989-07-04,1.5902,7.0,4,"[28, 18]",ml,0,0,135,
+187801,tt0100205,Murder Weapon,Murder Weapon,1989-11-07,1.5898,4.71,31,"[27, 53]",en,0,0,81,"Filmtrust, Cinema Home Video Productions"
+270034,tt0096115,The Yuppie Fantasia,小男人周記,1989-05-20,1.5891,6.5,6,"[35, 10749]",cn,0,0,92,"Maxi Harvest Film's Production Ltd., Paragon Films"
+331212,tt0102965,Speak of the Devil,Speak of the Devil,1989-01-01,1.5886,3.125,8,"[35, 27]",en,0,0,99,
+263355,tt0096890,Bankomatt,Bankomatt,1989-02-13,1.5886,8.0,1,"[18, 53]",it,0,0,88,"Imago Film, RSI"
+492798,,Dagerman,Dagerman,1989-09-15,1.5882,0.0,0,"[18, 99]",fr,0,0,26,Archipel 33>35
+164658,tt0097266,An Eight Is Enough Wedding,An Eight Is Enough Wedding,1989-10-15,1.5879,9.667,3,"[10770, 35, 18]",en,0,0,95,Lorimar Television
+390009,tt3882136,One Warm Line: The Legacy of Stan Rogers,One Warm Line: The Legacy of Stan Rogers,1989-01-01,1.5875,8.0,1,[99],en,0,0,46,
+1034088,tt6620714,Ekran Aşıkları,Ekran Aşıkları,1989-01-01,1.5874,0.0,0,[18],tr,0,0,0,Kazak Film
+1508926,tt1283493,Hrudaya Geethe,Hrudaya Geethe,1989-02-09,1.5869,0.0,0,"[10749, 18]",kn,0,0,143,Kalakruthi
+254096,,Son of Torum,Toorumi Pojad,1989-02-05,1.5868,0.0,0,[99],et,0,0,60,"Tallinn television studio, YLE, ÖWF - Österreichisches Institut für den wissenschaftlichen Film, Estonian Public Broadcasting (ERR)"
+1592204,tt33247759,Gajapathi Garvabhanga,Gajapathi Garvabhanga,1989-12-04,1.5846,0.0,0,"[10751, 18, 10749, 35]",kn,0,0,154,Vaishnavi Movies
+280295,tt0292142,Naaduvazhikal,നാടുവാഴികൾ,1989-05-05,1.5835,7.2,4,[28],ml,0,0,0,
+984876,tt0253992,Viva Eu!,Viva Eu!,1989-01-01,1.5828,8.0,1,[],pt,0,0,18,
+285922,tt1473128,The Marbles,The Marbles,1989-01-01,1.5828,0.0,0,[18],en,0,0,14,"Goldsmiths' College, Greek Film Centre"
+911354,tt36984360,Scarlet Demon,朱鷺色怪魔,1989-04-20,1.5814,4.0,1,"[16, 27]",ja,0,0,80,Mushi Production
+53428,tt0097969,Nick Knight,Nick Knight,1989-08-20,1.5813,6.0,17,"[80, 18, 27, 10770]",en,0,0,92,
+894973,tt12843818,Flying Logos,Flying Logos,1989-06-20,1.5798,10.0,1,[16],en,33,33,2,Homer & Associates
+270368,tt0121287,A Dance for Heroes,Finzan,1989-11-01,1.5788,5.857,7,[18],bm,0,0,107,"C.N.P.C., Kora Films, ZDF"
+88553,tt0098316,Lady Reporter,師姐大晒,1989-04-01,1.5787,6.5,26,"[28, 35, 80]",cn,0,0,88,"Paragon Films, Bo Ho Films, Golden Harvest Productions"
+788025,tt1034399,The Nutcracker,Casse Noisette,1989-01-01,1.5785,6.0,1,"[10770, 10402]",fr,0,0,93,"SFP, La Sept-Arte, FR3, NVC Arts"
+344913,tt0098104,The Kidnapping of a Wizard,Похищение чародея,1989-01-01,1.5783,4.7,10,"[36, 878]",ru,0,0,105,Sverdlovsk Film Studio
+1174276,tt0274058,Robichaud,Robichaud,1989-08-01,1.578,7.0,1,[99],fr,0,0,58,ONF | NFB
+411772,tt0099501,The Endless Game,The Endless Game,1989-08-20,1.578,6.3,3,"[53, 10770, 18, 9648]",en,0,0,123,"TVS, Reteitalia"
+71642,tt0100762,Time to Kill,Tempo di uccidere,1989-09-10,1.5773,4.809,34,"[10752, 18]",it,0,0,110,"Ellepi Films, Reteitalia, Dania Film, Italfrance Films, DMV Distribuzione, Surf Film"
+40088,tt0097135,Curfew,Curfew,1989-06-23,1.5735,5.2,30,"[27, 53]",en,0,0,86,York Image Productions
+73249,tt0097490,Heart of Dixie,Heart of Dixie,1989-08-25,1.5732,5.8,18,[18],en,0,0,95,Orion Pictures
+173001,tt0097923,Final Run,目中無人,1989-04-10,1.5724,5.2,5,"[28, 80]",cn,0,0,87,Regent Film
+897175,tt5748962,Sofia Petrovna,Софья Петровна,1989-01-01,1.5723,7.0,2,"[18, 10770]",ru,0,0,89,Mosfilm
+86689,tt0099749,Headhunter,Headhunter,1989-10-01,1.5721,4.148,27,"[27, 53]",en,0,0,92,"Gibraltar Entertainment, Turkey Films"
+407933,tt0407212,Die Soldaten,Die Soldaten,1989-01-01,1.5717,10.0,1,[10402],de,0,0,0,"RM Associates, Arthaus Musik"
+749048,tt0098345,Die Skorpionfrau,Die Skorpionfrau,1989-04-10,1.5706,9.0,1,"[10749, 18]",de,0,0,100,Infratel Filmproduktion
+44840,tt0292521,Garfield's Thanksgiving,Garfield's Thanksgiving,1989-11-22,1.5706,7.2,42,"[16, 35, 10751, 10770]",en,0,0,23,"Film Roman, Paws, United Media Productions"
+1153014,tt0305432,Savage,Yovvoyi,1989-07-01,1.5702,9.0,1,[18],uz,0,0,88,Uzbekfilm
+97262,tt0096931,Bionic Showdown: The Six Million Dollar Man and the Bionic Woman,Bionic Showdown: The Six Million Dollar Man and the Bionic Woman,1989-04-30,1.8957,6.593,54,"[28, 878, 10770]",en,0,0,96,"Michael Sloan Productions, Universal Television"
+172735,tt0097867,Funny Ghost,猛鬼撞鬼,1989-06-01,1.5701,6.25,8,"[27, 35]",cn,0,0,100,D & B Films
+895906,,Makelar Kodok,Makelar Kodok,1989-07-17,1.5673,0.0,0,[35],id,0,0,89,Rapi Films
+560468,tt0097342,Fear Stalk,Fear Stalk,1989-12-17,1.5661,7.0,2,"[18, 53, 10770]",en,0,0,88,
+493440,tt0395814,Working Stiffs,Working Stiffs,1989-01-01,1.566,7.5,2,"[27, 35]",en,0,0,61,Sideshow Cinema
+37977,tt0096932,The Black Cat,Il gatto nero,1989-04-09,1.5659,4.8,29,"[27, 18, 14]",en,0,0,89,"World Picture, 21st Century Film Corporation"
+1245407,,The Carriage And The Horse,العربة والحصان,1989-03-27,1.5646,0.0,0,[35],ar,0,0,90,دائرة السينما والمسرح
+693737,tt0096681,The Chronicles of Narnia: Prince Caspian & The Voyage of the Dawn Treader,The Chronicles of Narnia: Prince Caspian & The Voyage of the Dawn Treader,1989-11-19,1.5641,6.118,17,"[14, 12, 10751, 10770]",en,0,0,168,"BBC, Morningstar Entertainment, WonderWorks"
+450826,tt1032152,The High Song,Augstā dziesma,1989-01-10,1.5639,6.0,1,"[99, 10751]",lv,0,0,10,Rīgas kinostudija
+568797,tt0097055,Cher frangin,Cher frangin,1989-04-12,1.5636,8.0,1,[18],fr,0,0,90,"Stéphan Films, Productions Bleu Blanc Rouge, Lamy Films"
+112277,tt0095639,Miracle in Rome,Milagro en Roma,1989-08-14,1.563,6.5,4,[18],es,0,0,90,"Elisa Cinematográfica, International Network Group S.A., TVE"
+122244,tt0096997,Buy & Cell,Buy & Cell,1989-01-27,1.5617,5.25,12,[35],en,0,0,95,Empire Pictures
+761427,,Flying Image,FLUGBILD,1989-01-01,1.5609,0.0,0,[16],en,0,0,3,"Studio Film Bilder, Baden-Württemberg Art Foundation"
+547923,tt1205593,Anderson Bruford Wakeman Howe In The Big Dream,Anderson Bruford Wakeman Howe In The Big Dream,1989-12-04,1.5606,0.0,0,[],en,0,0,70,
+1427856,,The String,Frînghia,1989-01-24,1.5596,0.0,0,[16],ro,0,0,0,Moldova-Film
+1321229,tt10356224,Z-TV,Z-TV,1989-01-01,1.5589,0.0,0,"[10770, 27]",en,0,0,0,
+54825,tt0099317,Creature Comforts,Creature Comforts,1989-07-15,1.5586,7.2,134,"[16, 35, 10751]",en,0,0,5,"Aardman, Film4 Productions"
+215720,tt0095881,Poison Candy,Poison Candy,1989-10-19,1.5582,5.6,7,[53],en,0,0,89,"BBC, West One Film Productions"
+92496,tt0100265,Ninja Academy,Ninja Academy,1989-08-17,1.5578,4.2,20,"[35, 28]",en,0,0,92,Omega Entertainment
+941030,,Metal Mania,Metal Mania,1989-02-19,1.5577,0.0,0,"[99, 10402]",en,0,0,36,
+34340,tt0096802,American Eagle,American Eagle,1989-08-24,1.5574,3.714,7,[28],en,0,0,92,"Ephraim/Parker Productions, Triax Entertainment Group"
+129573,tt0095462,The End of the World,Koniec świata,1989-11-01,1.5569,7.0,3,[18],pl,0,0,57,"Zespół Filmowy ""Oko"""
+400991,tt0286252,Twilight City,Twilight City,1989-09-15,1.5568,8.5,2,"[18, 99]",en,0,0,52,Black Audio Film Collective
+238390,tt0314349,Mahayanam,മഹായാനം,1989-11-03,1.5566,6.75,2,"[28, 18]",ml,0,0,142,Honey Production
+1162756,tt0096906,Bei Ewald,Bei Ewald,1989-04-24,1.5564,10.0,1,"[27, 35]",de,0,0,4,
+345897,tt0097431,The Gifted One,The Gifted One,1989-06-25,1.5553,7.0,7,"[18, 14, 10770]",en,0,0,96,"Richard Rothstein Productions, NBC Productions"
+28094,tt0166972,American Rampage,American Rampage,1989-01-23,1.5544,3.75,12,"[28, 53]",en,0,0,86,
+210114,tt0097101,Love Comedy,Comédie d'amour,1989-10-31,1.5539,7.0,2,"[35, 18]",fr,0,0,89,Ciné 5
+246265,tt0095057,Dotknięci,Dotknięci,1989-01-01,1.5537,7.0,1,[18],pl,0,0,114,Studio Filmowe im. Karola Irzykowskiego
+883589,,De blikvanger,De blikvanger,1989-01-01,1.5536,0.0,0,[18],nl,0,0,10,
+1208394,tt30137852,Milwaukee Murders,Milwaukee Murders,1989-01-01,1.5533,5.0,2,[27],en,0,0,90,
+1750566,tt0096779,Al Andalus,Al Andalus,1989-03-03,1.5532,0.0,0,[],es,0,0,0,
+778504,tt0097918,"Mothers, Daughters and Lovers","Mothers, Daughters and Lovers",1989-09-10,1.5531,8.0,1,"[18, 10770]",en,0,0,100,"Katz-Huyck Films, NBC Productions, NBC Studios"
+1638673,tt0099552,Fatal Revenge,Fatal Revenge,1989-09-01,1.5529,9.0,1,"[28, 80]",en,0,0,94,MPI Entertainment Group
+1053179,tt1136893,Malioboro,Malioboro,1989-01-01,1.5525,0.0,0,[35],id,0,0,111,PT. Rembulan Semesta Film
+1083746,tt31414236,Doktor Glas,Doktor Glas,1989-12-18,1.5524,0.0,0,"[18, 10770]",sv,0,0,71,SVT
+332027,tt0236452,Rose Of The Desert,"زهرة الرمال (Louss, Warda Al-Rimal)",1989-01-02,1.5514,10.0,2,[18],ar,0,0,90,Centre Algérien pour l'Art et l'Industrie Cinématographique (CAAIC)
+206364,tt0098307,She's Been Away,She's Been Away,1989-07-09,1.5514,5.667,9,"[18, 10770]",en,0,0,103,BBC
+373356,tt0097788,Love & Hate: The Story of Colin and Joanne Thatcher,Love & Hate: The Story of Colin and Joanne Thatcher,1989-11-30,1.5507,7.7,3,"[18, 10770]",en,0,0,156,CBC
+52488,tt0300212,A More Perfect Union,A More Perfect Union,1989-01-07,1.55,7.125,4,"[36, 18]",en,0,0,111,
+46251,tt0100468,Red Surf,Red Surf,1989-12-01,1.55,3.165,23,"[28, 18, 53]",en,0,0,104,Arrowhead Entertainment
+91620,tt0098396,Street of No Return,Street of No Return,1989-05-17,1.5498,5.214,21,"[28, 18, 80, 53]",en,0,0,93,"Animatógrafo, Instituto Português de Cinema (IPC)"
+36672,tt0097095,Coming Out,Coming Out,1989-11-09,1.5493,6.582,49,"[18, 10749]",de,0,0,113,DEFA-Studio für Spielfilme
+263036,tt0098212,Roe vs. Wade,Roe vs. Wade,1989-05-15,1.5489,5.958,12,"[10770, 18]",en,0,0,100,"The Mannheim Company, NBC Productions, NBC"
+957580,,Kaaval Poonaigal,Kaaval Poonaigal,1989-01-01,1.5487,0.0,0,[],ta,0,0,145,
+170442,tt0096737,1939,1939,1989-12-23,1.5484,4.941,17,"[18, 10752]",sv,0,0,193,"SF Studios, Svenska Filminstitutet, SVT"
+128677,tt0241914,Salim Langde Pe Mat Ro,Salim Langde Pe Mat Ro,1989-05-29,1.5482,6.182,11,"[80, 18]",hi,0,0,111,National Film Development Corporation of India
+961723,tt0097903,"Money, Power, Murder.","Money, Power, Murder.",1989-12-10,1.548,5.4,4,"[9648, 10770]",en,0,0,96,"CBS Studios, CBS"
+1409956,tt0326522,The Brave Frog's Greatest Adventure,The Brave Frog's Greatest Adventure,1989-01-01,1.5475,4.0,2,[16],en,0,0,91,Harmony Gold
+269974,tt0126359,Isolde,Isolde,1989-03-17,1.5472,10.0,1,[18],da,0,0,92,Nordisk Film Denmark
+690041,,Witches' Sabbath,Heksensabbath,1989-01-01,1.5467,0.0,0,[16],nl,0,0,7,Kapsenberg & Raaijmakers
+1505850,tt0316045,Jacoba,Jacoba,1989-02-12,1.5462,8.0,1,[99],en,0,0,65,"Nederlandse Omroepstichting (NOS), SNG Film (Studio Nieuwe Gronden)"
+292581,tt0097667,Killing Dad (Or How to Love Your Mother),Killing Dad (Or How to Love Your Mother),1989-09-01,1.5458,4.286,7,[35],en,0,0,93,
+642299,,The Falcon,獵鷹,1989-01-01,1.5456,0.0,0,[28],zh,0,0,88,
+314046,tt0096958,Blue Angel Cafe,Blue Angel Cafe,1989-09-07,1.5456,5.7,10,[18],en,0,0,90,Filmirage
+1236346,,Milan,Milan,1989-10-29,1.5447,0.0,0,[10749],de,0,0,18,Hochschule für Fernsehen und Film München
+80613,tt0097302,Eversmile New Jersey,Eversmile New Jersey,1989-09-11,1.5444,5.615,13,"[10749, 35, 18]",en,0,0,91,"Miramax, J&M Entertainment, Los Films Del Camino"
+335807,tt0098046,Out on Bail,Out on Bail,1989-11-04,1.5438,5.286,7,"[28, 80, 53]",en,0,0,91,"ANA Productions, B.S.B. Entertainment, Shuster Productions"
+126754,tt0099601,The Forgotten One,The Forgotten One,1989-09-27,1.4244,4.5,8,"[53, 27, 9648, 10749]",en,0,0,98,Wind River Productions
+569321,tt0263349,La Folle Journée ou Le Mariage de Figaro,La Folle Journée ou Le Mariage de Figaro,1989-09-20,1.6483,7.5,2,"[35, 18]",fr,0,0,164,
+411899,tt0273068,Crossbow: The Movie,Crossbow: The Movie,1989-01-01,1.4892,6.333,3,"[18, 28, 12]",en,0,0,95,
+172794,tt0097623,Web of Deception,驚魂記,1989-10-05,1.4383,6.4,7,"[9648, 53, 80, 27]",cn,0,0,94,
+112019,tt0095722,Never on Tuesday,Never on Tuesday,1989-04-13,1.8541,3.941,17,[35],en,0,0,90,"Palisades Entertainment, Cinema Group"
+1603125,,The Game,اللعبة,1989-10-09,1.3649,0.0,0,[],ar,0,0,90,دائرة السينما والمسرح
+528944,tt0148234,The Grand Day,روز باشکوه,1989-12-06,1.3767,4.5,2,[],en,0,0,110,
+405344,tt0338285,The Nightwatch,The Nightwatch,1989-11-19,1.7262,5.2,5,"[53, 10770]",en,0,0,60,BBC Northern Ireland
+1195544,tt0877527,Sessiz Fırtına,Sessiz Fırtına,1989-01-01,1.3919,0.0,0,[18],tr,0,0,0,
+586480,tt0171431,Misty Kid of Wind – The Glass Cape,風の又三郎　ガラスのマント,1989-03-11,1.298,6.5,2,"[9648, 10751, 14]",ja,0,0,107,"Nippon Herald Films, Toshiba Agency, The Asahi Shimbun"
+106703,tt0098146,Ghostly Love,倩女雲雨情,1989-01-01,1.6941,4.25,8,"[27, 14, 28]",cn,0,0,90,"Cheun Wa Film Co., Ltd."
+43345,tt0098022,Old Gringo,Old Gringo,1989-09-13,1.6913,5.667,40,"[28, 18, 10749]",en,26000000,3574256,120,"Fonda Films, Columbia Pictures"
+67716,tt0099624,Future Force,Future Force,1989-02-08,1.4677,3.707,41,"[28, 80, 878]",en,0,0,84,"Action International Pictures, Winters Hollywood Entertainment Holdings Corporation"
+1477613,,Zeitverläufe,Zeitverläufe,1989-01-01,1.5077,0.0,0,[16],de,0,0,9,DEFA-Studio für Trickfilme
+749048,tt0098345,Die Skorpionfrau,Die Skorpionfrau,1989-04-10,1.5706,9.0,1,"[10749, 18]",de,0,0,100,Infratel Filmproduktion
+310456,tt0322119,Ohnsorg-Theater - Der Düvelsblitz,Ohnsorg-Theater - Der Düvelsblitz,1989-01-01,1.5146,10.0,1,[35],de,0,0,0,"Ohnsorg-Theater, NDR"
+402668,tt0358213,"Thrash, Altenessen","Thrash, Altenessen",1989-01-01,1.6198,8.3,3,[99],de,0,0,88,"Odyssee-Film, Südwestfunk"
+278013,tt0271663,Nair Saab,നായർസാബ്‌,1989-09-08,1.4475,7.571,7,[18],ml,0,0,157,Liberty Productions
+144610,tt0099614,City Cops,妙探雙龍,1989-11-18,1.8338,5.6,20,"[28, 80, 35]",cn,0,0,100,Movie Impact Ltd
+819459,,Planty,Jurti,1989-01-01,1.5076,0.0,0,[16],is,0,0,5,Green Door Animation

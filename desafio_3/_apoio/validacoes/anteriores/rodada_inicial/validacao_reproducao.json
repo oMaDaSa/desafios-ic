@@ -1,0 +1,9 @@
+{
+  "original": "confirm_adamw_constant_s17",
+  "replica": "replica_confirm_adamw_constant_s17",
+  "all_curve_values_exact": true,
+  "log_rows": 121,
+  "val_mae": 0.5485048294067383,
+  "source_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc",
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157"
+}

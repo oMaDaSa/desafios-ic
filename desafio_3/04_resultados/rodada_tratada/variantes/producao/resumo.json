@@ -1,0 +1,26 @@
+{
+  "name": "producao",
+  "numeric": [
+    "runtime",
+    "budget"
+  ],
+  "credits": [],
+  "train_votes": 10,
+  "window": "2021_2022",
+  "n_features": 47,
+  "n_train": 35527,
+  "n_val": 1274,
+  "values": [
+    0.5303387641906738,
+    0.5334936380386353,
+    0.5297232866287231
+  ],
+  "mean": 0.5311852296193441,
+  "std": 0.002022687625415004,
+  "folder": "melhoria_dados/variantes/producao",
+  "run_ids": [
+    "producao_s17",
+    "producao_s29",
+    "producao_s43"
+  ]
+}

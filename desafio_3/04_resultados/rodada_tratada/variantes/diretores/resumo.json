@@ -1,0 +1,27 @@
+{
+  "name": "diretores",
+  "numeric": [
+    "runtime"
+  ],
+  "credits": [
+    "director"
+  ],
+  "train_votes": 10,
+  "window": "2021_2022",
+  "n_features": 111,
+  "n_train": 35527,
+  "n_val": 1274,
+  "values": [
+    0.5295092463493347,
+    0.5345003008842468,
+    0.5360509157180786
+  ],
+  "mean": 0.5333534876505533,
+  "std": 0.0034182956246090455,
+  "folder": "melhoria_dados/variantes/diretores",
+  "run_ids": [
+    "diretores_s17",
+    "diretores_s29",
+    "diretores_s43"
+  ]
+}

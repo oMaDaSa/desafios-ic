@@ -1,0 +1,25 @@
+{
+  "name": "votos50_treino",
+  "numeric": [
+    "runtime"
+  ],
+  "credits": [],
+  "train_votes": 50,
+  "window": "2021_2022",
+  "n_features": 39,
+  "n_train": 19491,
+  "n_val": 1274,
+  "values": [
+    0.5419397354125977,
+    0.5293089747428894,
+    0.5420237183570862
+  ],
+  "mean": 0.5377574761708578,
+  "std": 0.007316737358107683,
+  "folder": "melhoria_dados/variantes/votos50_treino",
+  "run_ids": [
+    "votos50_treino_s17",
+    "votos50_treino_s29",
+    "votos50_treino_s43"
+  ]
+}

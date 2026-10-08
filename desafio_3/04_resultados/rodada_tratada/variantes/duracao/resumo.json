@@ -1,0 +1,25 @@
+{
+  "name": "duracao",
+  "numeric": [
+    "runtime"
+  ],
+  "credits": [],
+  "train_votes": 10,
+  "window": "2021_2022",
+  "n_features": 45,
+  "n_train": 35527,
+  "n_val": 1274,
+  "values": [
+    0.5309258699417114,
+    0.5320062041282654,
+    0.5335565209388733
+  ],
+  "mean": 0.5321628650029501,
+  "std": 0.0013223041024892493,
+  "folder": "melhoria_dados/variantes/duracao",
+  "run_ids": [
+    "duracao_s17",
+    "duracao_s29",
+    "duracao_s43"
+  ]
+}

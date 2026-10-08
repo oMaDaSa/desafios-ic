@@ -1,0 +1,949 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+202658,tt0208022,Bébé apache,Bébé apache,1910-12-24,4.2167,8.0,1,[35],en,0,0,12,
+288379,tt0200105,Sémiramis,Sémiramis,1910-01-02,4.1449,7.0,1,[18],fr,0,0,16,Pathé Frères
+703845,tt0208025,Baby Fisherman,Bébé pêcheur,1910-12-30,3.6264,7.0,1,"[35, 14]",fr,0,0,4,Gaumont
+878452,,The Telephone,The Telephone,1910-10-29,3.5193,0.0,0,"[18, 53]",en,0,0,6,Vitagraph Company of America
+237936,tt2411238,The Count's Double,Dobbeltgængeren,1910-11-17,2.9384,0.0,0,[80],da,0,0,15,Nordisk Film Denmark
+2929,tt0001223,Frankenstein,Frankenstein,1910-03-18,2.666,6.079,239,"[27, 878, 14]",en,0,0,14,Edison Manufacturing Company
+302847,tt1008029,Childish Dreams,Rêves enfantins,1910-02-27,2.3387,5.0,2,[16],fr,0,0,6,Société des Etablissements Gaumont (FR)
+1500519,tt0459917,Oedipe roi,Oedipe roi,1910-01-01,2.2816,10.0,1,[18],fr,0,0,0,Pathé Frères
+389458,tt1072621,Didone Abbandonata,Didone Abbandonata,1910-03-24,2.2061,5.0,1,"[18, 10749, 12]",it,0,0,13,
+1679676,tt0243422,To Save a Son,Massösens offer,1910-11-21,2.1314,10.0,1,[18],sv,0,0,33,Frans Lundberg
+744207,tt0383482,Lucrezia Borgia,Lucrezia Borgia,1910-01-01,2.1203,10.0,1,"[18, 36]",it,0,0,18,Film d'Arte Italiana
+846768,tt0460751,La Complice,La Complice,1910-01-01,2.0947,8.0,1,[18],xx,0,0,4,Pathé Frères
+1521950,tt1065518,Il Trovatore,Il Trovatore,1910-01-01,2.085,0.0,0,[18],it,0,0,21,Film d'Arte Italiana
+1070302,tt2239188,Generous Customers,Generous Customers,1910-11-03,2.0802,0.0,0,[35],en,0,0,0,G. Méliès
+193966,tt0001378,King Lear,Re Lear,1910-12-12,2.0679,5.4,9,[18],it,0,0,16,Film d'Arte Italiana
+194019,tt0393670,Salomé,Salomé,1910-07-16,2.0645,5.786,7,"[18, 36]",it,0,0,12,Film d'Arte Italiana
+282470,tt0460997,The Escape from the Tuileries,L'Evadé des Tuileries,1910-07-01,2.0537,9.0,1,[18],en,0,0,13,Pathé Frères
+484372,tt0242123,The People of Värmland,Värmländingarna,1910-10-26,2.0008,7.0,1,[18],sv,0,0,32,Frans Lundberg
+463787,tt0432489,Cagliostro,Cagliostro,1910-04-02,1.9713,7.0,1,"[36, 18]",fr,0,0,15,Pathé Frères
+263481,tt0132490,The Sanitarium,The Sanitarium,1910-10-10,1.9525,5.333,3,[35],en,0,0,11,Selig Polyscope Company
+552181,tt0255203,Grandmother,Grandmother,1910-07-13,1.7629,8.0,1,[18],en,0,0,11,Kalem Company
+488253,tt0001456,White Roses,White Roses,1910-12-22,1.4443,0.0,0,"[35, 10749]",en,0,0,2,American Mutoscope & Biograph
+1730707,,Wie München seine Feste feiert,Wie München seine Feste feiert,1910-01-01,1.6273,0.0,0,[99],xx,0,0,10,
+1696453,tt0463500,Don Carlos,Don Carlos,1910-05-03,1.5221,0.0,0,"[18, 36]",fr,0,0,0,Pathé
+263481,tt0132490,The Sanitarium,The Sanitarium,1910-10-10,1.9525,5.333,3,[35],en,0,0,11,Selig Polyscope Company
+1070302,tt2239188,Generous Customers,Generous Customers,1910-11-03,2.0802,0.0,0,[35],en,0,0,0,G. Méliès
+1521950,tt1065518,Il Trovatore,Il Trovatore,1910-01-01,2.085,0.0,0,[18],it,0,0,21,Film d'Arte Italiana
+1070299,tt0828125,Uncle Jim,Uncle Jim,1910-10-20,1.8011,0.0,0,"[10749, 18]",en,0,0,10,G. Méliès
+233042,tt0001211,Faust,Faust,1910-06-30,1.7169,5.8,4,"[18, 14]",fr,0,0,18,Pathé Frères
+77133,tt0001105,The Abyss,Afgrunden,1910-09-12,1.688,6.255,49,[18],da,0,0,41,Kosmorama
+302851,tt0130505,The Smile-O-Scope,Le Binettoscope,1910-01-17,1.8168,5.6,5,[16],fr,0,0,5,Société des Etablissements Gaumont (FR)
+1312859,tt0247939,Athalie,Athalie,1910-01-01,1.5637,9.0,1,"[18, 36]",en,0,0,18,"Pathé Frères, Société cinématographique des auteurs et gens de lettres (SCAGL)"
+1245111,tt0436740,La Sacrifiée,La Sacrifiée,1910-01-01,1.4197,10.0,1,[18],fr,0,0,9,Société des Etablissements Gaumont (FR)
+240321,tt0208320,The Nativity,La Nativité,1910-11-11,1.8319,5.6,10,[18],fr,0,0,14,Gaumont
+475691,tt0208126,Esther,Esther,1910-05-02,1.4836,7.5,3,[18],fr,0,0,19,Société des Etablissements Gaumont (FR)
+1272297,tt0228980,Two-Step,Two-step,1910-10-28,1.7522,8.0,1,[99],sv,0,0,7,
+696156,tt0235364,Emigrant,Emigrant,1910-01-01,1.5802,7.0,1,[18],sv,0,0,18,Svenska Biografteatern
+1728866,tt0208024,Bébé fume,Bébé fume,1910-01-01,1.3627,0.0,0,[35],fr,0,0,5,Société des Etablissements Gaumont (FR)
+1500521,tt0478236,Pygmalion,Pygmalion,1910-01-01,1.6721,7.0,1,[14],fr,0,0,0,Pathé Frères
+846768,tt0460751,La Complice,La Complice,1910-01-01,2.0947,8.0,1,[18],xx,0,0,4,Pathé Frères
+284546,tt0290677,Jane Eyre,Jane Eyre,1910-05-06,1.7759,5.5,2,"[18, 10749]",en,0,0,15,Thanhouser Film Corporation
+233061,tt1380196,The Sergeant,The Sergeant,1910-09-21,1.5753,5.0,2,[37],en,0,0,16,Selig Polyscope Company
+1477392,tt1863343,O Cometa,O Cometa,1910-10-12,1.4645,0.0,0,[35],pt,0,0,0,Empresa Francisco Serrador
+766731,tt0001196,Elves' Hill,Elverhøj,1910-10-10,1.3487,0.0,0,[18],da,0,0,17,Fotorama
+830360,tt0400865,Sumurûn,Sumurûn,1910-06-04,1.6025,9.0,1,[18],de,0,0,75,Deutsche Bioscop GmbH
+1606108,tt0408105,Pocahontas,Pocahontas,1910-10-11,1.3569,8.0,1,[18],en,0,0,0,Thanhouser Company
+1404377,tt0461506,Fra Diavolo,Fra Diavolo,1910-11-25,1.5168,7.0,1,[18],xx,0,0,0,Société cinématographique des auteurs et gens de lettres (SCAGL)
+608699,tt0207985,L’Aventurière,L’Aventurière,1910-10-14,1.6398,7.0,1,[],fr,0,0,16,Gaumont
+664868,tt0445358,Eugénie Grandet,Eugénie Grandet,1910-05-26,1.3517,10.0,1,[],fr,0,0,10,Société Française des Films Éclair
+916758,tt1802791,Le fils du pêcheur,Le fils du pêcheur,1910-10-01,1.4882,4.0,1,"[18, 35]",en,0,0,7,Pathé Frères
+292620,tt0454318,Werther,Werther,1910-01-02,1.7351,8.0,1,[],en,0,0,9,
+1188089,,Pomnik Grunwaldzki,Pomnik Grunwaldzki,1910-07-15,1.4013,0.0,0,[99],pl,0,0,0,
+779259,tt0358667,The Refuge,The Refuge,1910-12-24,1.3282,8.0,1,[18],en,0,0,11,Biograph Company
+418281,tt4671286,Christopher Columbus,Christophe Colomb,1910-05-13,1.6592,6.0,1,[36],fr,0,0,11,Gaumont
+475720,tt0208133,The Exodus,L'Exode,1910-09-01,1.2898,9.0,1,[18],fr,0,0,21,Gaumont
+704256,tt1007925,Bonsoir,Bonsoir,1910-01-01,1.6919,5.0,2,[14],fr,0,0,1,Société des Etablissements Gaumont (FR)
+282161,tt0207967,André Chénier,André Chénier,1910-02-06,1.3223,5.8,3,[36],fr,0,0,13,Société des Etablissements Gaumont (FR)
+193977,tt0279692,The Birth of a Flower,The Birth of a Flower,1910-11-11,1.5705,6.5,16,[99],en,0,0,7,Kineto Films
+916765,tt0430386,Le médecin de service,Le médecin de service,1910-12-16,1.3777,6.5,2,[35],en,0,0,8,Pathé Frères
+357059,tt0001141,The Butterfly,The Butterfly,1910-01-02,1.1202,4.0,1,[],en,0,0,2,
+1188089,,Pomnik Grunwaldzki,Pomnik Grunwaldzki,1910-07-15,1.4013,0.0,0,[99],pl,0,0,0,
+475913,tt0436344,The Guardian of Camargue,Le Gardian de la Camargue,1910-01-01,1.4004,7.5,2,"[10749, 18]",fr,0,0,15,Société des Etablissements Gaumont (FR)
+418269,tt0001112,Amleto,Amleto,1910-09-26,1.3961,3.3,5,[18],it,0,0,8,Società Italiana Cines
+608906,tt0001410,Taming a Husband,Taming a Husband,1910-02-24,1.383,0.0,0,[18],en,0,0,16,"American Mutoscope & Biograph, Biograph Company"
+916765,tt0430386,Le médecin de service,Le médecin de service,1910-12-16,1.3777,6.5,2,[35],en,0,0,8,Pathé Frères
+455299,tt0316405,Pillole portentose,Pillole portentose,1910-04-22,1.3702,5.5,2,[35],it,0,0,6,Società Italiana Cines
+1728866,tt0208024,Bébé fume,Bébé fume,1910-01-01,1.3627,0.0,0,[35],fr,0,0,5,Société des Etablissements Gaumont (FR)
+1606108,tt0408105,Pocahontas,Pocahontas,1910-10-11,1.3569,8.0,1,[18],en,0,0,0,Thanhouser Company
+387031,tt0001292,Love Among the Roses,Love Among the Roses,1910-05-09,1.3548,4.7,3,"[10749, 18]",en,0,0,11,Biograph Company
+337191,tt0001106,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1910-09-09,1.3537,6.3,18,"[12, 35, 14]",en,0,0,10,Edison Studios
+664868,tt0445358,Eugénie Grandet,Eugénie Grandet,1910-05-26,1.3517,10.0,1,[],fr,0,0,10,Société Française des Films Éclair
+613938,,Moonlite,Moonlite,1910-12-31,1.3497,0.0,0,[],en,0,0,42,Southern Cross Film Enterprise
+84270,tt0001544,A Christmas Carol,A Christmas Carol,1910-12-23,1.3494,6.4,39,"[14, 18]",en,0,0,11,Edison Studios
+766731,tt0001196,Elves' Hill,Elverhøj,1910-10-10,1.3487,0.0,0,[18],da,0,0,17,Fotorama
+566440,tt0436676,The Oval Portrait,Le Portrait ovale,1910-12-31,1.3374,7.7,3,[18],fr,0,0,19,Gaumont
+462398,tt0001264,In Old California,In Old California,1910-03-10,1.3352,0.0,0,"[18, 36, 37]",en,0,0,17,Biograph Company
+160532,tt0191358,The Queen of Spades,Пиковая дама,1910-12-13,1.3295,4.818,11,"[27, 18]",ru,0,0,15,A. Khanzhonkov and Co.
+779259,tt0358667,The Refuge,The Refuge,1910-12-24,1.3282,8.0,1,[18],en,0,0,11,Biograph Company
+326223,tt1007936,Bébé's Masterpieces,Les Chefs-d'oeuvre de Bébé,1910-01-01,1.3279,4.5,2,"[35, 16]",fr,0,0,5,Société des Etablissements Gaumont (FR)
+282161,tt0207967,André Chénier,André Chénier,1910-02-06,1.3223,5.8,3,[36],fr,0,0,13,Société des Etablissements Gaumont (FR)
+487661,tt0001333,Muggsy's First Sweetheart,Muggsy's First Sweetheart,1910-06-30,1.3082,5.0,1,[35],en,0,0,15,American Mutoscope & Biograph
+1020413,tt0001440,Valdemars Sejr,Valdemars Sejr,1910-08-29,1.3006,0.0,0,[],da,0,0,2,Fotorama
+475720,tt0208133,The Exodus,L'Exode,1910-09-01,1.2898,9.0,1,[18],fr,0,0,21,Gaumont
+866597,tt0448873,L'Évasion de Vidocq,L'Évasion de Vidocq,1910-01-10,1.2867,9.0,1,"[9648, 80, 36]",fr,0,0,0,Pathé Frères
+1439199,tt0001115,The Face Thief,Ansigtstyven,1910-10-27,1.2785,0.0,0,[],da,0,0,10,Fotorama
+873067,tt0127587,Holger the Dane,Holger Danske,1910-01-01,1.2772,10.0,1,"[18, 14]",da,0,0,4,Fotorama
+869398,tt0001338,"May Night, or the Drowned Maiden","Майская ночь, или Утопленница",1910-01-30,1.2709,0.0,0,[14],ru,0,0,0,Thiemann & Reinhardt
+194000,tt0001340,The Oath and the Man,The Oath and the Man,1910-09-21,1.2676,4.5,2,"[36, 18, 10749]",en,0,0,12,American Mutoscope & Biograph
+233024,tt0277839,Max Embarrassed,Max cherche une fiancée,1910-11-12,1.2649,6.333,3,[35],fr,0,0,9,Pathé Frères
+625173,tt0338396,Rose Leaves,Rose Leaves,1910-08-27,1.2441,8.0,1,[18],en,0,0,12,Vitagraph Company of America
+798945,tt0001195,Elves' Hill,Elverhøj,1910-09-29,1.2356,0.0,0,"[18, 36]",da,0,0,22,Biorama
+190782,tt0234636,Mermaid,Русалка,1910-04-12,1.2342,5.333,6,"[14, 18]",ru,0,0,9,A. Khanzhonkov and Co.
+963750,tt2355266,Kean,Kean,1910-04-28,1.2333,0.0,0,[18],da,0,0,11,Nordisk Films Kompagni
+415794,tt0330427,The Idiot,Идиот,1910-01-17,1.2289,10.0,1,[18],ru,0,0,13,A. Khanzhonkov and Co.
+160528,tt0202158,Life and Death of Pushkin,Жизнь и смерть Пушкина,1910-09-03,1.2245,5.5,4,"[18, 36]",ru,0,0,8,Gaumont
+819840,tt0167087,The Emperor's Messenger,Il corriere dell'imperatore,1910-06-15,1.22,10.0,1,[],it,0,0,11,Società Anonima Ambrosio
+193967,tt0291299,Princess Tarakanova,Княжна Тараканова,1910-11-09,1.219,5.3,3,"[18, 36]",ru,0,0,19,Pathé
+1146088,tt0449822,Au temps des premiers chrétiens,Au temps des premiers chrétiens,1910-09-03,1.2183,8.0,1,"[36, 18]",fr,0,0,17,Le Film d'art
+765557,tt0001157,The Common Enemy,The Common Enemy,1910-04-04,1.2173,3.5,1,[18],en,0,0,11,Selig Polyscope Company
+475695,tt0001214,Jephté's Daughter,La fille de Jephté,1910-07-15,1.2171,0.0,0,[18],fr,0,0,9,Gaumont
+205422,tt0338156,Jean the Match-Maker,Jean the Match-Maker,1910-09-19,1.2155,4.375,4,"[10749, 35]",en,0,0,13,Vitograph Corporation of America
+539177,tt1380111,The White Slave Trade,Den hvide slavehandel,1910-04-11,1.2152,0.0,0,"[18, 80]",da,0,0,21,Fotorama
+49281,tt0486978,The Faithful Furniture,Le Mobilier fidèle,1910-05-02,1.2105,6.2,19,"[35, 16]",fr,0,0,6,Société des Etablissements Gaumont (FR)
+237670,tt1802799,Léontine Pulls the Strings,Les Ficelles de Léontine,1910-08-14,1.2017,4.5,2,[35],fr,0,0,7,Pathé Frères
+206601,tt0001459,Winning Back His Love,Winning Back His Love,1910-12-25,1.197,4.0,2,"[18, 10749]",en,0,0,17,American Mutoscope & Biograph
+608909,,The Man,The Man,1910-02-04,1.1933,0.0,0,[18],en,0,0,17,Biograph Company
+821251,tt0202573,The Slave of Carthage,Lo schiavo di Cartagine,1910-11-02,1.1892,6.5,2,[18],it,0,0,14,Società Anonima Ambrosio
+1174747,tt0480647,Calino facteur,Calino facteur,1910-09-06,1.1888,7.0,1,[35],en,0,0,6,Société des Etablissements L. Gaumont
+677231,tt0001282,The Land of Oz,The Land of Oz,1910-05-19,1.1762,0.0,0,[14],en,0,0,13,"Selig Polyscope Company, The Oz Film Manufacturing Company"
+1500510,tt0481900,Roi d'un jour,Roi d'un jour,1910-01-01,1.176,8.0,1,[18],fr,0,0,0,Pathé Frères
+573378,tt0239211,Actors' Fund Field Day,Actors' Fund Field Day,1910-10-11,1.1629,9.0,1,[35],en,0,0,5,Vitagraph Company of America
+53759,tt0001463,The Wonderful Wizard of Oz,The Wonderful Wizard of Oz,1910-03-24,1.1626,5.361,54,"[12, 14]",en,0,0,13,Selig Polyscope Company
+176613,tt0001452,What the Daisy Said,What the Daisy Said,1910-07-11,1.1511,4.7,6,"[10749, 18]",en,0,0,14,American Mutoscope & Biograph
+287279,tt0460794,The Missing Bride,La fiancée du château maudit,1910-12-02,1.151,10.0,1,"[27, 18]",fr,0,0,10,Pathé Frères
+928363,tt0001350,An Outlaw's Sacrifice,An Outlaw's Sacrifice,1910-01-29,1.1508,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+908343,tt0345588,Lost in the Soudan,Lost in the Soudan,1910-08-11,1.145,8.0,1,[12],en,0,0,12,Selig Polyscope Company
+608921,tt0001206,The Face at the Window,The Face at the Window,1910-06-16,1.1386,0.0,0,[18],en,0,0,14,"American Mutoscope & Biograph, Biograph Company"
+194020,tt0233154,The Actor's Children,The Actor's Children,1910-03-15,1.1258,6.5,2,[18],en,0,0,13,Thanhouser Company
+189898,tt0001371,Ramona,Ramona,1910-05-23,1.1237,4.9,19,"[18, 10749, 37]",en,0,0,17,"American Mutoscope & Biograph, Biograph Company"
+357059,tt0001141,The Butterfly,The Butterfly,1910-01-02,1.1202,4.0,1,[],en,0,0,2,
+367895,tt0221386,Max Skiing,Max fait du ski,1910-07-14,1.1077,5.4,5,"[35, 14]",fr,0,0,4,Pathé Frères
+351190,tt0473190,Two Little Jesus',Deux petits Jésus,1910-07-22,1.1056,6.0,3,[],fr,0,0,10,"Société cinématographique des auteurs et gens de lettres (SCAGL), Pathé"
+487868,tt0001152,A Child's Impulse,A Child's Impulse,1910-06-27,1.1054,6.2,4,[18],xx,0,0,17,American Mutoscope & Biograph
+1752815,,Coasts of New Zealand,Coasts of New Zealand,1910-01-01,1.1026,0.0,0,[99],fr,0,0,5,Pathé
+928522,tt0001171,The Cowpuncher's Ward,The Cowpuncher's Ward,1910-05-14,1.102,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+144490,tt0300652,White Fawn's Devotion: A Play Acted by a Tribe of Red Indians in America,White Fawn's Devotion: A Play Acted by a Tribe of Red Indians in America,1910-06-18,1.0944,5.63,23,"[18, 37]",en,0,0,11,Pathé Frères
+929102,,Choosing A Bride For The Tsar,Выбор царской невесты,1910-03-22,1.0879,0.0,0,[36],ru,0,0,0,A. Khanzhonkov and Co.
+992961,,"Fouquet, the Man in the Iron Mask","Fouquet, l'homme au masque de fer",1910-01-01,1.0878,7.0,1,[18],fr,0,0,13,Pathé Frères
+740316,tt2811374,A Hero from 64,En helt fra 64,1910-08-12,1.0872,4.0,1,"[18, 10752, 36]",da,0,0,17,Fotorama
+419744,tt0346646,Boyarin Orsha,Боярин Орша,1910-01-15,1.0827,7.0,4,"[36, 18]",ru,0,0,9,A. Khanzhonkov and Co.
+1641030,tt0001472,After the Ball,After the Ball,1910-12-29,1.0737,0.0,0,[35],en,0,0,15,Biograph Company
+318997,tt1007934,The Master of a Fashionable Game,Le Champion du jeu à la mode,1910-03-21,1.0736,3.0,1,"[14, 35, 16]",fr,0,0,4,Société des Etablissements Gaumont (FR)
+415795,tt4930040,The Peddlers,Коробейники,1910-09-13,1.0697,0.0,0,[18],xx,0,0,15,A. Khanzhonkov and Co.
+766488,tt0001166,The Courtship of Miles Standish,The Courtship of Miles Standish,1910-01-20,1.068,0.0,0,"[18, 10749]",en,0,0,15,Selig Polyscope Company
+729082,tt0491209,A Drama on a Locomotive,Un Drame sur une Locomotive,1910-01-01,1.067,8.0,1,[37],fr,0,0,11,Lux Compagnie Cinématographique de France
+922131,tt2436782,The New Teacher,Den nye huslærer,1910-11-07,1.0663,0.0,0,[35],da,0,0,6,Nordisk Film Denmark
+608920,tt0001260,The Impalement,The Impalement,1910-05-30,1.0648,0.0,0,[18],en,0,0,17,Biograph Company
+929484,tt0001450,A Western Woman's Way,A Western Woman's Way,1910-11-26,1.0631,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+189584,tt0001431,The Unchanging Sea,The Unchanging Sea,1910-05-05,1.0612,6.5,41,[18],en,0,0,14,Biograph Company
+1285413,tt0340435,Where the Winds Blow,Where the Winds Blow,1910-12-31,1.0571,10.0,1,[18],en,0,0,14,Vitagraph Company of America
+1377215,,Mara,Мара,1910-10-12,1.0568,9.0,1,"[10749, 36, 18]",ru,0,0,0,Pathé
+929754,,General Toptygin,Генерал Топтыгин,1910-05-28,1.0552,0.0,0,[35],ru,0,0,0,Gaumont
+761362,tt0201018,The Right Girl,The Right Girl,1910-09-01,1.0535,8.0,1,[10749],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+929766,,Father Frost,Дедушка Мороз,1910-01-01,1.0529,0.0,0,[14],ru,0,0,0,Gaumont
+452355,tt0456731,Christmas Tears,Weihnachtstränen,1910-04-14,1.0518,10.0,1,[18],de,0,0,11,Deutsche Mutoskop und Biograph
+194012,tt0408355,Young Lord Stanley,Young Lord Stanley,1910-10-24,1.0467,7.0,2,[],en,0,0,14,Thanhouser Company
+881724,tt0321796,Cretinetti distratto,Cretinetti distratto,1910-06-07,1.0441,6.25,2,[35],it,0,0,9,Itala Film
+127759,tt0234071,The Lad from Old Ireland,The Lad from Old Ireland,1910-11-23,1.0433,5.429,14,"[18, 10749]",en,0,0,12,Kalem Company
+729631,tt1072606,La ballata della strega,La ballata della strega,1910-01-01,1.0432,0.0,0,"[14, 27]",it,0,0,0,Società Anonima Ambrosio
+1247088,tt1793259,The Duel,Поединок,1910-09-28,1.043,0.0,0,[18],ru,0,0,8,Pathé
+928898,tt0001365,The Pony Express Rider,The Pony Express Rider,1910-09-17,1.0407,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+804364,,Bodas de plata de los esposos Dr. Antonio N. Pirán y señora Emilia A. Moutier,Bodas de plata de los esposos Dr. Antonio N. Pirán y señora Emilia A. Moutier,1910-01-01,1.0393,2.0,1,[99],es,0,0,0,Casa Lepage
+233348,tt0325256,The Devil on Two Sticks,Il diavolo zoppo,1910-05-17,1.0379,4.8,5,[27],it,0,0,10,Società Anonima Ambrosio
+281900,tt0001137,Broncho Billy's Redemption,Broncho Billy's Redemption,1910-07-30,1.0368,3.0,1,[37],en,0,0,16,The Essanay Film Manufacturing Company
+233011,tt1165269,The Confidence Trick,Sherlock Holmes i Bondefangerklør,1910-11-04,1.0303,3.8,3,"[80, 18]",da,0,0,13,Nordisk Film Denmark
+1337590,,Francesca di Rimini,Francesca di Rimini,1910-11-19,1.0284,0.0,0,[18],en,0,0,16,Vitograph Corporation of America
+1020396,tt2437084,Dicky's Courtship,Tullemands frieri,1910-01-01,1.0259,0.0,0,[35],da,0,0,4,Nordisk Films Kompagni
+189924,tt0001118,An Arcadian Maid,An Arcadian Maid,1910-08-01,1.0252,4.8,6,[18],en,0,0,14,American Mutoscope & Biograph
+538799,tt0400929,The Veil of Happiness,Le voile du bonheur,1910-12-09,1.0249,7.0,1,[18],fr,0,0,12,Pathé Frères
+929494,tt0001170,A Cowboy's Vindication,A Cowboy's Vindication,1910-12-10,1.0247,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1007683,tt1515938,The Miniature,The Miniature,1910-02-18,1.0178,0.0,0,[18],en,0,0,0,Edison Manufacturing Company
+1070250,tt0001126,A Rough Night on the Bridge,A Rough Night on the Bridge,1910-05-19,1.0174,3.5,1,[35],en,0,0,6,G. Méliès
+903078,tt0001413,The Tenderfoot's Triumph,The Tenderfoot's Triumph,1910-04-21,1.0157,0.0,0,[37],en,0,0,11,Biograph Company
+475715,tt0208439,The Seven Deadly Sins,Les Sept Péchés capitaux,1910-09-23,1.0129,8.0,1,[18],fr,0,0,32,Gaumont
+588794,tt0490872,In the Air,Dans les Airs,1910-03-17,1.0104,8.0,1,[35],fr,0,0,7,Lux Compagnie Cinématographique de France
+938425,tt0001230,Gentleman Joe,Gentleman Joe,1910-01-01,1.009,0.0,0,[37],en,0,0,10,Biograph Company
+677236,tt0001274,John Dough and the Cherub,John Dough and the Cherub,1910-12-19,1.0089,0.0,0,[14],en,0,0,10,Selig Polyscope Company
+916753,tt0480663,Calino à la chasse,Calino à la chasse,1910-12-16,1.0084,6.5,2,[35],en,0,0,6,Société des Etablissements L. Gaumont
+613928,,"The Life and Adventures of John Vane, the Notorious Australian Bushranger","The Life and Adventures of John Vane, the Notorious Australian Bushranger",1910-03-12,1.0042,0.0,0,[],en,0,0,42,
+929891,tt4930030,Napoleon in Russia,Наполеон в России (1812  год),1910-05-17,1.0037,0.0,0,[],xx,0,0,0,Gaumont
+193968,tt0001458,Wilful Peggy,Wilful Peggy,1910-08-24,1.0027,5.0,6,"[18, 10749, 35]",en,0,0,15,American Mutoscope & Biograph
+1096575,tt0001254,The Honor of His Family,The Honor of His Family,1910-01-24,0.9969,0.0,0,[18],en,0,0,15,Biograph Company
+506184,tt0001432,Uncle Tom's Cabin,Uncle Tom's Cabin,1910-07-26,0.9967,0.0,0,[18],en,0,0,25,Vitagraph Company of America
+354042,tt1252296,The Mysterious Man,L'homme mystérieux,1910-03-31,0.9958,4.0,1,[99],fr,0,0,6,Pathé Frères
+199585,tt0001150,A Child of the Ghetto,A Child of the Ghetto,1910-06-06,0.9945,4.5,3,[18],en,0,0,16,American Mutoscope & Biograph
+643745,tt1354005,Fricot impara un mestiere,Fricot impara un mestiere,1910-04-03,0.992,4.0,1,[35],it,0,0,4,Società Anonima Ambrosio
+279415,tt0208523,La Trouvaille de Bébé,La Trouvaille de Bébé,1910-12-16,0.9919,8.0,1,[],fr,0,0,6,
+1070307,tt1084674,Cowboys and Bachelor Girls,Cowboys and Bachelor Girls,1910-11-24,0.9918,0.0,0,[37],en,0,0,11,G. Méliès
+194006,tt0249488,The Delights of the Shoot,Le delizie della caccia,1910-01-15,0.9901,4.25,4,[35],it,0,0,6,Itala Film
+608944,tt0001327,A Mohawk's Way,A Mohawk's Way,1910-09-12,0.9894,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+787789,tt0001823,Over the Garden Wall,Over the Garden Wall,1910-06-10,0.9886,0.0,0,"[18, 10749]",en,0,0,10,Vitagraph Company of America
+936405,tt0001360,The Phoenix,The Phoenix,1910-07-18,0.987,0.0,0,[18],en,0,0,11,Selig Polyscope Company
+861739,tt0001457,Who Is She?,Hvem er hun?,1910-09-29,0.9868,0.0,0,[18],da,0,0,0,
+608915,tt0001234,Gold Is Not All,Gold Is Not All,1910-03-28,0.9868,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+348426,tt0001351,Over Silent Paths,Over Silent Paths,1910-05-15,0.9864,4.7,3,"[37, 18]",en,0,0,16,
+487964,tt0001143,The Call to Arms,The Call to Arms,1910-07-25,0.9858,4.0,1,"[18, 36]",en,0,0,17,American Mutoscope & Biograph
+680840,tt1070772,The Blind Man's Daughter,La figlia del cieco,1910-01-01,0.9855,0.0,0,[],it,0,0,12,
+1070280,tt2239172,Mrs. Bargainday's Baby,Mrs. Bargainday's Baby,1910-08-04,0.9833,0.0,0,[],en,0,0,0,G. Méliès
+1144262,tt1579612,Stealing Bread,Ladro di pane,1910-04-07,0.9822,0.0,0,[18],it,0,0,9,Società Italiana Cines
+1641026,tt0194472,The Troublesome Baby,The Troublesome Baby,1910-11-17,0.9817,10.0,1,[35],en,0,0,11,Biograph Company
+671687,tt1882152,The Men Haters' Club,The Men Haters' Club,1910-08-26,0.9799,5.0,1,[35],en,0,0,12,Vitagraph Company of America
+1231790,tt1364174,A Torero's Love,Amore di torero,1910-06-14,0.9788,0.0,0,[18],it,0,0,16,Società Italiana Cines
+487458,tt0001107,All on Account of the Milk,All on Account of the Milk,1910-01-13,0.9767,5.3,3,[35],en,0,0,17,Biograph Company
+626026,tt0181759,Paz e Amor,Paz e Amor,1910-10-25,0.975,1.0,1,[],pt,0,0,45,William & Cia.
+608772,tt0001248,His Last Burglary,His Last Burglary,1910-02-21,1.1494,0.0,0,[18],en,0,0,15,Biograph Company
+928475,tt0001169,The Cowboy's Sweetheart,The Cowboy's Sweetheart,1910-04-23,0.9703,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1070301,tt2239186,The Birthday Cigars,The Birthday Cigars,1910-11-03,0.9696,0.0,0,[],en,0,0,0,G. Méliès
+929527,tt0001228,A Gambler of the West,A Gambler of the West,1910-12-31,0.9675,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+538802,tt0432585,Queen Margot,La Reine Margot,1910-07-28,0.9662,10.0,1,"[18, 36]",fr,0,0,8,
+929241,tt0001354,Pals of the Range,Pals of the Range,1910-10-22,0.9657,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1378717,,Across the Mountain Passes of New Zealand,Across the Mountain Passes of New Zealand,1910-02-01,0.9634,0.0,0,[],en,0,0,0,
+367370,tt0001423,A Woman's Treachery,A Woman's Treachery,1910-01-09,0.9603,4.0,1,[80],en,0,0,10,Hepworth Picture Plays
+953441,tt0495606,Lieutenant Rose and the Stolen Submarine,Lieutenant Rose and the Stolen Submarine,1910-09-01,0.9582,9.0,1,[],en,0,0,0,Clarendon
+206629,tt1380192,Tweedledum Wants to Be a Jockey,Robinet vuol fare il jockey,1910-10-26,0.9581,4.0,2,[35],it,0,0,6,Società Anonima Ambrosio
+681948,tt1072626,Hero and Leander,Ero e Leandro,1910-01-01,0.9578,6.0,2,"[18, 10749]",it,0,0,2,Società Anonima Ambrosio
+1753381,tt1107897,Sulle dentate scintillanti vette,Sulle dentate scintillanti vette,1910-01-01,0.9572,0.0,0,[99],it,0,0,10,Società Anonima Ambrosio
+608943,tt0001286,Little Angels of Luck,Little Angels of Luck,1910-09-08,0.9556,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+928827,tt0324304,Trailed to the Hills,Trailed to the Hills,1910-07-16,0.9548,10.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+406909,tt0429787,The Clown and the Pasha,Le Clown et le Pasha,1910-09-23,0.9547,7.0,1,[],xx,0,0,10,
+919904,tt2436884,Mr. Fabian Going Out for a Picnic,Fabians skovtur,1910-01-01,0.9545,0.0,0,[],da,0,0,7,Nordisk Film Denmark
+1251139,,The Doll,La Poupée,1910-10-07,0.9538,0.0,0,[18],fr,0,0,9,Société des Etablissements Gaumont (FR)
+465504,tt0001387,A Romance of the Western Hills,A Romance of the Western Hills,1910-04-11,0.9537,0.0,0,"[37, 10749]",en,0,0,16,Biograph Company
+194035,tt0473264,Slippery Jim,Jim le glisseur,1910-05-16,0.9523,7.286,7,"[14, 35, 80]",fr,0,0,9,Pathé Frères
+1512163,tt0756208,The Duchess of Langeais,Madame de Langeais,1910-04-06,0.9513,0.0,0,[18],fr,0,0,11,Le Film d'art
+608922,tt0001307,The Marked Time-Table,The Marked Time-Table,1910-05-17,0.9512,0.0,0,[],en,0,0,16,American Mutoscope & Biograph
+608919,tt0001236,The Gold Seekers,The Gold Seekers,1910-05-02,0.95,0.0,0,"[12, 18]",en,0,0,17,Biograph Company
+1754461,tt1441256,From Courmayeur to the Col du Geant,Da Courmayeur al Colle del Gigante,1910-12-01,0.9495,0.0,0,[99],it,0,0,10,Società Anonima Ambrosio
+928924,tt0001357,Patricia of the Plains,Patricia of the Plains,1910-10-01,0.9489,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+387123,tt5119922,The Mysterious Fine Arts,Les beaux-arts mystérieux,1910-08-06,0.9484,5.0,2,[16],fr,0,0,5,Gaumont
+286036,tt0199411,Le Charme des fleurs,Le Charme des fleurs,1910-01-01,0.9454,8.0,1,[],en,0,0,8,Pathé Frères
+981644,tt0270285,The Comet,The Comet,1910-05-18,0.9452,9.0,1,[14],en,0,0,3,Edison Manufacturing Company
+1070292,tt0001267,In the Mission Shadows,In the Mission Shadows,1910-09-15,0.9447,0.0,0,[],en,0,0,10,G. Méliès
+954796,tt2121837,Three-Fingered Kate: The Episode of the Sacred Elephants,Three-Fingered Kate: The Episode of the Sacred Elephants,1910-11-01,0.9432,0.0,0,[],en,0,0,0,British & Colonial Kinematograph Company
+608935,tt0001153,A Child's Stratagem,A Child's Stratagem,1910-10-05,0.9418,3.5,1,[],en,0,0,17,American Mutoscope & Biograph
+787788,tt0001704,The Indiscretions of Betty,The Indiscretions of Betty,1910-03-29,0.9412,0.0,0,[35],en,0,0,22,Vitagraph Company of America
+404877,tt0359107,The Cowboy and the Schoolmarm,The Cowboy and the Schoolmarm,1910-03-01,0.936,6.0,2,"[37, 18]",en,0,0,12,"Bison Motion Pictures, New York Motion Picture"
+286273,tt0001018,Richelieu; or: The Conspiracy,Richelieu; or: The Conspiracy,1910-01-08,0.936,2.5,1,[18],en,0,0,9,Vitagraph Company of America
+550891,tt0001435,Unexpected Help,Unexpected Help,1910-07-28,0.9352,0.0,0,[],en,0,0,11,
+608947,tt0001414,That Chink at Golden Gulch,That Chink at Golden Gulch,1910-10-10,0.9351,5.0,2,"[18, 37]",en,0,0,15,American Mutoscope & Biograph
+228896,tt1072605,L'ave Maria di Gounod,L'ave Maria di Gounod,1910-10-18,0.9338,4.0,1,[],en,0,0,8,
+193964,tt0001439,The Usurer,The Usurer,1910-08-15,0.9319,5.0,11,[18],en,0,0,18,American Mutoscope & Biograph
+1064941,tt1159499,A Desperate Remedy,A Desperate Remedy,1910-12-21,0.9311,0.0,0,[37],en,0,0,0,
+282168,tt0208143,Le Festin de Balthazar,Le Festin de Balthazar,1910-02-20,0.93,8.0,1,[36],fr,0,0,14,Société des Etablissements Gaumont (FR)
+1174772,tt0146622,Les deux orphelines,Les deux orphelines,1910-09-06,0.9295,10.0,1,[18],en,0,0,15,Pathé Frères
+339785,tt0001245,Her Terrible Ordeal,Her Terrible Ordeal,1910-01-10,0.9239,5.0,2,[53],en,0,0,10,Biograph Company
+608942,tt0001405,A Summer Idyll,A Summer Idyll,1910-09-05,0.9237,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+351199,tt0438507,The Grand Duke's Tour,La tournée des grands ducs,1910-05-27,0.9233,7.8,4,[35],fr,0,0,7,Pathé Frères
+1367215,,Adventure In The Park,Приключение в парке,1910-01-01,0.922,0.0,0,[35],ru,0,0,7,
+487461,tt0001200,The Englishman and the Girl,The Englishman and the Girl,1910-02-17,0.9209,0.0,0,[35],en,0,0,11,Biograph Company
+462894,tt0001416,The Thread of Destiny,The Thread of Destiny,1910-03-07,0.9208,0.0,0,[10749],en,0,0,16,Biograph Company
+608948,tt0001135,The Broken Doll,The Broken Doll,1910-10-17,0.9204,4.0,1,[18],en,0,0,15,American Mutoscope & Biograph
+582840,,The Time-Lock Safe,The Time-Lock Safe,1910-07-08,0.9202,0.0,0,[35],en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+206632,tt1603854,The Rape of the Sabines,Il ratto delle Sabine,1910-02-04,0.9197,4.0,3,"[18, 36]",it,0,0,18,Film d'Arte Italiana
+487966,tt0001454,When We Were in Our 'Teens,When We Were in Our 'Teens,1910-08-18,0.9186,5.0,1,[35],en,0,0,8,American Mutoscope & Biograph
+297416,tt0150276,A Daughter of the Mines,A Daughter of the Mines,1910-11-25,0.9179,10.0,1,[18],en,0,0,13,Edison Studios
+522125,tt0001407,Sunshine Sue,Sunshine Sue,1910-11-14,0.9168,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+725701,tt0450197,Voyage au centre de la terre,Voyage au centre de la terre,1910-07-01,0.9133,6.5,2,"[12, 18]",fr,0,0,9,Pathé Frères
+674436,tt0001249,His Last Dollar,His Last Dollar,1910-03-31,0.9116,0.0,0,[35],en,0,0,12,Biograph Company
+778163,tt0001187,The Duke’s Plan,The Duke’s Plan,1910-02-10,0.9099,0.0,0,[18],en,0,0,11,Biograph Company
+487970,tt0001332,Muggsy Becomes a Hero,Muggsy Becomes a Hero,1910-09-01,0.9088,5.0,1,"[35, 18]",en,0,0,13,American Mutoscope & Biograph
+820560,tt1163741,Arsène Lupin versus Sherlock Holmes,Arsène Lupin contra Sherlock Holmes,1910-07-23,0.9085,6.5,15,"[18, 9648]",de,0,0,92,Vitascope GmbH
+487464,tt0001427,The Twisted Trail,The Twisted Trail,1910-03-24,0.9068,0.0,0,[18],en,0,0,16,Biograph Company
+194021,tt0001388,Rose o' Salem Town,Rose o' Salem Town,1910-09-25,0.9066,5.2,4,"[18, 36]",en,0,0,16,American Mutoscope & Biograph
+1303014,tt0337243,The Story of Lulu Told by Her Feet,La storia di Lulù,1910-01-01,0.9044,9.0,1,[18],it,0,0,6,Società Anonima Ambrosio
+608917,tt0001446,The Way of the World,The Way of the World,1910-04-25,0.9041,0.0,0,[18],en,0,0,17,Biograph Company
+193982,tt0337239,"The Stenographer's Friend; Or, What Was Accomplished by an Edison Business Phonograph","The Stenographer's Friend; Or, What Was Accomplished by an Edison Business Phonograph",1910-09-28,0.9036,5.143,7,[18],en,0,0,8,Edison Studios
+709740,tt1361580,Tweedledum's Itching Powder,Il prurito di Robinet,1910-08-24,0.9026,0.0,0,[35],it,0,0,4,Società Anonima Ambrosio
+285770,tt1707197,Love Forbids You,Amor ti vieta,1910-01-02,0.9019,0.0,0,[10402],pt,0,0,10,Companhia Cinematográfica Serrador
+1477403,tt1876233,A Marcha do Cadiz,A Marcha do Cadiz,1910-10-18,0.901,0.0,0,[10402],pt,0,0,0,Empresa Francisco Serrador
+1105353,tt0126412,Maria Bricca,"Maria Bricca, l'eroina del Piemonte",1910-11-12,0.8988,8.0,1,[10752],xx,0,0,0,
+1212968,tt1890487,O Rio Por um Óculo,O Rio Por um Óculo,1910-10-11,0.8986,0.0,0,[10402],pt,0,0,0,
+469179,tt0208287,Cursed Be the War,Maudite soit la guerre,1910-05-01,0.898,7.0,1,[18],fr,0,0,6,Société des Etablissements Gaumont (FR)
+677215,tt0001186,Dorothy and the Scarecrow in Oz,Dorothy and the Scarecrow in Oz,1910-04-14,0.8971,3.0,2,"[14, 12, 35]",en,0,0,13,Selig Polyscope Company
+790122,tt0000873,The Fountain of Bakhchisaray,Бахчисарайский фонтан,1910-01-01,0.8969,0.5,1,[18],ru,0,0,0,Thiemann & Reinhardt
+1070290,tt0361335,"Baseball, That's All","Baseball, That's All",1910-09-08,0.8967,10.0,1,[],en,0,0,10,G. Méliès
+948547,tt0000952,Madame de Langeais,Madame de Langeais,1910-10-15,0.8964,2.5,1,[18],fr,0,0,10,Le Film d'art
+928806,tt0001128,The Bandit's Wife,The Bandit's Wife,1910-06-18,0.8964,3.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+205425,tt0277687,Max's First Job,Les débuts de Max au cinéma,1910-10-01,0.8964,5.2,15,[35],fr,0,0,7,Pathé Frères
+189998,tt0001120,As It Is in Life,As It Is in Life,1910-04-04,0.8955,5.2,10,[18],en,0,0,14,"American Mutoscope & Biograph, Biograph Company"
+608934,tt0001253,His Sister-In-Law,His Sister-In-Law,1910-12-15,0.8941,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+1070249,tt2239152,A Race for a Bride,A Race for a Bride,1910-05-19,0.8938,0.0,0,[],en,0,0,0,G. Méliès
+764883,tt0480636,Calino achète un chien de garde,Calino achète un chien de garde,1910-11-16,0.8936,7.0,2,[35],en,0,0,3,Gaumont
+418125,tt0001237,The Golden Supper,The Golden Supper,1910-12-12,0.8931,4.5,2,[10749],en,0,0,14,American Mutoscope & Biograph
+1174714,,Shelmenko-denschik,Шемелько-денщик або Хохол наплутав,1910-01-01,0.8907,0.0,0,[],uk,0,0,0,"Ekektroteatr ""Apollo"""
+302866,tt0130979,Nothing Is Impossible for Man,Rien n'est impossible à l'homme,1910-10-08,0.8904,6.0,5,[16],fr,0,0,6,Gaumont
+1219293,tt0143120,Auld Robin Gray,Auld Robin Gray,1910-10-18,0.889,7.0,1,[],en,0,0,12,Vitagraph Company of America
+1157970,tt0001444,The People of Värmland,Värmlänningarne,1910-01-09,0.8883,0.0,0,[35],sv,0,0,23,Svenska Biografteatern
+293030,tt1064759,His Mother's Thanksgiving,His Mother's Thanksgiving,1910-11-22,0.8877,4.5,2,"[18, 10751]",en,0,0,15,Edison Studios
+377615,tt1975292,The Navajo's Bride,The Navajo's Bride,1910-05-31,0.8854,4.0,1,"[35, 37]",en,0,0,15,Kalem Company
+487968,tt0001401,The Sorrows of the Unfaithful,The Sorrows of the Unfaithful,1910-08-22,0.8853,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+917407,tt0342340,The Eruption of Mount Etna,L'eruzione dell'Etna,1910-05-20,0.8838,9.0,1,[],it,0,0,6,
+1729349,tt0312920,Looking Forward,Looking Forward,1910-12-20,0.8828,0.0,0,[35],en,0,0,0,Thanhouser Film Corporation
+1110284,tt1373132,Excursion on the Chain of Mont Blanc,Escursioni Sulla Catena Del Monte Bianco,1910-01-01,0.8822,10.0,1,[99],it,0,0,9,Ambrosia Film
+928809,tt0001222,The Forest Ranger,The Forest Ranger,1910-06-25,0.8813,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+624783,tt0397435,The Further Adventures of the Girl Spy,The Further Adventures of the Girl Spy,1910-04-01,0.8797,10.0,1,[12],en,0,0,15,Kalem Company
+113194,tt1515725,A Trip to Mars,A Trip to Mars,1910-02-18,0.8796,6.1,27,"[12, 878, 14]",en,0,0,5,Edison Manufacturing Company
+1031440,tt0330647,A Modern Cinderella,A Modern Cinderella,1910-06-07,0.8768,8.0,1,"[18, 10749]",en,0,0,17,Vitagraph Company of America
+928925,tt0001130,The Bearded Bandit,The Bearded Bandit,1910-10-08,0.8758,4.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1730718,tt1163899,Die Wahrheit,Die Wahrheit,1910-01-01,0.8753,0.0,0,[18],xx,0,0,20,
+341903,tt0001284,The Lesson,The Lesson,1910-12-19,0.8746,4.3,3,[18],en,0,0,17,American Mutoscope & Biograph
+1376157,tt5119880,Love Triumphs,L'Amour vainqueur,1910-01-01,0.8726,0.0,0,"[18, 10749]",fr,0,0,10,Société des Etablissements Gaumont (FR)
+190004,tt0001227,The Fugitive,The Fugitive,1910-11-07,0.872,4.5,8,"[18, 10752]",en,0,0,16,Biograph Company
+928838,tt0001434,Under Western Skies,Under Western Skies,1910-08-06,0.8707,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1173542,tt0249522,Fricot Drinks a Bottle of Horse Embrocation,Fricot beve la medicina,1910-08-03,0.8704,7.0,1,[35],it,0,0,5,Società Anonima Ambrosio
+517898,tt0221376,Manuel Rodríguez,Manuel Rodríguez,1910-09-09,0.869,6.5,2,"[36, 10752]",es,0,0,20,Cía. Cinematográfica del Pacífico
+487974,tt0001298,A Lucky Toothache,A Lucky Toothache,1910-10-13,0.8666,0.0,0,[],en,0,0,6,American Mutoscope & Biograph
+1490313,tt0493734,Le jupon de la voisine,Le jupon de la voisine,1910-01-01,0.8654,8.0,1,[35],fr,0,0,0,Pathé Frères
+1277031,tt0200593,The Duality of Man,The Duality of Man,1910-02-01,0.8632,8.0,1,[27],en,0,0,5,Wench Films
+1221725,,The Wedding at Ulfåsa,Bröllopet på Ulfåsa,1910-01-01,0.8618,0.0,0,[18],sv,0,0,7,Svenska Biografteatern
+1402953,,Near the Ruins of Bagrati Cathedral,ბაგრატის ტაძრის ნანგრევებთან,1910-01-01,0.8608,0.0,0,[99],ka,0,0,0,
+884610,tt0348569,The Clown and the Minister,The Clown and the Minister,1910-10-10,0.8601,8.0,1,[18],en,0,0,0,Lubin Manufacturing Company
+1596229,,It Would Have Been So Beautiful,Es wär so schön gewesen,1910-09-24,0.86,0.0,0,[35],de,0,0,12,Vitascope GmbH
+778133,tt0001156,The Cloister’s Touch,The Cloister’s Touch,1910-01-31,0.8572,3.0,1,[18],en,0,0,11,Biograph Company
+760707,tt0200582,The Doctor's Perfidy,The Doctor's Perfidy,1910-05-16,0.8566,8.0,1,[10749],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+418136,tt0001428,The Two Brothers,The Two Brothers,1910-05-12,0.8564,0.0,0,[37],en,0,0,12,Biograph Company
+1139801,,Les primevères,Les primevères,1910-01-01,0.8563,0.0,0,"[14, 10751, 16]",fr,0,0,7,LUX
+488189,tt0001396,Simple Charity,Simple Charity,1910-11-10,0.855,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+461109,tt0988852,The Fault of Another,La Faute d'une autre,1910-12-02,0.8548,0.0,0,[],fr,0,0,10,Gaumont
+928526,tt0372186,"The Brother, Sister and the Cowpuncher","The Brother, Sister and the Cowpuncher",1910-05-28,0.8545,9.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1275114,,The Emigrant,Emigranten,1910-01-01,0.8523,0.0,0,[18],sv,0,0,18,Svenska Biografteatern
+998538,tt3766562,The Sea Coasts of New Zealand,The Sea Coasts of New Zealand,1910-01-01,0.8523,0.0,0,[99],en,0,0,7,
+194005,tt0409435,The Vicar of Wakefield,The Vicar of Wakefield,1910-12-26,0.8513,4.75,4,[18],en,0,0,14,Thanhouser Company
+674442,tt0001309,The Masher,The Masher,1910-10-13,0.8512,0.0,0,[],en,0,0,10,
+1174759,tt1705899,The Guide,Le guide,1910-02-12,0.8511,0.0,0,[18],en,0,0,8,Pathé Frères
+233059,tt0344506,The Two Roses,The Two Roses,1910-06-07,0.8508,6.0,2,[],en,0,0,10,Thanhouser Company
+487651,tt0001443,A Victim of Jealousy,A Victim of Jealousy,1910-06-09,0.8502,0.0,0,[18],en,0,0,16,American Mutoscope & Biograph
+1454205,tt0338154,Jean and the Waif,Jean and the Waif,1910-12-24,0.8484,8.0,1,[],en,0,0,10,
+330392,tt1492704,The Japanese Peach Boy,The Japanese Peach Boy,1910-02-01,0.8476,0.0,0,[14],en,0,0,10,Edison Manufacturing Company
+418270,tt0001381,A Recruit from 64,En rekrut fra 64,1910-08-01,0.8461,5.2,4,"[18, 10752]",da,0,0,35,Kinografen
+1053740,tt2418780,The Black Domino,Den sorte Domino,1910-01-01,0.8445,0.0,0,[],da,0,0,13,Nordisk Films Kompagni
+521602,tt0480638,Calino: Public Sprinkler,Calino arroseur public,1910-01-01,0.8437,6.0,2,[35],fr,0,0,7,Gaumont
+778430,tt0233821,The Gray of the Dawn,The Gray of the Dawn,1910-10-22,0.8436,7.0,1,[18],en,0,0,12,Reliance Film Company
+549750,tt0242806,A Race for a Bride,A Race for a Bride,1910-04-22,0.8435,7.0,2,[35],en,0,0,7,Cricks & Martin Films
+928470,tt0001325,The Mistaken Bandit,The Mistaken Bandit,1910-04-16,0.8413,0.0,0,[37],en,0,0,9,The Essanay Film Manufacturing Company
+662131,tt0251154,Japanese Sacrifice,Japanisches Opfer,1910-10-08,0.8413,4.5,2,[18],de,0,0,10,
+767186,tt1342204,Il duello di Robinet,Il duello di Robinet,1910-10-05,0.8406,4.0,1,[35],en,0,0,5,Società Anonima Ambrosio
+928896,tt0001269,An Indian Girl's Love,An Indian Girl's Love,1910-09-10,0.8392,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+178641,tt1039886,The Acrobatic Fly,The Acrobatic Fly,1910-02-16,0.8388,6.143,7,[99],en,0,0,3,Urban Trading Company
+1070295,tt0833426,Billy's Sister,Billy's Sister,1910-10-06,0.8385,0.0,0,[37],en,0,0,10,G. Méliès
+1064919,tt0409366,Ten Nights in a Bar Room,Ten Nights in a Bar Room,1910-11-04,0.8377,8.0,1,[18],en,0,0,0,Thanhouser Company
+189587,tt0131024,The Waiter's Dream,Le Songe du garçon de café,1910-04-11,0.8371,5.6,28,"[16, 35, 14]",fr,0,0,5,Société des Etablissements Gaumont (FR)
+189586,tt0001265,In the Border States,In the Border States,1910-06-13,0.8368,5.563,16,"[18, 10752]",en,0,0,15,American Mutoscope & Biograph
+608938,tt0001430,Two Little Waifs,Two Little Waifs,1910-10-31,0.8354,0.0,0,[],en,0,0,5,American Mutoscope & Biograph
+996511,tt5181564,Morgan le pirate – La cage,Morgan le pirate – La cage,1910-01-01,0.8343,0.0,0,[],fr,0,0,5,Société Française des Films Éclair
+928911,tt0001419,The Tout's Remembrance,The Tout's Remembrance,1910-09-24,0.8335,0.0,0,[18],en,0,0,22,The Essanay Film Manufacturing Company
+1429875,tt0476166,A Woman's Caprice,Les Caprices de Marion,1910-02-06,0.8324,8.0,1,[35],fr,0,0,13,"Pathé Frères, Société cinématographique des auteurs et gens de lettres (SCAGL)"
+975074,tt1661463,Who's Who,Who's Who,1910-08-31,0.8317,0.0,0,[35],en,0,0,5,The Essanay Film Manufacturing Company
+371273,tt0001315,The Message of the Violin,The Message of the Violin,1910-10-24,0.8314,0.0,0,[18],en,0,0,10,Biograph Company
+625172,tt1882105,Mario’s Swan Song,Mario’s Swan Song,1910-05-07,0.8312,0.0,0,[18],en,0,0,10,Vitagraph Company of America
+1402943,,Chamomile,გვირილობა,1910-01-01,0.8302,0.0,0,[99],ka,0,0,0,
+1070262,tt0822866,A Texas Joke,A Texas Joke,1910-06-16,0.8301,0.0,0,[35],en,0,0,10,G. Méliès
+1070287,tt2239176,Her Winning Way,Her Winning Way,1910-08-17,0.8282,0.0,0,[10749],en,0,0,0,G. Méliès
+194014,tt0125564,Twelfth Night,Twelfth Night,1910-02-05,0.8277,5.4,5,"[10749, 35]",en,0,0,12,Vitagraph Company of America
+1402954,,Farm in the Village of Choma,ფერმა სოფ. ჭომაში,1910-01-01,0.8273,0.0,0,[99],ka,0,0,0,
+362766,tt0255193,The Girl Spy Before Vicksburg,The Girl Spy Before Vicksburg,1910-12-28,0.8264,6.0,3,"[18, 10752]",en,0,0,14,Kalem Company
+282158,tt0436531,Le Lys d'or,Le Lys d'or,1910-01-01,0.8264,7.5,2,"[18, 14]",fr,0,0,8,Société des Etablissements Gaumont (FR)
+604349,tt0202050,At Midnight in the Graveyard,В полночь на кладбище,1910-02-12,0.7306,8.0,1,"[18, 27]",xx,0,0,4,A. Khanzhonkov and Co.
+408657,,The Fairy's Farewell,Bonsoir,1910-01-01,0.8254,0.0,0,[14],fr,0,0,1,Société des Etablissements Gaumont (FR)
+538801,tt0461416,Death's Revenge,La vengeance de la morte,1910-12-28,0.8243,10.0,1,[],fr,0,0,7,
+765048,tt0354677,Justinian and Theodora,Justinian and Theodora,1910-12-29,0.8236,8.0,1,[18],en,0,0,12,Selig Polyscope Company
+696489,tt0195776,Her Indian Mother,Her Indian Mother,1910-12-16,0.8235,9.0,2,[37],en,0,0,10,Kalem Company
+659453,tt0480716,Tweedledum on His First Bicycle,La Prima Bicicletta di Robinet,1910-12-31,0.8231,6.0,2,[35],it,0,0,4,Società Anonima Ambrosio
+764881,tt1802784,Léontine’s Battery,La pile électrique de Léontine,1910-09-01,0.8222,5.0,2,[35],xx,0,0,6,Pathé Frères
+1070255,tt0001352,The Padre's Secret,The Padre's Secret,1910-06-02,0.8219,0.0,0,[37],en,0,0,11,G. Méliès
+428289,tt0343721,The Girl of the Northern Woods,The Girl of the Northern Woods,1910-06-02,0.8208,6.5,2,"[28, 18, 10749, 37]",en,0,0,11,Thanhouser Company
+387458,tt0001139,Buffalo Bill's Wild West and Pawnee Bill's Far East,Buffalo Bill's Wild West and Pawnee Bill's Far East,1910-09-14,0.8205,3.0,1,[99],en,0,0,13,Buffalo Bill and Pawnee Bill Film Company
+233369,tt0310904,Come fu che l'ingordigia rovinò il Natale a Cretinetti,Come fu che l'ingordigia rovinò il Natale a Cretinetti,1910-12-16,0.8202,6.75,4,[35],it,0,0,14,Itala Film
+908381,tt0001375,The Range Riders,The Range Riders,1910-06-09,0.8198,0.0,0,"[53, 37]",en,0,0,25,Selig Polyscope Company
+386715,tt0139997,The Twelve Labors of Hercules,Les douze travaux d'Hercule,1910-06-21,0.8195,5.583,6,"[12, 16, 14]",fr,0,0,7,Gaumont
+963024,tt0234581,The Red Girl and the Child,The Red Girl and the Child,1910-08-10,0.8174,7.0,1,[],en,0,0,12,Pathé Frères
+487462,tt0001337,The Newlyweds,The Newlyweds,1910-03-03,0.817,5.0,1,"[35, 10749]",en,0,0,16,Biograph Company
+1377222,,Marfa the Mayoress,Марфа-посадница,1910-10-26,0.8158,9.5,1,"[18, 36]",ru,0,0,0,Pathé
+908339,tt0346071,Two Boys in Blue,Two Boys in Blue,1910-10-20,0.815,7.0,1,"[12, 53]",en,0,0,12,Selig Polyscope Company
+1402952,,Khoni Yarn Factory,ხონის ძაფსაღები ფაბრიკა,1910-01-01,0.8148,0.0,0,[99],ka,0,0,0,
+552106,tt9081222,The Evil Artist or a Girl Wronged,The Evil Artist or a Girl Wronged,1910-09-23,0.8145,0.0,0,[18],xx,0,0,11,Kalem Company
+1402955,,Anniversary of Lado Alexi-Mashkhishvili,ლადო ალექსი-მესხიშვილის იუბილე,1910-01-01,0.8142,0.0,0,[99],ka,0,0,0,
+1374648,,Lieutenant Yergunov,Лейтенант Ергунов,1910-11-23,0.8117,0.0,0,[18],ru,0,0,0,Pathé
+1256804,tt0471575,L'aéroplane de Fouinard,L'aéroplane de Fouinard,1910-12-01,0.8114,10.0,1,[35],fr,0,0,0,Pathé Frères
+1290467,,Mr. Ponrepo Gives a Bow,Pan Ponrepo se klaní,1910-01-01,0.8112,0.0,0,[],cs,0,0,1,
+301277,tt0211905,The Aerial Submarine,The Aerial Submarine,1910-11-01,0.8107,6.3,3,[878],en,0,0,12,Kineto Films
+621079,tt0001283,The Last Deal,The Last Deal,1910-01-27,0.8091,0.0,0,[],en,0,0,11,American Mutoscope & Biograph
+674440,tt0001103,An Affair of Hearts,An Affair of Hearts,1910-05-19,0.809,2.5,1,"[10749, 18]",en,0,0,9,Biograph Company
+761354,tt0200919,Old Heads and Young Hearts,Old Heads and Young Hearts,1910-07-11,0.8069,9.0,1,[35],en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+908383,tt0001424,Trimming of Paradise Gulch,Trimming of Paradise Gulch,1910-05-30,0.8063,0.0,0,[37],en,0,0,12,Selig Polyscope Company
+953439,tt0285291,Lieutenant Rose and the Foreign Spy,Lieutenant Rose and the Foreign Spy,1910-05-01,0.8052,9.0,1,[12],en,0,0,9,Clarendon Film Company
+237939,tt0208169,Fra storstadens dyb,Fra storstadens dyb,1910-09-28,0.8037,4.0,2,[],en,0,0,16,
+979679,tt0001004,Le Portrait de Mireille,Le Portrait de Mireille,1910-12-09,0.8036,5.0,1,"[18, 10749]",fr,0,0,8,Société des Etablissements Gaumont
+206623,tt0969329,The Romance of a Jockey,Il romanzo di un fantino,1910-07-10,0.8017,4.2,5,[],it,0,0,12,
+418282,tt0478130,David and Goliath,David et Goliath,1910-09-26,0.8008,6.0,3,"[18, 36]",fr,0,0,7,Pathé Frères
+1168233,tt1346237,Agnese Visconti,Agnese Visconti,1910-01-01,0.8,0.0,0,[18],it,0,0,16,Itala Film
+464046,tt0457820,Le Caprice du vainqueur,Le Caprice du vainqueur,1910-02-02,0.799,10.0,1,[18],fr,0,0,9,Série d’Art Pathé Frères
+1548786,tt0001367,Pride Of The Range,Pride Of The Range,1910-08-19,0.7988,0.0,0,[37],en,0,0,22,Selig Polyscope Company
+638144,tt0480698,Léontine on Vacation,Léontine en vacances,1910-11-18,0.7988,9.0,1,[35],xx,0,0,8,Pathé Frères
+282165,tt0988874,The Legend of Daphne,La Légende de Daphné,1910-02-13,0.7946,0.0,0,"[14, 18]",fr,0,0,5,Gaumont
+1581931,tt1390977,Red Girl’s Romance,Red Girl’s Romance,1910-01-07,0.7943,0.0,0,[37],en,0,0,0,New York Motion Picture
+928908,tt0372284,A Flirty Affliction,A Flirty Affliction,1910-09-21,0.7939,10.0,1,[35],en,0,0,5,The Essanay Film Manufacturing Company
+1144255,tt1225664,An Indian's Gratitude,An Indian's Gratitude,1910-10-08,0.793,0.0,0,[],en,0,0,0,Pathé Frères
+631890,tt1511468,The Attack on the Mill,The Attack on the Mill,1910-08-12,0.7929,4.0,1,[18],en,0,0,11,Edison Studios
+193969,tt0001218,A Fallen Spirit,L'épée du spirite,1910-05-27,0.7922,4.9,7,[14],fr,0,0,6,Pathé Frères
+194010,tt0477316,How Bumptious Papered the Parlor,How Bumptious Papered the Parlor,1910-07-15,0.792,5.0,8,[35],en,0,0,5,Edison Studios
+541217,tt0480657,Calino se marie,Calino se marie,1910-08-08,0.7912,10.0,1,[35],en,0,0,9,Gaumont
+1064943,tt0843516,His Mother,His Mother,1910-12-21,0.7908,0.0,0,"[37, 18]",en,0,0,0,
+147625,tt0001256,The House with Closed Shutters,The House with Closed Shutters,1910-08-08,0.7896,5.2,28,"[18, 10752]",en,0,0,16,American Mutoscope & Biograph
+916822,tt0336789,Léontine Becomes an Errand Girl,Léontine devient trottin,1910-07-01,0.787,9.0,1,[35],xx,0,0,3,Pathé Frères
+355799,tt0346545,Une aventure secrète de Marie-Antoinette,Une aventure secrète de Marie-Antoinette,1910-06-17,0.7849,9.0,1,[36],fr,0,0,16,Pathé Frères
+1070293,tt0274077,Salt on the Bird's Tail,Salt on the Bird's Tail,1910-09-22,0.7848,9.0,1,[],en,0,0,10,G. Méliès
+929478,tt0206797,Hank and Lank: As Sandwich Men,Hank and Lank: As Sandwich Men,1910-11-22,0.7848,10.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+771570,tt0277874,Max manque un riche mariage,Max manque un riche mariage,1910-12-03,0.7831,6.5,2,[35],en,0,0,4,Pathé Frères
+761338,tt0200756,Justice in the Far North,Justice in the Far North,1910-02-07,0.7798,10.0,1,[12],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+979046,tt1896861,You Saved My Life,You Saved My Life,1910-09-05,0.7788,0.0,0,[35],en,0,0,9,Independent Moving Pictures Co. of America (IMP)
+608927,tt0001121,As the Bells Rang Out!,As the Bells Rang Out!,1910-06-18,0.7781,4.5,1,[],en,0,0,7,American Mutoscope & Biograph
+420040,tt1498876,The Mystery of Lonely Gulch,The Mystery of Lonely Gulch,1910-10-21,0.7779,4.0,1,[37],en,0,0,8,Pathé Frères
+945030,tt0191022,Camila O'Gorman,Camila O'Gorman,1910-01-01,0.7777,10.0,0,[],es,0,0,0,
+940931,tt0338113,How She Won Him,How She Won Him,1910-09-09,0.7771,8.0,1,"[10749, 35]",en,0,0,0,Vitagraph Company of America
+1221722,tt0186902,The Wedding at Ulfåsa,Bröllopet på Ulfåsa,1910-03-14,0.7769,8.0,1,[18],sv,0,0,23,Svenska Biografteatern
+938423,tt0000809,Bill Sharkey's Last Game,Bill Sharkey's Last Game,1910-05-24,0.7767,1.8,2,[37],en,0,0,10,Biograph Company
+1360155,,The Glove,Il Guanto,1910-01-01,0.7765,0.0,0,[],it,0,0,12,
+928846,tt0001233,The Girl on Triple X,The Girl on Triple X,1910-08-13,0.7764,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1306158,tt0255326,The Little Spreewald Maiden,The Little Spreewald Maiden,1910-12-21,0.7716,9.0,1,"[18, 10749, 35]",en,0,0,0,Kalem Company
+1231788,tt1364172,The Slave's Sacrifice,Amore di schiava,1910-03-26,0.7714,0.0,0,[18],it,0,0,16,Società Italiana Cines
+559358,,Mass Meeting of Suffragettes,Mass Meeting of Suffragettes,1910-02-04,0.7686,7.0,1,[99],en,0,0,1,Pathe
+608911,tt0001161,The Converts,The Converts,1910-03-14,0.7685,0.0,0,[18],en,0,0,15,Biograph Company
+929549,tt0001317,The Mexican's Faith,The Mexican's Faith,1910-02-26,0.7681,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+287277,tt3674136,Glimpses of Bird Life,Les hôtes de l'air,1910-04-30,0.766,0.0,0,[99],fr,0,0,7,Pathé Frères
+1393740,tt0408044,Not Guilty,Not Guilty,1910-09-20,0.7657,9.0,1,"[18, 80]",en,0,0,14,Thanhouser Film Corporation
+928385,tt0001167,The Cowboy and the Squaw,The Cowboy and the Squaw,1910-02-19,0.7648,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1419904,tt1660562,He Stubs His Toe,He Stubs His Toe,1910-05-11,0.7607,0.0,0,[35],en,0,0,8,The Essanay Film Manufacturing Company
+1005191,tt0233843,The Hand of Uncle Sam,The Hand of Uncle Sam,1910-03-23,0.7598,9.0,1,[18],en,0,0,16,The Essanay Film Manufacturing Company
+929244,tt0001451,A Westerner's Way,A Westerner's Way,1910-11-05,0.7592,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+928862,tt0001408,Take Me Out to the Ball Game,Take Me Out to the Ball Game,1910-08-24,0.758,0.0,0,[35],en,0,0,11,The Essanay Film Manufacturing Company
+928891,tt0001322,The Millionaire and the Ranch Girl,The Millionaire and the Ranch Girl,1910-09-03,0.7576,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+945031,tt0279368,La revista cielo centenario,La revista cielo centenario,1910-01-01,0.7553,9.0,1,[99],es,0,0,0,
+487973,tt0001235,A Gold Necklace,A Gold Necklace,1910-10-06,0.7551,5.5,2,[35],en,0,0,9,American Mutoscope & Biograph
+1751092,tt1804650,The Stronger Sex,The Stronger Sex,1910-08-29,0.7548,0.0,0,"[35, 18]",en,0,0,0,Lubin Manufacturing Company
+761021,tt0200741,The Irony of Fate,The Irony of Fate,1910-08-01,0.7519,8.0,1,"[18, 10749]",en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+1070297,tt0361994,Out for Mischief,Out for Mischief,1910-10-13,0.7504,8.0,1,[],en,0,0,10,G. Méliès
+480125,tt0001262,In Life's Cycle,In Life's Cycle,1910-09-14,0.75,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+953436,tt0182288,Lieutenant Rose and the Robbers of Fingall's Creek ,Lieutenant Rose and the Robbers of Fingall's Creek ,1910-02-01,0.7493,9.0,1,"[12, 80]",en,0,0,16,Clarendon Film Company
+1277034,tt0436263,The Walled Balkan,L'Emmurée des Balkans,1910-01-01,0.7487,10.0,1,"[18, 12]",fr,0,0,15,Société des Etablissements Gaumont (FR)
+412919,tt1221193,Lieutenant Rose and the Chinese Pirates,Lieutenant Rose and the Chinese Pirates,1910-10-25,0.7482,0.0,0,[10752],en,0,0,12,
+277419,tt0294686,Lieutenant Rose and the Gunrunners,Lieutenant Rose and the Gunrunners,1910-06-01,0.7464,7.0,1,[],en,0,0,14,
+1070241,tt2236904,The First-born,The First-born,1910-04-21,0.7462,0.0,0,[35],en,0,0,10,Georges Méliès
+928901,tt0203552,Hank and Lank: Joyriding,Hank and Lank: Joyriding,1910-09-17,0.7462,7.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+193990,tt6641354,A Peace of Coal,A Peace of Coal,1910-05-16,0.7454,4.3,3,"[14, 16, 35]",en,0,0,4,
+193981,tt1429372,Making Christmas Crackers,Making Christmas Crackers,1910-05-16,0.7442,7.0,2,[99],en,0,0,6,Cricks & Martin Films
+954793,tt0258250,Three-fingered Kate: Her Victim the Banker,Three-fingered Kate: Her Victim the Banker,1910-05-01,0.7427,9.0,1,"[12, 80, 35]",en,0,0,12,British & Colonial Kinematograph Company
+928454,tt0001231,The Girl and the Fugitive,The Girl and the Fugitive,1910-03-19,0.7418,0.0,0,[37],en,0,0,16,The Essanay Film Manufacturing Company
+928445,tt0372421,Method in His Madness,Method in His Madness,1910-03-16,0.7405,9.0,1,"[35, 37]",en,0,0,0,The Essanay Film Manufacturing Company
+929501,tt0001124,The Bad Man's Christmas Gift,The Bad Man's Christmas Gift,1910-12-24,0.7402,3.5,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+557536,tt0988833,At the Fault Line,Au bord de la faute,1910-10-28,0.7399,0.0,0,[],fr,0,0,6,
+1387327,tt0200462,"The Baby, the Boy, and the Teddy Bear","The Baby, the Boy, and the Teddy Bear",1910-03-01,0.7397,9.0,1,[35],en,0,0,0,British & Colonial Kinematograph Company
+318971,tt0277753,Max Makes a Touch,L'ingénieux attentat,1910-05-20,0.7394,6.2,5,[35],fr,0,0,5,Pathé Frères
+846707,,Napo Torriano,Napo Torriano,1910-01-01,0.7393,0.0,0,"[18, 36]",it,0,0,14,Milano Films
+778166,tt0001345,On the Reef,On the Reef,1910-01-17,0.7385,0.0,0,[18],en,0,0,11,Biograph Company
+650399,tt0001313,A Human Life,Et menneskeliv,1910-01-01,0.7376,6.0,1,[],da,0,0,13,Regia Kunstfilms Co.
+359813,tt1499694,The Song That Reached His Heart,The Song That Reached His Heart,1910-10-10,0.7369,5.2,12,[18],en,0,0,11,Edison Manufacturing Company
+194007,tt0343568,Daddy's Double,Daddy's Double,1910-04-05,0.7362,6.0,2,"[35, 10749]",en,0,0,16,Thanhouser Company
+194011,tt0001258,The White Slave Trade,Den hvide slavehandel,1910-08-02,0.7359,5.6,15,[18],da,0,0,33,Nordisk Film Denmark
+672668,tt0001184,Don Juan de Serrallonga,Don Juan de Serrallonga,1910-01-01,0.7347,1.0,1,"[12, 18]",es,0,0,58,Hispano Films
+608926,tt0001393,Serious Sixteen,Serious Sixteen,1910-06-08,0.734,0.0,0,"[35, 10749]",en,0,0,8,American Mutoscope & Biograph
+608924,tt0001319,A Midnight Cupid,A Midnight Cupid,1910-06-03,0.7338,0.0,0,[35],en,0,0,17,American Mutoscope & Biograph
+282167,tt0480651,Calino joue au billard,Calino joue au billard,1910-02-20,0.7333,7.0,1,[35],fr,0,0,6,Société des Etablissements L. Gaumont
+472795,,Impressions of Spain,Impressioni di Spagna,1910-06-16,0.7314,0.0,0,[99],it,0,0,6,
+929490,tt0001154,Circle C Ranch's Wedding Present,Circle C Ranch's Wedding Present,1910-12-03,0.7307,4.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+881235,tt0001293,The Love of Chrysanthemum,The Love of Chrysanthemum,1910-05-28,0.73,4.0,1,[],en,0,0,13,
+435393,tt0001385,The Rocky Road,The Rocky Road,1910-01-03,0.7299,4.0,1,[18],en,0,0,11,American Mutoscope & Biograph
+387101,tt1008019,Petit Chantecler,Le Petit Chantecler,1910-04-11,0.7299,5.5,2,[16],fr,0,0,8,Société des Etablissements Gaumont (FR)
+761018,tt0200704,His Second Wife,His Second Wife,1910-04-07,0.7293,7.0,1,[18],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+480124,tt1579553,I funerali di Don Rua a Torino,I funerali di Don Rua a Torino,1910-10-07,0.7276,0.0,0,[99],it,0,0,17,Società Anonima Ambrosio
+761370,tt0329684,The Tide of Fortune,The Tide of Fortune,1910-01-17,0.7275,7.0,1,[18],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+282368,tt0452177,La Chasse à la girafe en Ouganda,La Chasse à la girafe en Ouganda,1910-11-01,0.7273,6.0,2,[99],fr,0,0,8,Pathé Frères
+194002,tt0001207,Faithful,Faithful,1910-03-21,0.7269,4.5,4,"[35, 10749]",en,0,0,12,Biograph Company
+873071,tt2436804,Mr. Fabian is Rathunting,Fabian paa Rottejagt,1910-09-18,0.7263,0.0,0,[35],da,0,0,5,Nordisk Film Denmark
+778427,tt0358361,The Armorer’s Daughter,The Armorer’s Daughter,1910-10-29,0.7259,8.0,1,[18],en,0,0,18,Reliance Film Company
+928528,tt0001123,Away Out West,Away Out West,1910-06-04,0.7257,3.5,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+929255,tt0001308,The Marked Trail,The Marked Trail,1910-11-12,0.7255,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+624775,tt0255619,The Step-mother,The Step-mother,1910-02-02,0.7252,9.0,1,[18],en,0,0,12,Kalem Company
+928812,tt0001125,The Bad Man's Last Deed,The Bad Man's Last Deed,1910-07-02,0.7249,4.5,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+342762,tt0001192,The Electrical Vitalizer,The Electrical Vitalizer,1910-11-01,0.7234,0.0,0,[],en,0,0,9,
+928854,tt0372222,The Count That Counted,The Count That Counted,1910-08-17,0.7226,8.0,1,"[35, 10749]",en,0,0,12,The Essanay Film Manufacturing Company
+1369121,tt0339301,A Life for a Life,A Life for a Life,1910-09-02,0.7224,9.0,1,[18],en,0,0,15,Vitagraph Company of America
+470964,tt4084278,The 47 Loyal Ronin,忠臣蔵,1910-12-01,0.7221,9.0,1,"[12, 18, 36]",ja,0,0,76,"Yoshizawa Shoten, Nikkatsu Corporation, Yokota Shokai"
+1070281,tt0822850,Return of Ta-Wa-Wa,Return of Ta-Wa-Wa,1910-08-11,0.721,0.0,0,[37],en,0,0,12,G. Méliès
+1009774,tt0290822,"Ransomed; or, A Prisoner of War","Ransomed; or, A Prisoner of War",1910-10-04,0.721,9.0,1,[18],en,0,0,11,Vitagraph Company of America
+194027,tt0001280,Copenhagen by Night,København ved Nat,1910-12-26,0.721,4.0,1,[35],da,0,0,24,Biorama
+1083226,tt1821581,Rigadin et l'escalope de veau,Rigadin et l'escalope de veau,1910-08-16,0.7202,0.0,0,[35],en,0,0,8,Pathé Frères
+337808,tt0294365,Billy's Bulldog,Billy's Bulldog,1910-01-01,0.7202,7.0,1,[12],en,0,0,5,Cricks & Martin Films
+761364,tt0201019,The Right of Love,The Right of Love,1910-01-10,0.7197,10.0,1,"[10749, 35]",en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+922136,tt2437128,The Expert Hunter,Oscar Stribolt som jæger,1910-11-15,0.7194,0.0,0,[],da,0,0,4,Nordisk Film Denmark
+418273,tt0234622,Roosevelt in Africa,Roosevelt in Africa,1910-04-18,0.7193,7.0,1,[99],en,0,0,13,Community Motion Picture Service
+1375747,tt1389327,A Cheyenne's Love for a Sioux,A Cheyenne's Love for a Sioux,1910-11-25,0.7186,0.0,0,"[37, 10749]",en,0,0,20,"New York Motion Picture, Bison Motion Pictures"
+297448,tt0126876,Dr. Jekyll and Mr. Hyde,Den skæbnesvangre opfindelse,1910-01-01,0.718,10.0,1,[27],da,0,0,17,Nordisk Films Kompagni
+488251,tt0001362,A Plain Song,A Plain Song,1910-11-28,0.7172,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+1353548,,The Clown and His Dog,Der Clown und sein Hund,1910-04-01,0.7165,6.0,1,[16],de,0,0,1,
+728378,tt0255557,The Romance of a Trained Nurse,The Romance of a Trained Nurse,1910-01-14,0.7143,7.0,1,"[18, 10749]",en,0,0,0,Kalem Company
+778028,tt0248246,Le nègre blanc,Le nègre blanc,1910-08-27,0.7135,6.5,2,[35],en,0,0,8,Pathé Frères
+488193,tt0001400,The Song of the Wildwood Flute,The Song of the Wildwood Flute,1910-11-21,0.7134,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+1269912,,Stockton-on-Tees,Stockton-on-Tees,1910-10-01,0.7129,0.0,0,[99],xx,0,0,4,BFI
+824829,tt1221992,Wait Till I Catch You,Wait Till I Catch You,1910-11-01,0.7113,0.0,0,[],en,0,0,7,Clarendon
+193989,tt0130938,The Neo-Impressionist Painter,Le peintre néo-impressionniste,1910-05-16,0.7109,6.0,3,[16],fr,0,0,6,Gaumont
+1213667,tt1182902,Sports in the Indian Army,Les sports dans l'armée des Indes,1910-11-11,0.7107,0.0,0,[99],fr,0,0,5,"Pathé Frères, General Film Company"
+1070306,tt1084688,His Sergeant's Stripes,His Sergeant's Stripes,1910-11-17,0.7104,0.0,0,[18],en,0,0,11,G. Méliès
+471539,tt0759945,An Unselfish Love,An Unselfish Love,1910-09-20,0.7084,5.0,1,[],en,0,0,11,
+1070294,tt0822846,A Plucky American Girl,A Plucky American Girl,1910-09-29,0.7083,0.0,0,[28],en,0,0,11,G. Méliès
+1082011,tt1232115,Ruins of Delhi,Ruins of Delhi,1910-04-02,0.707,0.0,0,[99],en,0,0,4,Pathé Frères
+1174735,tt1830700,Léontine est incorrigible,Léontine est incorrigible,1910-12-16,0.7069,0.0,0,[35],en,0,0,6,Pathé Frères
+1174749,tt0480654,Calino passager de marque,Calino passager de marque,1910-11-26,0.7063,10.0,1,[35],en,0,0,6,Société des Etablissements L. Gaumont
+928919,tt0372223,Curing a Masher,Curing a Masher,1910-09-28,0.7052,8.0,1,[35],en,0,0,8,The Essanay Film Manufacturing Company
+464442,tt0812273,The Legend of King Midas,La Légende de Midas,1910-01-23,0.7044,0.0,0,[18],fr,0,0,6,Société des Etablissements Gaumont (FR)
+391376,tt5181804,Apprenti aviateur,Apprenti aviateur,1910-10-07,0.7042,4.0,1,[35],fr,0,0,5,Société des Etablissements Gaumont (FR)
+760107,tt0200495,The Blind Man’s Tact,The Blind Man’s Tact,1910-02-14,0.7034,9.0,1,[80],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+615239,tt5364010,A Trip through Berlin,Eine Hochbahnfahrt durch Berlin,1910-08-12,0.7026,0.0,0,[99],de,0,0,6,Deutsche Mutoskop und Biograph
+928474,tt0372159,The Bad Man and the Preacher,The Bad Man and the Preacher,1910-04-16,0.7014,7.0,1,[37],en,0,0,7,The Essanay Film Manufacturing Company
+761015,tt0200651,A Game for Two,A Game for Two,1910-06-30,0.7011,8.0,1,"[35, 10749]",en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+929251,tt0206798,Hank and Lank: Lifesavers,Hank and Lank: Lifesavers,1910-11-08,0.7,7.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+1492833,,Emperor Francis Joseph of Austria greeted by his people,Emperor Francis Joseph of Austria greeted by his people,1910-01-01,0.6999,0.0,0,[99],en,0,0,2,
+959931,tt0200044,"La Tragique Aventure de Robert le Taciturne, duc d'Aquitaine","La Tragique Aventure de Robert le Taciturne, duc d'Aquitaine",1910-09-30,0.6997,9.0,1,"[18, 10749]",fr,0,0,0,Pathé Frères
+608941,tt0001390,A Salutary Lesson,A Salutary Lesson,1910-08-11,0.6989,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+929242,tt0001395,The Silent Message,The Silent Message,1910-10-29,0.6978,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+461113,tt0812328,Le Mauvais Hôte,Le Mauvais Hôte,1910-01-31,0.6968,0.0,0,[],fr,0,0,12,Société des Etablissements Gaumont (FR)
+725700,tt0001318,Michael Strogoff,Michael Strogoff,1910-04-01,0.6947,6.0,1,[18],en,0,0,16,Edison Manufacturing Company
+928342,tt0372614,Won by a Hold-Up,Won by a Hold-Up,1910-01-19,0.6931,7.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+140360,tt0001461,The Woman Hater,The Woman Hater,1910-11-26,0.6928,4.0,1,[10749],en,0,0,13,Powers Picture Plays
+302871,tt1008004,Mr. Crack,Monsieur de Crac,1910-10-31,0.6927,5.0,1,"[35, 12, 16]",fr,0,0,4,Gaumont
+348275,tt3690042,Spirochoeta pallida (de la syphilis),Spirochoeta pallida (de la syphilis),1910-06-30,0.6926,0.0,0,[99],fr,0,0,1,Pathé Frères
+512130,tt1959449,"Lake Garda, Italy","Lake Garda, Italy",1910-03-02,0.6922,0.0,0,[99],en,0,0,8,Natural Colour Kinematograph Company
+982817,tt0001302,The Daughter of Niagara,The Daughter of Niagara,1910-11-26,0.6898,0.0,0,[18],en,0,0,10,Powers Picture Plays
+282201,tt3706830,Une grande chasse à l'hippopotame sur le Haut Nil,Une grande chasse à l'hippopotame sur le Haut Nil,1910-01-02,0.6898,0.0,0,[],en,0,0,8,
+968444,tt0361744,In the Tall Grass Country,In the Tall Grass Country,1910-12-29,0.6897,9.0,1,[],en,0,0,10,G. Méliès
+1203026,,The Mito Kōmon Chronicles,水戸黄門記,1910-09-01,0.6895,0.0,0,[],ja,0,0,0,Yokota Shokai
+941219,tt2341886,From the Depths of the City,Fra det mørke København,1910-09-29,0.6892,0.0,0,[],da,0,0,31,Biorama
+1287112,tt0759927,The Life of a Salmon,The Life of a Salmon,1910-12-07,0.6889,0.0,0,[99],en,0,0,4,
+929498,tt0206796,Hank and Lank: Blind Men,Hank and Lank: Blind Men,1910-12-20,0.6883,8.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+339825,tt0456466,The History of a Butterfly: A Romance of Insect Life,The History of a Butterfly: A Romance of Insect Life,1910-06-03,0.6883,7.5,2,[99],en,0,0,10,Williamson Kinematograph Company
+1479539,,Escape of the Cat,La fuga del gatto,1910-10-22,0.7579,0.0,0,[],it,0,0,30,Film Dora
+219886,tt0000970,Molière,Molière,1910-09-10,0.6858,4.4,5,[18],fr,0,0,21,Gaumont
+760724,tt0200424,All the World’s a Stage,All the World’s a Stage,1910-10-03,0.6856,10.0,1,[10749],en,0,0,10,Independent Moving Pictures Co. of America (IMP)
+1174741,tt0478246,Rigadin et son sosie,Rigadin et son sosie,1910-11-04,0.6848,8.0,1,[35],en,0,0,7,Pathé Frères
+488186,tt0001445,Waiter No. 5,Waiter No. 5,1910-11-03,0.6847,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+1685110,tt2082454,The Detective in Peril,The Detective in Peril,1910-12-15,0.6843,0.0,0,[18],en,0,0,0,Hepworth Picture Plays
+608946,tt0001202,Examination Day at School,Examination Day at School,1910-09-29,0.6824,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+1280169,tt0876564,The Hanging Ceiling at a Utsunomiya,宇都宮釣天井,1910-11-01,0.6811,0.0,0,[27],ja,0,0,0,Yokota Shokai
+929496,tt0001412,The Tenderfoot Messenger,The Tenderfoot Messenger,1910-12-17,0.68,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+929238,tt0206799,Hank and Lank: Uninvited Guests,Hank and Lank: Uninvited Guests,1910-10-19,0.6789,9.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+743547,tt1225735,A Simple Mistake,A Simple Mistake,1910-09-24,0.6784,4.0,1,[35],en,0,0,8,Pathé Frères
+233072,tt1164633,Mother's Portrait,Le portrait de maman,1910-11-24,0.6775,0.0,0,[],en,0,0,13,
+1203028,,The Mito Kōmon Chronicles: Part Two,水戸黄門記 第二篇,1910-09-01,0.6774,0.0,0,[],ja,0,0,0,Yokota Shokai
+698877,,Ricordo della Settimana d’Aviazione,Ricordo della Settimana d’Aviazione,1910-09-01,0.6773,4.0,1,[99],it,0,0,5,Luca Comerio e Compagnia
+295985,tt0001251,His New Lid,His New Lid,1910-11-24,0.677,0.0,0,[35],en,0,0,10,
+372797,tt0001326,The Modern Prodigal,The Modern Prodigal,1910-08-28,0.6765,5.2,4,[18],en,0,0,13,American Mutoscope & Biograph
+1070238,tt0835750,Branding a Thief,Branding a Thief,1910-04-14,0.676,0.0,0,[37],en,0,0,11,Georges Méliès
+487659,tt0001310,May and December,May and December,1910-06-20,0.6754,5.0,1,"[35, 10749]",en,0,0,12,American Mutoscope & Biograph
+1070288,tt2239178,The Romance of Circle Ranch,The Romance of Circle Ranch,1910-08-24,0.6742,0.0,0,[37],en,0,0,11,G. Méliès
+613933,tt0203943,The Squatter's Daughter,The Squatter's Daughter,1910-08-04,0.6741,0.0,0,[18],en,0,0,61,Johnson and Gibson
+1213517,tt0187041,Tales of Ensign Stål,Fänrik Ståls sägner,1910-02-07,0.6731,10.0,1,"[18, 36]",sv,0,0,19,Svenska Biografteatern
+928895,tt0372242,A Dog on Business,A Dog on Business,1910-09-07,0.673,9.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+613646,tt7802038,Vadim,Вадим,1910-10-02,0.6711,5.0,1,[18],ru,0,0,15,A. Khanzhonkov and Co.
+761343,tt0200868,The Miser’s Daughter,The Miser’s Daughter,1910-04-04,0.6695,8.0,1,[18],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+928831,tt0001180,The Desperado,The Desperado,1910-07-23,0.669,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+653133,tt2171776,Die Korsett-Anprobe,Die Korsett-Anprobe,1910-01-02,0.6667,0.0,0,[],de,0,0,2,
+355767,tt1070352,Etude de fleurs,Etude de fleurs,1910-10-07,0.6663,0.0,0,[99],fr,0,0,2,Gaumont
+928460,tt0001376,The Ranger's Bride,The Ranger's Bride,1910-04-09,0.6656,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1393744,tt0347532,The Mermaid,The Mermaid,1910-07-29,0.6644,10.0,1,[35],en,0,0,11,Thanhouser Film Corporation
+703254,tt0988873,Lysistrata or The Kissing Strike,Lysistrata ou La grève des baisers,1910-02-27,0.6642,0.0,0,[35],fr,0,0,9,Société des Etablissements Gaumont (FR)
+608936,tt0001129,The Banker's Daughters,The Banker's Daughters,1910-10-20,0.6633,4.5,1,[18],en,0,0,17,American Mutoscope & Biograph
+608925,tt0001151,A Child's Faith,A Child's Faith,1910-06-07,0.6632,3.5,1,[],en,0,0,17,American Mutoscope & Biograph
+1243547,tt2437072,A False Alarm,Blind Alarm,1910-10-04,0.6623,0.0,0,[],da,0,0,5,Nordisk Films Kompagni
+761372,tt0201268,Transfusion,Transfusion,1910-03-28,0.662,7.0,1,[10749],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+928910,tt0372216,A Close Shave,A Close Shave,1910-09-21,0.6617,7.0,1,[35],en,0,0,8,The Essanay Film Manufacturing Company
+282358,tt0001117,Cleopatra,Cléopâtre,1910-01-14,0.6615,4.0,1,"[18, 36]",fr,0,0,19,Pathé Frères
+487475,tt0001268,In the Season of Buds,In the Season of Buds,1910-06-02,0.6599,0.0,0,[18],en,0,0,17,American Mutoscope & Biograph
+625170,tt0001263,In Neighboring Kingdoms,In Neighboring Kingdoms,1910-12-27,0.6597,0.0,0,[35],en,0,0,10,Vitagraph Company of America
+1291058,,Pictures from Bohuslän (1909-1910),Bilder från Bohuslän (1909-1910),1910-05-31,0.6576,0.0,0,[99],xx,0,0,20,
+761014,tt0200620,The Eternal Triangle,The Eternal Triangle,1910-05-23,0.6574,7.0,1,[18],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+539155,tt0485220,"Der Graf von Luxemburg: Mädel klein, Mädel fein","Der Graf von Luxemburg: Mädel klein, Mädel fein",1910-01-05,0.6557,6.0,3,[],de,0,0,3,Messters Projektion GmbH
+1478726,,St. Declan's Well,St. Declan's Well,1910-01-01,0.6556,0.0,0,[99],en,0,0,2,Horgan Brothers
+1070289,tt2239182,Won in the Fifth,Won in the Fifth,1910-09-01,0.6555,0.0,0,[28],en,0,0,12,G. Méliès
+487466,tt0001384,A Rich Revenge,A Rich Revenge,1910-04-07,0.6545,0.0,0,[35],en,0,0,16,Biograph Company
+991109,,The Battle of Stag Beetles,Walka żuków,1910-06-01,0.6536,0.0,0,"[16, 99]",pl,0,0,1,
+1070252,tt2239160,The Paleface Princess,The Paleface Princess,1910-05-26,0.6535,0.0,0,[37],en,0,0,11,G. Méliès
+193994,tt5121456,On the Roof of the World: The Journey of H.R.H. the Duke of Abruzzo to Karakorum,Sul tetto del mondo. Viaggio di S.A.R Il Duca degli Abruzzi al Karakorum,1910-05-16,0.6535,6.0,1,[99],it,0,0,33,
+761009,tt0200512,The Call of the Circus,The Call of the Circus,1910-07-07,0.6532,10.0,1,[12],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+318975,tt0315524,A Short-Sighted Duellist,Le duel du monsieur myope,1910-07-01,0.6532,5.333,2,[35],fr,0,0,5,Pathé Frères
+929249,tt0372407,The Masquerade Cop,The Masquerade Cop,1910-11-08,0.6522,9.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+608923,tt0001369,The Purgation,The Purgation,1910-05-24,0.6521,0.0,0,[],en,0,0,15,American Mutoscope & Biograph
+608916,tt0001415,Thou Shalt Not,Thou Shalt Not,1910-04-18,0.6504,0.0,0,[18],en,0,0,16,Biograph Company
+761355,tt0200924,Once Upon a Time,Once Upon a Time,1910-08-08,0.6501,7.0,1,[35],en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+318995,tt1008021,The Persistent Salesman,Le placier est tenace,1910-09-23,0.65,5.5,2,"[35, 16]",fr,0,0,8,Gaumont
+487459,tt0001460,The Woman from Mellon's,The Woman from Mellon's,1910-02-03,0.6494,0.0,0,"[10749, 35]",en,0,0,16,Biograph Company
+1070248,tt2239144,Speed Versus Death,Speed Versus Death,1910-05-12,0.6491,0.0,0,"[53, 37]",en,0,0,11,Georges Méliès
+662816,tt30872330,Through Sicily,Attraverso la Sicilia,1910-01-01,0.6466,6.0,1,[99],it,0,0,5,Tiziano Film
+1070276,tt2236946,A Postal Substitute,A Postal Substitute,1910-07-21,0.6463,0.0,0,[35],en,0,0,11,G. Méliès
+928867,tt0372231,The Deputy's Love,The Deputy's Love,1910-08-27,0.6459,10.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+928524,tt0372382,The Little Doctor of the Foothills,The Little Doctor of the Foothills,1910-05-21,0.6446,9.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+88705,tt0216542,Anita Garibaldi,Anita Garibaldi,1910-09-01,0.6446,5.6,5,[36],it,0,0,11,
+928439,tt0001372,The Ranch Girl's Legacy,The Ranch Girl's Legacy,1910-03-05,0.6428,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+120003,tt1649366,Cook & Rilly's Trained Rooster,Le coq dressé de Cook et Rilly,1910-12-27,0.6427,4.125,8,[99],fr,0,0,2,Gaumont
+285993,tt0139557,Rastus in Zululand,Rastus in Zululand,1910-05-09,0.6419,4.8,9,[35],en,0,0,5,Lubin Manufacturing Company
+477881,tt0201225,The Taming of Jane,The Taming of Jane,1910-08-21,0.6418,10.0,1,[],en,0,0,12,
+386719,tt1008024,The Four Little Tailors,Les quatre petits tailleurs,1910-08-23,0.6408,4.0,2,"[10749, 14, 35, 16]",fr,0,0,7,Gaumont
+341902,tt1080864,When Lovers Part,When Lovers Part,1910-12-23,0.6407,4.0,1,[18],en,0,0,16,Kalem Company
+761356,tt0200973,Pressed Roses,Pressed Roses,1910-09-26,0.6402,8.0,1,"[35, 10749]",en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+761365,tt0201077,The Senator’s Double,The Senator’s Double,1910-08-18,0.6387,8.0,1,[18],en,0,0,15,Thanhouser Company
+928912,tt0203553,Hank and Lank: They Dude Up Some,Hank and Lank: They Dude Up Some,1910-09-28,0.6381,9.0,1,[35],en,0,0,8,The Essanay Film Manufacturing Company
+1070311,tt0362005,Pals,Pals,1910-12-01,0.6365,7.0,1,[37],en,0,0,10,G. Méliès
+351195,tt0177791,A Match Box Mystery,Die geheimnisvolle Streichholzdose,1910-04-18,0.6365,6.5,4,"[14, 16]",de,0,0,4,Deutsche Bioscope
+1651105,,Eine Fahrt durch Berlin,Eine Fahrt durch Berlin,1910-01-01,0.6357,0.0,0,[99],de,0,0,4,
+669280,tt0001182,A Dixie Mother,A Dixie Mother,1910-12-17,0.6356,0.0,0,[],en,0,0,11,Vitagraph Company of America
+1070273,tt2239164,The Little Preacher,The Little Preacher,1910-07-07,0.6345,0.0,0,[18],en,0,0,10,G. Méliès
+387115,tt1007961,Art's Infancy,L'enfance de l'art,1910-07-15,0.6344,5.5,2,[16],fr,0,0,5,Gaumont
+557531,tt0436342,The Border-Guard,La garde-barrière,1910-10-28,0.6342,9.0,1,[],fr,0,0,8,
+928455,tt0372485,A Ranchman's Wooing,A Ranchman's Wooing,1910-03-26,0.6337,7.0,1,[37],en,0,0,0,The Essanay Film Manufacturing Company
+844894,tt5254892,The Torture of Cuauhtémoc,Suplicio de Cuauhtemoc,1910-01-01,0.6324,0.0,0,"[18, 36]",es,0,0,10,"Unión Cinematográfica , S.A."
+163387,tt0233985,Jeffries-Johnson World's Championship Boxing Contest,Jeffries-Johnson World's Championship Boxing Contest,1910-07-06,0.6318,5.5,6,[99],en,0,0,100,J. & J.
+928370,tt0001448,Western Chivalry,Western Chivalry,1910-02-12,0.6317,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+193971,tt1032879,The Family Doctor,Der Hausarzt,1910-05-16,0.6314,4.833,6,[35],de,0,0,7,Saturn-Film
+800266,tt0140341,The Battle of Stag Beetles,Walka żuków,1910-06-01,0.6283,9.0,1,[99],pl,0,0,1,
+761367,tt0201168,The Stage Note,The Stage Note,1910-03-24,0.628,9.0,1,[53],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+881236,tt0339211,"Ito, the Beggar Boy","Ito, the Beggar Boy",1910-06-18,0.6274,7.5,2,[],en,0,0,12,
+320985,tt2966450,Proclamation of Montenegro for the Kingdom,Proglašenje Crne Gore za kraljevinu,1910-01-24,0.6269,5.125,8,[99],sr,0,0,11,
+576803,,From the Verbano to Switzerland Through the Gotthard,Dal Verbano alla Svizzera attraverso il Gottardo,1910-06-16,0.6268,0.0,0,[99],it,0,0,6,
+180141,tt0257522,A Day in the Life of a Coal Miner,A Day in the Life of a Coal Miner,1910-01-01,0.6265,5.833,6,[99],en,0,0,9,Kineto Films
+778172,tt0358764,Where the Sea and the Shore Doth Meet,Where the Sea and the Shore Doth Meet,1910-11-05,0.6264,7.0,1,[18],en,0,0,11,Reliance Film Company
+761348,tt0200870,The Mistake,The Mistake,1910-07-21,0.6255,8.0,1,[18],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+1070313,tt0362307,A Western Welcome,A Western Welcome,1910-12-22,0.6248,10.0,1,[37],en,0,0,10,G. Méliès
+194017,tt1636644,Tontolini and Hypnotism,Tontolini ipnotizzato,1910-12-01,0.6247,4.3,3,[35],it,0,0,7,Società Italiana Cines
+1235539,tt1817094,Bandits Corses,Bandits Corses,1910-06-11,0.6245,0.0,0,"[37, 18]",fr,0,0,0,Pathé Frères
+1070269,tt2236934,White Doe's Lovers,White Doe's Lovers,1910-06-23,0.6235,0.0,0,[37],en,0,0,6,G. Méliès
+928861,tt0001188,The Dumb Half Breed's Defense,The Dumb Half Breed's Defense,1910-08-20,0.6206,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+298884,tt0322222,The Adventures of Tartarin the Younger,Les Exploits du jeune Tartarin,1910-01-07,0.6204,8.0,1,[35],fr,0,0,11,Pathé Frères
+761350,tt0200873,Mother Love,Mother Love,1910-03-07,0.6201,10.0,1,[18],en,0,0,16,Independent Moving Pictures Co. of America (IMP)
+929237,tt0001168,A Cowboy's Mother-in-Law,A Cowboy's Mother-in-Law,1910-10-15,0.6194,0.0,0,"[35, 37]",en,0,0,0,The Essanay Film Manufacturing Company
+608945,tt0001259,The Iconoclast,The Iconoclast,1910-10-03,0.6191,0.0,0,[],en,0,0,17,American Mutoscope & Biograph
+194003,tt0277879,Max Gets Stuck Up,Max ne se mariera pas,1910-12-31,0.619,6.5,3,[35],fr,0,0,6,Pathé Frères
+928341,tt0372255,Electric Insoles,Electric Insoles,1910-01-12,0.6162,7.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+761352,tt0200902,The Nichols on a Vacation,The Nichols on a Vacation,1910-05-30,0.6147,10.0,1,[35],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+297446,tt0001185,The Picture of Dorian Gray,Dorian Grays Portræt,1910-10-05,0.6143,0.0,0,[27],en,0,0,26,Regia Kunstfilms Co.
+487654,tt0001334,Never Again,Never Again,1910-06-20,0.6142,4.0,1,[],en,0,0,6,American Mutoscope & Biograph
+1070260,tt0001294,Love's C.Q.D.,Love's C.Q.D.,1910-06-09,0.6133,0.0,0,[],en,0,0,10,G. Méliès
+694980,tt0757291,The Beggar's Christmas,Le Noël du vagabond,1910-01-01,0.6128,0.0,0,[18],fr,0,0,7,Société des Etablissements Gaumont (FR)
+1064939,tt1705941,Re-Making of a Man,Re-Making of a Man,1910-04-19,0.6121,0.0,0,[18],en,0,0,16,Powers Picture Plays
+487465,tt0001399,The Smoker,The Smoker,1910-03-31,0.6106,0.0,0,[35],en,0,0,12,Biograph Company
+442702,tt1053314,The Police Force of New York City,The Police Force of New York City,1910-12-20,0.6103,6.0,1,[99],en,0,0,9,Edison Studios
+761375,tt0201335,The Winning Punch,The Winning Punch,1910-01-03,0.6086,9.0,1,[18],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+908346,tt0345339,"Go West, Young Woman, Go West","Go West, Young Woman, Go West",1910-07-04,0.608,9.0,1,"[35, 10749]",en,0,0,11,Selig Polyscope Company
+206622,tt0291723,L'amorino,L'amorino,1910-06-19,0.608,6.0,3,[35],en,0,0,13,
+1435528,,Sousse – Olive Harvest,Sousse – Récolte des olives,1910-01-01,0.6052,0.0,0,[99],fr,0,0,5,
+761341,tt0200825,The Maelstrom,The Maelstrom,1910-04-21,0.6042,9.0,1,[18],en,0,0,12,Independent Moving Pictures Co. of America (IMP)
+194009,tt1182915,Tommy Short and Mary Long,Tom Pouce Suit une Femme,1910-09-01,0.6031,3.7,3,[35],fr,0,0,3,
+1448261,,Korea : Views of Seoul and the Port of Chemulpo,Corée : Vues de Séoul et du port de Chemulpo,1910-01-01,0.6022,0.0,0,[99],fr,0,0,7,
+1751088,tt1778352,The Millionaire's Adventure,The Millionaire's Adventure,1910-03-03,0.6017,0.0,0,"[10749, 12]",en,0,0,0,Lubin Manufacturing Company
+270713,tt1176167,Two Kids on a Spree in Brussels,Toto et sa sœur en bombe à Bruxelles,1910-01-28,0.6007,5.7,3,[35],fr,0,0,8,Pathé Frères
+928490,tt0001442,A Vein of Gold,A Vein of Gold,1910-04-30,0.5994,0.0,0,[18],en,0,0,15,The Essanay Film Manufacturing Company
+761022,tt0200747,Jane and the Stranger,Jane and the Stranger,1910-02-21,0.5988,8.0,1,"[18, 80]",en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+968034,,Celebration Held to Honour the 550 Years of the Imperial-Royal Privileged Corps of Municipal Sharp-Shooters in Prague,Oslava uspořádaná na počest 550letého c. k. privilegovaného sboru městských ostrostřelců v Praze,1910-01-01,0.5981,0.0,0,[99],cs,0,0,6,
+1148238,tt1665960,A College Chicken,A College Chicken,1910-08-03,0.5971,0.0,0,[],xx,0,0,6,The Essanay Film Manufacturing Company
+601715,tt5202022,Choice Bouquets,Choice Bouquets,1910-09-01,0.597,0.0,0,[99],en,0,0,1,Natural Colour Kinematograph Company
+662824,,In the Conca d’Oro,Nella conca d’oro,1910-01-01,0.5954,0.0,0,[99],it,0,0,6,
+703385,tt5181884,Monsieur Wants to Get Married,Monsieur veut se marier,1910-10-07,0.5948,0.0,0,[35],fr,0,0,10,Gaumont
+355678,tt3633068,Exciting Reading,Aufregende Lektüre,1910-01-01,0.5931,3.667,6,[],de,0,0,3,Saturn-Film
+1070274,tt2239166,The Golden Secret,The Golden Secret,1910-07-14,0.5928,0.0,0,[37],en,0,0,11,G. Méliès
+233033,tt1343871,Acrobati comici,Acrobati comici,1910-08-09,0.5928,0.0,0,[35],it,0,0,5,Società Italiana Cines
+760102,tt0200470,Bear Ye One Another’s Burdens,Bear Ye One Another’s Burdens,1910-07-28,0.5898,8.0,1,"[18, 10749]",en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+761017,tt0200673,The Governor’s Pardon,The Governor’s Pardon,1910-02-28,0.5894,7.0,1,[18],en,0,0,15,Independent Moving Pictures Co. of America (IMP)
+779262,tt0358729,The Thin Dark Line,The Thin Dark Line,1910-12-17,0.5892,9.0,1,[18],en,0,0,11,Reliance Film Company
+1492836,,"TR's return to New York, 1910. [No. 1]","TR's return to New York, 1910. [No. 1]",1910-01-01,0.589,0.0,0,[99],en,0,0,8,
+760697,tt0329554,The Rosary,The Rosary,1910-04-11,0.5888,10.0,1,[18],en,0,0,13,Independent Moving Pictures Co. of America (IMP)
+1271373,,Animated Politics,Animated Politics,1910-12-06,0.5886,0.0,0,[99],xx,0,0,1,BFI
+1064949,tt0362828,Love in Quarantine,Love in Quarantine,1910-11-17,0.5878,8.0,1,"[10749, 35]",en,0,0,8,American Mutoscope & Biograph
+719151,,In the Picturesque Lagoon,Nella laguna pittoresca,1910-01-01,0.585,0.0,0,[99],it,0,0,9,Pasquali e C.
+1070243,tt0001391,The Seal of the Church,The Seal of the Church,1910-04-28,0.5848,0.0,0,"[18, 37]",en,0,0,11,Georges Méliès
+761012,tt0200568,Debt,Debt,1910-09-19,0.5833,10.0,1,[10749],en,0,0,10,Independent Moving Pictures Co. of America (IMP)
+1070271,tt2236914,The Stranded Actor,The Stranded Actor,1910-06-23,0.5826,0.0,0,[35],en,0,0,0,G. Méliès
+474023,tt0903858,The Indian Land Grab,The Indian Land Grab,1910-12-10,0.5826,7.0,1,[18],en,0,0,11,The Champion Film Company
+928441,tt1631833,The Ostrich and the Lady,The Ostrich and the Lady,1910-03-05,0.5816,0.0,0,[99],en,0,0,0,The Essanay Film Manufacturing Company
+1268203,tt5093524,"Dartmouth, River Dart and Dartmoor","Dartmouth, River Dart and Dartmoor",1910-01-01,0.5813,0.0,0,[99],xx,0,0,1,BFI
+1356253,,Bryozoaires d’eau douce,Bryozoaires d’eau douce,1910-01-01,0.58,0.0,0,[],fr,0,0,5,
+1011999,,Asleep at the Switch,Asleep at the Switch,1910-12-31,0.5796,0.0,0,"[53, 18, 27]",en,0,0,4,Edison Studios
+1250568,tt3664456,La Pêche aux homards,La Pêche aux homards,1910-01-01,0.579,0.0,0,[],fr,0,0,6,
+1269486,,London Street Scenes - Trafalgar Square,London Street Scenes - Trafalgar Square,1910-01-01,0.5786,0.0,0,[99],xx,0,0,1,BFI
+1396410,,Entstehungsgeschichte der Fliege und ihre Gefahr für die Menschen,Entstehungsgeschichte der Fliege und ihre Gefahr für die Menschen,1910-02-19,0.5767,0.0,0,[99],en,0,0,5,Charles Urban Trading Company
+928556,tt0001374,The Ranchman's Feud,The Ranchman's Feud,1910-06-11,0.5767,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+356963,tt5255334,SS Olympic,SS Olympic,1910-10-21,0.5761,5.2,2,[99],xx,0,0,8,"Kineto Films, BFI"
+733101,,Egypt,Egypte,1910-01-01,0.575,0.0,0,[99],fr,0,0,9,
+386717,tt1003556,Petit Faust,Le tout petit Faust,1910-06-18,0.5745,5.5,2,"[16, 14]",fr,0,0,6,Gaumont
+716472,tt0001441,The Vampire,The Vampire,1910-11-10,0.5738,0.0,0,"[14, 27]",en,0,0,11,Selig Polyscope Company
+418280,tt3820246,Santa Lucia,Santa Lucia,1910-09-26,0.5707,6.0,1,[99],it,0,0,5,
+761358,tt0187451,A Reno Romance,A Reno Romance,1910-05-30,0.5703,9.0,1,[10749],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+387040,tt0336827,A Marriage in the Moon,Un matrimonio interplanetario,1910-02-12,0.5657,5.8,9,[14],it,0,0,13,Latium Film
+776847,tt0001144,The Call,The Call,1910-01-20,0.565,3.0,1,"[18, 12]",en,0,0,11,Biograph Company
+945051,tt0191294,Muerte civil,Muerte civil,1910-01-01,0.5643,7.0,1,[],es,0,0,0,Gallo Film
+608774,tt0001216,The Final Settlement,The Final Settlement,1910-02-28,0.5498,0.0,0,[18],en,0,0,15,Biograph Company
+1705172,,Cerimônias da Inauguração da Catedral em Santa Maria,Cerimônias da Inauguração da Catedral em Santa Maria,1910-01-01,0.562,0.0,0,[99],pt,0,0,0,
+928506,tt0001394,The Sheriff's Sacrifice,The Sheriff's Sacrifice,1910-05-07,0.5614,0.0,0,[37],en,0,0,16,The Essanay Film Manufacturing Company
+1070272,tt2239162,The Ruling Passion,The Ruling Passion,1910-06-30,0.5613,0.0,0,[37],en,0,0,11,G. Méliès
+929503,tt0001422,Trail to the West,Trail to the West,1910-01-01,0.5608,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+697288,tt1821435,Fumée d'ivresse,Fumée d'ivresse,1910-04-26,0.5593,4.0,1,[35],en,0,0,3,Pathé Frères
+1336173,,Navigli,Navigli,1910-01-01,0.5592,0.0,0,[99],it,0,0,11,
+761351,tt0200901,The New Shawl,The New Shawl,1910-04-28,0.5591,8.0,1,[18],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+582841,,The Hobble Skirt,The Hobble Skirt,1910-10-27,0.5581,0.0,0,[35],en,0,0,8,Independent Moving Pictures Co. of America (IMP)
+1020409,tt1234643,The Engagement Ring,Trolovelsesringen,1910-01-01,0.558,0.0,0,[],da,0,0,11,Nordisk Film Denmark
+1070312,tt1084753,What Great Bear Learned,What Great Bear Learned,1910-12-08,0.5572,0.0,0,[],en,0,0,0,G. Méliès
+889907,,Interior of Africa,Binnenland van Afrika,1910-08-01,0.5565,0.0,0,[99],fr,0,0,5,Eclair
+984071,tt1080657,The Gambler's Charm,The Gambler's Charm,1910-11-10,0.5527,0.0,0,[],en,0,0,0,Lubin Manufacturing Company
+608939,tt0001243,Her Father's Pride,Her Father's Pride,1910-08-04,0.5527,0.0,0,[],en,0,0,15,American Mutoscope & Biograph
+929475,tt0001288,The Little Prospector,The Little Prospector,1910-11-19,0.5526,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+881237,tt0374691,Hako's Sacrifice,Hako's Sacrifice,1910-07-23,0.552,5.5,2,[18],en,0,0,12,Vitagraph Company of America
+929236,tt0203554,Hank and Lank: They Get Wise to a New Scheme,Hank and Lank: They Get Wise to a New Scheme,1910-10-12,0.5512,8.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+1070245,tt2236908,The Debt Repaid,The Debt Repaid,1910-05-05,0.5506,0.0,0,"[18, 37]",en,0,0,11,Georges Méliès
+356027,tt3633064,In the Bath,Im Bade,1910-01-01,0.5497,4.429,7,"[35, 18]",de,0,0,4,Saturn-Film
+1761054,,Sir Herbert Tree,Sir Herbert Tree,1910-01-01,0.5496,0.0,0,[99],en,0,0,1,British Pathé
+1070305,tt1084719,A Mountain Wife,A Mountain Wife,1910-11-10,0.5493,0.0,0,[37],en,0,0,12,G. Méliès
+178716,tt0257371,Aeroplane Flight and Wreck (Piloted by M. Cody),Aeroplane Flight and Wreck (Piloted by M. Cody),1910-06-23,0.5477,5.889,9,[99],en,0,0,4,American Mutoscope & Biograph
+928361,tt1631710,"Flower Parade at Pasadena, California","Flower Parade at Pasadena, California",1910-01-19,0.5474,0.0,0,[99],en,0,0,0,The Essanay Film Manufacturing Company
+928826,tt0001436,The Unknown Claim,The Unknown Claim,1910-07-09,0.5451,0.0,0,[37],en,0,0,0,The Essanay Film Manufacturing Company
+1419898,tt1322999,A Tale of the Backwoods,A Tale of the Backwoods,1910-01-10,0.5448,0.0,0,[18],en,0,0,10,Selig Polyscope Company
+488160,tt7165586,Theodore Roosevelt's Return from Africa,Theodore Roosevelt's Return from Africa,1910-01-10,0.543,0.0,0,[99],en,0,0,30,Roosevelt Film Library
+976277,tt5097320,The Revolution in Portugal,Les Événements portugais,1910-10-25,0.5423,0.0,0,[99],fr,0,0,6,Société des Etablissements Gaumont (FR)
+193987,tt0266317,Benítez quiere ser torero,Benítez quiere ser torero,1910-01-01,0.5401,4.9,5,[35],es,0,0,3,Casa Cuesta
+560370,tt5098416,Modern China,Modern China,1910-01-01,0.5385,0.0,0,[99],en,0,0,5,Charles Urban Trading Company
+1226591,tt0233513,Daisies,Daisies,1910-08-16,0.538,7.0,1,[],en,0,0,10,Vitagraph Company of America
+1393743,tt0347397,Lena Rivers,Lena Rivers,1910-08-12,0.5375,10.0,1,[18],en,0,0,12,Thanhouser Film Corporation
+684981,tt0326181,The Celebration of Sokol in Split,Sokolski slet u Splitu,1910-08-21,0.5372,10.0,1,[99],hr,0,0,10,
+1163705,tt0234637,"Russia, the Land of Oppression","Russia, the Land of Oppression",1910-06-10,0.5363,10.0,1,[],en,0,0,0,
+524076,tt0200505,The Broken Oath,The Broken Oath,1910-03-14,0.5363,9.0,1,[18],en,0,0,13,Independent Moving Pictures Co. of America (IMP)
+1653077,tt0209131,The Puzzle,Mariage au puzzle,1910-09-24,0.5356,10.0,1,[35],fr,0,0,0,Pathé Frères
+761373,tt0201279,Two Men,Two Men,1910-05-02,0.5356,7.0,1,[10749],en,0,0,11,Independent Moving Pictures Co. of America (IMP)
+1070230,tt0001174,Cyclone Pete's Matrimony,Cyclone Pete's Matrimony,1910-04-07,0.5351,0.0,0,"[35, 37]",en,0,0,12,Georges Méliès
+387041,tt1937363,The Conspiracy of Pontiac,The Conspiracy of Pontiac,1910-09-20,0.5351,4.0,1,[37],en,0,0,13,
+1393747,tt0344569,The Woman Hater,The Woman Hater,1910-06-14,0.534,10.0,0,"[35, 10749]",en,0,0,12,Thanhouser Film Corporation
+477870,,Journey to the Caucasus and Persia,Viaggio in Caucaso e Persia,1910-12-01,0.504,0.0,0,[99],it,0,0,35,
+1679658,tt0228359,The Gothenburgian’s Trip to Marstrand,Göteborgarens Marstrandsresa,1910-09-13,0.5081,8.0,1,[35],sv,0,0,0,Frans Lundberg
+488160,tt7165586,Theodore Roosevelt's Return from Africa,Theodore Roosevelt's Return from Africa,1910-01-10,0.543,0.0,0,[99],en,0,0,30,Roosevelt Film Library
+651839,tt0454100,"The Chillouks, a Central African Tribe","Les Chillouks, tribu de l'Afrique centrale",1910-10-01,0.5159,7.0,1,[99],fr,0,0,4,Pathé Frères
+1393747,tt0344569,The Woman Hater,The Woman Hater,1910-06-14,0.534,10.0,0,"[35, 10749]",en,0,0,12,Thanhouser Film Corporation
+1504166,,The city of Bahia and its surroundings,La Ville de Bahia et ses environs,1910-06-26,0.5093,0.0,0,[99],xx,0,0,10,
+807019,tt33065114,The Adventures of Baron du Crac,Les aventures du baron du Crac,1910-10-31,0.5904,0.0,0,[16],fr,0,0,2,Gaumont
+233002,tt4055726,The Human Ape,Menneskeaben: Darwins triumf,1910-01-08,0.5126,0.0,0,"[99, 35]",da,0,0,6,Nordisk Film Denmark
+719151,,In the Picturesque Lagoon,Nella laguna pittoresca,1910-01-01,0.585,0.0,0,[99],it,0,0,9,Pasquali e C.
+669280,tt0001182,A Dixie Mother,A Dixie Mother,1910-12-17,0.6356,0.0,0,[],en,0,0,11,Vitagraph Company of America
+884168,tt1178596,Rice Industry in Japan,La récolte du riz au Japon,1910-04-01,0.4943,0.0,0,[99],fr,0,0,8,Pathé Frères
+733101,,Egypt,Egypte,1910-01-01,0.575,0.0,0,[99],fr,0,0,9,
+1629916,tt1498802,L'idroplano Forlanini,L'idroplano Forlanini,1910-01-01,0.4967,0.0,0,[99],it,0,0,3,
+356027,tt3633064,In the Bath,Im Bade,1910-01-01,0.5497,4.429,7,"[35, 18]",de,0,0,4,Saturn-Film
+916788,tt1732711,Léontine déménage,Léontine déménage,1910-12-23,0.5224,4.0,1,[35],en,0,0,1,Pathé Frères
+357108,tt4745838,The Seine Flood,The Seine Flood,1910-01-31,0.5031,0.0,0,[99],fr,0,0,4,Société Générale des Cinématographes Éclipse
+1708485,,El mitin del 5 de abril de 1910 en la Plaza de Armas de Lima y los ejercicios y vida de los voluntarios de la Escuela Militar,El mitin del 5 de abril de 1910 en la Plaza de Armas de Lima y los ejercicios y vida de los voluntarios de la Escuela Militar,1910-04-20,0.4441,0.0,0,[99],xx,0,0,0,
+1419898,tt1322999,A Tale of the Backwoods,A Tale of the Backwoods,1910-01-10,0.5448,0.0,0,[18],en,0,0,10,Selig Polyscope Company
+560371,tt3661878,Peking and Its Surroundings,Pékin et ses environs,1910-02-08,0.4915,0.0,0,[99],en,0,0,6,Pathé Frères
+1208459,tt4066094,Yae-gaki Hime Kitsune-bi,八重垣姫狐火,1910-01-02,0.4524,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+541213,tt0278108,Trop aimée,Trop aimée,1910-10-15,0.5213,6.0,2,[35],en,0,0,2,Pathé Frères
+193972,tt1032900,Living Marble,Lebender Marmor,1910-05-16,0.5211,4.625,8,[35],de,0,0,6,Saturn-Film
+772607,,Krievijas imperatora Nikolaja II viesošanās Rīgā,Krievijas imperatora Nikolaja II viesošanās Rīgā,1910-01-01,0.5206,0.0,0,"[99, 36]",xx,0,0,10,A. Drankov's Atelier
+928897,tt1644591,He Met the Champion,He Met the Champion,1910-09-14,0.5192,0.0,0,[35],en,0,0,5,The Essanay Film Manufacturing Company
+651839,tt0454100,"The Chillouks, a Central African Tribe","Les Chillouks, tribu de l'Afrique centrale",1910-10-01,0.5159,7.0,1,[99],fr,0,0,4,Pathé Frères
+807019,tt33065114,The Adventures of Baron du Crac,Les aventures du baron du Crac,1910-10-31,0.5904,0.0,0,[16],fr,0,0,2,Gaumont
+1147342,tt1018781,Le serment d'un prince,Le serment d'un prince,1910-01-01,0.5145,0.0,0,[],fr,0,0,6,Pathé
+578886,tt0277850,Max est distrait,Max est distrait,1910-07-03,0.5143,10.0,1,[35],en,0,0,8,
+286132,tt0001380,The Queen of Emmeritz and King Gustaf II Adolf,Regina von Emmeritz och konung Gustaf II Adolf,1910-11-14,0.5142,0.0,0,"[18, 36]",xx,0,0,44,Svenska Biografteatern
+662820,tt30872367,The Clay Industry in Sicily,L’industria dell’argilla in Sicilia,1910-01-01,0.5133,0.0,0,[99],it,0,0,5,
+233002,tt4055726,The Human Ape,Menneskeaben: Darwins triumf,1910-01-08,0.5126,0.0,0,"[99, 35]",da,0,0,6,Nordisk Film Denmark
+347154,tt3358872,Police in the Year 2000,La police en l'an 2000,1910-05-28,0.5102,5.0,2,"[35, 878]",fr,0,0,5,Gaumont
+1393736,tt0409139,Paul and Virginia,Paul and Virginia,1910-11-15,0.5101,7.0,1,"[18, 10749]",en,0,0,14,Thanhouser Film Corporation
+1504166,,The city of Bahia and its surroundings,La Ville de Bahia et ses environs,1910-06-26,0.5093,0.0,0,[99],xx,0,0,10,
+616011,,From Sorrento to Amalfi,Da Sorrento ad Amalfi,1910-07-01,0.5089,0.0,0,[99],it,0,0,4,
+1679658,tt0228359,The Gothenburgian’s Trip to Marstrand,Göteborgarens Marstrandsresa,1910-09-13,0.5081,8.0,1,[35],sv,0,0,0,Frans Lundberg
+354162,tt11034384,La Journée d'une paire de jambes,La Journée d'une paire de jambes,1910-02-20,0.5081,4.0,1,"[18, 35]",fr,0,0,6,Société des Etablissements Gaumont (FR)
+576800,,The Italian Switzerland,Nella Svizzera italiana,1910-06-16,0.5067,0.0,0,[99],it,0,0,7,
+700741,tt2080315,Farmer Jenkins’ Visit to the White City,Farmer Jenkins’ Visit to the White City,1910-09-01,0.5062,0.0,0,[],en,0,0,10,Walturdaw Company Limited
+1064933,tt1498873,That Girl of Dixon's,That Girl of Dixon's,1910-02-25,0.5042,0.0,0,[18],en,0,0,0,Edison Manufacturing Company
+477870,,Journey to the Caucasus and Persia,Viaggio in Caucaso e Persia,1910-12-01,0.504,0.0,0,[99],it,0,0,35,
+357108,tt4745838,The Seine Flood,The Seine Flood,1910-01-31,0.5031,0.0,0,[99],fr,0,0,4,Société Générale des Cinématographes Éclipse
+206626,tt1142441,Who Was the Culprit?,Chi fu il colpevole?,1910-11-25,0.5026,4.0,1,[18],it,0,0,8,Itala Film
+1148239,tt1666044,Mulcahy's Raid,Mulcahy's Raid,1910-08-03,0.5025,0.0,0,[],xx,0,0,5,The Essanay Film Manufacturing Company
+1064935,tt0807016,Old Norris' Gal,Old Norris' Gal,1910-12-15,0.5024,0.0,0,[37],en,0,0,0,Georges Méliès
+1086122,tt0001101,Abraham Lincoln's Clemency,Abraham Lincoln's Clemency,1910-11-05,0.5022,3.0,1,[18],en,0,0,15,Pathé Exchange
+194029,tt1007960,En route,En route,1910-03-07,0.5017,4.7,3,[16],fr,0,0,6,Société des Etablissements Gaumont (FR)
+884171,tt15464668,Rice Festival in Kyoto,Rice Festival in Kyoto,1910-01-01,0.5003,0.0,0,[99],xx,0,0,7,Pathé Frères
+1313187,,Excess Luggage,Excess Luggage,1910-01-01,0.5001,0.0,0,[],en,0,0,3,
+1708502,,"Viaje al interior del Perú: Sección Tarma, Chanchamayo y Perené (III parte)","Viaje al interior del Perú: Sección Tarma, Chanchamayo y Perené (III parte)",1910-10-16,0.5,0.0,0,[99],xx,0,0,0,
+1708509,,Viaje al interior del Perú: Sección de La Oroya al Callao (V parte),Viaje al interior del Perú: Sección de La Oroya al Callao (V parte),1910-10-22,0.4983,0.0,0,[99],xx,0,0,0,
+1474768,tt3680356,"En Indo-Chine, consécration d'un bonze","En Indo-Chine, consécration d'un bonze",1910-07-09,0.4982,0.0,0,[99],fr,0,0,5,Pathé Frères
+1405344,tt9299300,Bjørnstjerne Bjørnsons begravelse,Bjørnstjerne Bjørnsons begravelse,1910-12-20,0.4976,0.0,0,[99],en,0,0,6,Norsk kinematograf AS
+1754549,tt5255118,Honor of the Alpine Guide,Honor of the Alpine Guide,1910-01-01,0.497,0.0,0,[18],it,0,0,0,Itala Film
+1629916,tt1498802,L'idroplano Forlanini,L'idroplano Forlanini,1910-01-01,0.4967,0.0,0,[99],it,0,0,3,
+233008,tt0001358,Peder Tordenskjold,Peder Tordenskjold,1910-12-08,0.4966,1.0,1,[],en,0,0,35,
+1419901,tt1793959,The New Marshal at Gila Creek,The New Marshal at Gila Creek,1910-02-21,0.4956,0.0,0,"[37, 18]",en,0,0,0,Lubin Manufacturing Company
+351197,tt2194533,How the Poor Eat in Paris,Comment les pauvres mangent à Paris,1910-11-05,0.4955,6.0,2,[],en,0,0,3,
+1504161,,Promenade in Tijoca,Promenade à Tijoca,1910-06-25,0.4954,0.0,0,[],xx,0,0,7,
+193991,tt13534208,A Wasted Life,Une vie gaspillée,1910-01-01,0.4952,0.0,0,[18],da,0,0,8,Continental Films Compagni
+942205,tt1833769,To Escape the Photographers,Pour échapper aux photographes,1910-01-01,0.495,0.0,0,[],en,0,0,7,
+511128,tt0139938,The Clown and His Donkey,The Clown and His Donkey,1910-03-01,0.4946,5.4,4,"[16, 35]",en,0,0,3,Armstrong
+884168,tt1178596,Rice Industry in Japan,La récolte du riz au Japon,1910-04-01,0.4943,0.0,0,[99],fr,0,0,8,Pathé Frères
+1708501,,Viaje al interior del Perú: Sección Jauja - Huancayo (II parte),Viaje al interior del Perú: Sección Jauja - Huancayo (II parte),1910-10-16,0.4941,0.0,0,[99],xx,0,0,0,
+509621,tt0322137,The Effects of Pills,Les effets des pilules de Max,1910-07-09,0.4939,7.0,1,[35],en,0,0,11,Pathé Frères
+1622305,,Vulkane in Tätigkeit,Vulkane in Tätigkeit,1910-07-01,0.4933,0.0,0,[99],fr,0,0,0,
+1752848,,A Travers les Glaces,A Travers les Glaces,1910-01-01,0.4932,0.0,0,[99],fr,0,0,0,Société Française des Films Éclair
+928456,tt0001220,The Flower of the Ranch,The Flower of the Ranch,1910-04-02,0.493,0.0,0,[37],en,0,0,16,The Essanay Film Manufacturing Company
+1241895,tt1824226,The Healing Faith,The Healing Faith,1910-09-05,0.4922,0.0,0,[],en,0,0,0,
+560371,tt3661878,Peking and Its Surroundings,Pékin et ses environs,1910-02-08,0.4915,0.0,0,[99],en,0,0,6,Pathé Frères
+1546543,,The Kaiser in London,The Kaiser in London,1910-01-01,0.4909,0.0,0,[99],xx,0,0,1,"Gaumont Graphic, British Pathé"
+284385,tt0135461,How Rastus Got His Chicken,How Rastus Got His Chicken,1910-11-23,0.4909,7.0,1,[],en,0,0,15,
+1492831,,"TR speaking at the Battery, 1910","TR speaking at the Battery, 1910",1910-01-01,0.4905,0.0,0,[99],en,0,0,1,
+1765663,,Humorous Phases of Funny Faces,Humorous Phases of Funny Faces,1910-01-01,0.4894,0.0,0,[16],en,0,0,1,
+1708500,,Viaje al interior del Perú: Sección Callao - La Oroya (I parte),Viaje al interior del Perú: Sección Callao - La Oroya (I parte),1910-10-05,0.4889,0.0,0,[99],xx,0,0,0,
+206980,,A Trip on the Metropolitan Railway,A Trip on the Metropolitan Railway,1910-05-31,0.4878,0.0,0,[99],en,0,0,15,
+1754552,tt1515946,The Swiss Guide,The Swiss Guide,1910-10-28,0.4873,0.0,0,[18],en,0,0,9,Edison Manufacturing Company
+1708530,,Regatas Pro Chávez,Regatas Pro Chávez,1910-12-20,0.4873,0.0,0,[99],xx,0,0,0,
+672942,,Bellezze italiche no.4: Trento e dintorni,Bellezze italiche no.4: Trento e dintorni,1910-02-14,0.4873,7.0,2,[99],it,0,0,6,
+1708516,,Revista Nacional N° 2,Revista Nacional N° 2,1910-12-01,0.4865,0.0,0,[99],xx,0,0,0,
+1492832,,"Colonel Roosevelt is invited to fly in Arch Hoxsey's plane at St. Louis, Mo., 1910","Colonel Roosevelt is invited to fly in Arch Hoxsey's plane at St. Louis, Mo., 1910",1910-01-01,0.4861,0.0,0,[99],en,0,0,5,
+1013529,tt0211447,The Jewel Thieves Run to Earth by Sexton Blake,The Jewel Thieves Run to Earth by Sexton Blake,1910-03-01,0.4846,10.0,1,[80],en,0,0,0,Gaumont-British Picture Corporation
+549194,tt1705876,Jalousie de gitane,Jalousie de gitane,1910-02-01,0.4836,0.0,0,[],en,0,0,10,Pathé Frères
+996424,,Manila Carnival,Manila Carnival,1910-02-14,0.4835,0.0,0,[99],xx,0,0,0,Oriental Moving Picture Company
+193978,tt0361396,Bjørnstjerne Bjørnsons Lig føres gennem København,Bjørnstjerne Bjørnsons Lig føres gennem København,1910-05-16,0.4834,5.5,2,[],en,0,0,6,
+1332374,,Monreale,Monreale,1910-01-01,0.4833,0.0,0,[99],it,0,0,5,
+1332380,,Excursion à la Grotte d’Azur,Excursion à la Grotte d’Azur,1910-01-01,0.483,0.0,0,[99],fr,0,0,4,
+1629876,,Excursion dans les Abruzzi,Excursion dans les Abruzzi,1910-01-01,0.4826,0.0,0,[99],fr,0,0,6,
+1679672,tt0228496,The War in Uppland,Kriget i Uppland,1910-10-09,0.4822,7.0,1,[99],sv,0,0,0,Östermalms Biografteater
+193980,,Storm Over Barcelona,Temporal en Barcelona (atribuido),1910-05-16,0.4821,0.0,0,[99],es,0,0,3,
+1070278,tt2239170,A Woman in the Case,A Woman in the Case,1910-07-28,0.482,0.0,0,[],en,0,0,0,G. Méliès
+1708514,,Un paseo por la playa de La Herradura y el Salto del Fraile,Un paseo por la playa de La Herradura y el Salto del Fraile,1910-11-25,0.4815,0.0,0,[],xx,0,0,0,
+438541,tt0398968,The Double,The Double,1910-11-12,0.4814,8.0,1,[],en,0,0,11,
+1149888,tt1507323,Love and Marriage in Poster Land,Love and Marriage in Poster Land,1910-05-06,0.4804,0.0,0,[35],en,0,0,6,Edison Manufacturing Company
+1708504,,Viaje al interior del Perú: Sección Cerro de Pasco Morococha (IV parte),Viaje al interior del Perú: Sección Cerro de Pasco Morococha (IV parte),1910-10-21,0.4796,0.0,0,[99],xx,0,0,0,
+233036,tt0249773,Mrs. Cannon Gets Warm,La signora Cannone ha caldo,1910-10-04,0.4795,9.0,1,[35],it,0,0,6,
+1422967,tt1872866,The Minotaur,The Minotaur,1910-04-30,0.4792,0.0,0,"[14, 27]",en,0,0,12,Vitagraph Company of America
+629489,tt4924374,The Colonel's Boots,Les Bottines du Colonel,1910-08-15,0.4792,4.0,1,[35],fr,0,0,9,Société Française des Films Éclair
+361506,tt1857642,By the Faith of a Child,By the Faith of a Child,1910-06-24,0.4777,4.0,1,[],en,0,0,12,
+687688,,Le Coq dressé de Cook et Rilly,Le Coq dressé de Cook et Rilly,1910-12-27,0.4776,0.0,0,[],fr,0,0,2,
+331150,tt3678404,Wolf Hunting in Russia,Chasse aux loups en Russie,1910-04-30,0.4773,5.0,0,[99],fr,0,0,3,Pathé Frères
+1060169,,Billeder fra Marokko,Billeder fra Marokko,1910-06-01,0.477,0.0,0,[99],no,0,0,4,
+1332369,,Catania,Catania,1910-01-01,0.4759,0.0,0,[99],it,0,0,4,
+1708529,,Regatas Pro Jorge Chávez en el Callao,Regatas Pro Jorge Chávez en el Callao,1910-12-19,0.4757,0.0,0,[99],xx,0,0,0,
+1708495,,El desfile escolar del 27 de julio de 1910,El desfile escolar del 27 de julio de 1910,1910-08-02,0.4748,0.0,0,[99],xx,0,0,0,
+193979,,Elevage d'animaux de Menagerie,Elevage d'animaux de Menagerie,1910-05-16,0.4747,0.0,0,[],en,0,0,2,
+1632461,,The Birthmark,The Birthmark,1910-01-01,0.4743,0.0,0,[18],en,0,0,0,Foster Photoplay Company
+559357,,Suffragette Demonstration in London (June 1910),Suffragette Demonstration in London (June 1910),1910-06-18,0.4741,0.0,0,[99],en,0,0,3,Pathé Frères
+668841,tt0001179,Desfile histórico del centenario,Desfile histórico del centenario,1910-01-01,0.4735,5.0,2,[99],es,0,0,0,
+1516361,tt0408051,"Oh, What a Knight!","Oh, What a Knight!",1910-10-18,0.4705,8.0,1,"[35, 10749]",en,0,0,11,Thanhouser Company
+846766,,Ruth Et Boaz,Ruth Et Boaz,1910-01-01,0.4694,0.0,0,[],en,0,0,13,
+1268992,,Scenes in the Record: Demonstration of Suffragettes,Scenes in the Record: Demonstration of Suffragettes,1910-06-19,0.4687,0.0,0,[],en,0,0,3,
+293031,tt1067171,The Greater Call,The Greater Call,1910-12-21,0.4687,4.0,1,[],en,0,0,10,
+614574,,A Pretty Dutch Town,A Pretty Dutch Town,1910-01-01,0.4682,0.0,0,[99],en,0,0,4,Gaumont
+321792,tt1382621,"Frank Merriwell in Arizona; or, The Mystery Mine","Frank Merriwell in Arizona; or, The Mystery Mine",1910-01-28,0.4679,4.0,1,"[37, 18, 35]",en,0,0,27,
+1753179,,Ascent of Portjengrat,L'ascension du Portjengrat,1910-01-01,0.4678,0.0,0,[99],fr,0,0,10,Société Française des Films Éclair
+679197,tt4808724,A Trip to Brazil,A Trip to Brazil,1910-06-15,0.4676,0.0,0,[99],fr,0,0,9,Société Générale des Cinématographes Éclipse
+1280198,tt4059428,Sakura Sôgorô Ichidaiki,桜 そ頃 一代記,1910-01-01,0.4673,0.0,0,[27],ja,0,0,0,Yokota Shokai
+271081,tt0264706,In den dierentuin van Antwerpen,In den dierentuin van Antwerpen,1910-01-01,0.4667,10.0,1,[99],nl,0,0,9,
+1708511,,El Parque Zoológico de Lima,El Parque Zoológico de Lima,1910-11-11,0.4659,0.0,0,[99],xx,0,0,0,
+1708442,,Ejercicios de fuego de los grandes cañones de sitio en la batería Alfonso Ugarte del Callao,Ejercicios de fuego de los grandes cañones de sitio en la batería Alfonso Ugarte del Callao,1910-07-22,0.4654,0.0,0,[99],xx,0,0,0,
+1708532,,El león en libertad,El león en libertad,1910-12-20,0.4652,0.0,0,[99],xx,0,0,0,
+233022,tt0350890,English Cup Final: Barnsley V. Newcastle United,English Cup Final: Barnsley V. Newcastle United,1910-11-04,0.4646,8.0,1,[],en,0,0,1,
+1708533,,Maniobras de la Escuela Militar de Chorrillos,Maniobras de la Escuela Militar de Chorrillos,1910-12-25,0.4639,0.0,0,[99],xx,0,0,0,
+233000,tt0362097,Roosevelt i Danmark,Roosevelt i Danmark,1910-11-04,0.4639,7.0,1,[],en,0,0,3,
+1708526,,El león de la Exposición escapado de su jaula el 7 de diciembre de 1910,El león de la Exposición escapado de su jaula el 7 de diciembre de 1910,1910-12-10,0.4635,0.0,0,[99],xx,0,0,0,
+1280158,tt4059538,Clairvoyance,千里眼,1910-10-01,0.4634,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+669137,,Bradford Under Snow,Bradford Under Snow,1910-12-30,0.4633,0.0,0,[99],en,0,0,5,
+1031432,tt1839546,Les deux Poltrons,Les deux Poltrons,1910-10-03,0.463,0.0,0,[35],en,0,0,8,Pathé Frères
+1483415,,Bilder från Härnösand,Bilder från Härnösand,1910-01-01,0.4628,0.0,0,[99],sv,0,0,2,Svenska Biografteatern
+1708491,,La gran revista de honor del jueves 5 de mayo en la Escuela Militar de Chorrillos,La gran revista de honor del jueves 5 de mayo en la Escuela Militar de Chorrillos,1910-05-23,0.4622,0.0,0,[99],xx,0,0,0,
+1208401,,Celebrations at Cousiño Park,Festejos en el Parque Cousiño,1910-01-01,0.4621,0.0,0,[99],es,0,0,1,
+1708512,,Revista del Cinema Teatro N° 1,Revista del Cinema Teatro N° 1,1910-11-16,0.462,0.0,0,[99],xx,0,0,0,
+1221727,,Baldwin-Ziegler North Pole Expedition,Baldwin-Zieglers Nordpolsexpedition,1910-01-01,0.4618,0.0,0,[99],en,0,0,14,
+1036208,tt1793921,"Hemlock Hoax, the Detective","Hemlock Hoax, the Detective",1910-04-11,0.4616,0.0,0,[35],en,0,0,0,Lubin Manufacturing Company
+237668,,Works and Workers of Denton Holme,Works and Workers of Denton Holme,1910-11-16,0.461,0.0,0,[],en,0,0,2,
+1230323,,The Lötschberg Railway,Le chemin de fer du Loetschberg,1910-01-01,0.4599,0.0,0,[99],fr,0,0,4,
+233006,,Life Onboard the Battleship 'Herluf Trolle',Livet ombord i Panserbatteriet 'Herluf Trolle',1910-11-04,0.4596,0.0,0,[],en,0,0,6,
+1708534,,Las maniobras en la Escuela Militar de Chorrillos,Las maniobras en la Escuela Militar de Chorrillos,1910-12-26,0.4583,0.0,0,[],xx,0,0,20,
+512129,tt5093542,Fording the River,Fording the River,1910-03-09,0.4581,0.0,0,[99],en,0,0,3,Natural Colour Kinematograph Company
+420077,tt1969156,The Railway Mail Clerk,The Railway Mail Clerk,1910-03-25,0.4572,4.0,1,[37],en,0,0,15,Kalem Company
+403273,tt5121784,The Building of a Transcontinental Railway in Canada,The Building of a Transcontinental Railway in Canada,1910-06-21,0.4572,0.0,0,[],en,0,0,10,
+193985,tt0477346,New York of Today,New York of Today,1910-02-26,0.4565,6.4,5,[99],en,0,0,8,Edison Studios
+1560890,,La Geisha,La Geisha,1910-10-01,0.4554,0.0,0,[18],xx,0,0,10,Pathé Frères
+1708496,,Las carreras del 30 de julio de 1910 en el hipódromo de Santa Beatriz,Las carreras del 30 de julio de 1910 en el hipódromo de Santa Beatriz,1910-09-05,0.4552,0.0,0,[99],xx,0,0,0,
+1064932,tt1753380,A Daughter's Devotion,A Daughter's Devotion,1910-02-16,0.4552,0.0,0,[18],en,0,0,0,
+477553,tt1823716,M. Myope chasse,M. Myope chasse,1910-01-01,0.4545,0.0,0,[],en,0,0,5,
+339783,tt0273087,Antwerp in the Year '10,Antwerpen in de jaren 10,1910-05-10,0.4544,10.0,1,[99],en,0,0,4,
+1708486,,La manifestación patriótica del 5 de abril en la Plaza de Armas y los voluntarios de la Escuela Militar de Chorrillos,La manifestación patriótica del 5 de abril en la Plaza de Armas y los voluntarios de la Escuela Militar de Chorrillos,1910-05-01,0.4543,0.0,0,[99],xx,0,0,0,
+1059804,tt4836862,Ruth's Spielzeug,Ruth's Spielzeug,1910-01-01,0.4543,0.0,0,[99],de,0,0,4,
+1189672,,Mariage Japonais,Mariage Japonais,1910-01-01,0.4541,0.0,0,[],en,0,0,4,
+1163701,tt2268296,In the Czar's Name,In the Czar's Name,1910-12-05,0.454,0.0,0,[],en,0,0,0,Yankee Film Company
+348579,tt1894578,The Mystery of Temple Court,The Mystery of Temple Court,1910-03-18,0.4535,0.0,0,[18],en,0,0,10,Vitagraph Company of America
+1708517,,Las carreras del Gran Derby Peruano de 1910,Las carreras del Gran Derby Peruano de 1910,1910-12-04,0.4534,0.0,0,[99],xx,0,0,0,
+1208459,tt4066094,Yae-gaki Hime Kitsune-bi,八重垣姫狐火,1910-01-02,0.4524,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+233005,,Robert Svendsens Flying,Robert Svendsens Flyvning,1910-02-04,0.4516,0.0,0,[99],da,0,0,3,
+1332673,tt1112633,Amalfi,Amalfi,1910-01-01,0.4508,0.0,0,[99],it,0,0,4,
+1147891,,Le sorelle Bartels,Le sorelle Bartels,1910-10-01,0.4506,0.0,0,[99],it,0,0,4,Società Italiana Cines
+1708527,,Romería al cementerio de las sociedades de tiro en honor del comandante Max Salazar,Romería al cementerio de las sociedades de tiro en honor del comandante Max Salazar,1910-12-15,0.4505,0.0,0,[99],xx,0,0,0,
+722559,tt1373141,Una giornata ventosa,Una giornata ventosa,1910-11-26,0.4503,5.3,3,[35],it,0,0,9,
+292648,tt1110639,A Poacher's Revenge,Wildschützenrache,1910-01-29,0.4501,0.0,0,[18],de,0,0,6,Duskes Kinematographen- und Film-Fabriken GmbH
+1432972,,Kuvia valtiopäivien juhlallisista avajaisista 16.9.1910,Kuvia valtiopäivien juhlallisista avajaisista 16.9.1910,1910-09-26,0.4494,0.0,0,[],fi,0,0,0,
+1708440,,La ceremonia militar de la Jura de la Bandera el 5 de junio de 1910 en la plaza Bolognesi de Lima,La ceremonia militar de la Jura de la Bandera el 5 de junio de 1910 en la plaza Bolognesi de Lima,1910-07-12,0.4487,0.0,0,[99],xx,0,0,0,
+1568129,tt5148856,L'Emancipation de Chanteclair,L'Emancipation de Chanteclair,1910-01-01,0.4483,0.0,0,[],fr,0,0,0,Gaumont
+1485411,,La source,La source,1910-07-09,0.4481,0.0,0,[99],fr,0,0,0,Le Lion
+1208465,tt0885480,Chibusa no Enoki,乳房之榎,1910-08-21,0.4481,0.0,0,[27],ja,0,0,0,Yokota Shokai
+916786,tt1794841,L'ingrate,L'ingrate,1910-12-16,0.4481,0.0,0,[18],en,0,0,7,Pathé Frères
+1632463,,The Butler,The Butler,1910-01-01,0.4476,0.0,0,[],en,0,0,0,Foster Photoplay Company
+1509249,,Spårvagnsresa Majorna-Kviberg,Spårvagnsresa Majorna-Kviberg,1910-01-01,0.4247,0.0,0,[99],sv,0,0,0,Svenska Biografteatern
+820199,tt1116933,The Golden Shell of Palermo,La conca d'oro,1910-10-01,0.4458,0.0,0,[],it,0,0,25,Società Italiana Cines
+358386,,Marvellous Melbourne: Queen City of the South,Marvellous Melbourne: Queen City of the South,1910-11-01,0.4455,0.0,0,[],en,0,0,15,
+1747649,,Mrs. Pippel's Roast Chicken,Le Poulet de Mme Pipelard,1910-01-01,0.4441,0.0,0,[35],en,0,0,5,
+1708485,,El mitin del 5 de abril de 1910 en la Plaza de Armas de Lima y los ejercicios y vida de los voluntarios de la Escuela Militar,El mitin del 5 de abril de 1910 en la Plaza de Armas de Lima y los ejercicios y vida de los voluntarios de la Escuela Militar,1910-04-20,0.4441,0.0,0,[99],xx,0,0,0,
+303756,tt1441292,I corazzieri italiani,I corazzieri italiani,1910-09-16,0.4441,0.0,0,[],it,0,0,8,
+629487,tt4834270,The Chemist's Mistake,The Chemist's Mistake,1910-08-25,0.4437,4.0,1,[18],en,0,0,4,Lux Compagnie Cinématographique de France
+278884,,The Alpine Hunter,Der Alpenjäger,1910-12-10,0.4437,0.0,0,[18],de,0,0,8,Messters Projektion GmbH
+291048,,The Two Suitors,The Two Suitors,1910-01-02,0.4435,0.0,0,[],en,0,0,10,
+1679666,tt0241454,Successful Competitions During Air Week,Flygveckans lyckade täflingar,1910-09-29,0.4434,10.0,1,[99],sv,0,0,10,Pathé Frères
+669135,,London. Suffragette Riots at Westminster,London. Suffragette Riots at Westminster,1910-11-18,0.4434,0.0,0,[],en,0,0,1,
+1041715,tt1767336,Le barbier de Séville,Le barbier de Séville,1910-01-01,0.4424,0.0,0,[],en,0,0,11,Pathé Frères
+1230357,,Les gorges de Sierroz,Les gorges de Sierroz,1910-01-01,0.4423,0.0,0,[99],fr,0,0,4,
+983130,,Leichenbegängnis Dr. Luegers,Leichenbegängnis Dr. Luegers,1910-01-01,0.442,0.0,0,[99],xx,0,0,3,
+1708498,,Las carreras del Derby nacional de 1910,Las carreras del Derby nacional de 1910,1910-09-20,0.4416,0.0,0,[99],xx,0,0,0,
+1065596,,Inauguration of the Valencia National Exhibition and Military Festivities,Inauguración Exposición Nacional de Valencia y festejo militar,1910-05-01,0.4414,0.0,0,[99],es,0,0,0,Casa Cuesta
+1679663,tt0241623,The Undergraduate Synnerstedt’s Unsuccessful Loan,Kandidat Synnerstedts misslyckade vigg,1910-09-22,0.4407,7.0,1,[35],sv,0,0,11,AB Svea-Film
+1708490,,Ejercicios y maniobras de la Escuadra Peruana,Ejercicios y maniobras de la Escuadra Peruana,1910-05-09,0.4406,0.0,0,[99],xx,0,0,0,
+1483416,,"Härnösand, vinter","Härnösand, vinter",1910-01-01,0.4404,0.0,0,[99],sv,0,0,5,Svenska Biografteatern
+1206390,,Pathé's Animated Gazette: The Ship 'Terra Nova',Pathé's Animated Gazette: The Ship 'Terra Nova',1910-07-01,0.4386,0.0,0,[99],en,0,0,1,"BFI, Pathé Frères"
+915596,,Carnaval em Curitiba,Carnaval em Curitiba,1910-01-01,0.4386,0.0,0,[99],xx,0,0,10,
+1708489,,Vistas del despeje y la corrida de toros patriótica del 1 de mayo de 1910,Vistas del despeje y la corrida de toros patriótica del 1 de mayo de 1910,1910-05-01,0.4383,0.0,0,[99],xx,0,0,0,
+1048162,tt4054900,Oiwa Inari,お岩稲荷,1910-07-15,0.4381,0.0,0,[27],ja,0,0,0,Yokota Shokai
+697291,tt4965754,Carmen: Air du toréador,Carmen: Air du toréador,1910-03-02,0.4379,3.0,1,[10402],fr,0,0,4,Société des Etablissements Gaumont (FR)
+1208470,tt4054766,Obake no Shikujiri,お化けのしくじり,1910-11-01,0.4375,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+678567,,Les Hommes sandwich,Les Hommes sandwich,1910-01-01,0.4375,0.0,0,[],fr,0,0,6,
+237937,,Opposite Day,Rundskuedag,1910-11-17,0.4375,0.0,0,[],en,0,0,7,
+1474770,,Ein lästiger Diebstahl,Ein lästiger Diebstahl,1910-01-01,0.4364,0.0,0,[18],de,0,0,0,
+1629835,tt3686160,Fabrication des charrettes siciliennes,Fabrication des charrettes siciliennes,1910-01-01,0.4361,0.0,0,[99],it,0,0,4,
+1443231,tt0408485,The American and the Queen,The American and the Queen,1910-11-11,0.4354,7.0,1,[],en,0,0,0,Thanhouser Company
+1013527,tt0174847,Lady Candale's Diamonds,Lady Candale's Diamonds,1910-01-10,0.4334,7.0,1,[80],en,0,0,0,London Cinematograph Company
+478879,tt1333119,The Tale of a Hot Dog,The Tale of a Hot Dog,1910-08-24,0.4326,0.0,0,[35],en,0,0,8,Atlas Film Company
+814845,,Halifax Day by Day,Halifax Day by Day,1910-01-01,0.4325,0.0,0,[99],en,0,0,2,The North of England Film Bureau
+1165286,tt4059404,Night-Blossoms of Saga,佐賀の夜桜,1910-01-01,0.4323,0.0,0,[27],ja,0,0,0,M Pathé Shôkai
+1492829,,Cartoon of TR's reception by crowned heads of Europe,Cartoon of TR's reception by crowned heads of Europe,1910-01-01,0.432,0.0,0,[16],en,0,0,1,
+1280195,tt4059424,Sakura Sôgorô at Daybreak,桜そ頃の曙,1910-01-01,0.4318,0.0,0,[27],ja,0,0,0,Ryogokukan
+1191620,tt1728647,The Runaway Table,La table emballée,1910-03-01,0.4316,0.0,0,[],fr,0,0,1,
+714627,,Au pays des pêcheurs,Au pays des pêcheurs,1910-01-01,0.4309,0.0,0,[99],fr,0,0,3,
+283092,,Detected by Her Dog,Detected by Her Dog,1910-01-02,0.4308,0.0,0,[],en,0,0,10,
+992724,tt1416739,La donna fatale,La donna fatale,1910-01-01,0.4303,0.0,0,[18],it,0,0,9,Aquila Films
+823125,tt0922620,Stolen By Indians,Stolen By Indians,1910-10-19,0.4298,0.0,0,[],en,0,0,11,The Champion Film Company
+1115469,tt0759597,The Funeral of Tomijiro Kobayashi,小林富次郎葬儀,1910-10-05,0.4294,0.0,0,[99],ja,0,0,8,Yoshizawa Shoten
+1278881,,Sugawara denju tenarai kagami,菅原 伝授 手習い 鏡,1910-01-01,0.4292,0.0,0,[27],ja,0,0,0,M Pate
+1236787,,L. N. Tolstoy. Astapovo Station,Л.Н. Толстой. Станция «Астапово»,1910-01-01,0.426,0.0,0,[99],ru,0,0,5,
+1754545,tt1800317,The Guide's Love,L'amour du guide,1910-01-01,0.4254,0.0,0,[18],fr,0,0,0,Pathé Frères
+371053,,Meissner Porzellan! Lebende Skulpturen der Diodattis im Berliner Wintergarten,Meissner Porzellan! Lebende Skulpturen der Diodattis im Berliner Wintergarten,1910-01-01,0.4243,0.0,0,[],de,0,0,5,Gaumont Production
+1431609,,Industrias Argentinas - Salinas Chicas,Industrias Argentinas - Salinas Chicas,1910-01-01,0.4236,0.0,0,[99],es,0,0,0,
+777609,tt1794812,Il était un petit navire,Il était un petit navire,1910-12-10,0.4229,4.0,1,[18],en,0,0,4,Pathé Frères
+1708528,,Revista Nacional N° 3,Revista Nacional N° 3,1910-12-16,0.4219,0.0,0,[99],xx,0,0,0,
+1298351,tt4064050,Tsuchi gumo,土 具も,1910-01-01,0.4197,0.0,0,[27],ja,0,0,0,M Pate
+1208461,tt11471546,Botan Dōrō,牡丹燈籠,1910-06-01,0.4167,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+1231913,,Sundsvall,Sundsvall,1910-01-01,0.4163,0.0,0,[99],sv,0,0,5,
+1298386,tt4063794,Tenjiku Tokubei,天竺 徳兵衛,1910-01-01,0.4143,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+684882,tt2989496,A Day of Work at the Cavalry School,Un Dia de Trabajo en la Escuela de Caballeria,1910-01-01,0.411,5.0,1,[99],es,0,0,2,
+1208463,tt4059582,Shin Botan Dōrō,新牡丹燈籠,1910-07-15,0.4084,0.0,0,[27],ja,0,0,0,Yoshizawa Shoten
+1236786,,L. N. Tolstoy. Transporting the Body,Л. Н. Толстой. Перенесение тела,1910-01-01,0.4063,0.0,0,[99],ru,0,0,7,
+377604,tt4922906,The Truth Revealed,The Truth Revealed,1910-01-15,0.4039,5.0,1,[18],en,0,0,8,
+1770884,tt1618902,Phaedra,Phèdre,1910-11-18,0.3324,0.0,0,"[14, 18]",en,0,0,9,Film d'Arte Italiana
+1770878,tt3717264,Capture d'oursons blancs dans les glaces de l'Océan Arctique,Capture d'oursons blancs dans les glaces de l'Océan Arctique,1910-12-15,0.3241,0.0,0,[99],fr,0,0,5,Pathé Frères
+1773853,tt1598535,Secret of the Glacier,Il segreto del ghiacciaio,1910-01-01,0.1582,0.0,0,[18],it,0,0,17,Itala-Film

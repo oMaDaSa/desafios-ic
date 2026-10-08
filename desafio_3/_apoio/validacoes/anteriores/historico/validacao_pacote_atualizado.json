@@ -1,0 +1,11 @@
+{
+  "archive": "entrega_desafio3_atualizada.zip",
+  "files": 691,
+  "bytes": 23617736,
+  "sha256": "3db45c18f2ce7b04cc7e57669f8d77716db676101076b8ccb6883266ae6eb052",
+  "zip_crc_passed": true,
+  "all_entries_match_local_files": true,
+  "initial_archive_preserved": true,
+  "entrypoint": "ic/desafio_3/desafio3/README.md",
+  "current_guide": "ic/desafio_3/desafio3/melhoria_dados/guia_tratamento.html"
+}

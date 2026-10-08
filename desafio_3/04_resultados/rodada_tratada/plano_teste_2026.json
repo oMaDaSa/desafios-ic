@@ -1,0 +1,30 @@
+{
+  "scope": "Adendo após a seleção: aproveitar 2026, excluído de todos os treinos/validações/testes anteriores",
+  "created_before_loading_test_rows": true,
+  "release_min": "2026-01-01",
+  "release_max": "2026-06-30",
+  "cut_reason": "Primeiro semestre completo; reduz imaturidade frente a lançamentos do fim de 2026; sem seleção pelo erro",
+  "minimum_votes": 10,
+  "target_range": [
+    0,
+    10
+  ],
+  "seed_predefined": 17,
+  "new_checkpoint": "confirm_adamw_warmup_cosine_s17",
+  "old_checkpoint": "confirm_adamw_constant_s17",
+  "new_recipe_sha256": "c195e4067f2d3856533d1aa9b2549e9944ce31d9ce701ab9a37b6cc6869900e1",
+  "old_recipe_sha256": "22d3a29d2d2499c92015ab9b327a10499d7388b77c5438919b2c034401f20818",
+  "comparators": [
+    "receita nova congelada, semente 17",
+    "receita antiga congelada, semente 17",
+    "mediana do treino antigo"
+  ],
+  "stop_rule": "Uma avaliação; não alterar receita nem cortes após observar resultados",
+  "training_until": 2020,
+  "selection_years": [
+    2021,
+    2022
+  ],
+  "old_test_2023_2025": "não reavaliado",
+  "source_sha256": "46154fd7550f009d48032b35e8c93206ee0a9e8e13f06834fbe40a9318ee35e6"
+}

@@ -1,0 +1,1008 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>D3 — tratamento dos dados: ganho e limites</title><style>
+:root{--ink:#183247;--teal:#087f83;--orange:#c85a32;--line:#d9e3e8;--paper:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f2f5f7;color:var(--ink);font:17px/1.7 system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:1080px;margin:auto;padding:40px 26px 80px}header{padding:30px 0;border-bottom:4px solid var(--teal)}h1{font-size:clamp(30px,5vw,49px);line-height:1.12;max-width:880px}h2{font-size:29px;line-height:1.25;margin-top:55px}h3{line-height:1.35}a{color:var(--teal)}nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:26px 0}small,.muted{color:#516776}.eyebrow{font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-size:13px}.card,.callout{padding:22px 26px;border:1px solid var(--line);border-radius:13px;background:var(--paper);margin:22px 0}.callout{border-left:5px solid var(--teal);background:#e9f4f3}.warning{border-left-color:var(--orange)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.stat{font-size:32px;line-height:1.2;font-weight:750;display:block;color:var(--teal)}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:12px}th{background:#e5edef}.table{overflow-x:auto}code{font: .88em ui-monospace,Consolas,monospace;background:#e5edef;padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}pre{overflow-x:auto;background:#173244;color:#edf6fa;padding:20px;border-radius:10px;font:14px/1.6 Consolas,monospace}pre code{color:inherit;background:none;padding:0}img{max-width:100%;height:auto;background:white;border:1px solid var(--line);border-radius:10px}figure{margin:25px 0}figcaption{font-size:14px;color:#516776}li{margin:9px 0}summary{cursor:pointer;font-weight:700}details{padding:17px 20px;background:white;border:1px solid var(--line);border-radius:8px;margin:14px 0}.flow{font-weight:650;font-size:19px;padding:20px;background:#e7efef;border-radius:10px}.equation{font:19px/1.6 Georgia,serif;padding:15px;background:#e9f1f2}section{scroll-margin-top:20px}.slide{background:#fff;padding:35px;border-radius:14px;border-top:6px solid var(--teal)}@media(max-width:600px){main{padding:18px 15px 45px}h2{font-size:25px}.card{padding:18px}.slide{padding:20px}}@media print{body{background:white;font-size:11pt}main{max-width:none;padding:0}nav{display:none}h2,h3{break-after:avoid}.card,figure{break-inside:avoid}details{border:none}a{color:inherit}pre{white-space:pre-wrap}img{max-height:230mm;object-fit:contain}}
+</style></head><body><main><!-- MATERIAIS_ATUAIS_START --><aside class="callout"><b>Relato da rodada anterior.</b> O material de estudo foi consolidado em <a href="../../../../01_estudo/guia_desafio3.html">guia_desafio3.html</a>; a <a href="../../../../02_apresentacao/apresentacao_desafio3.html">apresentação atual</a> segue o estilo dos desafios 1 e 2.</aside><!-- MATERIAIS_ATUAIS_END -->
+<header><p class="eyebrow">GBC073 · Desafio 3 · Ampliação autorizada após a versão inicial</p><h1>Tratamento dos dados: ganho e limites</h1><p>Testamos duração, orçamento, créditos e confiabilidade do alvo. Acrescentar <b>duração tratada</b> reduziu o erro de validação; depois reajustamos os otimizadores. O ganho não se confirmou no teste temporal reservado de 2026.</p><p>MAE é erro em pontos da nota: <b>menor é melhor</b>. Um MAE de 0,53 significa distância média de aproximadamente meio ponto na escala 0–10, não 53% de acerto.</p></header>
+<nav><a href="#resultado">Resultado</a><a href="#tratamento">Tratamento</a><a href="#tentativas">Tentativas</a><a href="#protocolo">Novo D3</a><a href="#limites">Limites</a><a href="#reproduzir">Reproduzir</a><a href="../rodada_inicial/guia_desafio3.html">Teoria e versão inicial</a></nav>
+<section id="resultado"><h2>1. Quanto melhorou, na mesma validação?</h2><div class="grid"><div class="card"><span class="stat">0,5620</span>Receita escolhida inicialmente<br><small>MAE médio, três sementes</small></div><div class="card"><span class="stat">0,5322</span>Mesma receita + duração tratada<br><small>Isola a ampliação dos atributos</small></div><div class="card"><span class="stat">0,5293</span>Após repetir o protocolo D3<br><small>AdamW · warmup + cosseno</small></div></div>
+<div class="callout"><b>Redução total de 5,82% no MAE médio da validação.</b> Ganho pareado de 0,0327 ± 0,0132 ponto, nas sementes 17, 29 e 43. A maior parte da melhoria veio da informação de duração, não de um modelo maior.</div>
+<p>Todos esses números usam <b>os mesmos 1.274 filmes de 2021–2022</b>, treino até 2020, lote 128 e 2.400 passos por execução. Não removemos filmes difíceis da validação para diminuir o erro. A rede tem as mesmas três camadas ocultas de 32 unidades; a entrada passa de 43 para 45 atributos, totalizando 3.617 parâmetros.</p>
+<p class="callout warning"><b>O ganho de validação não se confirmou no novo teste.</b> Após congelar a receita, usamos uma única vez os 395 filmes elegíveis do primeiro semestre de 2026, que estavam fora de todas as partições anteriores. Modelo antigo: MAE 0,7256; tratado: 0,7265. Ficaram praticamente iguais. O teste antigo de 2023–2025 não foi reaberto; seu MAE 0,5523 não deve ser comparado diretamente com outra população de filmes.</p><p><a href="apresentacao_desafio3.html">Apresentação atualizada</a> · <a href="slide.pdf">Slide único</a> · <a href="painel.pdf">Painel completo</a> · <a href="../../../../04_resultados/rodada_tratada/experimentos.csv">Todos os novos experimentos</a></p></section>
+<section id="tratamento"><h2>2. O que já existia e o que tratamos agora</h2><p>A base original já tinha sido consolidada e deduplicada antes do corte temporal; gêneros e idiomas tinham indicadores, e o ano estava padronizado com estatísticas do treino. Portanto, não era uma base totalmente bruta. A nova hipótese foi aproveitar metadados descartados na primeira versão, sem mudar as regras de elegibilidade do resultado principal.</p>
+<p>Reutilizamos as mesmas linhas canônicas dos CSVs, identificadas por ID, arquivo e linha. A preparação nova reproduziu <b>exatamente</b> os 43 atributos anteriores e as três métricas da receita antiga. Esse controle verifica que a diferença posterior não veio de trocar silenciosamente os filmes ou as partições. Os CSVs originais permanecem intactos e seus hashes foram conferidos.</p>
+<h3>Duração: ausente não significa filme de zero minuto</h3><p>No treino, 57 dos 35.527 filmes elegíveis têm duração não positiva; na validação, são 2 de 1.274. Valores positivos variam de 1 a 743 minutos. Inspecionamos os extremos: a amostra contém curtas e obras longas como <i>Shoah</i> e <i>Out 1</i>. Não apagamos esses filmes nem presumimos que toda duração extrema fosse erro.</p>
+<ol><li><b>Marcar ausência:</b> valor não finito ou ≤0 vira ausente, com indicador binário separado.</li><li><b>Imputar:</b> preencher o ausente pela mediana dos valores positivos do treino, <b>95 minutos</b>. Imputação é uma substituição prática; o indicador informa que não era um valor observado.</li><li><b>Transformar:</b> aplicar <code>log1p(duração)</code> = ln(1 + duração), reduzindo diferenças de escala entre valores comuns e extremos, sem excluir registros.</li><li><b>Padronizar:</b> subtrair a média e dividir pelo desvio do log no treino. Aplicar os mesmos números na validação.</li></ol>
+<div class="equation">duração_z = [ln(1 + duração_preenchida) − 4,441898] / 0,590968</div>
+<p>Exemplo: um filme com 100 minutos vira aproximadamente 0,293, com indicador de ausência 0. Se a duração estiver ausente, usamos 95 minutos para calcular o número, mas o indicador é 1. Assim a rede pode distinguir ausência de uma duração real de 95 minutos.</p>
+<pre><code>validos = duracao.where(duracao &gt; 0)
+mediana = validos_do_treino.median()
+preenchida = validos.fillna(mediana)
+valor = np.log1p(preenchida)
+entrada = (valor - media_log_treino) / desvio_log_treino
+ausente = validos.isna().astype(float)</code></pre>
+<p>O trecho resume <code>fit_features</code> e <code>transform</code> em <a href="../../../../03_codigo/melhorar_dados.py">melhorar_dados.py</a>. A implementação também checa valores não finitos. A função de ajuste recebe apenas o treino, tornando explícito de onde vêm mediana, escala e vocabulários. A validação não define limites ou estatísticas.</p>
+<p>O teste comparou <b>adicionar duração com esse tratamento</b> ao modelo sem duração. Não isolamos quanto do ganho veio especificamente do logaritmo, da padronização ou do indicador; eles compõem a representação testada. A normalização não cria informação sobre a nota: oferece uma escala mais adequada ao treinamento.</p>
+<h3>Orçamento: muitos zeros e escala muito desigual</h3><p>Há orçamento positivo em 10.729 dos 35.527 filmes de treino; <b>24.798 valores, cerca de 70%, são zero</b>. Tratamos não positivos/não finitos como ausentes, imputamos a mediana dos positivos, aplicamos log1p e padronização, acrescentando um indicador. Os valores positivos vão de 1 a 700 milhões; quantis ficam na auditoria. Não inventamos correções de moeda, inflação ou números de filmes específicos.</p><p>Acrescentar orçamento à duração reduziu a média de 0,53216 para 0,53119. O ganho 0,0010 ficou abaixo do desvio pareado 0,0027. Mantivemos a duração como escolha mais simples e melhor documentada quanto à disponibilidade. Isso não prova que orçamento seja inútil; só não demonstrou melhoria estável neste protocolo.</p>
+<h3>Créditos: indicadores pequenos, sem médias da nota</h3><p>Testamos estúdios, diretores e elenco separadamente sobre a duração. Normalizamos espaços, Unicode e caixa dos nomes, usamos indicadores de presença e reservamos flags para ausentes e raros/inéditos. Os vocabulários exigem pelo menos 20 filmes no treino e limitam-se a 64 estúdios, 64 diretores ou 128 atores. Um filme pode ativar vários indicadores. Não usamos identificadores como números ordinais, embeddings ou target encoding.</p><p>Os CSVs guardam nomes separados por vírgulas, não IDs de pessoas. Homônimos e nomes com vírgula continuam ambíguos; limpar a grafia não resolve identidade. Nomes frequentes em filmes antigos também podem ser raros nos anos recentes. Preservamos as tentativas e seus indicadores de cobertura, sem alegar que créditos causam boas notas.</p><p>Para conferir os números e a matriz resultante: <a href="../../../../04_resultados/rodada_tratada/protocolo_final/dados/preprocessamento.json">transformações escolhidas</a>, <a href="../../../../04_resultados/rodada_tratada/protocolo_final/dados/filmes_tratados.csv">CSV tratado</a> e <a href="../../../../04_resultados/rodada_tratada/protocolo_final/dados/particoes.csv">filmes por partição</a>. No CSV, <code>id</code> e <code>split</code> são auditoria; <code>vote_average_target</code> é o alvo. Somente as 45 colunas listadas em <code>feature_names</code> entram na rede.</p></section>
+<section id="tentativas"><h2>3. Todas as alternativas, incluindo as que não ajudaram</h2><p>Antes de rodar, salvamos hipóteses e orçamento em <a href="../../../../04_resultados/rodada_tratada/plano_tratamento.json">plano_tratamento.json</a>. Nesta etapa usamos sempre AdamW constante, LR 0,00316228, três sementes, 2.400 passos e MSE. Escolhemos pelo MAE final. Ao mudar o número de entradas, muda a primeira matriz e a sequência de inicialização; sementes pareadas não significam pesos idênticos entre dimensões diferentes. Dentro da mesma dimensão e orçamento, inicialização e lotes são iguais.</p><div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Tratamento</th>
+      <th>Entradas</th>
+      <th>S17</th>
+      <th>S29</th>
+      <th>S43</th>
+      <th>MAE médio</th>
+      <th>Desvio</th>
+      <th>Evidência</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gênero + idioma + data</td>
+      <td>43</td>
+      <td>0.548505</td>
+      <td>0.568988</td>
+      <td>0.568503</td>
+      <td>0.561999</td>
+      <td>0.0116885</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/base/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Base + duração tratada</td>
+      <td>45</td>
+      <td>0.530926</td>
+      <td>0.532006</td>
+      <td>0.533557</td>
+      <td>0.532163</td>
+      <td>0.0013223</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/duracao/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Duração + orçamento tratado</td>
+      <td>47</td>
+      <td>0.530339</td>
+      <td>0.533494</td>
+      <td>0.529723</td>
+      <td>0.531185</td>
+      <td>0.00202269</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/producao/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Duração + estúdios</td>
+      <td>111</td>
+      <td>0.543721</td>
+      <td>0.539956</td>
+      <td>0.543263</td>
+      <td>0.542313</td>
+      <td>0.00205427</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/estudios/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Duração + diretores</td>
+      <td>111</td>
+      <td>0.529509</td>
+      <td>0.5345</td>
+      <td>0.536051</td>
+      <td>0.533353</td>
+      <td>0.0034183</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/diretores/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Duração + elenco</td>
+      <td>175</td>
+      <td>0.524087</td>
+      <td>0.545215</td>
+      <td>0.530557</td>
+      <td>0.533286</td>
+      <td>0.0108251</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/elenco/resumo.json">resumo</a></td>
+    </tr>
+    <tr>
+      <td>Duração, treino com ≥50 votos</td>
+      <td>39</td>
+      <td>0.54194</td>
+      <td>0.529309</td>
+      <td>0.542024</td>
+      <td>0.537757</td>
+      <td>0.00731674</td>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/votos50_treino/resumo.json">resumo</a></td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="../../../../04_resultados/rodada_tratada/figuras/abla%C3%A7%C3%A3o.svg" alt="Comparação do MAE das sete representações, com três sementes"><figcaption>Barras representam desvio amostral, não intervalo de confiança. Todos os pontos avaliam os mesmos filmes.</figcaption></figure>
+<p>A duração melhorou nas três sementes; ganho pareado 0,0298 ± 0,0107. Estúdios pioraram; diretores e elenco não mostraram ganho consistente. O elenco teve uma boa semente, mas a dispersão aumentou: escolher apenas o 0,5241 da semente 17 esconderia esse resultado. Como nenhum bloco de créditos passou o critério de ganho, a combinação de todos eles, prevista condicionalmente, <b>não foi executada</b>.</p>
+<h3>O limiar de votos não pode fabricar uma validação mais fácil</h3><p>A recomendação de comparar 10 e 50 votos foi testada como <b>filtro do treino</b>: passaram a treinar 19.491 filmes, mas os mesmos 1.274 filmes com ≥10 votos continuaram na validação. O MAE foi 0,53776 ± 0,00732, sem ganho sobre 0,53216 da duração com treino ≥10. Mantivemos ≥10 votos. Aumentar o limiar muda a população e o número de passagens pelos dados dentro dos mesmos 2.400 passos, então não isolamos apenas a “qualidade do rótulo”.</p><p>Como vocabulários também são ajustados de novo no treino menor, essa variante tem 39 entradas. Isso é esperado e está registrado. Para consulta, <a href="../../../../04_resultados/rodada_tratada/erros_por_votos.csv">erros por faixa de votos</a> separa os grupos 10–49 e ≥50 na mesma validação; essa análise não foi usada para selecionar outro conjunto mais fácil.</p>
+<h3>A melhora reaparece em outra época?</h3><p>Depois de selecionar os atributos, fizemos somente um controle temporal adicional: treino até 2018 e validação em 2019–2020. Com a mesma receita fixa, o MAE passou de 0,6160 ± 0,0154 para 0,5774 ± 0,0165. O ganho ocorreu nas três sementes, com média 0,0386 ± 0,0169.</p><figure><img src="../../../../04_resultados/rodada_tratada/figuras/janelas.svg" alt="O ganho da duração aparece nas duas janelas temporais"></figure><p>Não buscamos novamente atributos nessa janela. Ela corrobora a direção do efeito, mas seus anos integravam o treino do trabalho anterior: não é um novo teste intocado. Evidência: <a href="../../../../04_resultados/rodada_tratada/janela_secundaria.json">janela_secundaria.json</a>.</p></section>
+<section id="protocolo"><h2>4. Repetimos o protocolo do professor nos dados escolhidos</h2><p>O <a href="../../../../01_estudo/enunciado.pdf">enunciado, p. 2</a>, exige taxa ajustada por otimizador. Como a entrada mudou, não transferimos a conclusão de qual otimizador era melhor na versão de 43 atributos. Congelamos os 45 atributos e repetimos: baseline Adam constante em três sementes; pelo menos cinco taxas logarítmicas para SGD, Nesterov, Adam, AdamW e Muon; quatro agendas nos dois melhores e Muon, se necessário; três finalistas em três sementes. Triagem: 800 passos. Confirmação: 2.400. Lote 128 em todos.</p><p>A baseline Adam LR 0,001 foi mantida como referência do D3 e recebeu a duração tratada. Separadamente, comparamos a receita atual do grupo, AdamW constante, antes e depois de acrescentar a duração. Isso distingue melhoria dos dados de melhoria do otimizador.</p><div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Receita</th>
+      <th>Média</th>
+      <th>Desvio</th>
+      <th>S17</th>
+      <th>S29</th>
+      <th>S43</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AdamW · warmup + cosseno</td>
+      <td>0.529291</td>
+      <td>0.00275179</td>
+      <td>0.530859</td>
+      <td>0.5309</td>
+      <td>0.526114</td>
+    </tr>
+    <tr>
+      <td>Muon + AdamW · warmup + cosseno</td>
+      <td>0.531578</td>
+      <td>0.000742702</td>
+      <td>0.531608</td>
+      <td>0.532306</td>
+      <td>0.530821</td>
+    </tr>
+    <tr>
+      <td>Muon + AdamW · constante</td>
+      <td>0.535278</td>
+      <td>0.00211088</td>
+      <td>0.536449</td>
+      <td>0.532841</td>
+      <td>0.536544</td>
+    </tr>
+  </tbody>
+</table></div><figure><img src="../../../../04_resultados/rodada_tratada/figuras/confirmacao.svg" alt="Confirmação das novas receitas em três sementes"></figure>
+<p>A receita escolhida foi <b>AdamW · warmup + cosseno</b>, taxa máxima <b>0.01</b>, MAE <b>0,5293 ± 0,0028</b>. A rede usa MSE e saída linear para a nota centrada na média do treino; ReLU nas ocultas, clipping 5 e weight decay 0,01 nas matrizes, zero nos vieses. Warmup, quando usado, ocupa 10% dos passos e o cosseno termina em 1% da taxa máxima.</p><p>Ganho no novo protocolo frente ao Adam baseline que também recebe duração: 0,0087 ± 0,0107. Frente ao AdamW constante já com duração, o ganho é apenas 0,0029 ± 0,0040. Esses ganhos específicos do otimizador não superam a dispersão pareada; não há vantagem clara sobre essas referências. <b>A evidência mais forte na validação é a inclusão da duração</b>, mas ela também precisa enfrentar dados futuros.</p><p>O campo <code>test_run_id</code> do harness identifica a semente 17 predefinida. O teste 2023–2025 continuou fechado nesta rodada; a nova avaliação em 2026 foi executada separadamente, com plano próprio salvo antes de carregar seus exemplos: <a href="../../../../04_resultados/rodada_tratada/plano_teste_2026.json">plano_teste_2026.json</a>. Os checkpoints permaneceram iguais após esse teste.</p>
+<h3>O que os sinais sustentam</h3><figure><img src="../../../../04_resultados/rodada_tratada/protocolo_final/figuras/escolhida.svg" alt="Perda, gradiente, norma de pesos e taxa na receita escolhida"></figure><p>Na execução escolhida da semente 17, MSE de validação vai de 0,7609 a 0,4752; a norma dos pesos vai de 13,35 a 19,54. O painel registra taxa efetivamente usada, gradiente antes do clipping e a atualização real de cada camada, a cada 20 passos. O gráfico de camadas compara Muon e AdamW com taxas ajustadas; não inferimos instabilidade apenas pela métrica final.</p><p>No controle Adam LR 1, a razão de atualização no primeiro passo é 4,505, contra 0,00451 na baseline; a MSE após o passo é 17108,9. A taxa altera a atualização mesmo com o mesmo gradiente inicial. A interpretação continua limitada aos passos registrados; o intervalo entre eles pode esconder picos.</p><figure><img src="../../../../04_resultados/rodada_tratada/figuras/camadas.svg" alt="Normas e razão de atualização por camada, AdamW e Muon"></figure></section>
+<section id="limites"><img src="../../../../04_resultados/rodada_tratada/figuras/teste_2026.svg" alt="Teste reservado de 2026: MAE original 0,7256, tratado 0,7265 e mediana 0,8578."><h2>5. A avaliação nova de 2026 e o limite da melhora</h2><p>O ano de 2026 havia sido excluído integralmente da primeira entrega. Isso permitiu reservar, depois de congelar atributos e otimizador, um novo recorte cronológico: <b>01/01/2026 a 30/06/2026</b>, pelo menos dez votos, nota válida, mesma deduplicação. O primeiro semestre é um período completo com mais tempo para acumular avaliações que os lançamentos recentes. Havia 597 IDs nessa janela; 395 atenderam à elegibilidade. Nenhum deles aparece em treino, validação ou teste anteriores.</p><div class="table"><table><tr><th>Modelo já congelado</th><th>MAE no mesmo teste 2026</th><th>RMSE</th></tr><tr><td>Original: AdamW constante, 43 entradas</td><td>0,7256</td><td>0,9057</td></tr><tr><td>Tratado: AdamW warmup + cosseno, 45 entradas</td><td>0,7265</td><td>0,9064</td></tr><tr><td>Mediana do treino</td><td>0,8578</td><td>1,0614</td></tr></table></div><p><b>A melhora não se confirmou nesse novo teste.</b> A diferença é aproximadamente 0,001 ponto a favor do modelo antigo, pequena demais para uma conclusão forte. Ambos superam a mediana, mas a duração não demonstrou vantagem nos 395 filmes de 2026. Esse teste usa uma única semente predefinida, 17; não apresentamos desvio entre sementes de teste.</p><p>A seleção não foi alterada em resposta ao resultado. Também não trocamos o corte por outro semestre nem calibramos a saída usando essas notas. <a href="../../../../04_resultados/rodada_tratada/teste_2026.json">Resultado</a>, <a href="../../../../04_resultados/rodada_tratada/predicoes_2026.csv">predições por filme</a> e <a href="../../../../03_codigo/avaliar_2026.py">código da avaliação</a> registram o adendo. O teste antigo de 2023–2025 continua preservado sem reavaliação.</p><p>Inspecionando apenas as predições já salvas, a média das notas passou de 6,529 na validação para 6,761 em 2026. O modelo tratado subestima as notas em média 0,340 ponto em 2026, contra 0,054 na validação. Há sinais de mudança de distribuição; isso é uma hipótese para investigar no futuro, não uma causa demonstrada nem justificativa para ajustar usando esse teste. Veja <a href="../../../../04_resultados/rodada_tratada/diagnostico_2026.json">diagnóstico descritivo</a>.</p><p><b>Podemos defender:</b> a duração reduziu o erro na validação em três sementes, e a direção reapareceu numa janela histórica. <b>Não podemos afirmar que melhorou a generalização para 2026.</b> A validação foi usada repetidamente para escolher e pode ser otimista. Os resultados negativos fazem parte da conclusão, junto com a reprodução e o protocolo completo.</p><p>A duração final pode não estar disponível antes da estreia. A nova receita pressupõe <b>duração anunciada conhecida naquele momento</b>; se faltar, aceita imputação com indicador. Os CSVs não comprovam essa disponibilidade histórica. O teste novo é outro recorte da mesma coleta por popularidade, não uma nova coleta com snapshots datados. Também não demonstramos que orçamento/elenco sejam inúteis ou que log1p isoladamente cause a melhora.</p><p>Encerramos a busca nesta rodada, sem retunar após ver 2026. A prioridade futura é obter snapshots datados e entender a mudança entre anos. Não prometemos MAE 0,4 ou 0,3 sem evidência.</p>
+<details><summary>Por que não usar bilheteria ou popularidade para baixar mais?</summary><p>Porque o problema é prever antes da estreia. Bilheteria, votos atuais e popularidade atual incorporam acontecimentos posteriores e poderiam revelar parte da resposta. Um erro artificialmente menor nessa formulação não representa previsão válida. Mudar para previsão após a estreia exigiria outra pergunta e snapshots com datas.</p></details>
+<details><summary>Por que não escolher orçamento se a média foi ligeiramente menor?</summary><p>A diferença foi cerca de 0,001 ponto e mudou de sinal entre sementes. Mantivemos duração como representação mais simples dentro da dispersão; não afirmamos que orçamento é pior em expectativa. A tabela mostra ambas as médias, sem esconder o melhor número nominal.</p></details>
+<details><summary>Qual é a fala principal?</summary><p>“Menor MAE é melhor. Duração tratada e nova otimização reduziram a validação de 0,5620 para 0,5293, mas o ganho não apareceu no teste reservado de 2026: 0,7256 original e 0,7265 tratado. Documentamos essa limitação sem continuar ajustando pelo teste. Isso mostra por que precisamos separar seleção e avaliação.”</p></details></section>
+<section id="reproduzir"><h2>6. Arquivos, reprodução e verificações</h2><p>Execute a partir de <code>ic/desafio_3/desafio3/</code>. A nova preparação e todos os resultados ficam em <code>melhoria_dados/</code>. O código de treino original permaneceu idêntico, conservando a reprodução da primeira entrega.</p><pre><code>python treino.py --out melhoria_dados/protocolo_final   --replay melhoria_dados/protocolo_final/logs/confirm_adamw_warmup_cosine_s17/config.json   --run-id minha_replica_tratada
+python melhorar_dados.py --gather
+python verificar_melhoria.py
+python relatorio_melhoria.py</code></pre><p>O primeiro comando está quebrado em linhas para leitura: no PowerShell, use uma linha só ou crase de continuação. O comando completo correto aparece na coluna <code>command</code> do CSV. IDs novos preservam logs anteriores. Para executar a preparação e a campanha completa, <code>python melhorar_dados.py</code>; ele retoma somente execuções compatíveis já concluídas.</p><p>Verificações incluem: mediana, escala e vocabulários recalculados só no treino; igualdade da representação base com a original; nenhum ID de teste nos tensors novos; invariância dos atributos a alterar nota, votos, receita e popularidade; partições temporais; taxas e razões de atualização; protocolo obrigatório; reprodução exata de uma execução final. Registros: <a href="../../../validacoes/anteriores/rodada_tratada/validacao_pipeline.json">validação do pipeline</a> e <a href="../../../../04_resultados/rodada_tratada/reproducao.json">reprodução</a>.</p>
+<details><summary>Lista de todas as execuções novas (75)</summary><div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>execução</th>
+      <th>phase</th>
+      <th>optimizer</th>
+      <th>lr</th>
+      <th>schedule</th>
+      <th>seed</th>
+      <th>steps</th>
+      <th>val_mae</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/baseline_s17/config.json">baseline_s17</a></td>
+      <td>baseline</td>
+      <td>adam</td>
+      <td>0.001</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.527985</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/baseline_s29/config.json">baseline_s29</a></td>
+      <td>baseline</td>
+      <td>adam</td>
+      <td>0.001</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.549056</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/baseline_s43/config.json">baseline_s43</a></td>
+      <td>baseline</td>
+      <td>adam</td>
+      <td>0.001</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.536956</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p0001/config.json">lr_adamw_0p0001</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.0001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.66201</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p00031622777/config.json">lr_adamw_0p00031622777</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.000316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.580696</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p001/config.json">lr_adamw_0p001</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.550325</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p0031622777/config.json">lr_adamw_0p0031622777</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.530754</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p01/config.json">lr_adamw_0p01</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.526383</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adamw_0p031622777/config.json">lr_adamw_0p031622777</a></td>
+      <td>lr</td>
+      <td>adamw</td>
+      <td>0.0316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.529348</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adam_0p0001/config.json">lr_adam_0p0001</a></td>
+      <td>lr</td>
+      <td>adam</td>
+      <td>0.0001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.694355</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adam_0p00031622777/config.json">lr_adam_0p00031622777</a></td>
+      <td>lr</td>
+      <td>adam</td>
+      <td>0.000316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.596108</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adam_0p001/config.json">lr_adam_0p001</a></td>
+      <td>lr</td>
+      <td>adam</td>
+      <td>0.001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.557186</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adam_0p0031622777/config.json">lr_adam_0p0031622777</a></td>
+      <td>lr</td>
+      <td>adam</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.545272</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_adam_0p01/config.json">lr_adam_0p01</a></td>
+      <td>lr</td>
+      <td>adam</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.548185</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_sgd_0p001/config.json">lr_sgd_0p001</a></td>
+      <td>lr</td>
+      <td>sgd</td>
+      <td>0.001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.657216</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_sgd_0p0031622777/config.json">lr_sgd_0p0031622777</a></td>
+      <td>lr</td>
+      <td>sgd</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.590193</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_sgd_0p01/config.json">lr_sgd_0p01</a></td>
+      <td>lr</td>
+      <td>sgd</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.551354</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_sgd_0p031622777/config.json">lr_sgd_0p031622777</a></td>
+      <td>lr</td>
+      <td>sgd</td>
+      <td>0.0316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.547675</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_sgd_0p1/config.json">lr_sgd_0p1</a></td>
+      <td>lr</td>
+      <td>sgd</td>
+      <td>0.1</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.550528</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_nesterov_0p001/config.json">lr_nesterov_0p001</a></td>
+      <td>lr</td>
+      <td>nesterov</td>
+      <td>0.001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.657123</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_nesterov_0p0031622777/config.json">lr_nesterov_0p0031622777</a></td>
+      <td>lr</td>
+      <td>nesterov</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.590061</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_nesterov_0p01/config.json">lr_nesterov_0p01</a></td>
+      <td>lr</td>
+      <td>nesterov</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.551233</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_nesterov_0p031622777/config.json">lr_nesterov_0p031622777</a></td>
+      <td>lr</td>
+      <td>nesterov</td>
+      <td>0.0316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.543573</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_nesterov_0p1/config.json">lr_nesterov_0p1</a></td>
+      <td>lr</td>
+      <td>nesterov</td>
+      <td>0.1</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.547351</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_muon_0p001/config.json">lr_muon_0p001</a></td>
+      <td>lr</td>
+      <td>muon</td>
+      <td>0.001</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.553054</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_muon_0p0031622777/config.json">lr_muon_0p0031622777</a></td>
+      <td>lr</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.529382</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_muon_0p01/config.json">lr_muon_0p01</a></td>
+      <td>lr</td>
+      <td>muon</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.532368</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_muon_0p031622777/config.json">lr_muon_0p031622777</a></td>
+      <td>lr</td>
+      <td>muon</td>
+      <td>0.0316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.538726</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/lr_muon_0p1/config.json">lr_muon_0p1</a></td>
+      <td>lr</td>
+      <td>muon</td>
+      <td>0.1</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.5332</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_adamw_constant/config.json">agenda_adamw_constant</a></td>
+      <td>schedule</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.542251</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_adamw_cosine/config.json">agenda_adamw_cosine</a></td>
+      <td>schedule</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.534476</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_adamw_warmup_cosine/config.json">agenda_adamw_warmup_cosine</a></td>
+      <td>schedule</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.526383</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_adamw_step/config.json">agenda_adamw_step</a></td>
+      <td>schedule</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>step</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.531881</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_muon_constant/config.json">agenda_muon_constant</a></td>
+      <td>schedule</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.530373</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_muon_cosine/config.json">agenda_muon_cosine</a></td>
+      <td>schedule</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.536541</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_muon_warmup_cosine/config.json">agenda_muon_warmup_cosine</a></td>
+      <td>schedule</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.529382</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/agenda_muon_step/config.json">agenda_muon_step</a></td>
+      <td>schedule</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>step</td>
+      <td>17</td>
+      <td>800</td>
+      <td>0.536038</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_adamw_warmup_cosine_s17/config.json">confirm_adamw_warmup_cosine_s17</a></td>
+      <td>confirm</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.530859</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_adamw_warmup_cosine_s29/config.json">confirm_adamw_warmup_cosine_s29</a></td>
+      <td>confirm</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.5309</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_adamw_warmup_cosine_s43/config.json">confirm_adamw_warmup_cosine_s43</a></td>
+      <td>confirm</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.526114</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_warmup_cosine_s17/config.json">confirm_muon_warmup_cosine_s17</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.531608</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_warmup_cosine_s29/config.json">confirm_muon_warmup_cosine_s29</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.532306</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_warmup_cosine_s43/config.json">confirm_muon_warmup_cosine_s43</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>warmup_cosine</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.530821</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_constant_s17/config.json">confirm_muon_constant_s17</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.536449</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_constant_s29/config.json">confirm_muon_constant_s29</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.532841</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/confirm_muon_constant_s43/config.json">confirm_muon_constant_s43</a></td>
+      <td>confirm</td>
+      <td>muon</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.536544</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/diagnostico_adam_lr1_s17/config.json">diagnostico_adam_lr1_s17</a></td>
+      <td>diagnostic</td>
+      <td>adam</td>
+      <td>1</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.744817</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/protocolo_final/logs/replica_tratada_s17/config.json">replica_tratada_s17</a></td>
+      <td>reproduction</td>
+      <td>adamw</td>
+      <td>0.01</td>
+      <td>warmup_cosine</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.530859</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/base/logs/base_s17/config.json">base_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.548505</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/base/logs/base_s29/config.json">base_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.568988</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/base/logs/base_s43/config.json">base_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.568503</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/diretores/logs/diretores_s17/config.json">diretores_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.529509</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/diretores/logs/diretores_s29/config.json">diretores_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.5345</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/diretores/logs/diretores_s43/config.json">diretores_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.536051</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/duracao/logs/duracao_s17/config.json">duracao_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.530926</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/duracao/logs/duracao_s29/config.json">duracao_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.532006</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/duracao/logs/duracao_s43/config.json">duracao_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.533557</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/elenco/logs/elenco_s17/config.json">elenco_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.524087</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/elenco/logs/elenco_s29/config.json">elenco_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.545215</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/elenco/logs/elenco_s43/config.json">elenco_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.530557</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/estudios/logs/estudios_s17/config.json">estudios_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.543721</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/estudios/logs/estudios_s29/config.json">estudios_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.539956</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/estudios/logs/estudios_s43/config.json">estudios_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.543263</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_base/logs/janela_base_s17/config.json">janela_base_s17</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.619262</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_base/logs/janela_base_s29/config.json">janela_base_s29</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.599229</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_base/logs/janela_base_s43/config.json">janela_base_s43</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.629511</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_tratada/logs/janela_tratada_s17/config.json">janela_tratada_s17</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.562055</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_tratada/logs/janela_tratada_s29/config.json">janela_tratada_s29</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.575198</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/janela_tratada/logs/janela_tratada_s43/config.json">janela_tratada_s43</a></td>
+      <td>temporal_check</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.594927</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/producao/logs/producao_s17/config.json">producao_s17</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.530339</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/producao/logs/producao_s29/config.json">producao_s29</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.533494</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/producao/logs/producao_s43/config.json">producao_s43</a></td>
+      <td>features</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.529723</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/votos50_treino/logs/votos50_treino_s17/config.json">votos50_treino_s17</a></td>
+      <td>vote_sensitivity</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>17</td>
+      <td>2400</td>
+      <td>0.54194</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/votos50_treino/logs/votos50_treino_s29/config.json">votos50_treino_s29</a></td>
+      <td>vote_sensitivity</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>29</td>
+      <td>2400</td>
+      <td>0.529309</td>
+      <td>complete</td>
+    </tr>
+    <tr>
+      <td><a href="../../../../04_resultados/rodada_tratada/variantes/votos50_treino/logs/votos50_treino_s43/config.json">votos50_treino_s43</a></td>
+      <td>vote_sensitivity</td>
+      <td>adamw</td>
+      <td>0.00316228</td>
+      <td>constant</td>
+      <td>43</td>
+      <td>2400</td>
+      <td>0.542024</td>
+      <td>complete</td>
+    </tr>
+  </tbody>
+</table></div><p>Cada link abre a configuração correspondente, com hipótese, versões e hashes; <code>curvas.csv</code>, <code>resultado.json</code> e checkpoint ficam na mesma pasta.</p></details>
+<p>A entrega original e seu ZIP foram preservados. Este complemento tem painel, slide, apresentação e logs próprios, com a limitação do teste claramente marcada. O commit no repositório do grupo continua pendente; prazo do enunciado: 14/10/2026 às 12h.</p></section>
+<footer><h2>Fontes e vínculo com as dicas</h2><p>As regras seguem o <a href="../../../../../tmdb/dicas_tratamento_dados.md">guia local de tratamento</a>, seções 3–6: zeros por campo, vocabulário do treino, ablação, cobertura e avaliação temporal. Os princípios de ajustar transformações só no treino e não usar o teste para decisões foram conferidos na <a href="https://scikit-learn.org/stable/common_pitfalls.html#data-leakage">documentação de vazamento do scikit-learn</a>. A fórmula de escala segue <a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html">StandardScaler</a>, implementada aqui diretamente com NumPy; o logaritmo é <a href="https://numpy.org/doc/stable/reference/generated/numpy.log1p.html">numpy.log1p</a>. Código e dados locais fornecem os resultados numéricos, não essas referências.</p><p>Para a teoria de MLP, perda, otimizadores, agendas e leitura de sinais, veja o <a href="../rodada_inicial/guia_desafio3.html">guia inicial com páginas das aulas</a>. Esta extensão explica as novas decisões sem reescrever a história dos experimentos anteriores.</p></footer>
+</main></body></html>

@@ -1,0 +1,11 @@
+{
+  "archive": "entrega_desafio3.zip",
+  "files": 704,
+  "bytes": 23875348,
+  "sha256": "b09c36705ec96a1c84b0e4b267994533fd4e6de7b8dc37f52499d026104de889",
+  "zip_crc_passed": true,
+  "entrypoint": "ic/desafio_3/README.md",
+  "current_guide": "ic/desafio_3/guia_desafio3.html",
+  "current_presentation": "ic/desafio_3/apresentacao_desafio3.html",
+  "notes": "Pacote atual; ZIPs históricos e ferramentas locais de revisão não são duplicados."
+}

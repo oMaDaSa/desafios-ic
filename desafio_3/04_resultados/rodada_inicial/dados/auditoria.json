@@ -1,0 +1,558 @@
+{
+  "raw_rows": 107000,
+  "unique_ids": 102331,
+  "raw_columns": [
+    "id",
+    "imdb_id",
+    "title",
+    "original_title",
+    "release_date",
+    "popularity",
+    "vote_average",
+    "vote_count",
+    "genre_ids",
+    "original_language",
+    "budget",
+    "revenue",
+    "runtime",
+    "production_companies",
+    "director",
+    "cast"
+  ],
+  "raw_missing": {
+    "id": 0,
+    "imdb_id": 11232,
+    "title": 0,
+    "original_title": 0,
+    "release_date": 0,
+    "popularity": 0,
+    "vote_average": 0,
+    "vote_count": 0,
+    "genre_ids": 0,
+    "original_language": 0,
+    "budget": 0,
+    "revenue": 0,
+    "runtime": 0,
+    "production_companies": 20061,
+    "director": 1450,
+    "cast": 7820,
+    "source": 0,
+    "source_row": 0
+  },
+  "raw_zero": {
+    "vote_count": 19044,
+    "budget": 93332,
+    "runtime": 11117,
+    "revenue": 93207
+  },
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "files": [
+    {
+      "file": "tmdb_movies_1920.csv",
+      "sha256": "72a4319242993d8d226d271372e3672b14022cc0bc255d42bd9d864e36640096"
+    },
+    {
+      "file": "tmdb_movies_1921.csv",
+      "sha256": "2c94b5616d915d96d437159a50894d75392784d6e4f98bb920499f6eb1dca7a9"
+    },
+    {
+      "file": "tmdb_movies_1922.csv",
+      "sha256": "e040f1698408405d785f2d103c2c2fbccb5873ed80b857256d6c943486c53d9a"
+    },
+    {
+      "file": "tmdb_movies_1923.csv",
+      "sha256": "59d8a82aae80c58fdaee7f9c909f47b94ba6d753f728f4275f7b09489e256bc9"
+    },
+    {
+      "file": "tmdb_movies_1924.csv",
+      "sha256": "6ade061142d4f45afcb3170485b5e368619101ec1fe1fffacb5429ab047f6d8c"
+    },
+    {
+      "file": "tmdb_movies_1925.csv",
+      "sha256": "a42234c8209a3b8573f90705ecda798bea8e0b4646008eeb344a61c22d772bce"
+    },
+    {
+      "file": "tmdb_movies_1926.csv",
+      "sha256": "c45220c61babe3c2500a8b45cfddca7cd9d3eb3831df961a6b54cae55febc27e"
+    },
+    {
+      "file": "tmdb_movies_1927.csv",
+      "sha256": "c4802a68810580daf31e8a8fc1da476615b99ecb36459e02003816694c1da4b1"
+    },
+    {
+      "file": "tmdb_movies_1928.csv",
+      "sha256": "4c39ddb7091b5bc2b5d2189f5ee3e2a82655a4a39645daea7303ddc7f0bd6562"
+    },
+    {
+      "file": "tmdb_movies_1929.csv",
+      "sha256": "b4e500b48422a970cd7908851cabaa1c72440852cb0f82835ecebe65caaa93b9"
+    },
+    {
+      "file": "tmdb_movies_1930.csv",
+      "sha256": "246646498bf6ce153fd2094172424bd41d89d02902523e365eb25f9d7cee8967"
+    },
+    {
+      "file": "tmdb_movies_1931.csv",
+      "sha256": "e077f22b2eb9816e757db45dd01e386c067a0773d1d5917144afe14a200ee39e"
+    },
+    {
+      "file": "tmdb_movies_1932.csv",
+      "sha256": "2a23bb13fa3ab5533f0cd2ba1be0a663a36fd1cc604053dcc5b5dbb1100d99bb"
+    },
+    {
+      "file": "tmdb_movies_1933.csv",
+      "sha256": "d566d03bedaa953c69d95147c82bbce9d58a8f930e5b2b6b57fba084f040ae84"
+    },
+    {
+      "file": "tmdb_movies_1934.csv",
+      "sha256": "04bbb54a6ccf86d4accb1dccf712c0e8d33c336d16cea9e366d4408c56e646e1"
+    },
+    {
+      "file": "tmdb_movies_1935.csv",
+      "sha256": "f56fd0e58d3a9a31eb74dd865e07269aad03f1fbe4a77db6c6752c1dfb3ba880"
+    },
+    {
+      "file": "tmdb_movies_1936.csv",
+      "sha256": "36e764e19efb9b5ef37124c2c474b8174a248ee608b62b9b952cfc76fcdd1409"
+    },
+    {
+      "file": "tmdb_movies_1937.csv",
+      "sha256": "c7810c5f997149bd092637645c34797c4cf8f07c57ac68070cb6d0012c8a50be"
+    },
+    {
+      "file": "tmdb_movies_1938.csv",
+      "sha256": "1725ac000bfdfe389d36d8350cdaf61de6bcf216c976c7a384d0a190a97dac52"
+    },
+    {
+      "file": "tmdb_movies_1939.csv",
+      "sha256": "134343e93f82693ec7091ce0dc7475288229c0a7e0e55a67f7f11edcd77b4fa3"
+    },
+    {
+      "file": "tmdb_movies_1940.csv",
+      "sha256": "e51791ea0fb9a8bb3553929f281cb388eb9e8925d0c908ee2bc3126b41c6ac1e"
+    },
+    {
+      "file": "tmdb_movies_1941.csv",
+      "sha256": "99afa4d1ee82a1b92239c7607ed2aad0c503e61e4c83d679313597aa9e5215e2"
+    },
+    {
+      "file": "tmdb_movies_1942.csv",
+      "sha256": "43d7d4ff5d9a6bbe1b5fa20674091fd5e5c6a802ddb219c67e0441461b3835be"
+    },
+    {
+      "file": "tmdb_movies_1943.csv",
+      "sha256": "fa77325a2819c785468b9ea20ba91247c66a049154b7d7fd6720e456a0d6857a"
+    },
+    {
+      "file": "tmdb_movies_1944.csv",
+      "sha256": "060168ad6bcd1fd758ae145b30f494c30b7628a6a2b60ce6a638da0dcd3fff7e"
+    },
+    {
+      "file": "tmdb_movies_1945.csv",
+      "sha256": "73ec3a83a5292185deefe2e67779ea9d92493320c53f97c01ced629ba59d932f"
+    },
+    {
+      "file": "tmdb_movies_1946.csv",
+      "sha256": "812c51bdf9299600b9d53ef903b094b144528a56aee8c68767735e16de009b02"
+    },
+    {
+      "file": "tmdb_movies_1947.csv",
+      "sha256": "46d2410d5295896ec6ad27d9551a5b82a7d87a0e0caa230b6ba36e551f353fda"
+    },
+    {
+      "file": "tmdb_movies_1948.csv",
+      "sha256": "839ff987ad799e232d342d7f0820191b1e9b41f19cb969cced025ddab1cc4974"
+    },
+    {
+      "file": "tmdb_movies_1949.csv",
+      "sha256": "bbf97fb16fbaba6910f2b7b0ee63683374350ec178ee01b225273bff1969aefe"
+    },
+    {
+      "file": "tmdb_movies_1950.csv",
+      "sha256": "49f3236944f9b3cd6427fff90b0ea0b1930f9894c2e491811241bdcd72031260"
+    },
+    {
+      "file": "tmdb_movies_1951.csv",
+      "sha256": "2ce6cad0dd312436719580736795a0bf521ac4a79b06c6de2fd564e49e048860"
+    },
+    {
+      "file": "tmdb_movies_1952.csv",
+      "sha256": "b1106ac9363d10b02df1149b7eb3134d2190fb27873a836b34caba70b4840266"
+    },
+    {
+      "file": "tmdb_movies_1953.csv",
+      "sha256": "2e4f1ddff25711d0c819fbd13c24b8a1ef3a77c03e6f6e34737753547fdb72cd"
+    },
+    {
+      "file": "tmdb_movies_1954.csv",
+      "sha256": "6d84b91647e62df97cbbf221ee6d1c213fbc8ee0213f71b20907154fd2b47f71"
+    },
+    {
+      "file": "tmdb_movies_1955.csv",
+      "sha256": "c2722884296079dbeea7e61e27af710327414345ea9c721cb23791c5c15bf00f"
+    },
+    {
+      "file": "tmdb_movies_1956.csv",
+      "sha256": "c7d1715f097377c5685550d42fae7f0cb7da68fb17a7025b0d524b001b4b48db"
+    },
+    {
+      "file": "tmdb_movies_1957.csv",
+      "sha256": "65cfda96832fd1aa66b5e5ccaa0817758eb3956ab4ae5f26190a6a91196822b3"
+    },
+    {
+      "file": "tmdb_movies_1958.csv",
+      "sha256": "28e0abe509d267ed72bac5fd54b36acbea906470ac71f9f686e9a8e18ef8b1cf"
+    },
+    {
+      "file": "tmdb_movies_1959.csv",
+      "sha256": "c52f661302021acb1ff5e4d22608201614455b3dd0514beb15028b5c5c17c750"
+    },
+    {
+      "file": "tmdb_movies_1960.csv",
+      "sha256": "3ff4f2d7f6d0c2f395ef52fdf7c4362b05273e6def4038142b0cb04b4dc187bf"
+    },
+    {
+      "file": "tmdb_movies_1961.csv",
+      "sha256": "9ad2c53e96ea46f75aa31452727c94cb1ee2a0f51c9e036255d9bb5823604c72"
+    },
+    {
+      "file": "tmdb_movies_1962.csv",
+      "sha256": "0a39872270c733655b9c72f787240cc601bebb2950810827a360f46397543330"
+    },
+    {
+      "file": "tmdb_movies_1963.csv",
+      "sha256": "9abb8e4c33085edaad01c2921cf454a859c4a7217b40e7846b88115905696990"
+    },
+    {
+      "file": "tmdb_movies_1964.csv",
+      "sha256": "c867bddf065c22ea0646bc3ccb31c867ff00ca6d61f94fa73b51c26dc64edce6"
+    },
+    {
+      "file": "tmdb_movies_1965.csv",
+      "sha256": "14fcba24e297c45bc68c561cc7936fb2edcf98ee1b38ef2b4b0f34b60a1f3e8c"
+    },
+    {
+      "file": "tmdb_movies_1966.csv",
+      "sha256": "197b66d28429a35cb477d3bb4f8f6fecfb694c4af0ff576c5e548dd4af493519"
+    },
+    {
+      "file": "tmdb_movies_1967.csv",
+      "sha256": "c69e4b7b7d21cc54ad955c48b6f8d2887e10a53cb4345ed8172618d6e99d90dc"
+    },
+    {
+      "file": "tmdb_movies_1968.csv",
+      "sha256": "2596c4130eeec772e34e7a20c16a8da15f8c716814004e1bc86a905c6cec5a65"
+    },
+    {
+      "file": "tmdb_movies_1969.csv",
+      "sha256": "e12023a53d3f176698eeed0d56ed174b372e35aa288fec1362d69d271424687d"
+    },
+    {
+      "file": "tmdb_movies_1970.csv",
+      "sha256": "1bbfbb6115d98b0890bd56be277bab5794e9bc8f5a59e1a30374005bc1febe43"
+    },
+    {
+      "file": "tmdb_movies_1971.csv",
+      "sha256": "b7a20dd0b617316b8203a238ef12a45c637e17d30cd25789b6b17b453a1194de"
+    },
+    {
+      "file": "tmdb_movies_1972.csv",
+      "sha256": "ed5367c39d8c2baae37ec3c35fa739cd54bd6ef00fb74d1b73775ab95d7eb29c"
+    },
+    {
+      "file": "tmdb_movies_1973.csv",
+      "sha256": "251e7082f7b0cdcb697cfb344369813fbc531a4dc4a1e03949bd4210a3e14266"
+    },
+    {
+      "file": "tmdb_movies_1974.csv",
+      "sha256": "c37521da7e7d71c97556c86235480cd56ba88c1cddd2f9cb26ca468813ccc3f5"
+    },
+    {
+      "file": "tmdb_movies_1975.csv",
+      "sha256": "9a770a426730b28efcb9d942846cb74f66bb65d6493e451173ca7847a044f968"
+    },
+    {
+      "file": "tmdb_movies_1976.csv",
+      "sha256": "0c3c0dfd0dd47c18f4bb19348136a0eaa6c76f8eeae187d98298fe1b1ac8cffe"
+    },
+    {
+      "file": "tmdb_movies_1977.csv",
+      "sha256": "c76a853cd1248e5d53faa216f6a878e642e038c5dcdd0070a010cdc8341782f3"
+    },
+    {
+      "file": "tmdb_movies_1978.csv",
+      "sha256": "50bdc8bb7322d3612fedd8d88b6fb02a287b7787ffc052af4bf6c4e486bf0ad1"
+    },
+    {
+      "file": "tmdb_movies_1979.csv",
+      "sha256": "f1a54a993dfbebaf398cc22037439fa9ae9f05a45d9f1797ec88a1001259e711"
+    },
+    {
+      "file": "tmdb_movies_1980.csv",
+      "sha256": "2960ba72a7999ecfb55c7509fb88ed938f3410c178eed240336809f32757fa4c"
+    },
+    {
+      "file": "tmdb_movies_1981.csv",
+      "sha256": "64b25d8326cd0aaee215b8b066a3766d49fcbfcdedb5cc46fd3b39be5606aae6"
+    },
+    {
+      "file": "tmdb_movies_1982.csv",
+      "sha256": "86e22f39d3c2dd73f88da3b9de11d84f369f6375d5d80e5ea23f4d514199594a"
+    },
+    {
+      "file": "tmdb_movies_1983.csv",
+      "sha256": "a5322b01df64ebcea1d43da5ef26572e33963449e50726c855d09e8b388d7200"
+    },
+    {
+      "file": "tmdb_movies_1984.csv",
+      "sha256": "ef29a96dc3ea8ca6dd64593ca2d633da848685c27e5ec5085e87b8b53504e4fc"
+    },
+    {
+      "file": "tmdb_movies_1985.csv",
+      "sha256": "7455255b03f895094cc890b110048f6343303d1289a051d57b200b1eb9374912"
+    },
+    {
+      "file": "tmdb_movies_1986.csv",
+      "sha256": "d7443bf2f84f2502507b0454a5d86346da0a63d2cede620b60bfc912b21af367"
+    },
+    {
+      "file": "tmdb_movies_1987.csv",
+      "sha256": "ad8065d3902b6c6b366bd5d0b21baf4645839c2d76e677ed486d60ab5dc85ee2"
+    },
+    {
+      "file": "tmdb_movies_1988.csv",
+      "sha256": "760980cb9e4044497c6f29bcf0d008484b6ce907ee9039deaca9629dd17579d7"
+    },
+    {
+      "file": "tmdb_movies_1989.csv",
+      "sha256": "2eac80db5b96d18a708c18922e073d178994039acc443a29085a80451a5774cf"
+    },
+    {
+      "file": "tmdb_movies_1990.csv",
+      "sha256": "df063f39787456098926450618464b7974b4c42fd31c1ad24664a264db95bd38"
+    },
+    {
+      "file": "tmdb_movies_1991.csv",
+      "sha256": "1cf1d8111c0c31cf42452727309f2f80b6a94c5884ff1eec6183811e4b5a88d1"
+    },
+    {
+      "file": "tmdb_movies_1992.csv",
+      "sha256": "d67bd2809d4cd48b42241b209bbfc32061c7b7228ee5ed641ea0f83da1fd90e6"
+    },
+    {
+      "file": "tmdb_movies_1993.csv",
+      "sha256": "8bc205ad3c790761315095cc908bbf9fd1e2abb5cd00b227a964b15fa7a0851a"
+    },
+    {
+      "file": "tmdb_movies_1994.csv",
+      "sha256": "72e21ed54654145ee9bfffbec57caac95f026a3afd7cb615e1be399f308f4f26"
+    },
+    {
+      "file": "tmdb_movies_1995.csv",
+      "sha256": "cd9044aeb0207ff295a33429d634715f9e7d183b3382b2131ccb9d8649e18023"
+    },
+    {
+      "file": "tmdb_movies_1996.csv",
+      "sha256": "a1d6f14a691bdbaabdc6f2cde5c2bd49358f0366e97e6f49f60d21ceafaea0ad"
+    },
+    {
+      "file": "tmdb_movies_1997.csv",
+      "sha256": "849af44b2b8e397750d7f00b2e263fe90ab720d9a505a6a3a54b05e041ba3e6f"
+    },
+    {
+      "file": "tmdb_movies_1998.csv",
+      "sha256": "9629ab7a301d17a7f44dfd8553efe90b5836a0970d6daa3aa2830483b68086b6"
+    },
+    {
+      "file": "tmdb_movies_1999.csv",
+      "sha256": "badc1e06727fee84c247576af3d264fd430a5774cbb3c6641610a8c529248ddd"
+    },
+    {
+      "file": "tmdb_movies_2000.csv",
+      "sha256": "d0976a181510a14be22d486fd0bbb272acbeb2aafd2462dd73518615d28644a0"
+    },
+    {
+      "file": "tmdb_movies_2001.csv",
+      "sha256": "7c3776ab5a96bde53c28f5a62c266a951e6f241b6da5f5714d786825a72c8b4b"
+    },
+    {
+      "file": "tmdb_movies_2002.csv",
+      "sha256": "df95ff58d4dc8fd1dec73ec945c48e0aed823fac2cdb5d04b3bb8a1211d74969"
+    },
+    {
+      "file": "tmdb_movies_2003.csv",
+      "sha256": "348a9a2907a3d14c57ea1c2103213fa1801e2dae552905defc20dcfc76d87042"
+    },
+    {
+      "file": "tmdb_movies_2004.csv",
+      "sha256": "e7de59a9d2c3dd63de0ba4aa601262830baabf5d81a1ca6026fffbc0e453533f"
+    },
+    {
+      "file": "tmdb_movies_2005.csv",
+      "sha256": "bd83730906b00d7a710fe243fda1954506e67b3aab25393b385e6cdbca736a9e"
+    },
+    {
+      "file": "tmdb_movies_2006.csv",
+      "sha256": "f5328adb27fe15c67ed9d808f20a1f38d06a6829a9e3edc215e46ca096147b8c"
+    },
+    {
+      "file": "tmdb_movies_2007.csv",
+      "sha256": "4daf1793a68b6f737129af373cab793d093eddd3ca78ac37bc78412b76214118"
+    },
+    {
+      "file": "tmdb_movies_2008.csv",
+      "sha256": "cac3712d46298401fe55254944efac30f80f1127f190c8d9006b1edb902c334e"
+    },
+    {
+      "file": "tmdb_movies_2009.csv",
+      "sha256": "408dcc423c1386656c3f370c7cf2a58399a30867e3c98156ac7944d9bb5c1442"
+    },
+    {
+      "file": "tmdb_movies_2010.csv",
+      "sha256": "861b6f9af5d241ad259968f58da0e849cc818b7ea385b4729d5158bfa5c15168"
+    },
+    {
+      "file": "tmdb_movies_2011.csv",
+      "sha256": "2120053194c993eb5e57d6531c4c12606986f15ceded6ca64cdd5409064153c3"
+    },
+    {
+      "file": "tmdb_movies_2012.csv",
+      "sha256": "d9f52108af1f41c6e4cc0fe0fec3ad391fe82a78cce7e43562149090446ba657"
+    },
+    {
+      "file": "tmdb_movies_2013.csv",
+      "sha256": "87824b6d88daa97fd52672dc2e63e8a61f3ba7b2b1e75b466a32429a4d99d1e8"
+    },
+    {
+      "file": "tmdb_movies_2014.csv",
+      "sha256": "07b83d5b2b24cf46ffcca880c70a148446f7509cb91e5baf93adb51a1082d9f2"
+    },
+    {
+      "file": "tmdb_movies_2015.csv",
+      "sha256": "562a326434ddb1058e636a7992f811e756580aa30f81808aa0b6571ef31f7588"
+    },
+    {
+      "file": "tmdb_movies_2016.csv",
+      "sha256": "2e114730eec9719c48112d0c720b0b209a916ceaad8e747f6949e5f7861e44dd"
+    },
+    {
+      "file": "tmdb_movies_2017.csv",
+      "sha256": "f9944f3d4baef34f21aa294342846b0bfecf84682f7a4f1fc040a68f8632d487"
+    },
+    {
+      "file": "tmdb_movies_2018.csv",
+      "sha256": "ac34966600941e1b39f4b697a349a2d9eb428d0f29f942d56ff406db88f9f621"
+    },
+    {
+      "file": "tmdb_movies_2019.csv",
+      "sha256": "23f69370b5688a77b7c2ca4e64503593199f568d0b0864a4c76b09da0cef4119"
+    },
+    {
+      "file": "tmdb_movies_2020.csv",
+      "sha256": "b85e829380544a508b42a05b84090ca77c6bd5b4d6a697265e8d196a80a912c0"
+    },
+    {
+      "file": "tmdb_movies_2021.csv",
+      "sha256": "3a31f7fb93e5bbf7a43f68b691773e6c97f85bcf5b015dcff9bbd2448bbb320c"
+    },
+    {
+      "file": "tmdb_movies_2022.csv",
+      "sha256": "b3f6b8188a64a6f126bf34b1dac39c529ec31dc80cde7c6485c21ca1dc50a90f"
+    },
+    {
+      "file": "tmdb_movies_2023.csv",
+      "sha256": "34ed6b6da3f990c283c17149889230bf5018caef59421c4852ef6746d8826cc1"
+    },
+    {
+      "file": "tmdb_movies_2024.csv",
+      "sha256": "95edf5b4dabd2472bd0070a05cccb85672efab115a45104e7e4b47f1cc31095f"
+    },
+    {
+      "file": "tmdb_movies_2025.csv",
+      "sha256": "09c7441f6453c34c4a65807edda3a03a538ed661c908850b825f4c0ba29197b7"
+    },
+    {
+      "file": "tmdb_movies_2026.csv",
+      "sha256": "da13907065daaf24e246223bc5a8aadf93aa3bfde84a1ca4078dff860d777575"
+    }
+  ],
+  "created_utc": "2026-10-08T00:11:26.519260+00:00",
+  "dedup_rule": "maior vote_count; empate: nome do CSV ascendente, linha ascendente",
+  "target_disagreement_duplicate_ids": 39,
+  "duplicate_rows_removed": 4669,
+  "filters": [
+    {
+      "rule": "estreia entre 1920-01-01 e 2025-12-31",
+      "removed": 999,
+      "remaining": 101332
+    },
+    {
+      "rule": "pelo menos 10 votos",
+      "removed": 62497,
+      "remaining": 38835
+    },
+    {
+      "rule": "nota observada entre 0 e 10",
+      "removed": 0,
+      "remaining": 38835
+    }
+  ],
+  "splits": {
+    "train": {
+      "n": 35527,
+      "date_min": "1920-01-01",
+      "date_max": "2020-12-30",
+      "unknown_languages": 931,
+      "target": {
+        "count": 35527.0,
+        "mean": 6.18578272862893,
+        "std": 0.9316407458088751,
+        "min": 1.55,
+        "25%": 5.619,
+        "50%": 6.273,
+        "75%": 6.832,
+        "max": 9.5
+      }
+    },
+    "val": {
+      "n": 1274,
+      "date_min": "2021-01-01",
+      "date_max": "2022-12-30",
+      "unknown_languages": 56,
+      "target": {
+        "count": 1274.0,
+        "mean": 6.529364992150707,
+        "std": 0.8018478165330071,
+        "min": 2.8,
+        "25%": 6.03725,
+        "50%": 6.6,
+        "75%": 7.0915,
+        "max": 8.452
+      }
+    },
+    "test": {
+      "n": 2034,
+      "date_min": "2023-01-04",
+      "date_max": "2025-12-31",
+      "unknown_languages": 102
+    }
+  },
+  "eligible": 38835,
+  "coverage_unique": 0.37950376718687395,
+  "n_features": 43,
+  "excluded_inputs": [
+    "vote_average",
+    "vote_count",
+    "revenue",
+    "popularity",
+    "id",
+    "imdb_id",
+    "title",
+    "original_title",
+    "budget",
+    "runtime",
+    "production_companies",
+    "director",
+    "cast"
+  ]
+}

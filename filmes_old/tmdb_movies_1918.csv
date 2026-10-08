@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+736300,tt0241339,The Tempter,A csábító,1918-11-11,4.4889,10.0,1,[18],hu,0,0,0,
+688803,tt0242080,The Fire,A tűz,1918-02-14,3.971,7.0,1,[],hu,0,0,0,
+174899,tt0180886,100% American,100% American,1918-10-04,3.755,7.0,3,[35],en,0,0,14,"Liberty Loan Committee, Famous Players-Lasky Corporation"
+913072,tt0009622,The Scorpion,A skorpió,1918-11-18,3.621,0.0,0,"[18, 80]",hu,0,0,0,Phõnix Film
+426728,tt0441289,Countess Kitchenmaid,Gräfin Küchenfee,1918-01-18,2.8943,9.0,1,[35],de,0,0,64,Messter Film Berlin
+36208,tt0009018,A Dog's Life,A Dog's Life,1918-04-14,4.0215,7.311,374,[35],en,0,0,34,First National Pictures
+1159848,tt0924296,Sezonowa miłość,Sezonowa miłość,1918-11-20,2.9352,0.0,0,[],pl,0,0,0,Sfinks
+1159856,tt0867486,Złote bagno,Złote bagno,1918-02-01,2.6124,0.0,0,[],pl,0,0,0,Sfinks
+174909,tt0009608,Shifting Sands,Shifting Sands,1918-08-01,2.4262,5.8,11,[18],en,0,0,60,
+1596963,tt0009476,Pals First,Pals First,1918-10-14,2.5413,0.0,0,"[18, 10749]",en,0,0,60,Yorke Film Corporation
+644313,tt0009089,Frei Bonifácio,Frei Bonifácio,1918-10-04,2.6968,0.0,0,[18],pt,0,0,26,Invicta Film
+1760433,tt0009746,Unknown Switzerland,Unknown Switzerland,1918-09-22,2.8576,0.0,0,[99],en,0,0,0,Burlingham
+288072,tt0009575,Santa,Santa,1918-07-11,2.473,4.3,6,[18],es,0,0,47,Ediciones Camus
+1760389,tt0996458,Lovely Lucerne,Lovely Lucerne,1918-12-01,2.9681,0.0,0,[99],en,0,0,0,Burlingham
+174888,tt0443253,Die Sühne,Die Sühne,1918-02-07,2.3333,7.0,1,[18],de,0,0,67,
+1753159,tt0009005,Desert Law,Desert Law,1918-09-15,2.3269,0.0,0,"[18, 37]",en,0,0,50,Triangle Film Corporation
+1549576,tt0009853,The Devil,Az ördög,1918-10-05,2.358,0.0,0,[18],hu,0,0,0,Phõnix Film
+716565,tt0193242,L'ira,L'ira,1918-01-01,2.3973,9.0,1,[18],it,0,0,74,
+1573094,tt0009535,Real Folks,Real Folks,1918-02-10,2.1295,0.0,0,"[35, 18]",en,0,0,50,Triangle Film Corporation
+1617179,tt0009711,Tony America,Tony America,1918-10-06,2.3355,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+628096,tt0927130,Mands Vilje,Mands Vilje,1918-01-05,2.2164,0.0,0,[],da,0,0,0,
+1617641,tt0008718,Uneasy Money,Uneasy Money,1918-01-01,1.9396,0.0,0,"[35, 10749]",en,0,0,50,"Perfection Pictures, The Essanay Film Manufacturing Company"
+53422,tt0008907,The Bond,The Bond,1918-09-29,2.1053,5.1,52,[35],en,0,0,9,"Liberty Loan Committee, Charles Chaplin Productions"
+936073,tt0275402,Hick Manhattan,Hick Manhattan,1918-09-01,2.2489,10.0,1,[35],en,0,0,20,Town and Country Films
+680608,tt0008984,Cupid Angling,Cupid Angling,1918-07-18,2.0933,0.0,0,[18],en,0,0,50,douglass national color film company
+1650382,tt0267039,La Tosca,La Tosca,1918-03-25,2.4171,8.0,1,[18],en,0,0,50,Famous Players-Lasky Corporation
+1412356,tt0009481,Pay Day,Pay Day,1918-05-27,2.3398,0.0,0,"[35, 18]",en,0,0,75,Screen Classics Inc.
+76951,tt0009682,Tarzan of the Apes,Tarzan of the Apes,1918-01-27,2.5737,5.25,24,"[28, 12]",en,0,0,60,National Film Corporation of America
+840064,tt0008816,Adam Bede,Adam Bede,1918-04-01,2.1172,6.0,1,[],en,0,0,80,
+633600,tt0442439,Die Ratte,Die Ratte,1918-10-11,2.0355,9.0,1,"[80, 18]",de,0,0,0,
+299801,tt0009600,Shark Monroe,Shark Monroe,1918-06-30,2.0425,6.0,1,"[12, 18, 10749]",en,0,0,60,"William S. Hart Productions, Artcraft Pictures Corporation"
+805900,tt1236341,Verlorene Töchter,Verlorene Töchter,1918-09-04,2.1533,0.0,0,[18],de,0,0,0,
+490757,tt0898372,Der Sonnwendhof,Der Sonnwendhof,1918-11-15,2.0691,0.0,0,[18],de,0,0,0,Leyka-Film GmbH
+1580761,tt0009362,The Mating,The Mating,1918-10-07,1.9203,0.0,0,"[35, 18]",en,0,0,50,Vitagraph Company of America
+767230,tt0009156,Hello Trouble,Hello Trouble,1918-09-25,1.951,6.0,1,[35],en,0,0,10,The L-KO Kompany
+463115,tt0009143,Headin' South,Headin' South,1918-02-25,2.0264,0.0,0,[37],en,0,0,50,"Paramount Pictures, Artcraft Pictures Corporation, Famous Players-Lasky Corporation"
+611023,tt0009213,Hungry Eyes,Hungry Eyes,1918-03-11,1.8569,0.0,0,[37],en,0,0,50,Universal Film Manufacturing Company
+1651439,tt0273712,Kilties Three,Kilties Three,1918-01-01,1.9471,8.0,1,[],en,0,0,0,
+1598208,tt0190144,Wild Primrose,Wild Primrose,1918-08-12,1.909,7.0,1,[18],en,0,0,50,Vitagraph Company of America
+1605093,tt0009378,Miss Ambition,Miss Ambition,1918-11-25,1.9407,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+289059,tt0174661,Frate Sole,Frate Sole,1918-05-27,2.2699,7.0,2,"[36, 18]",en,0,0,59,Tespi Film
+611001,tt0009139,Hands Down,Hands Down,1918-02-11,1.8935,0.0,0,"[18, 37]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+53423,tt0009611,Shoulder Arms,Shoulder Arms,1918-10-20,2.4291,6.843,207,"[35, 10752]",en,0,0,36,Charles Chaplin Productions
+1709613,tt0963325,The Passenger,La passaggera,1918-02-01,2.194,0.0,0,"[18, 10749]",xx,0,0,0,
+53421,tt0007476,Triple Trouble,Triple Trouble,1918-08-11,1.9367,5.0,48,[35],en,0,0,23,
+1145834,tt0965686,La tartaruga,La tartaruga,1918-04-01,1.5768,0.0,0,[],en,0,0,0,
+623586,tt0184382,Daughter Angele,Daughter Angele,1918-08-25,2.2088,10.0,1,[18],en,0,0,50,Triangle Film Corporation
+372118,tt0009651,Station Content,Station Content,1918-06-16,2.3394,1.0,2,"[18, 10749]",en,0,0,50,Triangle Film Corporation
+1586756,tt0009364,The Menace,The Menace,1918-01-21,1.9377,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+629773,tt0133721,Dr. Schotte,Dr. Schotte,1918-08-30,1.8525,9.0,1,[18],de,0,0,0,
+848988,tt2397814,Retten sejrer,Retten sejrer,1918-01-21,1.9218,0.0,0,[],da,0,0,0,
+227712,tt0009405,My Cousin,My Cousin,1918-11-23,1.9447,6.0,3,"[18, 35]",en,0,0,50,
+1622394,tt0354485,Cupid Camouflaged,Cupid Camouflaged,1918-05-31,2.1652,7.0,1,"[18, 35]",en,0,0,40,Australasian Films
+1486876,tt0147862,Ave Maria,Ave Maria,1918-02-01,2.1089,8.0,1,[18],en,0,0,0,Clarendon
+648984,tt7081528,Dr. Lauffen,Dr. Lauffen,1918-01-19,2.0398,0.0,0,[18],hu,0,0,0,
+1581479,tt0009329,Madame Jealousy,Madame Jealousy,1918-02-04,1.8189,0.0,0,[18],en,0,0,50,Famous Players Film Company
+463614,tt0167755,Addio giovinezza!,Addio giovinezza!,1918-02-02,1.9096,7.0,1,[35],it,0,0,78,
+1430869,,De duivel,De duivel,1918-01-04,2.3839,0.0,0,[],xx,0,0,0,Amsterdam Film Cie.
+1159840,tt0924253,Mężczyzna,Mężczyzna,1918-01-30,1.8556,0.0,0,[],pl,0,0,0,Sfinks
+1159822,tt0907718,Carska faworyta,Carska faworyta,1918-09-07,1.8859,0.0,0,[],pl,0,0,0,Sfinks
+757399,tt0134272,£500 Reward,£500 Reward,1918-11-18,1.9149,8.0,1,[],en,0,0,55,
+463614,tt0167755,Addio giovinezza!,Addio giovinezza!,1918-02-02,1.9096,7.0,1,[35],it,0,0,78,
+1598208,tt0190144,Wild Primrose,Wild Primrose,1918-08-12,1.909,7.0,1,[18],en,0,0,50,Vitagraph Company of America
+821352,tt0308523,Lydia,Lydia,1918-04-09,1.8951,9.0,1,[],da,0,0,0,
+611001,tt0009139,Hands Down,Hands Down,1918-02-11,1.8935,0.0,0,"[18, 37]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+1159822,tt0907718,Carska faworyta,Carska faworyta,1918-09-07,1.8859,0.0,0,[],pl,0,0,0,Sfinks
+1593787,tt0009091,Friend Husband,Friend Husband,1918-08-04,1.8762,0.0,0,"[35, 18]",en,0,0,50,Goldwyn Pictures Corporation
+985700,tt0496808,Panopta I,Panopta I,1918-01-16,1.8636,7.0,1,[],da,0,0,0,
+945918,tt0242074,Typhoon,Tájfun,1918-03-11,1.8576,8.0,1,[18],hu,0,0,0,
+611023,tt0009213,Hungry Eyes,Hungry Eyes,1918-03-11,1.8569,0.0,0,[37],en,0,0,50,Universal Film Manufacturing Company
+1598930,tt0009349,The Marionettes,The Marionettes,1918-01-07,1.8558,1.0,1,[35],en,0,0,50,Clara Kimball Young Film Corporation
+1159840,tt0924253,Mężczyzna,Mężczyzna,1918-01-30,1.8556,0.0,0,[],pl,0,0,0,Sfinks
+629773,tt0133721,Dr. Schotte,Dr. Schotte,1918-08-30,1.8525,9.0,1,[18],de,0,0,0,
+282366,tt0339681,Simone,Simone,1918-04-12,1.8403,8.0,1,"[18, 10751]",fr,0,0,51,Pathé Frères
+1159836,tt0899250,Melodie duszy,Melodie duszy,1918-10-29,1.8326,0.0,0,[],pl,0,0,0,Sfinks
+1714483,tt0009258,Kidder & Ko,Kidder & Ko,1918-06-16,1.8324,0.0,0,[35],en,0,0,50,Diando Film Corporation
+628093,tt2403290,Præstens Datter,Præstens Datter,1918-10-23,1.8283,0.0,0,[],da,0,0,0,
+1581479,tt0009329,Madame Jealousy,Madame Jealousy,1918-02-04,1.8189,0.0,0,[18],en,0,0,50,Famous Players Film Company
+302894,tt0009153,Hell Bent,Hell Bent,1918-06-29,1.8136,5.6,14,[37],en,0,0,53,Universal Film Manufacturing Company
+606091,tt0007924,Face Value,Face Value,1918-01-19,1.8047,0.0,0,[18],en,0,0,50,Bluebird Photoplays
+988946,tt0009385,Der Dieb,Der Dieb,1918-01-01,1.8042,0.0,0,[],de,0,0,0,
+1051988,,Maciste the Sleepwalker,Maciste sonnambulo,1918-01-01,1.8006,0.0,0,[],it,0,0,60,
+1576958,tt0009330,Madame Sphinx,Madame Sphinx,1918-06-09,1.7961,0.0,0,[9648],en,0,0,50,Triangle Film Corporation
+80869,tt0417458,Das Baby,Das Baby,1918-12-27,1.7937,6.5,2,"[18, 35]",de,0,0,16,H. K. Breslauer-Film
+1118197,,Pro Domo,Pro Domo,1918-09-21,1.7895,0.0,0,[80],xx,0,0,104,Amsterdam Film Cie.
+1650336,tt0248284,Painless Love,Painless Love,1918-11-23,1.781,9.0,0,[],en,0,0,0,
+1656842,tt0009377,Mirandy Smiles,Mirandy Smiles,1918-12-15,1.7746,0.0,0,"[35, 18]",en,0,0,50,Famous Players-Lasky Corporation
+450095,tt5332442,Mädis Herzenswunsch,Mädis Herzenswunsch,1918-03-31,1.7687,0.0,0,[],en,0,0,32,
+520950,tt0242076,A táncosnő,A táncosnő,1918-11-06,1.7533,7.0,1,[18],hu,0,0,0,
+762187,tt1075053,Šestnáctiletá,Šestnáctiletá,1918-12-06,1.7449,0.0,0,[35],cs,0,0,0,Praga-film
+82476,tt0009701,Tih Minh,Tih Minh,1918-11-30,1.7376,6.6,18,"[12, 80]",fr,0,0,418,Gaumont
+301966,tt0008864,Battling Jane,Battling Jane,1918-09-28,1.7361,0.0,0,"[35, 18]",en,0,0,50,New Art Film Company
+785173,tt0286924,Ringende Seelen,Ringende Seelen,1918-10-18,1.7344,10.0,1,[18],de,0,0,69,
+1609569,tt0009271,Károly bakák,Károly bakák,1918-04-15,1.7298,0.0,0,"[18, 10752]",hu,0,0,0,
+988093,tt0009539,Red Pottage,Red Pottage,1918-06-01,1.7288,0.0,0,[18],en,0,0,50,Ideal Films
+1447547,tt0186260,Just Sylvia,Just Sylvia,1918-11-18,1.7277,8.0,1,"[35, 18]",en,0,0,50,World Film
+648985,tt0008841,Aphrodite,Aphrodite,1918-12-23,1.7209,0.0,0,[18],hu,0,0,88,
+1617205,tt0009004,The Demon,The Demon,1918-07-22,1.7201,0.0,0,[35],en,0,0,50,Metro Pictures Corporation
+402477,tt0132234,In Turmoil,Im Lebenswirbel,1918-01-28,1.7163,6.4,5,[],de,0,0,71,
+1426164,tt0009513,Primitive Woman,Primitive Woman,1918-04-15,1.7129,0.0,0,"[35, 18]",en,0,0,50,American Film Company
+451180,tt4908670,After the Storm,Vihar után,1918-01-06,1.7073,0.0,0,[18],hu,0,0,0,Star
+640125,tt0241042,Vorrei morir,Vorrei morir,1918-01-01,1.7055,7.0,2,[18],hu,0,0,61,
+628091,tt0130969,Prøvens Dag,Prøvens Dag,1918-09-16,1.7049,9.0,1,[],da,0,0,0,
+2964,tt0008100,A Trip to Mars,Himmelskibet,1918-02-22,1.7004,6.4,34,"[878, 12, 14]",da,0,0,81,Nordisk Film Denmark
+531060,tt0185896,L'avarizia,L'avarizia,1918-12-01,1.6789,10.0,1,[],it,0,0,58,
+1580656,tt0008838,The Answer,The Answer,1918-03-17,1.6739,0.0,0,[18],en,0,0,70,Triangle Film Corporation
+1616967,tt0009683,Spring Tempest,Tavaszi vihar,1918-04-22,1.6711,0.0,0,[18],hu,0,0,50,Star Filmgyár
+1549580,tt0009754,Magic Waltz,Varázskeringö,1918-12-04,1.6653,0.0,0,[18],hu,0,0,0,Semper Filmvállalat
+1693557,tt0428391,Cleopatsy,Cleopatsy,1918-06-23,1.6648,6.0,1,"[35, 36]",en,0,0,20,"Rolin Films, Pathé Exchange"
+1533809,tt0220144,Uprising,Восстание,1918-11-07,1.6624,8.0,1,[36],xx,0,0,0,Moskovskij Kinokomitet
+419581,tt0009784,Wedlock,Wedlock,1918-07-27,1.66,0.0,0,[18],en,0,0,50,Paralta Plays Inc.
+654342,tt0009337,Marigold,Malmequer,1918-09-28,1.6581,0.0,0,"[18, 36]",pt,0,0,21,Lusitânia Film
+1169372,tt2711174,The Bridge,The Bridge,1918-10-31,1.6504,0.0,0,[],en,0,0,0,African Film Productions
+1617279,tt0009511,The Pretender,The Pretender,1918-10-13,1.6481,0.0,0,"[35, 37]",en,0,0,50,Triangle Film Corporation
+668858,tt0218898,Confesión trágica,Confesión trágica,1918-01-01,1.645,6.0,3,[],es,0,0,0,"Germán Camus y Cía, La Colonia Films"
+1622311,tt0009221,Impossible Susan,Impossible Susan,1918-07-22,1.6425,0.0,0,"[35, 18]",en,0,0,50,American Film Company
+805882,tt0900944,Jehova,Jehova,1918-01-01,1.6393,4.0,1,[18],hu,0,0,0,
+1597010,tt0009069,The Firebrand,The Firebrand,1918-05-19,1.6371,0.0,0,[18],en,0,0,50,Fox Film Corporation
+857026,tt0193521,Gli spettri,Gli spettri,1918-01-01,1.6361,8.0,1,[],it,0,0,0,
+1591305,tt0492627,Die Geisterjagd,Die Geisterjagd,1918-01-01,1.6352,9.0,1,[],de,0,0,0,
+1572831,tt0009574,Sandy,Sandy,1918-07-01,1.6328,0.0,0,"[18, 10749]",en,0,0,50,Famous Players-Lasky Corporation
+1139943,tt6223440,Erste Liebe,Erste Liebe,1918-01-01,1.6324,0.0,0,[],de,0,0,0,
+533104,tt0184717,Mariute,Mariute,1918-07-06,1.6287,7.0,2,[18],it,0,0,9,
+1376988,tt0009410,My Wife,My Wife,1918-02-18,1.627,0.0,0,"[35, 18]",en,0,0,0,Empire All Star Corp
+1304736,tt0357014,Pique Dame,Pique Dame,1918-05-17,1.6127,9.0,1,"[18, 27]",de,0,0,78,Amboß-Film Dworsky & Co.
+1029742,tt0158054,Das Opfer,Das Opfer,1918-05-10,1.6068,9.0,1,[18],de,0,0,76,
+174925,tt0009440,Old Wives for New,Old Wives for New,1918-05-18,1.606,6.389,9,"[18, 35]",en,0,0,72,Artcraft Pictures Corporation
+611903,tt0009503,Playthings,Playthings,1918-08-12,1.593,0.0,0,[18],en,0,0,50,
+1494912,tt0180636,A Derrocada,A Derrocada,1918-05-15,1.5909,10.0,1,[18],pt,0,0,0,Guanabara Filme
+378849,tt0009431,The Nobel Prize Winner,Nobelpristagaren,1918-04-01,1.5903,5.0,1,[18],sv,0,0,60,Hasselbladfilm
+922145,tt0009502,Playmates,Playmates,1918-07-01,1.5821,6.0,1,[35],en,0,0,20,King Bee Studios
+1393414,tt0008852,The Atom,The Atom,1918-09-15,1.5815,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+736276,tt0452938,The Alchemist,Der Alchimist,1918-01-01,1.5773,8.0,1,[18],de,0,0,92,Heinz Karl Heiland-Film
+1145834,tt0965686,La tartaruga,La tartaruga,1918-04-01,1.5768,0.0,0,[],en,0,0,0,
+663396,tt0130088,Lola Montez,Lola Montez,1918-01-01,1.5733,0.0,1,"[18, 36]",de,0,0,0,LUNA-Film GmbH
+1598214,tt0009672,Sunshine Nan,Sunshine Nan,1918-03-11,1.5731,0.0,0,"[35, 18]",en,0,0,50,Famous Players-Lasky Corporation
+575999,tt0187469,Ruling Passions,Ruling Passions,1918-10-01,1.567,9.0,1,[18],en,0,0,81,Schomer Photoplay Producing Company
+38791,tt0009123,"Good Night, Nurse!","Good Night, Nurse!",1918-06-30,1.5653,5.729,59,[35],en,0,0,23,Comique Film Company
+1308139,tt0009624,Smashing Through,Smashing Through,1918-06-09,1.5619,0.0,0,"[53, 37]",en,0,0,50,Universal Film Manufacturing Company
+943908,tt0009553,Rimrock Jones,Rimrock Jones,1918-01-21,1.5605,0.0,0,"[18, 37]",en,0,0,50,Jesse L. Lasky Feature Play Company
+1549573,tt0240693,Lulu,Lulu,1918-09-16,1.5594,7.0,1,[18],hu,0,0,0,Phõnix Film
+1384651,tt0009408,My Own United States,My Own United States,1918-04-07,1.5571,0.0,0,[18],en,0,0,80,The Frohman Amusement Corp.
+125008,tt0132127,The Eskimo Baby,Das Eskimobaby,1918-04-04,1.5564,6.2,5,[35],de,0,0,70,Neutral-Film
+221830,tt1402462,Dixie Madcaps,Dixie Madcaps,1918-09-15,1.5517,5.0,1,[35],en,0,0,0,
+753555,tt0898327,Manon Lescaut,Manon Lescaut,1918-06-01,1.5502,0.0,0,[18],it,0,0,0,
+305491,tt0462183,Poor Lena!,Arme Lena,1918-11-22,1.548,6.0,3,[18],de,0,0,47,
+1617272,tt0009382,Missing,Missing,1918-06-16,1.5324,0.0,0,"[18, 10752]",en,0,0,50,J. Stuart Blackton Feature Pictures
+480816,tt1207684,Harry wird Millionär,Harry wird Millionär,1918-05-30,1.5315,0.0,0,[35],de,0,0,39,Decla Film Gesellschaft Holz & Co.
+1572160,tt0009654,Stolen Honor,Stolen Honor,1918-01-06,1.5295,0.0,0,[18],en,0,0,50,Fox Film Corporation
+1486825,tt0181897,What Would a Gentleman Do?,What Would a Gentleman Do?,1918-05-01,1.5277,7.0,1,[35],en,0,0,0,Butcher's Film Service
+949176,tt0327618,Danger Ahead,Danger Ahead,1918-09-14,1.5261,8.0,1,[18],en,0,0,18,Universal Film Manufacturing Company
+1579169,tt0009706,To Hell with the Kaiser!,To Hell with the Kaiser!,1918-06-30,1.5229,0.0,0,"[35, 18, 10752]",en,0,0,70,Screen Classics Inc.
+314312,tt0008923,Bread,Bread,1918-08-31,1.521,6.2,6,[18],en,0,0,60,Universal Film Manufacturing Company
+520504,tt0009657,Perils of the Big City,Storstadsfaror,1918-03-04,1.5208,0.0,0,[18],sv,0,0,50,Hasselblads Fotografiska AB
+1751433,tt0996392,Facing Death on the Blumlisalp,Facing Death on the Blumlisalp,1918-09-01,1.5181,0.0,0,[99],en,0,0,0,"Burlingham Travel Pictures, Burlingham"
+896165,tt0009134,Green Eyes,Green Eyes,1918-08-26,1.5082,0.0,0,[18],en,0,0,50,"Thomas H. Ince Corporation, Paramount Pictures"
+1063027,,How Money Is Made in the Netherlands,Hoe men het geld maakt in Nederland,1918-06-05,1.5039,0.0,0,[99],nl,0,0,24,Haghe Film
+1388469,tt0184563,Her Mistake,Her Mistake,1918-04-01,1.502,4.0,2,[18],en,0,0,50,S & S Photoplays
+1012049,tt0131129,The Wasp,The Wasp,1918-03-11,1.4976,9.0,1,"[35, 18]",en,0,0,50,World Film
+627593,tt0441487,Die Sieger,Die Sieger,1918-09-27,1.4943,7.0,1,[18],de,0,0,0,
+741721,tt0009529,Die Rachegöttin,Die Rachegöttin,1918-10-15,1.4929,0.0,0,[],de,0,0,0,
+281301,tt0140869,The Secret of the Mine,A bánya titka,1918-12-01,1.4923,7.5,2,[18],hu,0,0,100,Uher
+661550,tt0136607,Der Volontär,Der Volontär,1918-07-12,1.4891,7.0,1,[],de,0,0,65,
+1549572,tt0008810,99,99,1918-09-02,1.4883,0.0,0,"[80, 18]",hu,0,0,0,Phõnix Film
+760064,tt0298260,Čaroděj,Čaroděj,1918-12-20,1.4883,10.0,1,"[80, 18]",cs,0,0,0,Praga-film
+274852,tt0189376,Attila,Attila,1918-01-01,1.4877,8.0,1,[36],it,0,0,53,Società Anonima Ambrosio
+621850,tt0157384,The Beggar Countess,Die Bettelgräfin,1918-11-29,1.4826,10.0,1,[],de,0,0,74,May-Film
+174921,tt0009737,The Unbeliever,The Unbeliever,1918-02-15,1.4799,6.1,5,"[10752, 18]",xx,0,0,80,"Perfection Pictures, Edison Studios"
+886573,tt0130382,Zigeunerprinsessen,Zigeunerprinsessen,1918-11-25,1.477,10.0,1,[],da,0,0,0,
+1692299,tt2239788,En Lykkeper,En Lykkeper,1918-02-04,1.4768,0.0,0,[],da,0,0,0,
+1577655,tt0009060,Fedora,Fedora,1918-08-04,1.4752,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+787912,tt1071911,Durchlaucht Hypochonder,Durchlaucht Hypochonder,1918-01-25,1.4726,0.0,0,[35],de,0,0,0,Berliner Film-Manufaktur GmbH
+740720,tt0009027,Das Dreimäderlhaus,Das Dreimäderlhaus,1918-09-22,1.4694,0.0,0,[18],de,0,0,0,
+1038676,tt0008924,Breakers Ahead,Breakers Ahead,1918-03-25,1.4668,0.0,0,[18],en,0,0,50,
+611897,tt0009793,Which Woman?,Which Woman?,1918-06-10,1.4668,0.0,0,[9648],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+174924,tt0009150,Hearts of the World,Hearts of the World,1918-03-11,1.4641,6.0,23,"[18, 10752]",en,0,0,117,"War Office Committee, D.W. Griffith Productions, Famous Players-Lasky Corporation"
+1760413,tt0996500,The Riviera of Lac Leman,The Riviera of Lac Leman,1918-11-01,1.4604,0.0,0,[99],en,0,0,0,Burlingham
+1134580,tt0008875,The Bells,The Bells,1918-09-15,1.46,0.0,0,"[80, 18]",en,0,0,50,Anderson-Brunton Company
+53634,tt0009730,Two Scrambled,Two Scrambled,1918-09-01,1.46,0.0,0,[35],en,0,0,11,Rolin Films
+831714,tt0008831,American Girls,Amerikaansche Meisjes,1918-11-04,1.4588,0.0,0,"[10749, 35]",xx,0,0,0,Filmfabriek-Hollandia
+872814,tt1640453,Graf Michael,Graf Michael,1918-05-09,1.4579,0.0,0,[18],de,0,0,86,
+305623,,The Count of Monte Cristo,Le Comte de Monte Cristo,1918-01-02,1.4575,6.0,1,[12],fr,0,0,173,Pathé Frères
+990696,tt1624924,Der Treubruch,Der Treubruch,1918-01-04,1.4536,0.0,0,[],de,0,0,0,
+849304,tt0361531,Donna Lucia,Donna Lucia,1918-01-01,1.4521,8.0,1,[],de,0,0,0,
+625724,tt0009550,Riddle Gawne,Riddle Gawne,1918-08-03,1.4469,0.0,0,"[28, 37]",en,0,0,50,William S. Hart Productions
+120665,tt0006481,The Queen of the Stock Exchange,Die Börsenkönigin,1918-05-23,1.4449,5.7,3,[18],de,0,0,63,Neutral-Film
+585658,tt0339196,In Dutch,In Dutch,1918-06-26,1.4444,10.0,1,[],en,0,0,23,
+784690,,Utrecht,Utrecht,1918-01-01,1.4443,8.5,1,[99],xx,0,0,19,
+270584,tt0009142,He Comes Up Smiling,He Comes Up Smiling,1918-09-09,1.4425,5.5,2,[35],en,0,0,50,Douglas Fairbanks Pictures
+1589754,tt0190152,Without Honor,Without Honor,1918-01-05,1.4413,9.0,1,[18],en,0,0,50,Triangle Film Corporation
+668859,tt0218915,Cuauhtémoc,Cuauhtémoc,1918-01-01,1.4366,6.667,3,[],es,0,0,0,
+1417382,tt1354002,First Aid,First Aid,1918-04-14,1.4323,0.0,0,[35],en,0,0,0,Keystone Film Company
+760078,tt1063681,České nebe,České nebe,1918-11-23,1.4303,0.0,0,[],cs,0,0,0,Praga-film
+933327,tt0009209,Huck and Tom,Huck and Tom,1918-03-04,1.4291,0.0,0,"[35, 12]",en,0,0,50,Famous Players-Lasky Corporation
+1623474,tt0008858,A Bachelor's Children,A Bachelor's Children,1918-04-22,1.4284,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+1583419,tt0009278,The Landloper,The Landloper,1918-04-01,1.4259,0.0,0,"[12, 10749]",en,0,0,50,Yorke Film Corporation
+324596,tt1307880,Camouflage,Camouflage,1918-11-09,1.4247,0.0,0,[35],en,0,0,21,Jester Comedy Company
+1106949,tt0009851,Álarcosbál,Álarcosbál,1918-03-11,1.4211,0.0,0,[18],hu,0,0,0,
+812285,tt0463427,Baronin Kammerjungfer,Baronin Kammerjungfer,1918-01-01,1.4157,9.0,1,[],de,0,0,0,
+310233,tt0009560,The Romance of Tarzan,The Romance of Tarzan,1918-10-17,1.4139,6.0,2,"[12, 28]",en,0,0,70,National Film Corporation of America
+151492,tt0160467,The Life Story of David Lloyd George,The Life Story of David Lloyd George,1918-01-01,1.4046,6.429,7,"[18, 36]",en,0,0,152,Ideal
+1375725,,The Station Master,Станционный смотритель,1918-01-01,1.4028,0.0,0,[18],ru,0,0,0,Yermoliev
+531704,tt0220182,The Woman Who Invented Love,"Женщина, которая изобрела любовь",1918-01-01,1.4011,10.0,1,"[18, 10749]",ru,0,0,0,D. І. Kharitonov
+1375320,tt0010196,The Grouch,The Grouch,1918-11-25,1.3925,9.0,1,[18],en,0,0,0,World Film
+630083,tt0008971,Colomba,Colomba,1918-11-08,1.3922,0.0,0,[18],de,0,0,0,
+51471,tt0008975,The Cook,The Cook,1918-09-15,1.3889,6.378,90,"[35, 28]",en,0,0,20,Comique Film Company
+1584110,,"А он, мятежный, ищет бури…","А он, мятежный, ищет бури…",1918-05-08,1.3881,0.0,0,[18],ru,0,0,0,
+1499892,tt0180330,Zero-Treze,Zero-Treze,1918-01-01,1.3879,8.0,1,[18],pt,0,0,0,Guanabara Filme
+663091,tt0008919,The Brass Bullet,The Brass Bullet,1918-08-10,1.3873,0.0,0,"[28, 12]",en,0,0,270,Universal Film Manufacturing Company
+888114,,The Secret,The Secret,1918-01-01,1.3853,0.0,0,[],en,0,0,2,
+661954,tt0009042,Every Woman's Husband,Every Woman's Husband,1918-07-17,1.3834,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+141921,tt0009400,Mr. Fix-It,Mr. Fix-It,1918-04-15,1.3812,6.0,4,"[35, 10749]",en,0,0,54,Douglas Fairbanks Pictures
+608003,tt0009552,Riders of the Purple Sage,Riders of the Purple Sage,1918-09-01,1.3811,0.0,0,[37],en,0,0,57,Fox Film Corporation
+625837,tt1879035,Rennfieber,Rennfieber,1918-03-15,1.3791,0.0,0,[],de,0,0,78,
+28197,tt0008854,The Eyes of the Mummy,Die Augen der Mumie Ma,1918-10-03,1.3778,5.36,25,"[18, 27, 12]",de,0,0,58,"Projektions-AG Union, UFA"
+1388851,tt0179119,By Hook or Crook,By Hook or Crook,1918-09-09,1.3766,9.0,1,[35],en,0,0,50,World Film
+515140,tt0322221,Expiation,Expiation,1918-11-08,1.3727,10.0,1,[],fr,0,0,52,
+663411,tt0426532,Mitternacht,Mitternacht,1918-08-30,1.3719,8.0,1,[80],de,0,0,82,Stern-Film
+915602,tt0009437,Occultism,Occultism,1918-05-12,1.3687,0.0,0,[16],en,0,0,10,Fox Film Corporation
+1373259,,God of Vengeance,Бог мести,1918-05-10,1.3678,0.0,0,[18],ru,0,0,0,AO Biofilm
+970147,tt0009314,Lodsens datter,Lodsens datter,1918-02-06,1.3623,0.0,0,[18],no,0,0,44,Christiania Film Co AS
+345738,tt0241695,A léleklátó sugár,A léleklátó sugár,1918-01-01,1.3599,7.0,1,[878],hu,0,0,0,
+1549579,tt0009247,The Judas,Júdás,1918-11-01,1.3561,0.0,0,[18],hu,0,0,0,Phõnix Film
+427315,tt6322952,Ein Probespiel,Ein Probespiel,1918-02-02,1.3553,0.0,0,[],de,0,0,11,
+1396434,tt1144885,Ein Flammentraum,Ein Flammentraum,1918-01-01,1.3551,0.0,0,[],de,0,0,0,Horos-Film
+1570110,tt0190100,Two-Gun Betty,Two-Gun Betty,1918-12-16,1.3546,8.0,1,"[35, 37]",en,0,0,50,Robert Brunton Productions
+900948,tt0009801,Who's Your Father?,Who's Your Father?,1918-06-30,1.3544,0.0,0,[37],en,0,0,20,
+209238,tt1090208,Ferenc se žení,Ferenc se žení,1918-01-01,1.3542,0.0,0,[35],cs,0,0,0,Praga-film
+1342405,tt0321094,Adventurous Ambrose,Adventurous Ambrose,1918-04-17,1.3538,7.0,1,[35],en,0,0,13,The L-KO Kompany
+238738,tt2442724,The Battle of the Houses,Slægternes Kamp,1918-04-03,1.3534,5.0,3,[],da,0,0,74,
+1760383,tt0996347,Allied War Heroes Arrive in Switzerland,Allied War Heroes Arrive in Switzerland,1918-10-01,1.353,0.0,0,[99],en,0,0,0,Burlingham
+916213,tt0009055,Fan Fan,Fan Fan,1918-11-17,1.3511,0.0,0,"[35, 18]",en,0,0,50,Fox Film Corporation
+1586600,tt0009455,The Ordeal of Rosetta,The Ordeal of Rosetta,1918-05-12,1.3502,0.0,0,"[18, 10749]",en,0,0,50,Select Pictures Corporation
+687811,tt0009080,Flower of the Dusk,Flower of the Dusk,1918-08-12,1.3498,0.0,0,[18],en,0,0,53,Metro Pictures Corporation
+663587,tt0190137,Who Loved Him Best?,Who Loved Him Best?,1918-02-04,1.3491,10.0,1,[18],xx,0,0,50,Mutual Film
+1474217,tt0186343,Men,Men,1918-05-15,1.349,8.0,1,[18],en,0,0,0,Bacon-Backer Film Corp.
+988930,tt0009458,Othello,Othello,1918-03-01,1.3473,0.0,0,[],de,0,0,0,
+1574463,tt0461340,Sein Todfeind,Sein Todfeind,1918-01-01,1.458,8.0,1,[80],de,0,0,0,
+736285,tt0009238,Jettchen Geberts Geschichte. 1. Jettchen Gebert,Jettchen Geberts Geschichte. 1. Jettchen Gebert,1918-11-08,1.3382,0.0,0,[18],de,0,0,0,
+1622361,tt0009245,Just Peggy,Just Peggy,1918-08-10,1.335,0.0,0,[18],en,0,0,60,Mia Films
+765541,tt0008871,Bees in His Bonnet,Bees in His Bonnet,1918-09-15,1.3314,0.0,0,[35],en,0,0,1,Rolin Films
+1751425,tt0009586,Scrambles in the High Alps,Scrambles in the High Alps,1918-11-10,1.33,0.0,0,[99],en,0,0,0,"Burlingham Travel Pictures, Burlingham"
+819241,tt0009211,Humdrum Brown,Humdrum Brown,1918-03-15,1.3276,0.0,0,"[35, 18]",en,0,0,60,Paralta Plays Inc.
+1598006,tt0009685,Tempered Steel,Tempered Steel,1918-06-23,1.327,0.0,0,[18],en,0,0,50,Petrova Picture Company
+416846,tt2965954,The Reception of the Greek King and the Heir Pavle Made by General Bojovic in Bitola,Пречек на грчкиот крал и на престолонаследникот Павле од страна на генерал Бојовиќ во Битола Род,1918-09-18,1.3205,5.0,12,[99],mk,0,0,2,
+238693,tt0350950,A Friend of the People,Folkets ven,1918-12-06,1.32,6.667,3,"[18, 10752]",da,0,0,83,Nordisk Film Denmark
+219813,tt0181629,Knocknagow,Knocknagow,1918-01-30,1.3199,5.8,4,"[80, 18]",en,0,0,90,Film Company of Ireland
+674389,tt0442481,Der siebente Kuß,Der siebente Kuß,1918-09-20,1.3181,10.0,1,[],de,0,0,0,
+429092,tt0241624,Kard és eke,Kard és eke,1918-01-01,1.3136,7.0,1,[],de,0,0,0,
+421279,tt0009551,Riders of the Night,Riders of the Night,1918-10-15,1.3125,7.0,1,[18],en,0,0,50,Metro Pictures Corporation
+895754,tt0009781,We Can't Have Everything,We Can't Have Everything,1918-07-07,1.3102,0.0,0,"[35, 18]",en,0,0,60,Artcraft Pictures Corporation
+1396430,tt0440868,Der Teilhaber,Der Teilhaber,1918-01-01,1.3046,9.0,1,[80],de,0,0,0,Greenbaum-Film
+1375341,,Three Thieves,Три вора,1918-01-01,1.304,0.0,0,[35],ru,0,0,0,AO Biofilm
+419576,tt0182693,An Alien Enemy,An Alien Enemy,1918-04-01,1.3013,7.0,1,"[10752, 18]",en,0,0,70,Paralta Plays Inc.
+494961,tt0009827,Woman,Woman,1918-10-27,1.3006,4.5,2,"[18, 10752]",en,0,0,70,Maurice Tourneur Productions
+407104,tt0009255,Kicked Out,Kicked Out,1918-05-05,1.2995,0.0,0,[35],en,0,0,11,Rolin Films
+315970,tt0008990,The Danger Game,The Danger Game,1918-04-21,1.2987,0.0,0,[35],en,0,0,50,
+937191,tt0009312,Loaded Dice,Loaded Dice,1918-02-10,1.2981,0.0,0,[18],en,0,0,0,Pathé Exchange
+1115360,,Glass Industry in Leerdam,Glas-Industrie in Leerdam,1918-02-01,1.2948,0.0,0,[99],nl,0,0,15,Haghe Film
+370461,tt0783751,The Mandarin,Der Mandarin,1918-11-22,1.2936,0.0,0,[],de,0,0,61,
+1589467,tt0008842,Appearance of Evil,Appearance of Evil,1918-10-07,1.2928,0.0,0,[18],en,0,0,50,World Film
+541209,tt15494586,In Search of the Country's Most Beautiful Woman,Paa jagt efter landets skjønneste kvinde: drama i en akt,1918-03-12,1.2909,5.0,1,"[18, 99]",no,0,0,8,Skandinavisk Film-Central
+206437,tt0009096,The Lighthouse Keeper's Daughter,Fyrvaktarens dotter,1918-04-01,1.2899,5.0,1,[18],sv,0,0,63,Hasselbladfilm
+765552,tt0173896,Hello Teacher,Hello Teacher,1918-02-10,1.2877,9.0,1,[],en,0,0,0,
+407105,tt0009435,Nothing But Trouble,Nothing But Trouble,1918-10-26,1.2877,0.0,0,[35],en,0,0,10,Rolin Films
+136842,tt0008827,Amarilly of Clothes-Line Alley,Amarilly of Clothes-Line Alley,1918-03-10,1.2871,5.3,12,"[18, 10749]",en,0,0,67,Mary Pickford Company
+1549861,tt0187435,Quicksand,Quicksand,1918-12-22,1.2819,8.0,1,[18],en,0,0,50,Thomas H. Ince Corporation
+54242,tt0009369,Mickey,Mickey,1918-08-01,1.2819,6.5,18,"[35, 18]",en,250000,8000000,71,Mabel Normand Feature Film Company
+1131900,tt0361833,Liebe und Leben. 3. Zwei Welten,Liebe und Leben. 3. Zwei Welten,1918-01-01,1.2797,9.0,1,[],de,0,0,0,
+555507,tt0330221,The Distance,La distance,1918-10-21,1.4366,10.0,1,[],xx,0,0,0,
+990264,tt8006536,Schwiegermutter,Schwiegermutter,1918-01-01,1.2781,0.0,0,[],de,0,0,0,
+1115272,,Royal Stearine Candle Factory Gouda,Koninklijke Stearine Kaarsenfabriek Gouda,1918-05-06,1.2746,0.0,0,[99],nl,0,0,26,S Gravenhaagsche Filmfabriek
+810537,,Thais,Таис,1918-10-25,1.2744,0.0,0,"[36, 18]",ru,0,0,0,"AO ""Neptun"""
+1465712,tt2335890,Mirakeltjeneren,Mirakeltjeneren,1918-05-10,1.2734,0.0,0,[],da,0,0,27,
+174919,tt0009326,M'Liss,M'Liss,1918-05-05,1.2724,5.7,7,"[9648, 18, 35]",en,0,0,73,Mary Pickford Company
+470980,tt0220970,Chilean Soul,Alma chilena,1918-09-06,1.27,8.0,1,[37],es,0,0,60,Hans Frey Films
+1397069,tt0184594,Human Clay,Human Clay,1918-01-03,1.2669,8.0,1,[18],en,0,0,50,Ivan Film Productions
+1605101,tt0009321,Love Watches,Love Watches,1918-07-15,1.2636,0.0,0,"[35, 18]",en,0,0,50,Vitagraph Company of America
+634441,tt0472930,Der Wilderer,Der Wilderer,1918-01-01,1.2624,10.0,1,[],de,0,0,0,
+1760391,tt0996399,The Gornergrat Railway,The Gornergrat Railway,1918-12-01,1.2611,0.0,0,[99],en,0,0,0,Burlingham
+130028,tt0430199,How to Make Movies,How to Make Movies,1918-01-01,1.2606,6.3,24,"[99, 35]",en,0,0,16,
+1594182,tt0462562,Die Sünde,Die Sünde,1918-01-01,1.2591,7.0,1,[18],de,0,0,51,Decla Film Gesellschaft Holz & Co.
+617073,tt0008861,Back to the Woods,Back to the Woods,1918-07-28,1.2577,0.0,0,"[35, 18]",en,0,0,50,Goldwyn Pictures Corporation
+1598945,tt0009202,The House of Glass,The House of Glass,1918-02-11,1.2563,0.0,0,[18],en,0,0,50,Clara Kimball Young Film Corporation
+305503,tt0009220,"Ikarus, the Flying Man","Ikarus, der fliegende Mensch",1918-10-27,1.252,5.0,2,"[10752, 18]",de,0,0,95,Neutral-Film
+555681,tt1850398,Lorena,Lorena,1918-10-22,1.2513,0.0,0,[],fr,0,0,0,
+943088,tt0010398,Love Net,The Love Net,1918-12-23,1.2475,7.0,1,[35],en,0,0,50,World Film
+1571883,tt0009665,A Successful Adventure,A Successful Adventure,1918-07-15,1.247,0.0,0,"[35, 18, 10749]",en,0,0,50,Metro Pictures Corporation
+736540,,Der Cowboy,Der Cowboy,1918-01-01,1.2466,0.0,0,[],de,0,0,0,
+291807,tt0009482,Peck's Bad Girl,Peck's Bad Girl,1918-09-02,1.2443,0.0,0,[35],en,0,0,50,Goldwyn Pictures Corporation
+174900,tt0161378,Carnevalesca,Carnevalesca,1918-01-07,1.2443,6.375,8,"[18, 10749]",it,0,0,70,
+1753844,tt1063670,Wenn die rote Heide blüht,Wenn die rote Heide blüht,1918-01-01,1.2439,0.0,0,[],de,0,0,0,
+1273416,tt0340758,Hoot Toot,Hoot Toot,1918-08-28,1.2424,9.0,1,[35],en,0,0,15,Century Film
+1596164,tt0009181,"His Majesty, Bunker Bean","His Majesty, Bunker Bean",1918-04-08,1.2423,0.0,0,[35],en,0,0,50,"Famous Players-Lasky Corporation, Oliver Morosco Photoplay Company"
+701237,tt0009589,The Sea Waif,The Sea Waif,1918-12-30,1.2393,0.0,0,[18],en,0,0,50,World Film
+1753144,tt0009340,The Man Who Woke Up,The Man Who Woke Up,1918-06-02,1.2378,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+1580700,tt0009203,The House of Gold,The House of Gold,1918-06-17,1.2363,0.0,0,[18],en,0,0,50,Metro Pictures Corporation
+601216,tt0009963,The Brazen Beauty,The Brazen Beauty,1918-09-09,1.2355,0.0,0,[35],en,0,0,50,Bluebird Photoplays
+531016,tt0193190,Jerusalem Liberated,La Gerusalemme liberata,1918-04-01,1.234,6.667,3,"[18, 36]",it,0,0,63,Guazzoni film
+1093317,tt0009402,Mrs. Dane's Defense,Mrs. Dane's Defense,1918-01-07,1.2327,1.0,2,[18],en,0,0,50,"Famous Players Film Company, Famous Players-Lasky Corporation, Paramount Pictures"
+1575442,tt0009184,His Robe of Honor,His Robe of Honor,1918-01-15,1.2324,0.0,0,"[80, 18]",en,0,0,50,Paralta Plays Inc.
+1005278,tt0009212,The Hun Within,The Hun Within,1918-09-08,1.2312,0.0,0,"[18, 53, 10752]",en,0,0,50,F-4 Picture Corp.
+1616996,tt0009542,The Return of Mary,The Return of Mary,1918-09-23,1.231,0.0,0,[18],en,0,0,50,Metro Pictures Corporation
+612099,tt0009709,Tongues of Flame,Tongues of Flame,1918-12-02,1.231,0.0,0,"[18, 10749, 37]",en,0,0,50,Universal Film Manufacturing Company
+1627328,tt0008886,The Bird of Prey,The Bird of Prey,1918-08-11,1.2288,0.0,0,[18],en,0,0,50,Fox Film Corporation
+603691,tt0008917,Brace Up,Brace Up,1918-03-18,1.2288,0.0,0,[18],en,0,0,50,"Bluebird Photoplays, Universal Film Manufacturing Company"
+1573085,tt0009284,The Legion of Death,The Legion of Death,1918-01-13,1.2246,0.0,0,"[18, 36]",en,0,0,70,Metro Pictures Corporation
+720527,tt0330392,Hier et aujourd'hui,Hier et aujourd'hui,1918-06-21,1.2232,9.0,1,[],fr,0,0,0,
+174917,tt0009241,Johanna Enlists,Johanna Enlists,1918-09-14,1.2229,6.0,10,"[35, 10749]",en,0,0,64,Mary Pickford Company
+70753,tt0009652,Stella Maris,Stella Maris,1918-01-21,1.2217,6.823,31,"[18, 10749]",en,0,2400000,84,Mary Pickford Company
+611003,tt0009078,The Flash of Fate,The Flash of Fate,1918-02-18,1.2216,2.0,1,[18],en,0,0,50,Universal Film Manufacturing Company
+384814,tt0010180,Anniversary of the Revolution,Годовщина революции,1918-11-07,1.221,6.8,11,"[99, 36]",ru,0,0,122,Narkompros
+1397306,tt0182976,The Devil's Playground,The Devil's Playground,1918-06-01,1.2199,9.0,1,[18],en,0,0,0,Monmouth Film Corp.
+1589757,tt0182780,The Beloved Impostor,The Beloved Impostor,1918-12-16,1.2198,8.0,1,"[18, 10749]",en,0,0,50,Vitagraph Company of America
+1580671,tt0008945,A Camouflage Kiss,A Camouflage Kiss,1918-03-31,1.2192,0.0,0,"[35, 18, 10749]",en,0,0,50,Fox Film Corporation
+315574,tt0009047,The Eyes of Julia Deep,The Eyes of Julia Deep,1918-08-01,1.2191,5.5,2,"[18, 35]",en,0,0,57,American Film Company
+1613139,tt0009244,Jules of the Strong Heart,Jules of the Strong Heart,1918-01-14,1.2179,0.0,0,[18],en,0,0,50,"Famous Players-Lasky Corporation, Jesse L. Lasky Feature Play Company"
+709038,tt0943309,Lies,Ложь,1918-01-01,1.2169,0.0,0,[18],ru,0,0,0,AO Biofilm
+1159845,tt0924291,Rozporek i Ska,Rozporek i Ska,1918-12-25,1.2147,0.0,0,[],pl,0,0,0,Sfinks
+619580,,Aegir: Ein Film-Festspiel,Aegir: Ein Film-Festspiel,1918-07-31,1.2142,0.0,0,[],de,0,0,27,
+1613148,tt0008885,The Biggest Show on Earth,The Biggest Show on Earth,1918-04-28,1.2133,0.0,0,[18],en,0,0,50,Thomas H. Ince Corporation
+990260,tt0447981,Der geprellte Don Juan,Der geprellte Don Juan,1918-12-23,1.2115,7.0,1,[],de,0,0,0,
+1741717,tt0010434,Der Mann der Tat,Der Mann der Tat,1918-12-01,1.2103,0.0,0,[],de,0,0,0,
+1613140,tt0009840,The World for Sale,The World for Sale,1918-01-21,1.2099,0.0,0,[18],en,0,0,50,J. Stuart Blackton Feature Pictures
+1005298,tt0009219,I'll Say So,I'll Say So,1918-12-22,1.2093,0.0,0,"[35, 10752]",en,0,0,50,Fox Film Corporation
+555697,tt0956190,Mascamor,Mascamor,1918-10-05,1.2091,0.0,0,[],xx,0,0,0,
+428504,tt0009092,Fuhrmann Henschel,Fuhrmann Henschel,1918-01-01,1.209,0.0,0,[],de,0,0,0,
+756752,tt0009702,Till I Come Back to You,Till I Come Back to You,1918-08-25,1.2073,5.7,3,"[10752, 10749, 28, 12]",en,0,0,60,Artcraft Pictures Corporation
+1573421,tt0009467,Out of a Clear Sky,Out of a Clear Sky,1918-09-15,1.2061,0.0,0,"[18, 10749]",en,0,0,50,Famous Players-Lasky Corporation
+1613118,tt0009666,Such a Little Pirate,Such a Little Pirate,1918-10-06,1.2049,0.0,0,[12],en,0,0,50,Famous Players-Lasky Corporation
+943958,tt0009070,The Firefly of France,The Firefly of France,1918-06-23,1.2044,0.0,0,"[18, 80]",en,0,0,50,Jesse L. Lasky Feature Play Company
+1580679,tt0009602,She Hired a Husband,She Hired a Husband,1918-12-16,1.2038,0.0,0,"[35, 18]",en,0,0,50,Universal Film Manufacturing Company
+476317,tt0375981,Wet Adventure,Mokra pustolovina,1918-01-01,1.2014,10.0,1,"[18, 12]",hr,0,0,0,Croatia Film
+1602064,tt0190044,The Street of Seven Stars,The Street of Seven Stars,1918-07-07,1.1979,7.0,1,[18],en,0,0,50,De Luxe Pictures Inc.
+2967,tt0008826,Alraune,Alraune,1918-01-01,1.1967,0.0,0,"[878, 27]",hu,0,0,80,"Phoenix, Hunnia Filmstúdió"
+419579,tt0184587,Honor's Cross,Honor's Cross,1918-05-01,1.1935,9.0,1,[18],en,0,0,66,Selexart Pictures
+1374344,,Golden Autumn,Золотая осень,1918-10-09,1.193,0.0,0,[18],ru,0,0,0,Yermoliev
+1606384,tt0187367,"Oh, Johnny!","Oh, Johnny!",1918-12-22,1.1927,8.0,1,"[35, 18, 37]",en,0,0,50,Betzwood Film Company
+611899,tt0009159,Her Body in Bond,Her Body in Bond,1918-07-20,1.1911,0.0,0,[18],en,0,0,50,Universal Film Manufacturing Company
+1123312,tt0309993,"Peace, Perfect Peace","Peace, Perfect Peace",1918-12-01,1.1883,10.0,1,"[18, 10752]",en,0,0,0,
+419993,tt0009580,The Scarlet Drop,The Scarlet Drop,1918-04-22,1.0908,4.7,3,[37],en,0,0,50,Universal Pictures
+408895,tt0009306,Little Orphant Annie,Little Orphant Annie,1918-12-31,1.2351,5.3,3,[18],en,0,0,57,Selig Polyscope Company
+480135,tt1063079,The Face of Fate,Лицо судьбы,1918-01-13,1.182,0.0,0,[18],ru,0,0,0,Khimera
+485193,tt0009414,The Black Masks,Las máscaras negras,1918-11-04,1.1806,5.0,1,"[12, 18]",es,0,0,156,
+991086,tt0448111,Sein Weib,Sein Weib,1918-01-01,1.1787,10.0,1,[],de,0,0,0,
+1657681,tt0009484,Peg of the Pirates,Peg of the Pirates,1918-05-12,1.1776,0.0,0,"[35, 18]",en,0,0,45,Fox Film Corporation
+465491,tt2069804,The Living Corpse,生ける屍,1918-03-31,1.1769,0.0,0,[],ja,0,0,0,Nikkatsu Corporation
+71271,tt0008891,The Blue Bird,The Blue Bird,1918-03-31,1.1736,6.7,38,"[18, 14]",en,0,0,75,Paramount Pictures
+990297,tt1019911,Das Frühlingslied,Das Frühlingslied,1918-07-05,1.1714,0.0,0,[],de,0,0,0,
+611128,tt0009395,A Mother's Secret,A Mother's Secret,1918-04-29,1.1713,0.0,0,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+555405,tt0483330,Le tournant,Le tournant,1918-05-07,1.1708,8.0,1,[],xx,0,0,0,
+730137,tt0220180,Shackled by Film,Закованная фильмой,1918-01-01,1.1698,7.0,1,"[18, 10749]",ru,0,0,2,"AO ""Neptun"""
+1656870,tt0009492,A Petticoat Pilot,A Petticoat Pilot,1918-02-04,1.1694,0.0,0,"[35, 18]",en,0,0,50,Pallas Pictures
+704655,tt0009753,Vanity Pool,Vanity Pool,1918-12-07,1.1692,0.0,0,[18],en,0,0,60,Universal Film Manufacturing Company
+687091,tt0009343,The Man of Bronze,The Man of Bronze,1918-12-09,1.1687,0.0,0,[18],en,0,0,50,Pyramid Photo Plays Inc.
+1602046,tt0009567,Rose of the World,Rose of the World,1918-01-07,1.1683,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+606099,tt0008346,My Unmarried Wife,My Unmarried Wife,1918-01-07,1.1675,0.0,0,[18],en,0,0,50,Bluebird Photoplays
+534908,tt1092367,Kozlonoh,Kozlonoh,1918-01-01,1.1674,0.0,0,[18],cs,0,0,10,Lucernafilm
+842732,tt6379060,Die Musikantenmädel,Die Musikantenmädel,1918-01-01,1.1666,0.0,0,[],de,0,0,0,
+1569374,tt0008996,A Daughter of the Old South,A Daughter of the Old South,1918-11-24,1.1661,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+869293,tt2412644,Manden med Arret,Manden med Arret,1918-11-18,1.1659,0.0,0,[],da,0,0,0,
+622018,tt1598494,Frauenehre,Frauenehre,1918-09-20,1.1658,0.0,0,"[18, 80]",de,0,0,0,
+70800,tt0008879,The Outlaw and His Wife,Berg-Ejvind och hans hustru,1918-01-01,1.1645,7.203,69,[18],sv,0,0,111,Svenska Biografteatern
+1627313,tt0008941,A Burglar for a Night,A Burglar for a Night,1918-08-04,1.1643,0.0,0,"[35, 18]",en,0,0,50,Paralta Plays Inc.
+407099,tt0008867,Beat It,Beat It,1918-02-24,1.1639,0.0,0,[35],en,0,0,11,Rolin Films
+285420,tt0009425,Nelson,Nelson,1918-01-02,1.1631,2.667,3,"[10749, 18]",en,0,0,126,"Master-International Exclusives, Apex Film Company Limited"
+1617228,tt0009848,The Zero Hour,The Zero Hour,1918-12-16,1.1618,0.0,0,[18],en,0,0,50,World Film
+117024,tt0009796,The Whispering Chorus,The Whispering Chorus,1918-03-28,1.1589,6.4,14,[18],en,0,0,86,Famous Players-Lasky Corporation
+174879,tt0008866,Bears and Bad Men,Bears and Bad Men,1918-10-07,1.1587,5.1,4,[35],xx,0,0,19,Vitagraph Company of America
+753003,tt0009663,The Studio Girl,The Studio Girl,1918-01-01,1.1584,0.0,0,"[35, 10749]",en,0,0,50,Select Pictures Corporation
+379312,tt0157169,War Relief,War Relief,1918-01-01,1.158,10.0,1,[10752],en,0,0,14,Paramount-Artcraft Pictures
+284379,tt0009204,The House of Hate,The House of Hate,1918-01-02,1.1574,6.6,5,"[28, 9648]",en,0,0,410,Astra Film
+623711,tt0441460,Der Rubin-Salamander,Der Rubin-Salamander,1918-06-01,1.1562,9.0,1,[],de,0,0,0,
+773705,tt0009843,You Can't Believe Everything,You Can't Believe Everything,1918-06-23,1.1561,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+1589747,tt0008396,Our Little Wife,Our Little Wife,1918-02-10,1.1545,0.0,0,"[35, 18]",en,0,0,60,Goldwyn Pictures Corporation
+625206,tt0009289,Lest We Forget,Lest We Forget,1918-01-27,1.152,6.0,1,"[18, 10752]",en,0,0,70,Rita Jolivet Film Corporation
+608013,tt0009166,Her Man,Her Man,1918-09-08,1.1499,0.0,0,[18],en,0,0,60,Advanced Motion Pictures
+1420666,tt0009261,Kildare of Storm,Kildare of Storm,1918-09-16,1.1493,0.0,0,[18],en,0,0,50,Metro Pictures Corporation
+857028,tt0009020,A Doll's House,A Doll's House,1918-06-09,1.1489,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+608005,tt0009527,Queen of the Sea,Queen of the Sea,1918-09-01,1.1484,0.0,0,"[12, 14, 10749]",en,0,0,50,Fox Film Corporation
+648258,tt0440407,Fünf Minuten zu spät,Fünf Minuten zu spät,1918-09-06,1.1479,8.0,1,[],de,0,0,0,
+211874,tt0009193,The Man with the Crooked Eyes,O Homem dos Olhos Tortos,1918-08-03,1.1469,5.7,3,"[80, 53]",pt,0,0,92,Lusitânia Film
+146742,tt0008811,A.W.O.L.,A.W.O.L.,1918-03-07,1.1424,4.2,6,[16],en,0,0,5,american motion picture
+730127,tt0166394,A Deep Hole Is Dug with a Spade...,Вырыта заступом яма глубокая...,1918-01-01,1.1413,9.0,1,[18],ru,0,0,0,"Torgovy dom ""Rus"""
+959070,tt0009500,Play Straight or Fight,Play Straight or Fight,1918-06-15,1.1403,0.0,0,[37],en,0,0,20,Universal Film Manufacturing Company
+1039935,tt0009628,Social Quicksands,Social Quicksands,1918-06-10,1.1402,0.0,0,"[35, 18]",en,0,0,50,
+174904,tt0009558,The Rogue,The Rogue,1918-02-14,1.1394,4.1,4,"[80, 35]",xx,0,0,0,
+1396432,tt1488562,Die Ehe der Gräfin Wetterberg,Die Ehe der Gräfin Wetterberg,1918-01-01,1.1391,0.0,0,[18],de,0,0,47,Greenbaum-Film
+603484,,Liza Basova's Escape,Побег Лизы Басовой,1918-03-12,1.1391,0.0,0,"[18, 12]",ru,0,0,0,Skobelev Committee
+1600838,tt0009264,The Kingdom of Youth,The Kingdom of Youth,1918-09-23,1.1387,1.0,1,"[35, 18]",en,0,0,50,Goldwyn Pictures Corporation
+617592,tt0009050,The Fair Pretender,The Fair Pretender,1918-05-19,1.1384,0.0,0,"[35, 18]",en,0,0,50,Goldwyn Pictures Corporation
+285058,tt0289221,The Marriage of Himmet Aga,Himmet Ağa'nın İzdivacı,1918-01-02,1.1384,8.0,2,[],tr,0,0,50,Merkez Ordu Sinema Dairesi
+1616985,tt0009687,The Testing of Mildred Vane,The Testing of Mildred Vane,1918-12-02,1.1379,0.0,0,[18],en,0,0,50,Metro Pictures Corporation
+611887,tt0009733,The Two-Soul Woman,The Two-Soul Woman,1918-05-06,1.1377,0.0,0,"[18, 9648]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+1300536,tt1468835,Die Vase der Semirames,Die Vase der Semirames,1918-12-06,1.1368,0.0,0,[],de,0,0,0,
+1590729,,Underground,Подполье,1918-11-07,1.1338,0.0,0,[],xx,0,0,0,Moskovskij Kinokomitet
+760422,tt1075051,Sen frátera Ondřeje,Sen frátera Ondřeje,1918-12-28,1.1332,0.0,0,[35],cs,0,0,0,Praga-film
+48263,tt0010281,I Don't Want to Be a Man,Ich möchte kein Mann sein,1918-10-01,1.1324,6.362,65,[35],de,0,0,45,Projektions-AG Union
+1617212,tt0009719,The Trap,The Trap,1918-04-15,1.1298,0.0,0,[18],en,0,0,50,World Film
+1748318,tt0963345,Una sventatella,Una sventatella,1918-01-01,1.1296,0.0,0,[],xx,0,0,0,
+1604898,tt0009697,Three X Gordon,Three X Gordon,1918-10-28,1.1291,0.0,0,"[35, 18]",en,0,0,50,Jesse D. Hampton Productions
+616658,,In the Haze of Opium,В чаду опиума,1918-09-08,1.1288,0.0,0,[18],ru,0,0,0,D. І. Kharitonov
+610924,tt0008784,The Wolf and His Mate,The Wolf and His Mate,1918-01-07,1.1285,0.0,0,[18],en,0,0,50,Universal Film Manufacturing Company
+1139942,tt1195753,Ihr Junge,Ihr Junge,1918-01-01,1.1277,0.0,0,[],de,0,0,0,
+343270,tt0008985,Cupid's Round Up,Cupid's Round Up,1918-01-13,1.1271,0.0,0,[37],en,0,0,50,Fox Film Corporation
+211891,tt0009145,The Heart of Humanity,The Heart of Humanity,1918-12-21,1.126,6.0,5,"[18, 10749, 10752]",en,0,0,110,Universal Film Manufacturing Company
+174896,tt0331084,Willy Reilly and His Colleen Bawn,Willy Reilly and His Colleen Bawn,1918-12-07,1.126,6.0,3,"[10749, 18]",en,0,0,90,Film Company of Ireland
+1131899,tt0471781,Liebe und Leben. 2. Die Tochter des Senators,Liebe und Leben. 2. Die Tochter des Senators,1918-01-01,1.1254,7.0,1,[],de,0,0,0,
+407106,tt0009604,She Loves Me Not,She Loves Me Not,1918-12-29,1.1253,0.0,0,[35],en,0,0,10,Rolin Films
+1441248,tt0009830,The Woman Who Gave,The Woman Who Gave,1918-09-10,1.1252,0.0,0,[18],en,0,0,60,
+874395,tt1778793,Der fliegende Holländer,Der fliegende Holländer,1918-10-21,1.1251,0.0,0,[],de,0,0,0,
+345209,tt0144835,Code of the Yukon,Code of the Yukon,1918-12-01,1.1248,7.0,1,[18],en,0,0,0,Select Pictures Corporation
+448826,tt0009082,Follow the Crowd,Follow the Crowd,1918-04-07,1.1244,5.5,4,[35],en,0,0,7,Rolin Films
+616066,tt2411000,Tidens Barn,Tidens Barn,1918-07-08,1.1225,0.0,0,[18],da,0,0,0,Nordisk Film Denmark
+1572842,tt0008893,Blue-Eyed Mary,Blue-Eyed Mary,1918-06-02,1.122,0.0,0,[18],en,0,0,50,Fox Film Corporation
+1492729,,A Life Led Astray,Vita traviata,1918-02-01,1.122,0.0,0,[],it,0,0,0,Biancagemma Film
+1667050,tt0009063,A Fight for Millions,A Fight for Millions,1918-07-15,1.1208,0.0,0,"[28, 18, 10749, 37]",en,0,0,300,Vitagraph Company of America
+612098,tt0009210,"Hugon, the Mighty","Hugon, the Mighty",1918-11-23,1.1206,0.0,0,[18],en,0,0,60,"Universal Film Manufacturing Company, Bluebird Photoplays"
+531022,tt0465246,Puppchen,Puppchen,1918-01-01,1.1201,8.0,1,[35],xx,0,0,35,Eiko-Film
+305379,tt0822024,Scarpetta e l'americana,Scarpetta e l'americana,1918-03-22,1.1168,0.0,0,[],en,0,0,0,
+1617097,tt0010094,Everybody's Girl,Everybody's Girl,1918-10-21,1.1153,9.0,1,"[35, 18]",en,0,0,50,Vitagraph Company of America
+801569,tt0486485,Stake Uncle Sam to Play Your Hand,Stake Uncle Sam to Play Your Hand,1918-10-01,1.1153,10.0,1,[],en,0,0,10,Goldwyn Pictures Corporation
+174906,tt0009629,A Society Sensation,A Society Sensation,1918-09-22,1.1153,5.8,4,"[18, 35]",en,0,0,25,"Universal Film Manufacturing Company, Bluebird Photoplays"
+53636,tt0009256,Kicking the Germ Out of Germany,Kicking the Germ Out of Germany,1918-07-21,1.113,2.0,1,[35],en,0,0,11,Rolin Films
+1303860,tt2305958,The Face in the River,Ansigtet i Floden,1918-04-04,1.1128,0.0,0,[],da,0,0,53,Nordisk Films Kompagni
+545372,tt0009745,Under the Yoke,Under the Yoke,1918-07-09,1.1118,0.0,0,"[10749, 28, 18]",xx,0,0,90,Fox Film Corporation
+419992,tt0009690,Thieves' Gold,Thieves' Gold,1918-03-18,1.1118,4.5,2,[37],en,0,0,50,Universal Pictures
+1004860,tt0184494,From Two to Six,From Two to Six,1918-02-17,1.1096,7.0,1,"[35, 18]",en,0,0,50,Triangle Film Corporation
+769367,tt0008658,Spring in Winter,Tavasz a télben,1918-02-25,1.1086,0.0,0,[10749],hu,0,0,0,Phõnix Film
+776192,tt0417695,Frühlingsstürme im Herbste des Lebens,Frühlingsstürme im Herbste des Lebens,1918-08-22,1.1081,10.0,1,[18],de,0,0,79,
+768587,tt0009308,A Little Sister of Everybody,A Little Sister of Everybody,1918-06-30,1.108,0.0,0,"[35, 18]",en,0,0,50,Anderson-Brunton Company
+1597772,tt0009297,The Life Mask,The Life Mask,1918-04-30,1.1078,0.0,0,"[80, 9648]",en,0,0,60,Petrova Picture Company
+1598377,tt0009799,Who Is to Blame?,Who Is to Blame?,1918-05-19,1.1074,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+1268594,,The Hospital,The Hospital,1918-01-01,1.1072,0.0,0,[16],en,0,0,0,
+607993,tt0007927,The Fall of the Romanoffs,The Fall of the Romanoffs,1918-01-01,1.1071,0.0,0,"[18, 36]",en,0,0,80,Iliodor Pictures Corp.
+162540,tt0009766,Vive la France!,Vive la France!,1918-09-15,1.1071,5.0,2,"[18, 10752]",en,0,0,50,Thomas H. Ince Corporation
+798814,tt0461332,The Rolling Hotel,Das rollende Hotel,1918-09-27,1.107,10.0,1,[],de,0,0,56,
+407101,tt0009170,Here Come the Girls,Here Come the Girls,1918-03-17,1.1043,2.0,1,[35],en,0,0,11,Rolin Films
+532881,tt0009124,"Good Night, Paul","Good Night, Paul",1918-06-20,1.1038,0.0,0,"[35, 10749]",en,0,0,50,Select Pictures Corporation
+1396428,tt4907372,Das Schicksal der Margarete Holberg,Das Schicksal der Margarete Holberg,1918-01-01,1.1032,0.0,0,[18],de,0,0,0,Greenbaum-Film
+629723,tt0008619,Das Spitzentuch der Fürstin Wolkowska,Das Spitzentuch der Fürstin Wolkowska,1918-04-01,1.1029,0.0,0,[],de,0,0,0,
+863250,tt0009265,Kiss or Kill,Kiss or Kill,1918-10-21,1.1025,0.0,0,"[80, 18]",en,0,0,50,Universal Film Manufacturing Company
+174907,tt0421867,Bud's Recruit,Bud's Recruit,1918-01-18,1.1025,5.75,6,"[35, 18]",xx,0,0,26,Boy City Film
+615912,tt0008821,Ali Baba and the Forty Thieves,Ali Baba and the Forty Thieves,1918-11-24,1.1023,0.0,0,[14],en,0,0,50,Fox Film Corporation
+801563,tt0009240,Joan of Plattsburg,Joan of Plattsburg,1918-03-05,1.102,0.0,0,"[35, 18]",en,0,0,60,Goldwyn Pictures Corporation
+964798,tt0009571,Rough and Ready,Rough and Ready,1918-03-24,1.1016,0.0,0,[37],en,0,0,60,Fox Film Corporation
+532485,tt0434457,Âmes de fous,Âmes de fous,1918-10-26,1.1005,9.0,1,[],fr,0,0,0,
+1373253,,White Pigeons,Белые голуби,1918-03-03,1.0992,0.0,0,[18],ru,0,0,0,"Torgovy dom ""Rus"""
+419589,tt0009120,The Goddess of Lost Lake,The Goddess of Lost Lake,1918-10-14,1.0989,0.0,0,"[18, 37]",en,0,0,50,"Robert Brunton Productions, Louise Glaum Organization"
+752995,tt0009403,Mrs. Leffingwell's Boots,Mrs. Leffingwell's Boots,1918-10-13,1.0967,0.0,0,"[35, 10749]",en,0,0,50,Select Pictures Corporation
+610996,tt0009807,The Wife He Bought,The Wife He Bought,1918-02-04,1.0947,0.0,0,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+991089,tt0447948,Er soll dein Herr sein,Er soll dein Herr sein,1918-08-17,1.0941,8.0,1,[],de,0,0,0,
+1621354,,Kino-Week No. 25,Кино-неделя № 25,1918-11-26,1.0938,0.0,0,[],xx,0,0,5,
+305502,tt0310840,Caino,Caino,1918-01-22,1.0936,10.0,1,[18],it,0,0,106,
+174874,tt1521096,Wanda's Trick,Wanda's Trick,1918-05-23,1.0933,5.0,1,[35],de,0,0,44,Treumann-Larsen-Film-Vertriebs-GmbH
+1623482,tt0009097,A Game with Fate,A Game with Fate,1918-06-03,1.0927,0.0,0,[9648],en,0,0,50,Vitagraph Company of America
+704668,tt0009681,The Talk of the Town,The Talk of the Town,1918-09-28,1.0927,1.0,2,"[35, 10749]",en,0,0,60,Universal Film Manufacturing Company
+1613113,tt0008981,The Cruise of the Make-Believes,The Cruise of the Make-Believes,1918-09-01,1.0918,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+1427493,tt0187383,A Pair of Sixes,A Pair of Sixes,1918-04-01,1.0906,9.0,1,[35],en,0,0,60,"The Essanay Film Manufacturing Company, Perfection Pictures"
+1008761,tt0009512,The Price of Applause,The Price of Applause,1918-04-04,1.0901,0.0,0,"[18, 10752]",en,0,0,50,Triangle Film Corporation
+717273,tt0153811,The Widow's Might,The Widow's Might,1918-01-28,1.0895,10.0,1,"[35, 18]",en,0,0,50,Jesse L. Lasky Feature Play Company
+716570,tt0009457,L'orgoglio,L'orgoglio,1918-01-01,1.0894,0.0,0,[],it,0,0,70,
+174930,tt0008822,All Night,All Night,1918-11-29,1.0893,5.1,5,"[18, 35]",en,0,0,58,"Universal Film Manufacturing Company, Bluebird Photoplays"
+82007,tt0009573,Salome,Salome,1918-08-10,1.0893,7.0,1,"[18, 36]",en,0,0,80,Fox Film Corporation
+1083481,tt0008980,The Cross Bearer,The Cross Bearer,1918-04-01,1.0884,0.0,0,[18],en,0,0,50,World Film
+982042,tt0009582,The Scarlet Trail,The Scarlet Trail,1918-12-21,1.0879,0.0,0,[18],en,0,0,50,G. and L. Features Inc.
+956423,tt0009717,Toys of Fate,Toys of Fate,1918-05-12,1.087,0.0,0,[18],en,0,0,70,Screen Classics Inc.
+721456,,The World Isn't A Convent,Мир не скит,1918-02-14,1.0862,0.0,0,[],ru,0,0,0,Khimera
+1617286,tt0009849,Zongar,Zongar,1918-01-14,1.0856,0.0,0,[18],en,0,0,50,Physical Culture Photoplays Inc.
+1568109,tt0009727,The Turn of a Card,The Turn of a Card,1918-02-15,1.0849,0.0,0,"[35, 18]",en,0,0,70,Paralta Plays Inc.
+1386110,tt0246680,His Fatal Fate,His Fatal Fate,1918-05-01,1.0847,7.0,1,[35],en,0,0,0,Diamond Film
+1396423,tt4907362,Die Kraft des Herzens,Die Kraft des Herzens,1918-01-01,1.0846,0.0,0,"[10749, 18]",de,0,0,59,Greenbaum-Film
+1419701,tt0009424,Neighbors,Neighbors,1918-07-29,1.0836,0.0,0,"[35, 18]",en,0,0,50,World Film
+1621350,,Kino-Week No. 22,Кино-неделя № 22,1918-10-29,1.0834,0.0,0,[],xx,0,0,10,
+238872,tt2425994,Queen of Clubs,Klør Dame,1918-11-22,1.0829,0.0,0,[],da,0,0,36,
+926243,tt0009726,True Blue,True Blue,1918-05-05,1.0828,0.0,0,"[37, 18]",en,0,0,60,Fox Film Corporation
+916215,tt0009521,The Prodigal Wife,The Prodigal Wife,1918-12-01,1.0792,0.0,0,[18],en,0,0,60,Screencraft Productions (II)
+1660752,tt0009734,Tyrant Fear,Tyrant Fear,1918-04-29,1.0788,0.0,0,[18],en,0,0,50,Thomas H. Ince Corporation
+534902,tt0009554,The Risky Road,The Risky Road,1918-04-08,1.0784,3.5,3,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+916216,tt0009741,Uncle Tom's Cabin,Uncle Tom's Cabin,1918-07-15,1.0778,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+654341,tt0009336,The Illness from Spain,Mal de Espanha,1918-09-28,1.0769,0.0,0,[35],pt,0,0,19,Lusitânia Film
+625363,tt0009648,The Ghost of Junkershus,Spöket på Junkershus,1918-12-09,1.0769,0.0,0,[35],sv,0,0,53,Filmindustri AB Skandia
+925945,tt0332209,A Lion of the Hills,A Lion of the Hills,1918-05-01,1.0765,8.0,1,[37],en,0,0,50,Thomas H. Ince Corporation
+1374703,,Word of Honour,Честное слово,1918-01-01,1.0764,0.0,0,[18],ru,0,0,0,A. Khanzhonkov and Co.
+840072,tt0009703,"Tinker, Tailor, Soldier, Sailor","Tinker, Tailor, Soldier, Sailor",1918-08-01,1.0746,0.0,0,"[18, 35]",en,0,0,104,G.B. Samuelson Productions
+387194,tt0008927,The Bride's Awakening,The Bride's Awakening,1918-01-01,1.0746,0.0,0,[18],en,0,0,60,"Bluebird Photoplays, Universal Film Manufacturing Company"
+21701,tt0009678,Take a Chance,Take a Chance,1918-12-15,1.0745,6.119,21,"[35, 18, 10749]",en,0,0,10,Rolin Films
+611004,tt0009393,Morgan's Raiders,Morgan's Raiders,1918-02-18,1.0738,0.0,0,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+683957,tt0009572,Life's Greatest Problem,Life's Greatest Problem,1918-11-03,1.0727,0.0,0,"[10752, 35, 18]",en,0,0,60,J. Stuart Blackton Feature Pictures
+53639,tt0009613,"Sic 'Em, Towser","Sic 'Em, Towser",1918-06-09,1.0727,0.0,0,[35],en,0,0,10,Rolin Films
+628373,tt0380810,"Der Weg, der zur Verdammnis führt 1. Teil - Das Schicksal der Aenne Wolter","Der Weg, der zur Verdammnis führt 1. Teil - Das Schicksal der Aenne Wolter",1918-08-01,1.0701,9.0,1,[],de,0,0,73,
+1476700,tt2336374,Ægtemand for en Time,Ægtemand for en Time,1918-01-01,1.0689,0.0,0,[],da,0,0,12,
+962411,tt0152242,Ruggles of Red Gap,Ruggles of Red Gap,1918-02-25,1.0687,8.0,1,"[37, 35]",en,0,0,70,"Perfection Pictures, The Essanay Film Manufacturing Company"
+108253,tt0010446,The Master Mystery,The Master Mystery,1918-11-18,1.0687,6.5,4,"[28, 9648]",en,0,0,238,Rolfe Photoplays
+760082,tt1063680,Československý Ježíšek,Československý Ježíšek,1918-12-20,1.0686,0.0,0,[18],cs,0,0,0,Excelsior
+979099,tt0009744,Under the Greenwood Tree,Under the Greenwood Tree,1918-12-08,1.0681,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+426805,tt0009155,Hell's Crater,Hell's Crater,1918-01-14,1.0681,0.0,0,[37],en,0,0,50,Universal Film Manufacturing Company
+1621352,,Kino-Week No. 24,Кино-неделя № 24,1918-11-19,1.0675,0.0,0,[],xx,0,0,9,
+1590179,tt0140790,The Admirable Crichton,The Admirable Crichton,1918-02-01,1.0666,8.0,1,[],en,0,0,0,
+742062,tt0009783,A Weaver of Dreams,A Weaver of Dreams,1918-03-02,1.0664,0.0,0,"[10749, 18]",xx,0,0,52,Metro Pictures Productions
+1011944,tt0190108,Unexpected Places,Unexpected Places,1918-09-30,1.0655,9.0,1,"[35, 18]",en,0,0,50,Metro Pictures Corporation
+53643,tt0009499,Pipe the Whiskers,Pipe the Whiskers,1918-04-14,1.0655,5.0,1,[35],en,0,0,11,Rolin Films
+552191,tt0009760,The Venus Model,The Venus Model,1918-06-16,1.0653,0.0,0,[35],en,0,0,50,Goldwyn Pictures Corporation
+990699,tt6344466,Sie gewinnt sich ihren Mann,Sie gewinnt sich ihren Mann,1918-01-01,1.0648,0.0,0,[],de,0,0,0,
+1613142,tt0186270,The Keys of the Righteous,The Keys of the Righteous,1918-02-18,1.0647,7.0,1,[18],en,0,0,50,Thomas H. Ince Corporation
+1767145,tt1411722,The Klondike Today,The Klondike Today,1918-05-13,1.0644,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+979144,tt0009148,Heart of the Wilds,Heart of the Wilds,1918-09-01,1.0644,0.0,0,"[18, 37]",en,0,0,50,Famous Players-Lasky Corporation
+380210,tt0009700,The Tiger Man,The Tiger Man,1918-04-30,1.0636,0.0,0,[37],en,0,0,63,William S. Hart Productions
+625195,tt0187321,Mrs. Slacker,Mrs. Slacker,1918-03-31,1.0634,9.0,1,"[10752, 35, 18]",en,0,0,50,Astra Films
+624025,tt0009011,The Story of Dida Ibsen,Dida Ibsens Geschichte,1918-12-12,1.0626,0.0,0,[18],de,0,0,92,Richard Oswald Produktion
+174870,tt0443097,Die Liebe der Maria Bonde,Die Liebe der Maria Bonde,1918-03-07,1.0623,10.0,1,[],de,0,0,43,
+1621351,,Kino-Week No. 23,Кино-неделя № 23,1918-11-05,1.0622,0.0,0,[],xx,0,0,6,
+176677,tt0010328,Kino-week,Кино-неделя,1918-03-12,1.062,6.444,9,[99],ru,0,0,0,Narkompros
+1617189,tt0009387,Money Isn't Everything,Money Isn't Everything,1918-09-29,1.0618,0.0,0,"[35, 18]",en,0,0,50,American Film Company
+115076,tt0009650,The Squaw Man,The Squaw Man,1918-12-15,1.0618,5.8,2,[37],en,0,0,60,
+816885,tt0453385,Oorlog en Vrede: 1916,Oorlog en Vrede: 1916,1918-10-18,1.0617,7.0,1,"[18, 10752]",xx,0,0,100,Maatschappij tot Exploitatie van Witte Films
+936077,tt1441351,Romance and Brass Tacks,Romance and Brass Tacks,1918-09-29,1.061,0.0,0,[35],en,0,0,20,Town and Country Films
+847970,,Betty Takes a Hand,Betty Takes a Hand,1918-01-06,1.0608,7.0,1,"[18, 10749, 35]",en,0,0,70,Triangle Film Corporation
+555693,tt0244187,Le scandale,Le scandale,1918-11-29,1.0595,9.0,1,[],xx,0,0,0,
+381162,tt0009130,The Great Love,The Great Love,1918-08-11,1.0593,0.0,0,"[18, 10752]",en,0,0,60,Paramount Pictures
+1142727,,Hindle Wakes,Hindle Wakes,1918-01-01,1.0589,0.0,0,[],en,0,0,0,
+648256,tt1982096,Der Eisenbahnmarder,Der Eisenbahnmarder,1918-08-30,1.0585,0.0,0,[],de,0,0,0,
+1115281,,De Rijksveeartsenijkundige Hoogeschool,De Rijksveeartsenijkundige Hoogeschool,1918-09-15,1.0582,0.0,0,[99],xx,0,0,5,S Gravenhaagsche Filmfabriek
+1003461,tt0182783,Berlin Via America,Berlin Via America,1918-05-01,1.0573,9.0,1,[18],en,0,0,60,Fordart Films Inc.
+324019,tt0009188,Hit Him Again,Hit Him Again,1918-02-17,1.0573,0.0,0,[35],en,0,0,11,Rolin Films
+760456,tt0009197,A Hoosier Romance,A Hoosier Romance,1918-08-18,1.0567,0.0,0,"[35, 18]",en,0,0,60,Selig Polyscope Company
+1589751,tt0009828,The Woman Between Friends,The Woman Between Friends,1918-02-11,1.0546,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+1605097,tt0008920,The Brass Check,The Brass Check,1918-03-11,1.0545,0.0,0,"[35, 18]",en,0,0,50,Metro Pictures Corporation
+1583427,tt0148271,Her American Husband,Her American Husband,1918-01-27,1.0534,10.0,1,[18],en,0,0,50,Triangle Film Corporation
+1660758,tt0186313,Little Miss No-Account,Little Miss No-Account,1918-04-13,1.0521,7.0,1,"[35, 18]",en,0,0,50,Vitagraph Company of America
+674941,tt0459488,War and Peace: 1918,Oorlog en vrede: 1918,1918-10-25,1.0518,7.0,1,[18],xx,0,0,100,Maatschappij tot Exploitatie van Witte Films
+1394380,tt0009313,The Locked Heart,The Locked Heart,1918-07-20,1.0507,0.0,0,[18],en,0,0,0,Balboa Amusement Producing Company
+765550,tt0009276,The Lamb,The Lamb,1918-02-03,1.0498,0.0,0,[35],en,0,0,0,Rolin Films
+1128314,tt0009049,The Face in the Dark,The Face in the Dark,1918-04-15,1.0492,0.0,0,"[80, 9648]",en,0,0,60,Goldwyn Pictures Corporation
+260406,tt0251116,He's In Again,He's In Again,1918-12-15,1.0488,5.7,3,[35],xx,0,0,24,Bull's Eye Film Corp.
+874398,tt0490508,Um ein Weib,Um ein Weib,1918-01-11,1.0478,10.0,1,[],de,0,0,0,
+1617185,tt0009725,The Triumph of the Weak,The Triumph of the Weak,1918-05-13,1.0476,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+1005288,tt0009218,I Want to Forget,I Want to Forget,1918-12-15,1.0476,0.0,0,[18],en,0,0,50,Fox Film Corporation
+970163,tt0009769,Vor tids helte,Vor tids helte,1918-12-13,1.0476,0.0,0,[18],no,0,0,80,Christiania Film Co AS
+282349,tt0010437,Marion de Lorme,Marion de Lorme,1918-10-11,1.0466,8.0,1,"[36, 18]",fr,0,0,0,Pathé Frères
+419988,tt0009811,Wild Women,Wild Women,1918-02-25,1.0463,4.5,2,"[35, 37]",en,0,0,50,Universal Pictures
+605214,tt0009383,A Model's Confession,A Model's Confession,1918-06-02,1.0449,0.0,0,[18],en,0,0,60,Universal Film Manufacturing Company
+174932,tt0009086,The Forbidden City,The Forbidden City,1918-10-06,1.0449,5.7,9,"[10749, 18]",en,0,0,63,Norma Talmadge Film Corporation
+1134590,tt0009477,The Panther Woman,The Panther Woman,1918-11-25,1.0447,0.0,0,[18],en,0,0,60,Petrova Picture Company
+947151,tt0186289,The Law That Divides,The Law That Divides,1918-10-28,1.0447,7.0,1,[18],en,0,0,50,Plaza Pictures
+1420024,tt0009344,A Man's World,A Man's World,1918-06-24,1.0446,0.0,0,[18],en,0,0,50,Metro Pictures Corporation
+1753156,tt0184547,The Hand at the Window,The Hand at the Window,1918-04-21,1.0443,0.0,0,[9648],en,0,0,50,Triangle Film Corporation
+1622351,tt0134800,The Lure of the Bush,The Lure of the Bush,1918-09-30,1.0441,9.0,1,[18],en,0,0,66,Snowy Baker Films
+1621340,,Kino-Week No. 1,Кино-неделя № 1,1918-05-20,1.0427,0.0,0,[],xx,0,0,8,
+946758,tt0425919,The Count and the Wedding Guest,The Count and the Wedding Guest,1918-06-21,1.0427,9.0,1,[10749],en,0,0,0,Vitagraph Company of America
+1614298,tt0009095,Fuss and Feathers,Fuss and Feathers,1918-12-01,1.0425,0.0,0,"[35, 18, 10749]",en,0,0,50,Thomas H. Ince Corporation
+450215,tt0009630,Society for Sale,Society for Sale,1918-04-21,1.0423,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+938757,tt0009713,Too Many Millions,Too Many Millions,1918-12-08,1.0421,0.0,0,"[80, 18]",en,0,0,50,Jesse L. Lasky Feature Play Company
+919617,tt0009375,Mile-a-Minute Kendall,Mile-a-Minute Kendall,1918-05-13,1.0411,0.0,0,[18],en,0,0,50,"Famous Players-Lasky Corporation, Oliver Morosco Photoplay Company"
+687798,tt0009450,The Only Road,The Only Road,1918-06-03,1.0409,0.0,0,[37],en,0,0,50,Metro Pictures Corporation
+768595,tt0008997,The Dawn of Understanding,The Dawn of Understanding,1918-12-02,1.0406,0.0,0,"[37, 35]",en,0,0,49,Vitagraph Company of America
+741248,tt0175524,Chase Me Charlie,Chase Me Charlie,1918-04-08,1.0401,7.5,4,[35],en,0,0,46,The Essanay Film Manufacturing Company
+1586596,tt0009394,The Mortgaged Wife,The Mortgaged Wife,1918-08-03,1.0397,0.0,0,[18],en,0,0,60,Universal Film Manufacturing Company
+657615,tt0241632,A kis lord,A kis lord,1918-09-08,1.0392,6.5,2,[18],hu,0,0,26,Corvin Film
+534904,tt0009523,Prunella,Prunella,1918-01-01,1.0376,0.0,0,"[14, 10749]",en,0,0,31,Famous Players-Lasky Corporation
+1210709,tt2334716,Jealous Jim,Han er løbet med min Kone,1918-02-04,1.0371,0.0,0,[],da,0,0,17,Nordisk Films Kompagni
+227509,tt2229169,Jenny the Maid,Горничная Дженни,1918-02-24,1.0371,5.5,2,[18],ru,0,0,60,Yermoliev
+128514,tt0009273,The Lady of the Dugout,The Lady of the Dugout,1918-09-01,1.0366,5.9,9,"[37, 18]",en,0,0,64,Al Jennings Production Company
+617603,tt0008869,Beauty and the Rogue,Beauty and the Rogue,1918-01-29,1.0363,0.0,0,"[35, 18, 80]",en,0,0,50,American Film Company
+864157,tt0009603,She Loved Him Plenty,She Loved Him Plenty,1918-08-11,1.0361,5.0,1,[35],en,0,0,10,Mack Sennett Comedies
+892851,tt0009465,Our Mrs. McChesney,Our Mrs. McChesney,1918-09-09,1.0358,0.0,0,"[35, 18]",en,0,0,50,Metro Pictures Corporation
+495711,tt1138127,Der Märtyrer seines Herzens,Der Märtyrer seines Herzens,1918-02-08,1.0354,6.0,2,"[18, 36]",de,0,0,82,Sascha-Meßter-Film
+1568581,tt0125013,A Bit of Jade,A Bit of Jade,1918-04-01,1.0343,7.0,1,"[35, 18]",en,0,0,50,American Film Company
+648174,tt1257556,Clown Charly,Clown Charly,1918-09-13,1.0343,0.0,0,[],de,0,0,0,
+1300538,tt0380379,Margarete. Die Geschichte einer Gefallenen,Margarete. Die Geschichte einer Gefallenen,1918-01-01,1.0342,8.0,1,[],de,0,0,0,
+1589465,tt0008986,The Curse of Iku,The Curse of Iku,1918-03-01,1.034,0.0,0,[18],en,0,0,70,"Perfection Pictures, The Essanay Film Manufacturing Company"
+943953,tt0008873,"Believe Me, Xantippe","Believe Me, Xantippe",1918-06-02,1.034,0.0,0,"[35, 10749]",en,0,0,50,Jesse L. Lasky Feature Play Company
+1391091,tt0174091,Once Upon a Time,Once Upon a Time,1918-05-01,1.0338,7.0,1,"[18, 10749]",en,0,0,0,British Actors
+1131339,,Sylvia on a Spree,Sylvia on a Spree,1918-12-16,1.0334,0.0,0,[35],en,0,0,50,Metro
+328828,,Gas Alarm,Gas Alarm,1918-01-01,1.0334,0.0,0,"[99, 10752]",en,0,0,8,
+282650,tt0009720,Les Travailleurs de la mer,Les Travailleurs de la mer,1918-03-03,1.0326,0.0,0,"[80, 18, 28]",fr,0,0,92,Pathé Frères
+828365,tt0191332,The Wife He Neglected,L'onestà del peccato,1918-12-01,1.0322,6.5,2,"[18, 10749]",it,0,0,89,Itala Film
+768577,tt0009207,"How Could You, Caroline?","How Could You, Caroline?",1918-05-05,1.0319,0.0,0,"[35, 18]",en,0,0,50,Pathé Exchange
+174928,tt0008950,Carmen,Carmen,1918-12-20,1.0318,5.583,18,[18],de,0,0,94,Projektions-AG Union
+1627320,tt0008813,The Accidental Honeymoon,The Accidental Honeymoon,1918-04-15,1.0316,0.0,0,"[35, 18]",en,0,0,50,"Harry Rapf Productions, High Art Productions Inc., Robert Warwick Film"
+623540,tt0195862,Der König amüsiert sich Rigoletto,Der König amüsiert sich Rigoletto,1918-02-01,1.0313,9.0,1,[],de,0,0,0,Wiener Kunstfilm
+615917,tt0184631,Just for Tonight,Just for Tonight,1918-09-16,1.0312,7.0,1,"[35, 18, 9648]",en,0,0,50,Goldwyn Pictures Corporation
+740281,tt0008955,Cecilia of the Pink Roses,Cecilia of the Pink Roses,1918-06-02,1.0309,0.0,0,[18],en,0,0,90,Marion Davies Film Corporation
+600635,tt0009029,The Eagle's Eye,The Eagle's Eye,1918-03-27,1.0306,0.0,0,"[18, 12]",en,0,0,600,Wharton
+1470420,tt0008956,Cheating the Public,Cheating the Public,1918-01-20,1.0305,0.0,0,[18],en,0,0,70,Fox Film Corporation
+302844,tt0009208,"How Could You, Jean?","How Could You, Jean?",1918-06-29,1.0289,0.0,0,"[35, 18]",en,0,0,50,"Mary Pickford Company, Paramount-Artcraft Pictures, Paramount Pictures"
+1760429,tt0996488,The Pilatus Railway,The Pilatus Railway,1918-09-01,1.0285,0.0,0,[99],en,0,0,0,Burlingham
+513341,tt0346029,When the Light Goes Dark,Toen 't licht verdween,1918-10-11,1.0281,9.0,1,[18],xx,0,0,90,Filmfabriek-Hollandia
+2962,tt0130005,The End of the Homunculus,"Homunculus, 6. Teil: Das Ende des Homunculus",1918-01-01,1.0264,5.4,5,"[27, 878]",de,0,0,59,
+1753123,tt0182691,Alias Mary Brown,Alias Mary Brown,1918-08-04,1.0263,0.0,0,"[80, 18]",en,0,0,50,Triangle Film Corporation
+1583410,tt0009609,The Shoes That Danced,The Shoes That Danced,1918-03-03,1.0261,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+688804,tt2191731,The Leopard,Küzdelem a Létért,1918-09-23,1.0252,6.0,1,[],hu,0,0,0,
+1621344,,Kino-Week No. 3,Кино-неделя № 3,1918-06-15,1.0247,0.0,0,[],xx,0,0,9,
+253942,tt0009546,Revolutionens datter,Revolutionens datter,1918-10-14,1.0247,4.8,5,"[35, 18, 10749]",no,0,0,52,
+553355,tt0009026,The Dream Lady,The Dream Lady,1918-07-29,1.0245,6.2,5,"[35, 10749]",en,0,0,54,"Universal Film Manufacturing Company, Bluebird Photoplays"
+990526,tt7022750,Kaêna,Kaêna,1918-01-01,1.0243,0.0,0,[],de,0,0,0,
+608007,tt0009397,"Mother, I Need You","Mother, I Need You",1918-09-01,1.0243,0.0,0,[18],en,0,0,50,Corona Cinema Co.
+1372400,,Runners,Бегуны,1918-01-01,1.0241,0.0,0,[18],ru,0,0,0,"Torgovy dom ""Rus"""
+1393389,tt0009068,The Finger of Justice,The Finger of Justice,1918-07-21,1.0237,0.0,0,[18],en,0,0,70,Paul Smith Pictures
+174915,tt0009806,Why Pick on Me?,Why Pick on Me?,1918-10-12,1.0236,5.0,1,[35],en,0,0,11,Rolin Films
+1572755,tt0010185,"Good-Bye, Bill","Good-Bye, Bill",1918-12-15,1.0232,7.0,1,"[35, 10752]",en,0,0,50,"Famous Players-Lasky Corporation, John Emerson & Anita Loos Productions"
+372104,tt0009274,A Lady's Name,A Lady's Name,1918-12-10,1.0226,0.0,0,"[35, 10749]",en,0,0,50,Select Pictures Corporation
+1515730,tt0179639,Amor e Boêmia,Amor e Boêmia,1918-09-26,1.0225,10.0,1,[35],pt,0,0,0,Guerreiro Filme
+379317,tt0009328,Madam Who,Madam Who,1918-01-01,1.0224,0.0,0,[18],en,0,0,77,Paralta Plays Inc.
+1512311,tt0009111,The Girl with the Champagne Eyes,The Girl with the Champagne Eyes,1918-03-03,1.0217,0.0,0,[18],en,0,0,50,Fox Film Corporation
+1617007,tt0009165,Her Inspiration,Her Inspiration,1918-12-30,1.0211,0.0,0,"[35, 10749]",en,0,0,50,Metro Pictures Corporation
+1038704,tt0008934,Buchanan's Wife,Buchanan's Wife,1918-12-01,1.0195,0.0,0,[18],en,0,0,50,Fox Film Corporation
+536102,tt1307993,Oh! What a Day,Oh! What a Day,1918-08-01,1.0191,0.0,0,[35],en,0,0,0,Jester Comedy Company
+736448,tt5058506,Ein Lied von Haß und Liebe,Ein Lied von Haß und Liebe,1918-12-01,1.0188,0.0,0,[],de,0,0,0,
+944102,tt2372280,Premiere Night,De skraa Brædder,1918-05-23,1.0186,0.0,0,[18],da,0,0,47,Nordisk Film Denmark
+1621349,,Kino-Week No. 21,Кино-неделя № 21,1918-10-22,1.0184,0.0,0,[],xx,0,0,8,
+982333,tt0223705,A Marriage of Convenience,A Marriage of Convenience,1918-12-21,1.0177,8.0,1,"[18, 10749]",en,0,0,20,Vitagraph Company of America
+1184780,,The Woman's Portion,The Woman's Portion,1918-01-01,1.0174,0.0,0,[],en,0,0,26,Film Producers Guild
+916212,tt0161491,Denny from Ireland,Denny from Ireland,1918-12-12,1.0171,7.0,1,[37],en,0,0,0,W.H. Clifford Photoplay Company
+1599856,tt0009107,The Ghost of the Rancho,The Ghost of the Rancho,1918-08-11,1.0164,0.0,0,"[35, 18]",en,0,0,50,Anderson-Brunton Company
+1593801,tt0181293,And the Children Pay,And the Children Pay,1918-01-01,1.0164,8.0,1,[18],en,0,0,0,Veritas Photoplay Co.
+878462,tt0009054,The Family Skeleton,The Family Skeleton,1918-03-31,1.0159,0.0,0,"[18, 35]",en,0,0,50,Thomas H. Ince Corporation
+629203,tt2334772,Naar man er ung og forelsket,Naar man er ung og forelsket,1918-08-19,1.0138,0.0,0,[35],da,0,0,0,
+693338,tt0009361,The Matinee Girl,The Matinee Girl,1918-02-27,1.0135,0.0,0,[35],en,0,0,10,
+53641,tt0009732,Two-Gun Gussie,Two-Gun Gussie,1918-05-19,1.0134,5.3,7,"[35, 37]",en,0,0,10,Rolin Films
+1048413,,Yotsuya Kaidan (Jitsoroku Oiwa),四谷怪談（実録お岩）,1918-08-31,1.0126,0.0,0,"[27, 18]",ja,0,0,0,Nikkatsu Kyoto
+937245,tt0009599,Shackled,Shackled,1918-05-20,1.0125,0.0,0,[18],en,0,0,60,Paralta Plays Inc.
+174881,tt0009071,Fireman Save My Child,Fireman Save My Child,1918-05-25,1.012,5.5,4,[35],en,0,0,11,Rolin Films
+305511,tt0008978,The Craving,The Craving,1918-09-21,1.0116,5.0,2,"[18, 27]",en,0,0,50,Bluebird Photoplays
+1105893,tt1244150,Das Tagebuch des Apothekers Warren,Das Tagebuch des Apothekers Warren,1918-01-01,1.0105,0.0,0,[],de,0,0,0,
+207076,tt0347069,Il gioiello di Khama,Il gioiello di Khama,1918-05-12,1.0102,7.333,3,[12],en,0,0,75,Società Italiana Cines
+1473246,tt0009178,His Bonded Wife,His Bonded Wife,1918-10-14,1.0099,0.0,0,"[35, 18]",en,0,0,0,Metro Pictures Corporation
+899935,tt0009549,"Rich Man, Poor Man","Rich Man, Poor Man",1918-04-22,1.0096,0.0,0,"[18, 10749]",en,0,0,50,"Famous Players-Lasky Corporation, Paramount Pictures"
+845179,tt0161660,Her Husband's Honor,Her Husband's Honor,1918-08-05,1.0092,7.0,1,[18],en,0,0,0,Mutual Film
+174887,tt0206727,Der ewige Zweifel,Der ewige Zweifel,1918-03-07,1.009,6.0,2,[],de,0,0,41,Richard Oswald Produktion
+1622319,tt0134946,Satan in Sydney,Satan in Sydney,1918-07-15,1.0088,9.0,1,[18],en,0,0,66,
+1549570,tt0008163,The Story Of A Kreutzer,Egy krajcár története,1918-04-01,1.008,0.0,0,[35],hu,0,0,0,Phõnix Film
+899160,tt0009040,Eve's Daughter,Eve's Daughter,1918-03-04,1.0072,0.0,0,"[35, 18]",en,0,0,50,"Famous Players-Lasky Corporation, Paramount Pictures"
+687095,tt0009229,Inside the Lines,Inside the Lines,1918-08-26,1.0069,0.0,0,"[18, 10752]",en,0,0,60,"Delcah Photoplays Inc., Pyramid Film Corporation"
+209234,tt0323527,Ošálená komtesa Zuzana,Ošálená komtesa Zuzana,1918-01-01,1.0069,7.0,1,[35],cs,0,0,0,Weteb
+915922,tt0463186,Tad's Swimming Hole,Tad's Swimming Hole,1918-02-20,1.0066,7.0,1,"[35, 18]",en,0,0,0,Boy City Film
+600660,tt0221228,Hands Up,Hands Up,1918-08-18,1.0066,7.0,1,[12],en,0,0,300,Astra Film
+611911,tt0009688,"That Devil, Bateese","That Devil, Bateese",1918-09-02,1.0062,0.0,0,[],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+988950,tt5301954,Das Spiel mit dem Tode,Das Spiel mit dem Tode,1918-01-01,1.0061,0.0,0,[18],de,0,0,0,Phõnix Film
+319752,tt0008892,'Blue Blazes' Rawden,'Blue Blazes' Rawden,1918-02-01,1.0058,5.7,3,"[37, 18]",en,0,0,51,"Artcraft Pictures Corporation, William S. Hart Productions"
+47190,tt0008395,Father Sergius,Отец Сергий,1918-05-14,1.0057,5.3,21,"[36, 18]",ru,0,0,112,Yermoliev
+611888,tt0009135,The Guilt of Silence,The Guilt of Silence,1918-05-13,1.004,0.0,0,"[80, 18]",en,0,0,50,Universal Film Manufacturing Company
+238766,tt2363482,The Wages of Sin,Livets Stormagter,1918-04-21,1.0039,3.0,1,[],da,0,0,71,Kinografen
+1589758,tt0008835,Ann's Finish,Ann's Finish,1918-03-11,1.0033,0.0,0,[18],en,0,0,50,American Film Company
+1628749,,Babes and Boobs,Babes and Boobs,1918-02-01,1.0031,0.0,0,[],en,0,0,1,
+285807,tt0008431,The Pied Piper of Hamelin,Der Rattenfänger von Hameln,1918-12-19,1.0029,5.5,2,[14],de,0,0,69,"UFA, Projektions-AG Union"
+1091509,tt0009269,The Crown of Shame,De Kroon der Schande,1918-01-18,1.002,0.0,0,"[18, 10749]",xx,0,0,0,Filmfabriek-Hollandia
+718479,tt0009473,Painted Lips,Painted Lips,1918-02-04,0.9996,8.5,1,[18],en,0,0,50,Universal Film Manufacturing Company
+980886,tt0184410,Dolly Does Her Bit,Dolly Does Her Bit,1918-04-29,0.9988,9.0,1,"[35, 18]",en,0,0,0,Diando Film Corporation
+388357,tt0009041,Every Mother's Son,Every Mother's Son,1918-12-01,0.9981,0.0,0,[18],en,0,0,55,Fox Film Corporation
+1766601,tt1442243,Inson,Inson,1918-12-01,0.9978,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+1621347,,Kino-Week No. 17,Кино-неделя № 17,1918-09-24,0.9961,0.0,0,[],xx,0,0,5,
+238867,tt0422228,Love the Conqueror,En Fare for Samfundet,1918-01-27,0.9958,5.0,5,[],da,0,0,70,
+628082,tt2239084,Hendes Hjertes Ridder,Hendes Hjertes Ridder,1918-12-19,0.9956,0.0,0,[],da,0,0,0,
+1040066,tt0009177,The Hired Man,The Hired Man,1918-01-27,0.995,0.0,0,"[35, 18]",en,0,0,50,Thomas H. Ince Productions
+717836,tt0009299,Life or Honor?,Life or Honor?,1918-03-01,0.9944,0.0,0,"[18, 9648]",en,0,0,70,Ivan Film Productions
+779508,,Maciste poliziotto,Maciste poliziotto,1918-04-01,0.9942,0.0,0,"[28, 12]",it,0,0,0,Itala Film
+381165,tt0009133,The Greatest Thing in Life,The Greatest Thing in Life,1918-12-22,0.9938,0.0,0,"[18, 10752, 10749]",en,0,0,60,Artcraft Pictures Corporation
+1117877,,"Monster Demonstration on Monday November 18, 1918 on the Malieveld in The Hague",Monster-Demonstratie op Maandag 18 November 1918 op het Malieveld te 's - Gravenhage,1918-06-01,0.9936,0.0,0,[99],xx,0,0,1,Haghe Film
+305515,tt0009406,My Four Years in Germany,My Four Years in Germany,1918-03-10,0.9933,4.7,3,"[10752, 18]",en,0,0,127,Warner Bros. Pictures
+623472,tt0009103,The Ghost Flower,The Ghost Flower,1918-08-18,0.9932,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+674390,,Schatten der Nacht. Der Fall Duif,Schatten der Nacht. Der Fall Duif,1918-01-01,0.9928,0.0,0,[],de,0,0,0,
+1574616,tt0008963,The City of Purple Dreams,The City of Purple Dreams,1918-01-10,0.9927,0.0,0,[18],en,0,0,70,Selig Polyscope Company
+585572,tt3728032,Akatsuki,暁,1918-03-16,0.992,0.0,0,[],ja,0,0,40,
+944170,tt0009638,The Source,The Source,1918-09-01,0.9909,0.0,0,[18],en,0,0,50,Jesse L. Lasky Feature Play Company
+386744,,Hatarszeli razzia,Hatarszeli razzia,1918-01-01,0.9906,0.0,0,[10752],hu,0,0,8,
+45838,tt0008874,The Bell Boy,The Bell Boy,1918-03-18,0.9893,6.442,60,[35],en,0,0,26,Comique Film Company
+1399875,tt0184336,The Challenge Accepted,The Challenge Accepted,1918-12-29,0.9881,8.0,1,[18],en,0,0,50,Arden Photoplays
+783663,tt1435611,Why Movies Move,Why Movies Move,1918-11-10,0.9881,0.0,0,[],en,0,0,0,
+774182,tt0009038,Es werde Licht! 3. Teil,Es werde Licht! 3. Teil,1918-03-24,0.988,0.0,0,[18],de,0,0,0,
+610926,tt0009127,The Grand Passion,The Grand Passion,1918-01-28,0.9875,1.0,2,[18],en,0,0,70,Universal Film Manufacturing Company
+428054,tt0456569,Nur ein Schmetterling,Nur ein Schmetterling,1918-07-01,0.9871,8.0,1,[],de,0,0,0,Hella Moja-Film GmbH
+1012701,tt0008954,The Woman the Germans Shot,The Woman the Germans Shot,1918-10-27,0.9869,0.0,0,"[18, 10752]",en,0,0,60,"Frank J. Carroll Productions, Joseph L. Plunkett"
+936072,tt0009832,The Woman and the Law,The Woman and the Law,1918-03-17,0.9862,0.0,0,[18],en,0,0,50,Fox Film Corporation
+1441654,,Love's Conquest,Love's Conquest,1918-05-21,0.986,0.0,0,[18],en,0,0,50,
+730111,,Fateful Legacy,Роковое наследие,1918-03-10,0.9853,0.0,0,[18],ru,0,0,0,A. Khanzhonkov and Co.
+963055,tt0182787,Beyond the Law,Beyond the Law,1918-11-26,0.985,9.0,1,"[18, 37]",en,0,0,0,Southern Feature Film Corp.
+1621346,,Kino-Week No. 5,Кино-неделя № 5,1918-07-02,0.9845,0.0,0,[],xx,0,0,6,
+291930,tt0009486,A Perfect Lady,A Perfect Lady,1918-12-01,0.9832,0.0,0,"[35, 18]",en,0,0,50,Goldwyn Pictures Corporation
+900944,tt0008814,Ace High,Ace High,1918-06-09,0.9827,0.0,0,"[28, 37]",en,0,0,50,Fox Film Corporation
+1378099,,Freemasons,Масоны,1918-03-27,0.9826,0.0,0,"[18, 80]",ru,0,0,0,"Torgovy dom ""Rus"""
+1621356,,Kino-Week No. 29,Кино-неделя № 29,1918-12-24,0.9823,0.0,0,[],xx,0,0,7,
+1593551,tt0009117,"Go West, Young Man","Go West, Young Man",1918-12-29,0.9819,0.0,0,"[35, 18, 37]",en,0,0,50,Goldwyn Pictures Corporation
+849313,,Die Buben aus der Paulsgasse,Die Buben aus der Paulsgasse,1918-01-01,0.9811,0.0,0,[],de,0,0,0,
+717849,tt0009637,The Soul of Buddha,The Soul of Buddha,1918-04-21,0.981,0.0,0,"[18, 10749]",en,0,0,50,Fox Film Corporation
+282341,tt0009014,The Tenth Symphony,La dixième symphonie,1918-11-01,0.9801,6.4,8,[18],fr,0,0,88,Le Film d'art
+640477,tt0009627,Social Hypocrites,Social Hypocrites,1918-04-06,0.9798,0.0,0,[18],en,0,0,60,Metro Pictures Corporation
+551046,tt0008930,Broadway Love,Broadway Love,1918-01-21,0.9792,5.1,9,[10749],en,0,0,60,"Bluebird Photoplays, Universal Film Manufacturing Company"
+221375,tt0009475,A Pair of Silk Stockings,A Pair of Silk Stockings,1918-07-19,0.9786,5.1,7,"[35, 10749]",en,0,0,60,Select Pictures Corporation
+785170,tt0008527,The Mystery of Bangalore,Das Rätsel von Bangalor,1918-01-11,0.9757,0.0,0,[12],de,0,0,88,Pax Film
+664678,tt0009632,The Song of Songs,The Song of Songs,1918-02-18,0.9756,1.0,2,[18],en,0,0,50,Famous Players-Lasky Corporation
+1169373,tt2544992,Bond and Word,Bond and Word,1918-06-20,0.9743,0.0,0,[],en,0,0,48,African Film Productions
+1549582,tt0009419,The Sunflower Woman,A napraforgós hölgy,1918-12-06,0.9729,0.0,0,[18],hu,0,0,0,Phõnix Film
+606103,tt0009587,The Sea Flower,The Sea Flower,1918-12-23,0.9726,4.0,1,"[18, 12, 10752]",en,0,0,50,"Bluebird Photoplays, Universal Film Manufacturing Company"
+286165,tt0244166,Le retour aux champs,Le retour aux champs,1918-01-02,0.9718,10.0,1,[],fr,0,0,0,
+990536,,Die Geschichte eines Spitzentuches,Die Geschichte eines Spitzentuches,1918-01-01,0.9715,0.0,0,[],de,0,0,0,
+1005195,tt0184560,Her Country First,Her Country First,1918-09-22,0.9713,9.0,1,[35],en,0,0,50,Famous Players-Lasky Corporation
+1267326,tt4907980,The Green Vampire,Der grüne Vampyr,1918-10-01,0.9708,0.0,0,[27],de,0,0,0,
+419583,tt0186290,A Law Unto Herself,A Law Unto Herself,1918-08-19,0.9693,9.0,1,[18],en,0,0,50,Paralta Plays Inc.
+1589744,tt0009821,With Neatness and Dispatch,With Neatness and Dispatch,1918-04-15,0.9683,0.0,0,"[35, 80]",en,0,0,50,Metro Pictures Corporation
+719276,,Viy,Вий,1918-01-01,0.9677,0.0,0,"[18, 27]",ru,0,0,0,A. Khanzhonkov and Co.
+896147,tt0009319,Love Me,Love Me,1918-03-18,0.9672,1.0,2,[18],en,0,0,50,"Thomas H. Ince Corporation, Paramount Pictures"
+1623484,tt0164069,The King of Diamonds,The King of Diamonds,1918-10-14,0.9669,7.0,1,[18],en,0,0,60,Vitagraph Company of America
+796703,tt0275422,Im Zeichen der Schuld,Im Zeichen der Schuld,1918-11-03,0.9718,10.0,1,"[80, 18]",de,0,0,0,
+959075,tt0221842,The Branded Man,The Branded Man,1918-06-13,0.9654,9.0,1,[37],en,0,0,22,Universal Film Manufacturing Company
+820167,tt1072706,Idyla ze staré Prahy,Idyla ze staré Prahy,1918-09-13,0.9644,0.0,0,[],cs,0,0,0,ASUM
+796692,tt0193463,Resurrezione,Resurrezione,1918-02-11,1.072,10.0,1,[],it,0,0,77,
+1767162,tt1407131,"Adelaide, Capital of South Australia","Adelaide, Capital of South Australia",1918-02-24,0.9639,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+611122,tt0009058,Fast Company,Fast Company,1918-04-01,0.9635,0.0,0,[35],en,0,0,50,Universal Film Manufacturing Company
+603703,tt0008943,The Cabaret Girl,The Cabaret Girl,1918-12-30,0.9629,0.0,0,[18],en,0,0,50,Bluebird Photoplays
+611025,tt0009110,The Girl Who Wouldn't Quit,The Girl Who Wouldn't Quit,1918-03-13,0.9628,0.0,0,[18],en,0,0,50,Universal Film Manufacturing Company
+174868,tt0009125,The Good Sport,The Good Sport,1918-04-23,0.9626,5.0,1,[35],en,0,0,13,
+717846,tt0009612,The Shuttle,The Shuttle,1918-02-01,0.9622,0.0,0,"[18, 10749]",en,0,0,50,Select Pictures Corporation
+913138,tt0157699,The Girl o' Dreams,The Girl o' Dreams,1918-01-01,0.9619,10.0,1,[18],en,0,0,65,American Film Company
+930236,tt0319099,Infatuation,Bouclette,1918-12-01,0.9609,9.0,1,[18],fr,0,0,0,Eclipse Film Co.
+611012,tt0009113,The Girl in the Dark,The Girl in the Dark,1918-03-04,0.9604,0.0,0,"[9648, 18]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+611123,tt0009332,The Magic Eye,The Magic Eye,1918-04-01,0.9603,0.0,0,[18],en,0,0,50,Universal Film Manufacturing Company
+621501,tt0009196,The Honor of His House,The Honor of His House,1918-04-01,0.9601,0.0,0,[18],en,0,0,50,"Paramount Pictures, Famous Players-Lasky Corporation"
+611125,tt0009540,"The Red, Red Heart","The Red, Red Heart",1918-04-08,0.9595,0.0,0,"[18, 37]",en,0,0,50,Universal Film Manufacturing Company
+174883,,Romans and Rascals,Romans and Rascals,1918-05-27,0.9591,4.5,2,[35],en,0,0,9,Vitagraph Company of America
+938723,tt0009206,The House of Silence,The House of Silence,1918-04-08,0.959,0.0,0,[9648],en,0,0,50,Jesse L. Lasky Feature Play Company
+1169403,tt2545036,The Voice of the Waters,The Voice of the Waters,1918-08-22,0.9589,0.0,0,[],en,0,0,40,African Film Productions
+663590,tt0009790,When Men Betray,When Men Betray,1918-06-01,0.9588,0.0,0,[18],en,0,0,60,Graphic Films Corporation
+623721,tt0220043,Tale of Priest Pankrat,"О попе Панкрате, тётке Домне и явленной иконе в Коломне",1918-11-07,0.9585,9.0,1,[35],xx,0,0,27,Moskovskij Kinokomitet
+1377557,,Do Not Light a Wedding Candle,Не зажигай свечи венчальной,1918-06-25,0.9575,0.0,0,[18],ru,0,0,0,"G.I. Libken, A. Ya. Braygen & Co"
+1082357,tt0010326,Keimendes Leben. 2. Teil,Keimendes Leben. 2. Teil,1918-10-01,0.9566,10.0,1,[],de,0,0,0,
+1470431,tt0010860,The Way of a Man with a Maid,The Way of a Man with a Maid,1918-12-29,0.9561,7.0,1,[35],en,0,0,50,Famous Players-Lasky Corporation
+799401,tt0009073,The First Law,The First Law,1918-07-28,0.9558,0.0,0,[9648],en,0,0,50,Astra Film
+890357,tt2305616,Den lille Virtuos,Den lille Virtuos,1918-07-18,0.9549,0.0,0,[],da,0,0,0,
+407103,tt0009234,It's a Wild Life,It's a Wild Life,1918-04-21,0.9547,5.0,1,[35],en,0,0,11,Rolin Films
+599785,tt0009739,The Unchastened Woman,The Unchastened Woman,1918-04-21,0.9546,0.0,0,[18],en,0,0,0,Rialto De Luxe Productions
+51470,tt0009389,Moonshine,Moonshine,1918-05-12,0.9531,5.598,41,[35],en,0,0,18,Comique Film Company
+1617809,tt0008942,The Business of Life,The Business of Life,1918-04-18,0.9528,1.0,1,[18],en,0,0,50,Vitagraph Company of America
+1621345,,Kino-Week No. 4,Кино-неделя № 4,1918-06-25,0.9524,0.0,0,[],xx,0,0,5,
+1374928,tt0009300,The Light Within,The Light Within,1918-02-01,0.952,0.0,0,[18],en,0,0,0,Petrova Picture Company
+1617262,tt0009381,Miss Mischief Maker,Miss Mischief Maker,1918-08-17,0.9514,0.0,0,[35],en,0,0,50,Balboa Amusement Producing Company
+816883,tt0345741,Oorlog en Vrede: 1914,Oorlog en Vrede: 1914,1918-10-11,0.9512,10.0,1,"[10752, 18]",xx,0,0,100,Maatschappij tot Exploitatie van Witte Films
+896159,tt0009354,The Marriage Ring,The Marriage Ring,1918-08-26,0.9507,0.0,0,[18],en,0,0,50,"Thomas H. Ince Corporation, Paramount Pictures"
+611901,tt0009816,Winner Takes All,Winner Takes All,1918-07-20,0.9495,0.0,0,"[18, 37]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+1560900,tt0008890,The Blindness of Divorce,The Blindness of Divorce,1918-04-07,0.9489,1.0,1,[18],en,0,0,60,Fox Film Corporation
+1621355,,Kino-Week No. 28,Кино-неделя № 28,1918-12-17,0.9486,0.0,0,[],xx,0,0,5,
+1598375,tt0009194,An Honest Man,An Honest Man,1918-05-05,0.9485,0.0,0,[18],en,0,0,50,Triangle Film Corporation
+936079,tt1407222,It's Greek to Us,It's Greek to Us,1918-09-01,0.9481,0.0,0,[35],en,0,0,20,Town and Country Films
+349674,tt0009601,The She Devil,The She Devil,1918-11-10,0.9473,0.0,0,[10749],en,0,0,60,Fox Film Corporation
+212275,tt8801828,Sanz and the Secret of His Art,Sanz y el secreto de su arte,1918-06-08,0.9463,6.8,2,"[99, 35]",es,0,0,64,Hispano Films
+273129,tt0133418,The Birth of a Race,The Birth of a Race,1918-01-02,0.9461,7.5,2,"[18, 36, 10752]",en,0,0,88,"Birth of a Race Photoplay Corporation, The Frohman Amusement Corp."
+899164,tt0009607,Sheriff Nell's Tussle,Sheriff Nell's Tussle,1918-03-11,0.9458,0.0,0,"[35, 37]",en,0,0,0,Mack Sennett Comedies
+407102,tt0009291,Let's Go,Let's Go,1918-03-24,0.9452,0.0,0,[35],en,0,0,11,Rolin Films
+912093,tt0009445,On the Quiet,On the Quiet,1918-09-01,0.945,0.0,0,"[35, 10749]",en,0,0,50,Famous Players-Lasky Corporation
+849008,tt0008356,De mystiske fodspor,De mystiske fodspor,1918-03-04,0.9449,0.0,0,[],da,0,0,0,
+158666,tt0171301,Fabiola,Fabiola,1918-03-25,0.9445,5.667,3,[36],it,0,0,110,Palatino Film
+625194,tt0009128,The Great Adventure,The Great Adventure,1918-03-10,0.9444,0.0,0,[18],en,0,0,50,Pathé Exchange
+616688,,The Backdrop Of Happiness,Декорация счастья,1918-01-01,0.9442,0.0,0,[18],ru,0,0,0,A. Khanzhonkov and Co.
+919930,tt0189862,Once to Every Man,Once to Every Man,1918-11-01,0.9437,7.0,1,[18],en,0,0,50,The Frohman Amusement Corp.
+972098,tt0009776,"Wanted, A Mother","Wanted, A Mother",1918-03-18,0.943,0.0,0,[18],en,0,0,50,World Film
+1389207,tt0267008,T'Other Dear Charmer,T'Other Dear Charmer,1918-09-16,0.9428,9.0,1,"[35, 18]",en,0,0,50,World Film
+1396420,tt1150005,Ein nächtliches Ereignis,Ein nächtliches Ereignis,1918-01-01,0.9425,0.0,0,[18],de,0,0,0,Greenbaum-Film
+291803,tt0009728,The Turn of the Wheel,The Turn of the Wheel,1918-09-01,0.9409,1.0,2,"[18, 9648, 10749]",en,0,0,50,Goldwyn Pictures Corporation
+542938,tt0008925,Bride and Gloom,Bride and Gloom,1918-08-18,0.9397,0.0,0,[35],en,0,0,10,Rolin Films
+174871,tt0009750,Uplotneniye,Уплотнение,1918-11-06,0.9393,4.9,5,"[10749, 35, 18]",ru,0,0,56,Petrogradskiy kinokomitet
+1762986,tt0173836,Fiji Does Its Bit,Fiji Does Its Bit,1918-10-20,0.939,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+1386106,tt0247031,Way Up in Society,Way Up in Society,1918-05-01,0.938,7.0,1,[35],en,0,0,0,Diamond Film
+1386088,tt1435510,Her Ambitious Ambition,Her Ambitious Ambition,1918-06-01,0.938,0.0,0,[35],en,0,0,0,Diamond Film
+1679918,,De tweede Nederlandsche jaarbeurs zal worden gehouden te Utrecht van 25 februari tot 9 maart 1918,De tweede Nederlandsche jaarbeurs zal worden gehouden te Utrecht van 25 februari tot 9 maart 1918,1918-01-01,0.9378,0.0,0,[99],xx,0,0,0,
+174895,tt0497639,"Be Silent, My Sorrow, Be Silent","Молчи, грусть... молчи",1918-05-14,0.9373,6.0,11,"[18, 10749]",ru,0,0,45,D. І. Kharitonov
+603683,tt0008865,Beans,Beans,1918-09-16,0.9367,0.0,0,"[35, 18]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+1623492,tt0010194,The Green God,The Green God,1918-09-02,0.9366,10.0,1,[9648],en,0,0,50,Vitagraph Company of America
+290845,tt0193571,The Grey Rats,I topi grigi,1918-03-01,0.9365,5.5,8,"[12, 80, 14]",it,0,0,320,Tiber-film
+1491405,tt0008824,All the World to Nothing,All the World to Nothing,1918-12-01,0.9361,0.0,0,"[35, 18]",en,0,0,50,"American Film Company, William Russell Productions Inc."
+558148,tt0009619,Without a Trace,Sin dejar rastros,1918-10-01,0.9355,6.0,3,[16],es,0,0,0,Estudios Cristiani
+616673,,Love by the Monastery Walls,Любовь у стен монастыря,1918-03-08,0.9349,0.0,0,[18],ru,0,0,0,"Tovarishestvo ""Volya"""
+792089,tt0184564,Her Moment,Her Moment,1918-07-01,0.934,8.0,2,[18],en,0,0,70,
+611011,tt0009016,The Doctor and the Woman,The Doctor and the Woman,1918-03-04,0.9339,0.0,0,[18],en,0,0,60,"Universal Film Manufacturing Company, Lois Weber Productions"
+944165,tt0009287,Less Than Kin,Less Than Kin,1918-07-21,0.9338,0.0,0,"[35, 10749]",en,0,0,50,Jesse L. Lasky Feature Play Company
+347053,tt0009401,"Mr. Logan, U.S.A.","Mr. Logan, U.S.A.",1918-09-08,0.9335,6.0,1,"[10752, 37]",en,0,0,50,"Fox Film Corporation, Victory Pictures Corporation"
+1579754,tt0009525,The Purple Lily,The Purple Lily,1918-04-22,0.9333,0.0,0,[18],en,0,0,50,World Film
+1338079,tt2409522,Visit from the Mother-in-Law,Da Svigermoder Kom,1918-03-11,0.9325,0.0,0,[],da,0,0,16,Selandia Film
+898725,tt0009087,The Forbidden Path,The Forbidden Path,1918-02-03,0.9318,0.0,0,"[80, 18, 10749]",en,0,0,60,Fox Film Corporation
+379988,tt0009333,Maid o' the Storm,Maid o' the Storm,1918-07-27,0.9318,0.0,0,[18],en,0,0,60,Paralta Plays Inc.
+1605419,tt0184530,The Golden Fleece,The Golden Fleece,1918-07-28,0.9314,10.0,1,"[35, 18]",en,0,0,50,Triangle Film Corporation
+1421319,tt0009789,When Do We Eat?,When Do We Eat?,1918-10-13,0.9314,0.0,0,"[35, 18]",en,0,0,50,Thomas H. Ince Corporation
+820604,tt0009621,Six-Shooter Andy,Six-Shooter Andy,1918-02-24,0.9314,0.0,0,"[37, 18]",en,0,0,50,Fox Film Corporation
+857876,tt1982097,Der Stier von Saldanha,Der Stier von Saldanha,1918-10-01,0.9306,0.0,0,"[80, 28]",de,0,0,0,
+555514,tt0331113,L'âme de Pierre,L'âme de Pierre,1918-10-22,1.2908,7.0,1,[],xx,0,0,0,
+134758,tt0009620,The Sinking of the Lusitania,The Sinking of the Lusitania,1918-07-20,0.9306,6.543,58,"[10752, 16, 36, 18]",en,0,0,12,Universal Film Manufacturing Company
+51301,tt0009466,Out West,Out West,1918-01-20,0.9302,6.008,59,"[35, 37]",en,0,0,21,Comique Film Company
+623791,tt0184555,The Heart of Rachael,The Heart of Rachael,1918-10-04,0.9301,8.0,1,[18],en,0,0,50,"Bessie Barriscale Productions, Paralta Plays Inc."
+305513,tt1063045,Il canto della fede,Il canto della fede,1918-11-23,0.9296,5.0,1,[18],it,0,0,28,
+616127,tt0009543,Revelation,Revelation,1918-02-17,0.9295,0.0,0,"[18, 10749]",en,0,0,70,Metro Pictures Corporation
+555401,tt0432531,Les grands,Les grands,1918-10-05,0.9293,7.0,1,[],xx,0,0,0,
+621289,tt0190041,Stolen Hours,Stolen Hours,1918-01-07,0.929,3.333,3,"[18, 10749]",en,0,0,50,World Film
+892912,tt0186344,Men Who Have Made Love to Me,Men Who Have Made Love to Me,1918-02-01,0.9283,3.667,3,[18],en,0,0,70,Perfection Pictures
+607999,tt0009072,Fires of Youth,Fires of Youth,1918-08-26,0.9278,1.0,2,[18],en,0,0,50,"Bluebird Photoplays, Universal Film Manufacturing Company"
+687674,tt0008922,The Bravest Way,The Bravest Way,1918-06-16,0.9268,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+344266,tt1416712,Her Rustic Romeo,Her Rustic Romeo,1918-05-28,0.9262,0.0,0,[],en,0,0,0,
+735590,,The Prosecutor's Wife,Жена прокурора,1918-01-21,0.9259,0.0,0,"[18, 80]",ru,0,0,0,"AO ""Neptun"""
+1189106,tt29475079,Amazon: Longest River in the World,"Amazonas, o Maior Rio do Mundo",1918-01-01,0.9256,0.0,0,[99],pt,0,0,67,Amazônia Cine-Film
+196716,tt0009099,A Gasoline Wedding,A Gasoline Wedding,1918-03-03,0.9256,5.8,5,[35],en,0,0,9,Rolin Films
+2968,tt0008825,Sacrifice,"Alraune, die Henkerstochter, genannt die rote Hanne",1918-01-01,0.9244,0.0,0,"[27, 878]",de,0,0,88,"Luna-Film, Neutral-Film"
+1420580,tt0401284,Building for Democracy,Building for Democracy,1918-10-01,0.9238,7.0,1,[18],en,0,0,16,"Liberty Loan Committee, Metro Pictures Corporation"
+601221,tt0008964,The City of Tears,The City of Tears,1918-06-29,0.9231,0.0,0,[18],en,0,0,50,Bluebird Photoplays
+915921,tt0428358,The Chocolate of the Gang,The Chocolate of the Gang,1918-01-26,0.9228,9.0,1,"[35, 18]",en,0,0,0,Boy City Film
+1005768,tt0009283,Leap to Fame,Leap to Fame,1918-04-24,0.9226,0.0,0,[18],en,0,0,50,World Film
+1481260,,Der Todestraum,Der Todestraum,1918-04-01,0.9224,7.0,1,[18],de,0,0,42,Egede-Nissen-Film
+611026,tt0009815,The Wine Girl,The Wine Girl,1918-03-25,0.9223,0.0,0,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+428055,tt0456732,"Weine nicht, Mutter","Weine nicht, Mutter",1918-12-01,0.9213,10.0,1,[],de,0,0,0,Hella Moja-Film GmbH
+982043,tt0164035,A Gentleman's Agreement,A Gentleman's Agreement,1918-07-29,0.921,10.0,1,[18],en,0,0,0,Vitagraph Company of America
+776168,tt0417447,Auf des Lebens rauher Bahn,Auf des Lebens rauher Bahn,1918-11-01,0.9208,8.0,1,"[18, 80]",de,0,0,0,
+934447,tt0462312,Das Glück der Frau Beate,Das Glück der Frau Beate,1918-08-02,0.9206,8.0,1,[],de,0,0,0,
+1005736,tt0009251,The Kaiser's Shadow,The Kaiser's Shadow,1918-07-01,0.9196,0.0,0,"[18, 10752]",en,0,0,50,Thomas H. Ince Corporation
+1167532,tt0009301,The Light of Western Stars,The Light of Western Stars,1918-11-01,0.9194,0.0,0,[37],en,0,0,70,Harry Sherman Productions
+175078,tt0009179,His Day Out,His Day Out,1918-01-14,0.9194,3.9,4,[35],xx,0,0,20,
+1491412,tt1411748,A Neighbor's Keyhole,A Neighbor's Keyhole,1918-05-05,0.9192,0.0,0,[35],en,0,0,20,Fox Film Corporation
+791393,tt0009151,Hearts or Diamonds?,Hearts or Diamonds?,1918-04-29,0.9192,0.0,0,"[9648, 80]",en,0,0,50,William Russell Productions Inc.
+672649,tt0483696,It Pays to Exercise,It Pays to Exercise,1918-02-24,0.9191,8.0,1,[35],en,0,0,20,Mack Sennett Comedies
+1567729,tt0009615,The Sign Invisible,The Sign Invisible,1918-02-18,0.919,0.0,0,[18],en,0,0,60,Selig Polyscope Company
+174913,tt0009171,Hey There,Hey There,1918-04-28,0.9185,6.722,9,[35],en,0,0,10,Rolin Films
+1374055,,Drama on the Hunt,Драма на охоте,1918-01-01,0.9178,0.0,0,[18],ru,0,0,0,Yermoliev
+721446,tt0154967,Eve Deceived,Обманутая Ева,1918-06-04,0.9178,10.0,1,[18],ru,0,0,0,"N. Kozlovsky, S. Yuriev & Company"
+1637185,tt1456507,Down the River,Down the River,1918-04-01,0.9173,0.0,0,[18],en,0,0,0,
+1259190,tt0008849,Ashes of Love,Ashes of Love,1918-08-15,0.9169,0.0,0,[18],en,0,0,60,Graphic Films Corporation
+611913,tt0009756,The Velvet Hand,The Velvet Hand,1918-09-30,0.9165,0.0,0,[18],en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+402478,tt0190038,The Star Prince,The Star Prince,1918-06-17,0.9163,6.0,5,"[18, 10751, 14]",en,0,0,61,Little Players' Film Company
+700752,tt0219254,The Poet's Windfall,The Poet's Windfall,1918-07-01,0.9162,9.0,1,[],en,0,0,0,Hepworth
+1245392,tt7981414,Bill's Opportunity,Bill's Opportunity,1918-08-26,0.9161,0.0,0,[],en,0,0,25,
+1082369,tt0166620,"Frauen, die der Abgrund verschlingt","Frauen, die der Abgrund verschlingt",1918-12-01,0.9157,3.667,3,[],de,0,0,0,
+1621542,tt0009012,A Diplomatic Mission,A Diplomatic Mission,1918-09-30,0.915,0.0,0,"[35, 18]",en,0,0,50,Vitagraph Company of America
+913716,tt0009280,Lawless Love,Lawless Love,1918-08-23,0.9146,0.0,0,"[35, 37]",en,0,0,50,Fox Film Corporation
+762116,tt0009504,The Poor Rich Man,The Poor Rich Man,1918-12-23,0.9146,6.0,1,"[35, 18]",en,0,0,50,Metro Pictures Corporation
+1374974,,Rude Girl,Хамка,1918-10-17,0.9145,0.0,0,[18],ru,0,0,0,Yermoliev
+344269,tt1452484,A Pair of Pink Pajamas,A Pair of Pink Pajamas,1918-10-21,0.9137,0.0,0,[35],en,0,0,0,National Film Corporation of America
+611018,tt0008870,Beauty in Chains,Beauty in Chains,1918-03-11,0.9131,0.0,0,[18],en,0,0,50,Universal Film Manufacturing Company
+1134588,tt0009392,More Trouble,More Trouble,1918-07-14,0.9127,0.0,0,"[35, 18]",en,0,0,50,Anderson-Brunton Company
+628087,tt2335902,Pigespejderen,Pigespejderen,1918-08-26,0.912,0.0,0,[],da,0,0,0,
+608017,tt0196567,For the Freedom of the East,For the Freedom of the East,1918-10-07,0.9119,10.0,1,[18],en,0,0,70,Betzwood Film Company
+363755,tt0009104,The Ghost of Rosy Taylor,The Ghost of Rosy Taylor,1918-07-08,0.9117,7.0,3,"[18, 35]",en,0,0,59,American Film Company
+288369,,Seeta Swayamvar,Seeta Swayamvar,1918-01-02,0.9111,0.0,0,[],en,0,0,0,
+484803,tt0009416,Puss in Boots,Mästerkatten i stövlar,1918-11-18,0.9107,5.0,4,[35],sv,0,0,109,Filmindustri AB Skandia
+1116406,tt0443027,Das Gürtelschloß der Senahja,Das Gürtelschloß der Senahja,1918-01-01,0.9106,7.0,1,[],de,0,0,0,
+284776,tt2374800,The Imposter,Kornspekulanten,1918-01-02,0.9103,0.0,0,[],da,0,0,28,Filmfabriken Danmark
+947453,tt0009633,The Song of the Soul,The Song of the Soul,1918-03-04,0.9083,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+233595,tt0009471,An Ozark Romance,An Ozark Romance,1918-07-06,0.9079,0.0,0,[35],en,0,0,11,Rolin Films
+848076,,Limousine Life,Limousine Life,1918-02-03,0.9068,0.0,0,[35],en,0,0,55,Triangle Film Corporation
+174875,tt0274391,Fred's Fictitious Foundling,Fred's Fictitious Foundling,1918-06-07,0.9065,10.0,1,[35],en,0,0,12,
+629412,tt0187452,Restitution,Restitution,1918-05-12,0.9055,9.0,1,"[18, 36]",en,0,0,0,
+1474406,tt1598478,Die Prinzessin auf der Erbse,Die Prinzessin auf der Erbse,1918-01-01,0.9051,0.0,0,[],de,0,0,0,Leyka-Film GmbH
+990687,tt0008806,Jean the Tenant,Az árendás zsidó,1918-04-29,0.9049,0.0,0,[18],hu,0,0,0,Phõnix Film
+1514100,tt0126383,The Law's Outlaw,The Law's Outlaw,1918-01-13,0.9048,8.0,1,"[18, 37]",en,0,0,0,Triangle Film Corporation
+174905,tt0218831,The Young Lady and the Hooligan,Барышня и хулиган,1918-05-01,0.9042,6.7,10,"[18, 10749]",ru,0,0,44,"AO ""Neptun"""
+624017,tt2336394,Miss Theodor,Frøken Theodor,1918-01-01,0.9039,0.0,0,[35],da,0,0,13,
+1013514,tt0182850,Boston Blackie's Little Pal,Boston Blackie's Little Pal,1918-08-26,0.9036,6.5,2,[18],en,0,0,50,Metro-Goldwyn Pictures Corporation
+608006,tt0184361,The Crime of the Hour,The Crime of the Hour,1918-09-01,0.9036,9.0,1,[18],en,0,0,70,United Film Corp. of Los Angeles
+982256,tt0806788,Marriage by Proxy,Marriage by Proxy,1918-09-16,0.9031,0.0,0,[35],en,0,0,20,Christie Film Company
+899176,tt0009334,The Make-Believe Wife,The Make-Believe Wife,1918-11-17,0.9022,0.0,0,[35],en,0,0,50,"Famous Players-Lasky Corporation, Paramount Pictures"
+717851,tt0009842,The Yellow Ticket,The Yellow Ticket,1918-05-26,0.9022,0.0,0,[18],en,0,0,50,Astra Film
+531001,tt0009825,Wolves of Kultur,Wolves of Kultur,1918-10-13,0.9021,6.0,1,[12],en,0,0,330,Western Photoplays Inc
+227710,tt0008836,Anna Karenina,Anna Karenina,1918-10-27,0.9019,3.5,2,[18],hu,0,0,53,Hungária Filmgyár
+487582,tt0486704,Lillian Gish in a Liberty Loan Appeal,Lillian Gish in a Liberty Loan Appeal,1918-11-17,0.8998,7.0,1,[],en,0,0,10,
+420374,tt0009696,Three Mounted Men,Three Mounted Men,1918-10-06,0.8997,4.5,2,[37],en,0,0,60,Universal Pictures
+1210707,tt2317382,She Writes on a Machine,Hun skriver paa Maskine,1918-02-25,0.8985,0.0,0,[],da,0,0,16,Nordisk Films Kompagni
+776180,tt0417604,Die nach Glück und Liebe suchen,Die nach Glück und Liebe suchen,1918-01-01,0.8982,10.0,1,[],de,0,0,0,
+900965,tt0009053,Fame and Fortune,Fame and Fortune,1918-10-20,0.8977,0.0,0,[37],en,0,0,50,Fox Film Corporation
+860811,tt0009610,Shootin' Mad,Shootin' Mad,1918-10-20,0.8976,0.0,0,[37],en,0,0,21,Golden West Photoplay Company
+1121002,,Kaiser Wilhelm in Eijsden,Keizer Wilhelm in Eijsden,1918-10-08,0.8973,0.0,0,[99],xx,0,0,3,
+848080,,Heiress For a Day,Heiress For a Day,1918-03-03,0.8973,0.0,0,"[18, 35]",en,0,0,55,Triangle Film Corporation
+1572852,tt0009684,Tell It to the Marines,Tell It to the Marines,1918-10-13,0.8967,0.0,0,[35],en,0,0,50,Fox Film Corporation
+1591030,tt4845148,Who Doesn't Kiss When Young,Wer nicht in der Jugend küsst,1918-01-01,0.8966,0.0,0,[10402],de,0,0,0,Jakob Beck-Film
+224205,tt0009144,Hear 'Em Rave,Hear 'Em Rave,1918-12-01,0.8966,4.8,2,[35],en,0,0,11,Rolin Films
+806570,tt0009452,The Good Hope,Op Hoop van Zegen,1918-10-21,0.896,0.0,0,[18],nl,0,0,60,Filmfabriek-Hollandia
+1155362,,Nelson; The Story of England's Immortal Naval Hero,Nelson; The Story of England's Immortal Naval Hero,1918-01-01,0.8957,0.0,0,[],en,0,0,126,
+1101351,,La Gemma di Sant'Eremo,La Gemma di Sant'Eremo,1918-01-01,0.8957,0.0,0,[10749],it,0,0,2,
+1500555,tt1740009,Le Baron Mystère,Le Baron Mystère,1918-01-01,0.8954,0.0,0,[],fr,0,0,0,Natura Films
+896280,tt0182840,Blue Blood,Blue Blood,1918-04-15,0.8951,10.0,1,[18],en,0,0,0,Selexart Pictures
+1010673,tt0009617,The Silent Mystery,The Silent Mystery,1918-11-01,0.895,0.0,0,"[18, 27]",en,0,0,240,Burston Films Inc
+942198,tt0009267,The Knife,The Knife,1918-02-01,0.8948,6.0,1,"[18, 53]",en,0,0,75,Select Pictures Corporation
+623564,tt0440729,Der Prozeß Hauers,Der Prozeß Hauers,1918-07-19,0.8944,7.0,1,[],de,0,0,0,Deutsche Mutoskop und Biograph
+1491409,tt0010260,Hobbs in a Hurry,Hobbs in a Hurry,1918-10-06,0.8935,8.0,1,[37],en,0,0,0,"American Film Company, William Russell Productions Inc."
+283518,tt0009051,The Rosentopf Case,Der Fall Rosentopf,1918-09-19,0.8925,0.0,0,[35],de,0,0,20,Projektions-AG Union
+776003,tt0448254,The Sheriff,The Sheriff,1918-11-24,0.8924,10.0,1,"[35, 37]",en,0,0,18,Comique Film Company
+464510,tt0008915,Bound in Morocco,Bound in Morocco,1918-07-28,0.8918,0.0,0,"[28, 12]",en,0,0,50,Douglas Fairbanks Pictures
+1481957,,The Boatman of Amalfi,Il barcaiulo d'Amalfi,1918-09-04,0.8907,0.0,0,[],it,0,0,51,Dora Film
+616136,tt0009686,The Temple Of Dusk,The Temple Of Dusk,1918-10-20,0.89,1.0,2,"[18, 10749]",en,0,0,50,Haworth Pictures Corporation
+1430858,,Het proces Begeer,Het proces Begeer,1918-03-15,0.8892,0.0,0,[80],xx,0,0,0,Amsterdam Film Cie.
+174676,tt0008807,The Last Indian Attack,El último malón,1918-04-04,0.8889,5.8,6,"[10752, 36, 99, 18]",es,0,0,72,Greca Films
+1767174,tt1390987,A Trip to the Jenolan Caves of Australia,A Trip to the Jenolan Caves of Australia,1918-01-14,0.8888,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+1395971,tt0009449,The One Woman,The One Woman,1918-10-01,0.8887,0.0,0,"[80, 18]",en,0,0,60,Mastercraft Photoplay Corporation
+863280,tt0009810,The Wildcat of Paris,The Wildcat of Paris,1918-12-15,0.8878,0.0,0,"[80, 18, 10752]",en,0,0,60,Universal Film Manufacturing Company
+630775,tt0492819,Der Trompeter von Säckingen,Der Trompeter von Säckingen,1918-01-01,0.8876,8.0,1,[],de,0,0,0,
+1492784,,Scenes of the British royal family,Scenes of the British royal family,1918-01-01,0.8873,0.0,0,[99],en,0,0,1,
+803099,tt2317866,The Henpecked Husband’s Birthday,Tøffelheltens fødselsdag,1918-05-21,0.8871,0.0,0,[35],da,0,0,8,Nordisk Film Denmark
+675509,tt0483619,Ferdinand Lassalle,Ferdinand Lassalle,1918-09-01,0.887,0.0,0,"[36, 18]",de,0,0,0,
+1420037,tt0009817,The Winning of Beatrice,The Winning of Beatrice,1918-05-20,0.8858,0.0,0,"[35, 18, 10749]",en,0,0,50,Metro Pictures Corporation
+283966,tt0154194,The Gentry's Ball,Бал Господень,1918-09-19,0.8856,7.0,1,[18],ru,0,0,54,"N. Kozlovsky, S. Yuriev & Company"
+420370,tt0009837,A Woman's Fool,A Woman's Fool,1918-08-17,0.8853,4.0,2,[37],en,0,0,50,Universal Pictures
+378673,tt0009420,Night Music,Nattliga toner,1918-04-01,0.8853,6.5,4,[18],sv,0,0,61,Hasselblads Fotografiska AB
+291818,tt0009279,Laughing Bill Hyde,Laughing Bill Hyde,1918-09-22,0.8849,0.0,0,"[12, 35]",en,0,0,66,Rex Beach Pictures Company
+330181,tt0009046,Eye for Eye,Eye for Eye,1918-12-22,0.8848,0.0,0,"[18, 10749]",en,0,0,70,Nazimova Productions
+899162,tt0009224,In Pursuit of Polly,In Pursuit of Polly,1918-08-19,0.8844,7.5,1,"[35, 18]",en,0,0,50,"Paramount Pictures, Famous Players-Lasky Corporation"
+614095,tt0009718,The Trail To Yesterday,The Trail To Yesterday,1918-05-06,0.8837,0.0,0,[37],en,0,0,60,Metro Pictures Corporation
+990532,,Das Gift der Odawara,Das Gift der Odawara,1918-01-01,0.8827,0.0,0,[],de,0,0,0,
+1387385,,The Spoiled Girl,The Spoiled Girl,1918-05-22,1.0138,0.0,0,"[35, 18]",en,0,0,20,"Thomas A. Edison, Inc."
+1767152,tt1411764,The Philippino National Guard,The Philippino National Guard,1918-05-06,0.8802,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+1007820,tt0009429,No Man's Land,No Man's Land,1918-07-08,0.8802,0.0,0,"[18, 10752]",en,0,0,50,Metro Pictures Corporation
+627877,tt0157789,Ihr großes Geheimnis,Ihr großes Geheimnis,1918-10-10,0.8802,7.0,1,[],de,0,0,0,
+54815,tt0009246,Just Rambling Along,Just Rambling Along,1918-11-03,0.8801,5.2,10,[35],en,0,0,9,Rolin Films
+944549,tt1196118,Die Augen der Schwester,Die Augen der Schwester,1918-01-01,0.88,0.0,0,[],de,0,0,0,
+360931,tt0009829,The Woman Suffers,The Woman Suffers,1918-02-28,0.88,6.0,4,[18],xx,0,0,70,Southern Cross Feature Film Company
+1569693,tt0009164,Her Great Chance,Her Great Chance,1918-10-07,0.8797,0.0,0,"[18, 10749]",en,0,0,50,Select Pictures Corporation
+1572458,tt0009814,The Winding Trail,The Winding Trail,1918-01-14,0.8795,0.0,0,"[18, 37]",en,0,0,50,Metro Pictures Corporation
+195615,tt0009045,The Extra-Quick Lunch,The Extra-Quick Lunch,1918-07-14,0.8785,6.3,3,"[35, 16]",en,0,0,6,
+629807,tt1156174,Weil ich dich liebe,Weil ich dich liebe,1918-09-06,0.878,0.0,0,[],de,0,0,0,
+1376971,tt0009222,The Impostor,The Impostor,1918-01-14,0.8774,0.0,0,"[35, 18]",en,0,0,0,Empire All Star Corp
+1475389,tt0009118,The Goat,The Goat,1918-09-22,0.8773,0.0,0,[35],en,0,0,50,Famous Players-Lasky Corporation
+663434,tt0008999,The Death Dance,The Death Dance,1918-07-01,0.8761,1.0,2,[18],en,0,0,50,Select Pictures Corporation
+1766714,tt1431128,On the Beach at Waikiki,On the Beach at Waikiki,1918-05-27,0.876,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+938781,tt0009691,The Thing We Love,The Thing We Love,1918-02-11,0.8759,0.0,0,[18],en,0,0,40,Jesse L. Lasky Feature Play Company
+1095125,tt0184328,Captain of His Soul,Captain of His Soul,1918-02-10,0.8758,10.0,1,[18],en,0,0,50,Triangle Film Corporation
+1403042,tt0009266,The Kitchen Lady,The Kitchen Lady,1918-01-13,0.8756,0.0,0,[35],en,0,0,20,Mack Sennett Comedies
+555724,tt0759658,Ruiné par l'ambition,Ruiné par l'ambition,1918-10-21,0.8754,0.0,0,[],xx,0,0,0,
+1766701,tt1424025,Wellington and the North Island of New Zealand,Wellington and the North Island of New Zealand,1918-07-22,0.8752,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+768525,tt0444940,The Way Out,Der Weg ins Freie,1918-01-04,0.8747,7.0,1,[18],de,0,0,0,Richard Oswald Produktion
+990703,tt0448080,Opfer um Opfer,Opfer um Opfer,1918-01-01,0.8743,7.0,1,[],de,0,0,0,
+947798,tt0009384,Modern Love,Modern Love,1918-09-09,0.8742,0.0,0,"[18, 10749]",en,0,0,60,Universal Film Manufacturing Company
+1010484,tt0009556,The Road to France,The Road to France,1918-10-14,0.8733,0.0,0,"[18, 10752]",en,0,0,60,World Film
+53635,tt0009689,That's Him,That's Him,1918-08-04,0.8727,5.0,1,[35],en,0,0,11,Rolin Films
+942548,tt0009379,Miss Innocence,Miss Innocence,1918-07-21,0.8724,0.0,0,[18],en,0,0,50,Fox Film Corporation
+552918,tt1074585,The Poor Rich Cleaners,The Poor Rich Cleaners,1918-10-09,0.8721,0.0,0,[35],en,0,0,13,National Film Corporation of America
+291658,tt0009079,The Floor Below,The Floor Below,1918-03-10,0.8714,5.3,3,"[35, 18]",en,0,0,80,Goldwyn Pictures Corporation
+625722,tt0009596,Selfish Yates,Selfish Yates,1918-05-12,0.871,0.0,0,[37],en,0,0,50,William S. Hart Productions
+1159830,tt0867343,Książę Józef Poniatowski,Książę Józef Poniatowski,1918-01-01,0.8707,0.0,0,[],pl,0,0,0,Sfinks
+1395778,tt0009839,The Wooing of Princess Pat,The Wooing of Princess Pat,1918-02-18,0.87,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+1664028,tt0009752,Vamping the Vamp,Vamping the Vamp,1918-01-28,0.8682,0.0,0,[],en,0,0,0,Nestor Films
+1038375,tt0009474,A Pair of Cupids,A Pair of Cupids,1918-07-29,0.868,0.0,0,[],en,0,0,50,
+937180,tt0009590,The Seal of Silence,The Seal of Silence,1918-04-29,0.8674,0.0,0,[18],en,0,0,50,Vitagraph Company of America
+476584,tt0009253,Keimendes Leben,Keimendes Leben,1918-10-01,0.8666,0.0,0,[18],de,0,0,112,
+544899,tt0219853,Bread,Хлеб,1918-11-07,0.8662,5.929,7,[18],ru,0,0,38,
+1106934,tt0242003,A szerelem bolondjai,A szerelem bolondjai,1918-01-21,0.866,10.0,1,[18],hu,0,0,0,
+344261,tt0245751,Bathing Beauties and Big Boobs,Bathing Beauties and Big Boobs,1918-07-22,0.8652,6.0,4,[35],en,0,0,14,Vitagraph Company of America
+938798,tt0009339,The Man from Funeral Range,The Man from Funeral Range,1918-10-06,0.8646,0.0,0,[37],en,0,0,50,Famous Players-Lasky Corporation
+1010521,tt0009561,A Romance of the Air,A Romance of the Air,1918-11-10,0.864,0.0,0,"[12, 10749]",en,0,0,70,"En l'Air Cinema Ltd., Wharton"
+1491421,tt1468041,Her Husband's Wife,Her Husband's Wife,1918-03-03,0.8628,0.0,0,[35],en,0,0,18,Fox Film Corporation
+291674,tt0008823,All Woman,All Woman,1918-06-09,0.8624,0.0,0,[18],en,0,0,60,Goldwyn Pictures Corporation
+630051,tt0009205,The House of Mirth,The House of Mirth,1918-08-05,0.8623,0.0,0,[18],en,0,0,60,Metro Pictures Corporation
+687801,tt0009454,Opportunity,Opportunity,1918-07-01,0.8618,0.0,0,[35],en,0,0,50,Metro Pictures Corporation
+601219,tt0008931,A Broadway Scandal,A Broadway Scandal,1918-06-01,0.8615,0.0,0,"[35, 18]",en,0,0,50,Bluebird Photoplays
+1210641,tt2317820,His Phony Son,Hans lille Dengse,1918-01-01,0.8613,0.0,0,[],da,0,0,14,Nordisk Films Kompagni
+631046,tt0184518,The Girl from Bohemia,The Girl from Bohemia,1918-08-25,0.8613,7.0,1,"[35, 18]",en,0,0,50,Astra Film
+1008766,tt0009524,The Prussian Cur,The Prussian Cur,1918-09-01,0.8612,0.0,0,"[18, 10752]",en,0,0,70,Fox Film Corporation
+353176,tt0852672,On the Jump,On the Jump,1918-03-31,0.861,0.0,0,[35],en,0,0,11,Rolin Films
+1416956,tt0009526,The Queen of Hearts,The Queen of Hearts,1918-09-15,0.8605,0.0,0,"[18, 9648]",en,0,0,50,Fox Film Corporation
+630534,tt1113813,Die Nonne und der Harlekin,Die Nonne und der Harlekin,1918-06-01,0.8601,0.0,0,[],de,0,0,0,
+467950,tt0009137,The Gun Woman,The Gun Woman,1918-01-27,0.8595,0.0,0,[37],en,0,0,60,Triangle Film Corporation
+1637175,tt1353989,A Call to Arms,A Call to Arms,1918-02-25,0.8594,0.0,0,[18],en,0,0,26,Charter Features Corporation
+903991,,A Daughter of the West,A Daughter of the West,1918-01-01,0.8594,0.0,0,[37],en,0,0,0,
+1443377,tt0184364,Crown Jewels,Crown Jewels,1918-12-22,0.8593,9.0,1,[18],en,0,0,50,Triangle Film Corporation
+1491425,tt1329474,Are Married Policemen Safe?,Are Married Policemen Safe?,1918-02-17,0.8587,0.0,0,[35],en,0,0,20,Fox Film Corporation
+389918,tt0009659,The Stranger,The Stranger,1918-01-01,0.8583,5.5,2,[35],xx,0,0,14,King Bee Studios
+664690,tt0009290,Let's Get a Divorce,Let's Get a Divorce,1918-04-28,0.8582,0.0,0,[35],en,0,0,50,Famous Players-Lasky Corporation
+1766603,tt1437825,Fire Walkers of Bega,Fire Walkers of Bega,1918-10-27,0.8579,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+529587,tt0219521,Aziade,Азиадэ,1918-01-01,0.8573,10.0,1,[],ru,0,0,0,K. Abramovich
+1125940,tt0447133,Fire the Cook,Fire the Cook,1918-07-14,0.8572,7.0,1,[35],en,0,0,13,Rolin Films
+301290,tt0008815,An Ace and a Joker,An Ace and a Joker,1918-08-10,0.8566,0.0,0,[16],en,0,0,0,Bud Fisher Film Corporation
+943526,tt0316224,The Marriage Trap,The Marriage Trap,1918-01-01,0.8564,8.0,1,[],en,0,0,0,Canadian National Features
+611005,tt0009570,The Rough Lover,The Rough Lover,1918-02-25,0.8564,0.0,0,"[35, 10749]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+746922,tt0009852,The Royal Life,Az élet királya,1918-01-21,0.8563,6.0,1,[18],hu,0,0,0,Star-film
+612101,tt0008993,"Danger, Go Slow","Danger, Go Slow",1918-12-16,0.8562,0.0,0,"[18, 35]",en,0,0,60,Universal Film Manufacturing Company
+1574613,tt0009653,The Still Alarm,The Still Alarm,1918-07-15,0.8557,0.0,0,[18],en,0,0,60,Selig Polyscope Company
+1395847,tt0009412,The Mystery Girl,The Mystery Girl,1918-12-22,0.8545,0.0,0,"[80, 18]",en,0,0,50,Famous Players-Lasky Corporation
+611126,tt0009548,A Rich Man's Darling,A Rich Man's Darling,1918-04-15,0.8536,0.0,0,"[35, 18]",en,0,0,50,"Universal Film Manufacturing Company, Bluebird Photoplays"
+612096,tt0008913,Borrowed Clothes,Borrowed Clothes,1918-11-04,0.8535,0.0,0,[18],en,0,0,60,"Universal Film Manufacturing Company, Lois Weber Productions"
+1673209,,Der Mutter Schuld,Der Mutter Schuld,1918-01-01,0.8532,0.0,0,[],de,0,0,0,
+1004295,tt0008967,The Claws of the Hun,The Claws of the Hun,1918-07-08,0.8528,0.0,0,"[10752, 18]",en,0,0,50,Thomas H. Ince Corporation
+981586,tt0009833,The Woman in the Web,The Woman in the Web,1918-04-08,0.8518,0.0,0,[12],en,0,0,310,Vitagraph Company of America
+1386096,tt1418676,His Blooming Bloomers,His Blooming Bloomers,1918-06-01,0.8504,0.0,0,[35],en,0,0,0,Diamond Film
+936078,tt0009227,"Independence, B'Gosh","Independence, B'Gosh",1918-12-08,0.8498,4.0,2,[35],en,0,0,20,Town and Country Films
+701530,tt0009232,The Invasion of Britain,The Invasion of Britain,1918-01-01,0.8492,0.0,0,[10752],en,0,0,130,
+82454,tt0009694,Thomas Graal's Best Child,Thomas Graals bästa barn,1918-10-21,0.8481,5.4,7,"[35, 10749]",sv,0,0,89,Svenska Biografteatern
+1279610,tt8929814,The Black Cat,Den sorte Kat,1918-01-14,0.848,0.0,0,[27],da,0,0,0,Filmfabrikken Skandinavien
+659961,tt0184355,Conquered Hearts,Conquered Hearts,1918-05-01,0.8479,8.0,1,[18],en,0,0,0,"Rialto De Luxe Productions, Ivan Film Productions"
+1766579,tt1488166,Two Cities of Old Cathay,Two Cities of Old Cathay,1918-12-29,0.8478,0.0,0,[99],en,0,0,0,Burton Holmes Travel Pictures
+896177,tt0009555,The Road Through the Dark,The Road Through the Dark,1918-11-01,0.8475,0.0,0,[18],en,0,0,50,Clara Kimball Young Film Corporation
+896150,tt0008966,The Claw,The Claw,1918-06-10,0.8474,0.0,0,[18],en,0,0,50,Clara Kimball Young Film Corporation
+630086,tt7938516,Madame d'Ora,Madame d'Ora,1918-01-01,0.8471,0.0,0,[],de,0,0,0,
+321915,tt0797903,Somebody's Widow,Somebody's Widow,1918-01-29,0.847,0.0,0,"[35, 10749]",en,0,0,14,Caulfield Photoplay Company
+174916,tt0157534,The Yellow Ticket,Der gelbe Schein,1918-11-21,0.8461,5.833,6,[18],de,0,0,58,Projektions-AG Union
+536333,tt0009826,Wolves of the Rail,Wolves of the Rail,1918-01-01,0.846,6.0,1,[37],en,0,0,50,William S. Hart Productions
+899140,tt0009444,On the Jump,On the Jump,1918-10-06,0.8449,0.0,0,[12],en,0,0,60,Fox Film Corporation
+812819,tt0454832,Das Gift der Medici,Das Gift der Medici,1918-01-01,0.8446,7.0,1,[],de,0,0,0,
+381242,tt0235234,A Black Sherlock Holmes,A Black Sherlock Holmes,1918-04-15,0.8442,7.0,2,"[35, 9648]",en,0,0,21,Ebony Film Company
+1005274,tt0184573,His Daughter Pays,His Daughter Pays,1918-03-23,0.844,9.0,1,[18],en,0,0,0,Piedmont Pictures Corporation
+1422469,tt0186292,The Law of the North,The Law of the North,1918-09-29,0.8435,8.0,1,[18],en,0,0,50,Thomas H. Ince Corporation
+419985,tt0009494,The Phantom Riders,The Phantom Riders,1918-01-28,0.843,4.5,2,[37],en,0,0,50,Universal Pictures
+979147,tt0486722,The Spirit That Wins,The Spirit That Wins,1918-10-01,0.842,8.0,1,[18],en,0,0,20,"Paramount Pictures, Liberty Loan Committee"
+717833,tt0184556,Heart of the Sunset,Heart of the Sunset,1918-03-01,0.8416,8.0,1,"[18, 37]",en,0,0,70,Rex Beach Pictures Company
+1224429,tt0009544,Revenge,Revenge,1918-02-25,0.8408,6.0,1,"[18, 37]",en,0,0,70,Metro Pictures Corporation
+849468,tt0812380,Die sterbenden Perlen,Die sterbenden Perlen,1918-01-11,0.8405,0.0,0,[],de,0,0,0,
+621511,tt0009798,The White Man's Law,The White Man's Law,1918-05-06,0.8405,0.0,0,[18],en,0,0,50,Famous Players-Lasky Corporation
+896139,tt0009447,One More American,One More American,1918-02-25,0.8395,0.0,0,[18],en,0,0,50,"Famous Players-Lasky Corporation, Jesse L. Lasky Feature Play Company, Paramount Pictures"
+741726,tt0977615,Wo die Lerche singt,Wo die Lerche singt,1918-11-01,0.839,0.0,0,[],de,0,0,0,
+1005285,tt0181584,Huns Within Our Gates,Huns Within Our Gates,1918-10-01,0.838,8.0,1,"[12, 18]",en,0,0,0,Arrow Film Corporation

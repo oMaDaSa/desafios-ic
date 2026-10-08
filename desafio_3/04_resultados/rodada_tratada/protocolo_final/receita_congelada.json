@@ -1,0 +1,89 @@
+{
+  "confirmation": [
+    {
+      "optimizer": "adamw",
+      "schedule": "warmup_cosine",
+      "mean": 0.529291033744812,
+      "std": 0.0027517893219414125,
+      "values": [
+        0.5308592319488525,
+        0.530900239944458,
+        0.5261136293411255
+      ],
+      "run_ids": [
+        "confirm_adamw_warmup_cosine_s17",
+        "confirm_adamw_warmup_cosine_s29",
+        "confirm_adamw_warmup_cosine_s43"
+      ]
+    },
+    {
+      "optimizer": "muon",
+      "schedule": "warmup_cosine",
+      "mean": 0.5315783619880676,
+      "std": 0.0007427016474243894,
+      "values": [
+        0.5316080451011658,
+        0.5323057770729065,
+        0.5308212637901306
+      ],
+      "run_ids": [
+        "confirm_muon_warmup_cosine_s17",
+        "confirm_muon_warmup_cosine_s29",
+        "confirm_muon_warmup_cosine_s43"
+      ]
+    },
+    {
+      "optimizer": "muon",
+      "schedule": "constant",
+      "mean": 0.5352780222892761,
+      "std": 0.0021108817854939895,
+      "values": [
+        0.5364488363265991,
+        0.5328412055969238,
+        0.5365440249443054
+      ],
+      "run_ids": [
+        "confirm_muon_constant_s17",
+        "confirm_muon_constant_s29",
+        "confirm_muon_constant_s43"
+      ]
+    }
+  ],
+  "selected": {
+    "optimizer": "adamw",
+    "schedule": "warmup_cosine",
+    "mean": 0.529291033744812,
+    "std": 0.0027517893219414125,
+    "values": [
+      0.5308592319488525,
+      0.530900239944458,
+      0.5261136293411255
+    ],
+    "run_ids": [
+      "confirm_adamw_warmup_cosine_s17",
+      "confirm_adamw_warmup_cosine_s29",
+      "confirm_adamw_warmup_cosine_s43"
+    ]
+  },
+  "lowest_mean": {
+    "optimizer": "adamw",
+    "schedule": "warmup_cosine",
+    "mean": 0.529291033744812,
+    "std": 0.0027517893219414125,
+    "values": [
+      0.5308592319488525,
+      0.530900239944458,
+      0.5261136293411255
+    ],
+    "run_ids": [
+      "confirm_adamw_warmup_cosine_s17",
+      "confirm_adamw_warmup_cosine_s29",
+      "confirm_adamw_warmup_cosine_s43"
+    ]
+  },
+  "tie_rule": "diferença média <= desvio amostral das diferenças pareadas; heuristicamente indistinguíveis com 3 sementes",
+  "test_run_id": "confirm_adamw_warmup_cosine_s17",
+  "test_seed_predefined": 17,
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "training_source_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc"
+}

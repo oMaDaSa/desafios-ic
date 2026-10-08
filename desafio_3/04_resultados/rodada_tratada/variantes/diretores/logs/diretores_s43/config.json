@@ -1,0 +1,73 @@
+{
+  "config": {
+    "optimizer": "adamw",
+    "lr": 0.0031622776601683794,
+    "schedule": "constant",
+    "seed": 43,
+    "steps": 2400,
+    "batch_size": 128,
+    "log_every": 20,
+    "weight_decay": 0.01,
+    "clip_norm": 5.0,
+    "aux_lr": 0.001,
+    "warmup_fraction": 0.1,
+    "min_lr_factor": 0.01
+  },
+  "run_id": "diretores_s43",
+  "phase": "features",
+  "hypothesis": "Avaliar atributos: numeric=['runtime'], credits=['director'], votos_treino=10; janela=2021_2022",
+  "source_sha256": "a444a2a6b31d214fdfe9601ac8bd102afea35bdbb7cdf4fbafa32508880fadcc",
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "dataset_npz_sha256": "cf258ad4b3b3235df3c1f8f8ec312976a5a610073998b966f0f658fb91707371",
+  "initial_parameters_sha256": "a7d33520c7d0a34b497d552360d1e1a98fa139ed6ab070ea6ead6107483ea149",
+  "batch_order_sha256": "0e171746c7ad919173f1e36167e8dca2ab0f736a1db00b9445ff4d7ee56c007e",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.5.3",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "threads": 1,
+  "device": "cpu",
+  "created_utc": "2026-10-08T00:45:29.359794+00:00",
+  "command": "python treino.py --out melhoria_dados/variantes/diretores --replay melhoria_dados/variantes/diretores/logs/diretores_s43/config.json --run-id replica_diretores_s43",
+  "metric_selection": "MAE da validação no último passo; sem early stopping ou escolha de checkpoint",
+  "parameter_count": 5729,
+  "optimizer_groups": [
+    {
+      "class": "AdamW",
+      "groups": [
+        {
+          "weight_decay": 0.01,
+          "lr": 0.0031622776601683794,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        },
+        {
+          "weight_decay": 0.0,
+          "lr": 0.0031622776601683794,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true
+        }
+      ]
+    }
+  ]
+}

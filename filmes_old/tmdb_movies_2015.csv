@@ -1,0 +1,1001 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+76341,tt1392190,Mad Max: Fury Road,Mad Max: Fury Road,2015-05-13,66.9116,7.638,24613,"[28, 12, 878]",en,150000000,378858340,121,"Warner Bros. Pictures, Village Roadshow Pictures, Kennedy Miller Mitchell, RatPac Entertainment"
+99861,tt2395427,Avengers: Age of Ultron,Avengers: Age of Ultron,2015-04-22,36.6366,7.278,25029,"[28, 12, 878]",en,235000000,1405403694,141,Marvel Studios
+150540,tt2096673,Inside Out,Inside Out,2015-06-17,29.9232,7.906,23887,"[16, 10751, 12, 18, 35]",en,175000000,857611174,95,Pixar
+105864,tt1979388,The Good Dinosaur,The Good Dinosaur,2015-11-14,31.4479,6.752,6153,"[12, 16, 10751]",en,175000000,332207671,93,Pixar
+270303,tt3235888,It Follows,It Follows,2015-02-04,29.6947,6.583,7143,"[27, 9648]",en,2300000,23374076,101,"Two Flints, Northern Lights Films, Animal Kingdom"
+214756,tt2637276,Ted 2,Ted 2,2015-06-25,31.8506,6.327,8166,"[35, 14]",en,68000000,215863606,115,"Smart Entertainment, Universal Pictures, Fuzzy Door Productions, Bluegrass Films, MRC"
+286217,tt3659388,The Martian,The Martian,2015-09-30,28.5766,7.708,21812,"[878, 18, 12]",en,108000000,631058917,141,"Genre Films, TSG Entertainment, 20th Century Fox, Scott Free Productions"
+207703,tt2802144,Kingsman: The Secret Service,Kingsman: The Secret Service,2015-01-24,27.8949,7.617,18151,"[80, 35, 28]",en,81000000,414351546,129,"20th Century Fox, Marv, Cloudy Productions, TSG Entertainment"
+87101,tt1340138,Terminator Genisys,Terminator Genisys,2015-06-23,24.1694,5.959,9169,"[878, 28, 53]",en,155000000,440603537,126,"Paramount Pictures, Skydance Media"
+281957,tt1663202,The Revenant,The Revenant,2015-12-25,24.1626,7.541,19699,"[37, 18, 12]",en,135000000,532950503,157,"Monarchy Enterprises S.a.r.l., Regency Enterprises, Appian Way, CatchPlay, Anonymous Content, New Regency Pictures, Hong Kong Alpha Motion Pictures Co., M Productions, RatPac Entertainment"
+273248,tt3460252,The Hateful Eight,The Hateful Eight,2015-12-25,23.4795,7.756,15604,"[18, 9648, 37]",en,44000000,155760117,188,"The Weinstein Company, Double Feature Films, FilmColony"
+102899,tt0478970,Ant-Man,Ant-Man,2015-07-14,23.085,7.067,21242,"[878, 12, 28]",en,130000000,519311965,117,Marvel Studios
+216015,tt2322441,Fifty Shades of Grey,Fifty Shades of Grey,2015-02-11,24.2321,5.858,12548,"[18, 10749, 53]",en,40000000,569651467,125,"Universal Pictures, Focus Features, Michael De Luca Productions, Trigger Street Productions"
+135397,tt0369610,Jurassic World,Jurassic World,2015-06-06,22.3506,6.702,21906,"[12, 878, 53]",en,150000000,1671537444,124,"Amblin Entertainment, Universal Pictures, Legendary Pictures"
+280092,tt3195644,Insidious: Chapter 3,Insidious: Chapter 3,2015-05-28,22.2125,6.3,3763,"[27, 53]",en,10000000,120453155,97,"Blumhouse Productions, Entertainment One"
+140607,tt2488496,Star Wars: The Force Awakens,Star Wars: The Force Awakens,2015-12-15,21.2333,7.2,20909,"[12, 28, 878]",en,245000000,2068223624,136,"Lucasfilm Ltd., Bad Robot"
+318846,tt1596363,The Big Short,The Big Short,2015-12-11,22.1478,7.372,10084,"[35, 18]",en,28000000,133346506,131,"Paramount Pictures, Regency Enterprises, Plan B Entertainment"
+177677,tt2381249,Mission: Impossible - Rogue Nation,Mission: Impossible - Rogue Nation,2015-07-28,22.2229,7.226,9939,"[28, 12]",en,150000000,682716636,131,"Paramount Pictures, Bad Robot, Odin, Skydance Media, China Movie Channel, Alibaba Pictures Group"
+131634,tt1951266,The Hunger Games: Mockingjay - Part 2,The Hunger Games: Mockingjay - Part 2,2015-11-18,19.6752,6.897,13583,"[28, 12, 878]",en,160000000,653428261,137,"Lionsgate, Color Force, Studio Babelsberg"
+257344,tt2120120,Pixels,Pixels,2015-07-16,18.6742,5.789,8199,"[28, 35, 878, 12, 14]",en,88000000,244874809,106,"Columbia Pictures, Happy Madison Productions, 1492 Pictures, LStar Capital, Film Croppers Entertainment, China Film Group Corporation"
+273481,tt3397884,Sicario,Sicario,2015-09-17,19.8252,7.429,9865,"[28, 80, 53]",en,30000000,84997446,122,"Lionsgate, Black Label Media, Thunder Road"
+254128,tt2126355,San Andreas,San Andreas,2015-05-27,18.6817,6.251,9201,"[28, 18, 53]",en,110000000,473990832,114,"New Line Cinema, Village Roadshow Pictures, Flynn Picture Company, Warner Bros. Pictures"
+358962,tt4901756,Queen of Spades: The Dark Rite,Пиковая дама: Черный обряд,2015-09-10,14.1813,5.315,92,[27],ru,1000000,2228115,94,"Volga Film, Enjoy Movies, Ultrafilm, Cinema Foundation of Russia"
+168259,tt2820852,Furious 7,Furious 7,2015-04-01,18.7311,7.213,11488,"[28, 80, 53]",en,190000000,1515400000,138,"Original Film, One Race, Universal Pictures"
+294254,tt4046784,Maze Runner: The Scorch Trials,Maze Runner: The Scorch Trials,2015-09-09,17.0886,6.731,11239,"[878, 28, 53, 12]",en,61000000,312296056,131,"Temple Hill Entertainment, The Gotham Group, TSG Entertainment, 20th Century Fox"
+198184,tt1823672,Chappie,Chappie,2015-03-04,20.0746,6.792,8661,"[80, 28, 878]",en,49000000,104399548,120,"Columbia Pictures, MRC, LStar Capital, Genre Films"
+262500,tt2908446,Insurgent,Insurgent,2015-03-18,17.9635,6.36,10596,"[28, 878, 53]",en,110000000,297002527,119,"Summit Entertainment, Red Wagon Entertainment, Mandeville Films"
+257211,tt2361509,The Intern,The Intern,2015-09-23,16.7797,7.226,7489,[35],en,35000000,194564672,121,"RatPac Entertainment, Waverly Films, Warner Bros. Pictures"
+76757,tt1617661,Jupiter Ascending,Jupiter Ascending,2015-02-04,16.401,5.474,7240,"[878, 14, 28]",en,176000000,184000000,127,"Warner Bros. Pictures, Village Roadshow Pictures, RatPac Entertainment, Anarchos Productions"
+150689,tt1661199,Cinderella,Cinderella,2015-03-06,19.4737,6.824,7511,"[10749, 14, 10751, 18]",en,95000000,543514353,105,"Walt Disney Pictures, Genre Films, Beagle Pug Films, Allison Shearmur Productions"
+264660,tt0470752,Ex Machina,Ex Machina,2015-01-21,17.2538,7.571,14583,"[18, 878]",en,15000000,36869414,108,"DNA Films, Film4 Productions, IAC Films, Scott Rudin Productions"
+211672,tt2293640,Minions,Minions,2015-06-17,17.817,6.425,11309,"[10751, 16, 12, 35]",en,74000000,1159457503,91,"Illumination, Universal Pictures"
+312221,tt3076658,Creed,Creed,2015-11-25,17.3133,7.406,8121,[18],en,37000000,173600000,133,"Metro-Goldwyn-Mayer, New Line Cinema, Winkler Films"
+254470,tt2848292,Pitch Perfect 2,Pitch Perfect 2,2015-05-07,13.8884,6.84,5583,"[35, 10402]",en,29000000,287144079,115,"Brownstone Productions, Gold Circle Films, Universal Pictures"
+296098,tt3682448,Bridge of Spies,Bridge of Spies,2015-10-15,16.7106,7.2,7422,"[53, 18]",en,40000000,165478348,141,"TSG Entertainment, Amblin Entertainment, Studio Babelsberg, Fox 2000 Pictures, Marc Platt Productions, Participant, Reliance Entertainment, DreamWorks Pictures"
+206647,tt2379713,Spectre,Spectre,2015-10-26,16.5694,6.571,11480,"[28, 12, 53]",en,245000000,880707597,148,"Metro-Goldwyn-Mayer, Columbia Pictures, EON Productions"
+159824,tt2510894,Hotel Transylvania 2,Hotel Transylvania 2,2015-09-21,15.1135,6.765,6254,"[16, 35, 10751, 14]",en,80000000,473200000,89,"Columbia Pictures, Sony Pictures Animation, MRC"
+273477,tt1727776,Scouts Guide to the Zombie Apocalypse,Scouts Guide to the Zombie Apocalypse,2015-10-23,14.3632,6.603,2199,"[35, 27]",en,15000000,14900000,93,"Broken Road Productions, Brucks Entertainment, Oops Doughnuts Productions, Paramount Pictures"
+238615,tt2140379,Self/less,Self/less,2015-07-10,13.8999,6.4,3368,"[878, 28, 53]",en,26000000,31807156,117,"Ram Bergman Productions, Endgame Entertainment"
+241554,tt2199571,Run All Night,Run All Night,2015-03-11,15.4343,6.438,3044,"[28, 80, 53]",en,50000000,71561644,114,"RatPac Entertainment, Vertigo Entertainment, Energy Entertainment, Ombra Films, Warner Bros. Pictures"
+307081,tt1798684,Southpaw,Southpaw,2015-07-22,12.3567,7.362,5931,"[28, 18]",en,30000000,91709827,123,"Fuqua Films, Escape Artists, Wanda Pictures, The Weinstein Company, Riche Productions"
+228161,tt2224026,Home,Home,2015-03-18,12.3357,6.8,4317,"[14, 35, 16, 878, 10751]",en,135000000,368871007,94,DreamWorks Animation
+276907,tt3569230,Legend,Legend,2015-09-09,12.0886,7.0,4401,"[80, 53]",en,25000000,42972994,132,"Working Title, Anton Capital Entertainment, StudioCanal, Cross Creek Pictures"
+263472,tt3605418,Knock Knock,Knock Knock,2015-06-26,12.0603,5.4,3578,"[27, 53, 80]",en,2500000,6341684,99,"Sobras International Pictures, UFA, Black Bear Pictures, Camp Grey, Elevated Films, Movie Trailer House, Dragonfly Entertainment, Voltage Pictures"
+158852,tt1964418,Tomorrowland,Tomorrowland,2015-05-19,12.0482,6.311,7500,"[12, 10751, 9648, 878]",en,190000000,209200000,130,"Walt Disney Pictures, A113"
+293863,tt1655441,The Age of Adaline,The Age of Adaline,2015-04-16,12.0355,7.467,7194,"[10749, 14, 18]",en,25000000,65663276,112,"Lakeshore Entertainment, Sidney Kimmel Entertainment, Lionsgate"
+203801,tt1638355,The Man from U.N.C.L.E.,The Man from U.N.C.L.E.,2015-08-13,11.8884,7.077,7043,"[35, 28, 12]",en,75000000,110045109,116,"Wigram Productions, Davis Entertainment, RatPac Entertainment, Warner Bros. Pictures"
+309809,tt1754656,The Little Prince,The Little Prince,2015-07-29,11.7401,7.622,3031,"[12, 16, 14, 10751]",en,64000000,101281211,106,"Orange Studio, M6 Films, Lucky Red, LPPTV, On Entertainment"
+238713,tt3079380,Spy,Spy,2015-05-06,11.7078,6.83,6530,"[28, 35, 80]",en,65000000,235666219,120,"Chernin Entertainment, Feigco Entertainment, TSG Entertainment, 20th Century Fox"
+254320,tt3464902,The Lobster,The Lobster,2015-10-15,11.3677,7.021,7079,"[35, 18, 10749]",en,4000000,15700000,119,"Scarlet Films, Haut et Court, Eurimages, Lemming Film, Element Pictures, Nederlands Fonds voor de Film, Greek Film Centre, Faliro House Productions, Limp, Film4 Productions, Protagonist Pictures"
+201088,tt2717822,Blackhat,Blackhat,2015-01-13,11.3355,5.524,2227,"[80, 53, 28]",en,70000000,17752940,133,"Legendary Pictures, Forward Pass"
+201085,tt2554274,Crimson Peak,Crimson Peak,2015-10-13,11.1706,6.7,5349,"[27, 9648, 10749, 18, 53]",en,55000000,74700000,119,"Double Dare You, Legendary Pictures"
+265208,tt2231253,Wild Card,Wild Card,2015-01-14,11.15,5.713,1992,"[53, 80, 28]",en,30000000,6738764,92,"SJ Pictures, SJ Heat Productions, Current Entertainment, Lionsgate, Sierra/Affinity, Silver State Production Services, Cinema Seven Productions"
+261392,tt3316948,American Ultra,American Ultra,2015-08-19,10.9063,6.105,3022,"[28, 35]",en,28000000,27100000,96,"Merced Media Partners, Lionsgate, The Bridge Finance Company, Circle of Confusion, FilmNation Entertainment, Likely Story, PalmStar Media"
+166424,tt1502712,Fantastic Four,Fantastic Four,2015-08-05,10.8532,4.433,6539,"[28, 12, 878]",en,120000000,167977596,100,"20th Century Fox, Constantin Film, Marvel Entertainment, Marv, Genre Films, Robert Kulzer Productions, TSG Entertainment"
+298312,tt3567288,The Visit,The Visit,2015-09-10,10.7211,6.3,5291,"[27, 53]",en,5000000,98450062,94,"Blumhouse Productions, Blinding Edge Pictures"
+228165,tt2279373,The SpongeBob Movie: Sponge Out of Water,The SpongeBob Movie: Sponge Out of Water,2015-01-28,10.4549,6.117,2601,"[12, 16, 35, 10751, 14]",en,74000000,325186032,93,"Paramount Animation, Paramount Pictures, Nickelodeon Movies, United Plankton Pictures, Disruption Entertainment"
+227973,tt2452042,The Peanuts Movie,The Peanuts Movie,2015-11-05,10.3769,6.984,1840,"[16, 35, 10751]",en,99000000,246233113,88,"Blue Sky Studios, 20th Century Fox Animation, 20th Century Fox, Feigco Entertainment, Peanuts Worldwide"
+277217,tt3440298,Descendants,Descendants,2015-07-31,10.2987,7.2,2580,"[10751, 12, 14, 10770]",en,0,0,112,"Bad Angels Productions, Ltd., 5678 Productions, Disney Channel"
+257088,tt2058673,Point Break,Point Break,2015-12-03,10.2284,5.954,2488,"[28, 12, 80, 53]",en,105000000,133782481,114,"Studio Babelsberg, Alcon Entertainment, DMG Entertainment, Taylor-Baldecchi-Wimmer"
+285783,tt3488710,The Walk,The Walk,2015-09-30,10.1684,6.99,3448,"[36, 18, 12]",en,35000000,61181942,123,"TriStar Pictures, LStar Capital, ImageMovers"
+181283,tt1014763,Child 44,Child 44,2015-03-15,10.1209,6.279,1857,"[80, 53]",en,50000000,12951093,137,"Summit Entertainment, Worldview Entertainment, Lionsgate, Scott Free Productions"
+253412,tt2719848,Everest,Everest,2015-09-10,9.9454,6.828,5351,"[12, 18, 36]",en,55000000,203427584,121,"Cross Creek Pictures, Working Title, Walden Media, RVK Studios, Universal Pictures, Free State Pictures"
+295964,tt2503944,Burnt,Burnt,2015-10-02,9.9363,6.524,3633,[18],en,20000000,36606743,100,"3 Arts Entertainment, Battle Mountain Films, Shiny Penny Productions"
+274167,tt1528854,Daddy's Home,Daddy's Home,2015-12-25,9.9239,6.296,3513,[35],en,50000000,242786137,96,"Paramount Pictures, Gary Sanchez Productions, Red Granite Pictures"
+314365,tt1895587,Spotlight,Spotlight,2015-11-06,9.9195,7.812,8969,"[18, 36]",en,20000000,98690254,129,"Participant, Anonymous Content, Rocklin / Faust, First Look Media, Open Road Films"
+257445,tt1051904,Goosebumps,Goosebumps,2015-08-05,9.8892,6.319,4064,"[12, 27, 35]",en,58000000,158952243,103,"Columbia Pictures, Sony Pictures Animation, Original Film, Village Roadshow Pictures, Scholastic Entertainment"
+271718,tt3152624,Trainwreck,Trainwreck,2015-07-17,9.8183,5.778,2766,"[35, 10749]",en,35000000,140795793,125,"Apatow Productions, Universal Pictures"
+274854,tt1618442,The Last Witch Hunter,The Last Witch Hunter,2015-10-21,9.7988,6.026,3949,"[28, 12, 14]",en,90000000,146936910,106,"NeoReel, Summit Entertainment, Atmosphere Entertainment MM, Goldmann Pictures, Aperture Entertainment, TIK Films, One Race, Lionsgate"
+296099,tt1524930,Vacation,Vacation,2015-07-28,9.3417,6.302,4076,"[35, 12]",en,31000000,104400000,99,"BenderSpink, David Dobkin Productions"
+261023,tt1355683,Black Mass,Black Mass,2015-09-17,9.2972,6.523,3674,"[18, 80, 36]",en,53000000,99975678,123,"Vendian Entertainment, Infinitum Nihil, Head Gear Films, Cross Creek Pictures, Free State Pictures, RatPac Entertainment, Le Grisbi Productions"
+326359,tt4007502,Frozen Fever,Frozen Fever,2015-03-09,9.2355,6.831,1934,"[16, 10751, 35, 14]",en,0,0,8,Walt Disney Animation Studios
+268920,tt2967224,Hot Pursuit,Hot Pursuit,2015-05-08,9.181,5.741,1764,"[28, 35]",en,35000000,51680201,87,"New Line Cinema, Pacific Standard, Metro-Goldwyn-Mayer"
+258509,tt2974918,Alvin and the Chipmunks: The Road Chip,Alvin and the Chipmunks: The Road Chip,2015-12-17,9.1156,6.0,1798,"[10751, 35, 12, 16]",en,90000000,233755553,92,"TSG Entertainment, Fox 2000 Pictures, Regency Enterprises, Bagdasarian Productions, Sunswept Entertainment"
+303857,tt3819668,Dragon Ball Z: Resurrection 'F',ドラゴンボールZ 復活の「F」,2015-04-18,9.0761,6.9,2077,"[28, 16, 878]",ja,5000000,61768190,93,"Toei Animation, Toei Company, Fox International Productions Japan, Shueisha, Fuji Television Network, Bandai, Bandai Namco Group"
+310593,tt3312830,Youth,Youth – La giovinezza,2015-05-20,9.0432,6.902,2265,"[35, 18, 10749]",it,13360000,2000000,125,"Indigo Film, Medusa Film, Barbary Films, Pathé, Number 9 Films, C-Films, France 2 Cinéma, Film4 Productions"
+277216,tt1398426,Straight Outta Compton,Straight Outta Compton,2015-08-11,9.0306,7.77,4297,"[18, 10402, 36]",en,28000000,201634991,147,"Broken Chair Flickz, Universal Pictures, Legendary Pictures, Cube Vision, Crucial Films, Circle of Confusion, Will Packer Productions, Xenon Pictures"
+256591,tt2381941,Focus,Focus,2015-02-25,9.0063,6.868,8413,"[10749, 35, 80]",en,50100000,153962963,105,"RatPac Entertainment, Zaftig Films, Warner Bros. Pictures, Di Novi Pictures"
+352549,,Coração Azul,Coração Azul,2015-01-01,8.9722,0.0,0,"[35, 9648]",pt,0,0,25,O Quadro
+292431,tt3774694,Love,Love,2015-07-15,8.8291,6.457,2721,"[18, 10749]",fr,3000000,249083,134,"Wild Bunch, Les Cinémas de la Zone, RT Features, Rectangle Productions, SCOPE Pictures"
+249070,tt2679042,Hitman: Agent 47,Hitman: Agent 47,2015-08-20,8.7201,5.913,3367,"[28, 80, 53]",en,35000000,81967450,96,"Daybreak Productions, Prime Universe Productions, Giant Pictures, TSG Entertainment, Dayday Films, Ingenious Media, Fox International Productions"
+338803,tt4844288,The Treacherous,간신,2015-05-21,8.6891,6.092,92,"[18, 36, 80]",ko,0,6906250,133,"Lotte Entertainment, Soo Film"
+266647,tt3332064,Pan,Pan,2015-09-24,8.6314,5.956,2886,"[14, 12, 10751, 28]",en,150000000,128388320,111,"Moving Picture Company, Berlanti Productions, RatPac Entertainment, Warner Bros. Pictures, Isobel Griffiths"
+308504,tt2493486,Last Knights,Last Knights,2015-04-03,8.5868,6.375,1184,"[28, 12]",en,40000000,3643591,115,"Luka Productions, Route One Entertainment, Sovik Global Contents Fund, DMM.com, Union Investment Partners, CJ Entertainment, Channel A, Czech Anglo Pictures, Lotte Entertainment, Maeil Broadcasting Network, Arclight Films, Lionsgate"
+365045,tt3700392,Heidi,Heidi,2015-12-10,8.573,7.256,446,"[12, 10751, 18]",de,8800000,0,111,"StudioCanal, Zodiac Pictures, Teleclub, Claussen+Wöbke Filmproduktion, SRF, ZDF, Creative Europe Media"
+387848,tt6571010,Buddy's Mom,친구엄마,2015-11-12,8.395,5.7,15,"[18, 10749]",ko,0,0,101,Milk Pictures
+252838,tt0884732,The Wedding Ringer,The Wedding Ringer,2015-01-16,8.239,6.5,1734,[35],en,23000000,79799880,101,"Screen Gems, LStar Capital, Miramax, Will Packer Productions"
+283445,tt2752772,Sinister 2,Sinister 2,2015-08-19,8.2249,5.896,2359,[27],en,10000000,53329150,97,"Blumhouse Productions, Automatik Entertainment, Entertainment One, IM Global, Steady Aim, Gramercy Pictures"
+339527,tt1291570,Solace,Solace,2015-09-03,8.1444,6.449,2435,"[53, 80, 9648]",en,0,22586863,101,"Venture Forth, Grindstone Entertainment Group, Lionsgate Premiere, Eden Rock Media, FilmNation Entertainment, Flynn Picture Company, Silver Reel, Supersensory, Black Maria"
+263109,tt2872750,Shaun the Sheep Movie,Shaun the Sheep Movie,2015-02-05,8.1429,6.985,1557,"[10751, 16, 35, 12]",en,25000000,106209378,85,"StudioCanal, Aardman, Anton Capital Entertainment"
+286565,tt3622592,Paper Towns,Paper Towns,2015-06-18,7.9772,6.155,5234,"[9648, 18, 10749]",en,12000000,85500000,109,"Fox 2000 Pictures, Temple Hill Entertainment"
+294963,tt2494362,Bone Tomahawk,Bone Tomahawk,2015-10-23,7.8834,6.892,2631,"[18, 27, 37]",en,1800000,475846,133,"Caliber Media Company, The Fyzz, Realmbuilders Productions, Twilight Riders, The Jokers Films, Platinum Platypus, RLJ Entertainment"
+256961,tt3450650,Paul Blart: Mall Cop 2,Paul Blart: Mall Cop 2,2015-04-16,7.8109,5.2,1724,"[28, 35, 10751]",en,38000000,107597242,94,"Columbia Pictures, Hey Eddie, LStar Capital, Happy Madison Productions, Broken Road Productions"
+306819,tt0810819,The Danish Girl,The Danish Girl,2015-11-27,7.7991,7.537,6014,[18],en,15000000,64200000,119,"Pretty Pictures, Working Title, Artémis Productions, Shelter Productions, Senator Global Productions, ReVision Pictures, Kathy Morgan Productions"
+414287,,Trót Yêu,Trót Yêu,2015-10-16,7.771,0.0,0,[],vi,0,0,96,
+287948,tt2938956,The Transporter Refueled,The Transporter Refueled,2015-09-02,7.6718,5.506,1635,"[28, 53, 80]",en,25000000,72629670,95,"EuropaCorp, TF1 Films Production, Fundamental Films, Belga Films, Belga Productions"
+248574,tt1731701,Barely Lethal,Barely Lethal,2015-04-23,7.5994,5.707,1125,"[28, 35, 12, 10749]",en,15000000,933847,98,"RKO Pictures, RatPac Entertainment, Highland Film Group"
+188222,tt1674771,Entourage,Entourage,2015-06-03,7.5948,6.235,1136,"[35, 18]",en,30000000,49263404,104,"Closest to the Hole Productions, RatPac Entertainment, Leverage Entertainment, Warner Bros. Pictures"
+258480,tt2402927,Carol,Carol,2015-11-20,7.561,7.486,4036,"[10749, 18]",en,11800000,40272135,118,"Killer Films, Number 9 Films, Film4 Productions, Dirty Films"
+205775,tt1390411,In the Heart of the Sea,In the Heart of the Sea,2015-12-03,7.4998,6.789,4505,"[53, 18, 12, 28, 36]",en,100000000,93900000,122,"Imagine Entertainment, Spring Creek Pictures, Roth Films, Kjam Media, Cott Productions, Surf Film, Enelmar Productions, A.I.E., Warner Bros. Pictures, Village Roadshow Pictures"
+227719,tt2436386,Project Almanac,Project Almanac,2015-01-28,7.483,6.815,2964,"[878, 53]",en,12000000,33200000,106,"Insurge Pictures, Paramount Pictures, MTV Films, Platinum Dunes"
+280996,tt3168230,Mr. Holmes,Mr. Holmes,2015-06-19,7.4605,6.474,2000,"[18, 9648]",en,11000000,29355203,104,"FilmNation Entertainment, BBC Film, See-Saw Films, Archer Gray, AI Film, Miramax"
+336882,tt3616916,The Wave,Bølgen,2015-08-28,7.4398,6.699,1452,"[28, 53, 18]",no,5904067,12975143,105,"Fantefilm, Film i Väst, Tre Vänner"
+192141,tt1781922,No Escape,No Escape,2015-08-26,7.3297,6.956,2798,"[53, 28]",en,5000000,54400000,103,"Living Films, Bold Films, Brothers Dowdle Productions"
+228066,tt1976009,Victor Frankenstein,Victor Frankenstein,2015-11-10,7.327,5.956,2323,"[18, 878, 53]",en,40000000,34200000,110,"Davis Entertainment, Moving Picture Company, TSG Entertainment, 20th Century Fox"
+210860,tt3045616,Mortdecai,Mortdecai,2015-01-21,7.3269,5.524,2808,"[35, 12]",en,60000000,47318560,107,"Lionsgate, Mad Chance, Infinitum Nihil, OddLot Entertainment, Huayi Brothers Pictures, MWM Studios"
+256924,tt1772288,Danny Collins,Danny Collins,2015-03-19,7.3231,6.734,595,"[10402, 35, 18]",en,10000000,10835752,107,"Shivhans Pictures, Big Indie Pictures, Handwritten Films"
+325348,tt3072482,Hardcore Henry,Hardcore Henry,2015-09-12,7.3133,6.423,2767,"[28, 12, 878]",en,2000000,16810562,97,"Bazelevs, Versus Pictures, STX Entertainment, Huayi Brothers Pictures"
+94365,tt1883367,The Human Centipede 3 (Final Sequence),The Human Centipede 3 (Final Sequence),2015-05-22,7.2645,3.737,883,[27],en,0,16184,103,"Six Entertainment, Six Entertainment Company, IFC Midnight"
+295830,tt2072230,Attack on Titan,進撃の巨人 ATTACK ON TITAN,2015-08-01,7.2227,6.137,864,"[27, 28, 878]",ja,0,30810658,98,"Nikkatsu Corporation, TOHO, Kodansha, dentsu, AMUSE, Horipro, Hakuhodo DY Media Partners, jeki, KDDI, Yomiuri Shimbun Company, Nippan Group Holdings, GYAO, Tokyo FM, The Asahi Shimbun"
+167073,tt2381111,Brooklyn,Brooklyn,2015-10-20,7.1694,7.294,3317,"[18, 36, 10749]",en,11000000,62076141,111,"Wildgaze Films, Parallel Film Productions, BBC Film, Bun and Ham Productions, Finola Dwyer Productions, Item 7, Ingenious Media, Fís Éireann/Screen Ireland, BFI"
+264644,tt3170832,Room,Room,2015-10-16,7.1577,7.986,9838,"[18, 53]",en,13000000,35401758,118,"Téléfilm Canada, Element Pictures, FilmNation Entertainment, No Trace Camping, Film4 Productions, Fís Éireann/Screen Ireland"
+692018,,Where You Belong,Svajo Mesca,2015-11-19,7.1495,0.0,0,[99],ru,0,0,17,Belsat TV
+324558,tt4461838,X-Rated: The Greatest Adult Movies of All Time,X-Rated: The Greatest Adult Movies of All Time,2015-02-06,7.0358,6.389,198,[99],en,0,0,94,"Showtime Networks, Plausible Films"
+321697,tt2080374,Steve Jobs,Steve Jobs,2015-10-09,7.0145,6.772,4453,"[18, 36]",en,30000000,34400000,123,"Scott Rudin Productions, The Mark Gordon Company, Cloud Eight Films, Decibel Films, Entertainment 360, Universal Pictures, Legendary Pictures"
+333352,tt2057392,Eye in the Sky,Eye in the Sky,2015-09-07,7.0038,6.999,1791,"[18, 53, 10752]",en,13000000,18704595,102,"Raindog Films, Entertainment One Features"
+307663,tt3480796,Vice,Vice,2015-01-16,6.971,4.367,592,"[53, 878, 28, 12]",en,10000000,0,96,"Grindstone Entertainment Group, EFO Films, K5 International, Aperture Entertainment"
+1219863,,FLÔZINHA,FLÔZINHA,2015-11-07,6.8461,0.0,0,[],pt,0,0,0,Heco Produções
+340382,tt4294052,Attack on Titan II: End of the World,進撃の巨人 ATTACK ON TITAN エンド オブ ザ ワールド,2015-09-01,6.8061,6.275,418,"[27, 878, 28]",ja,0,15187789,87,"Kodansha, TOHO, Nikkatsu Corporation, dentsu, AMUSE, Horipro, Hakuhodo DY Media Partners, jeki, KDDI, Yomiuri Shimbun Company, Nippan Group Holdings, GYAO, Tokyo FM, The Asahi Shimbun"
+463555,tt4815200,Estranha Ligação,Estranha Ligação,2015-11-07,6.799,8.0,1,"[18, 9648]",pt,600,0,10,ESAP
+274479,tt2446980,Joy,Joy,2015-12-24,6.7799,6.551,4346,[18],en,60000000,101134059,124,"Fox 2000 Pictures, Annapurna Pictures, Davis Entertainment, 10 by 10 Entertainment, TSG Entertainment"
+691972,,Guests,Hosci,2015-10-10,6.7794,0.0,0,[99],ru,0,0,61,Belsat TV
+182560,tt2402101,Dark Places,Dark Places,2015-04-08,6.7498,5.943,1390,"[53, 9648, 18, 80]",en,20000000,5090852,113,"Denver & Delilah Productions, Mandalay Vision, Exclusive Media, Hugo Productions, Cuatro Plus Films, Da Vinci Media Ventures, Daryl Prince Productions"
+334074,tt3247714,Survivor,Survivor,2015-05-21,6.7328,5.704,1109,"[28, 80, 9648, 53]",en,20000000,0,96,"Nu Image, Millennium Media, Winkler Films"
+243688,tt1029360,Poltergeist,Poltergeist,2015-05-20,6.5575,5.228,2433,[27],en,35000000,95682614,93,"TSG Entertainment, Ghost House Pictures, Vertigo Entertainment, Metro-Goldwyn-Mayer, Fox 2000 Pictures"
+146301,tt2473510,Paranormal Activity: The Ghost Dimension,Paranormal Activity: The Ghost Dimension,2015-10-21,6.5308,5.3,1505,"[27, 53]",en,10000000,78903124,87,"Blumhouse Productions, Paramount Pictures, Room 101, Solana Films"
+315846,tt3756788,Our Little Sister,海街diary,2015-06-13,6.526,7.572,586,[18],ja,0,346485,127,"Shogakukan, TOHO, Fuji Television Network, BUN-BUKU, GAGA Corporation, FILM"
+266396,tt2515034,The Gunman,The Gunman,2015-02-16,6.5096,5.756,1059,"[28, 18, 80]",en,40000000,13644292,115,"StudioCanal, Silver Pictures, Nostromo Pictures, Anton Capital Entertainment, ICEC, Prone Gunman, Prone Gunman A.I.E., Canal+, TF1 Films Production"
+264999,tt2268016,Magic Mike XXL,Magic Mike XXL,2015-07-01,6.4464,6.1,1881,"[35, 18]",en,14800000,117800000,115,"Warner Bros. Pictures, Iron Horse Entertainment"
+504400,tt4744212,Northbound: Skateboarding on Frozen Sand,Mot nord,2015-06-01,6.3776,0.0,0,[99],no,0,0,11,Turbin Film
+362345,tt4580280,Extra,Figüran,2015-04-15,6.3623,4.5,4,[35],tr,0,0,0,Bosphorus Film
+283227,tt2639254,A Little Chaos,A Little Chaos,2015-03-26,6.348,6.316,702,"[18, 10749]",en,0,10084623,117,"The Bureau, Potboiler Productions, BBC Film, Lipsync Productions, K. JAM Media"
+326215,tt3411432,Ooops! Noah Is Gone...,Ooops! Noah Is Gone...,2015-03-26,6.3041,6.419,351,"[16, 12, 35, 10751]",en,6000000,22783699,85,"Moetion Films, Ulysses Filmproduktion, Fabrique d'images, Skyline Entertainment, Grid Animation, Studio Rakete"
+347201,tt4618398,Boruto: Naruto the Movie,BORUTO -NARUTO THE MOVIE-,2015-08-07,6.2828,7.462,1674,"[12, 28, 16, 35, 14]",ja,0,38362448,95,"Pierrot, Aniplex, Bandai Namco Entertainment, Bandai, dentsu, Shueisha, TV Tokyo, TOHO"
+287903,tt3850590,Krampus,Krampus,2015-11-26,6.2719,6.209,2456,"[27, 35, 14]",en,15000000,61800000,98,"Universal Pictures, Legendary Pictures, Zam Pictures"
+323260,tt4539508,The Gigolo,鴨王,2015-01-29,6.2643,5.411,45,"[10749, 18, 35]",cn,0,709136,97,"Cameron Entertainment Co., Ltd., Mega-Vision Productions Limited"
+287424,tt1881002,Maggie,Maggie,2015-05-08,6.2398,5.408,1711,"[27, 18, 878]",en,4000000,187112,95,"Sly Predator, Lionsgate, Grindstone Entertainment Group, Lotus Entertainment, Silver Reel, Gold Star Films, Matt Baer Films, Vertigo Films"
+315816,tt4693548,The Dark Gene,Das dunkle Gen,2015-06-11,6.1974,8.0,1,[99],de,0,0,99,"Filmtank, Dschoint Ventschr Filmproduktion"
+245698,tt1596345,Pawn Sacrifice,Pawn Sacrifice,2015-09-16,6.1879,6.7,1093,"[53, 18]",en,19000000,5578519,115,"Gail Katz Productions, PalmStar Media"
+298382,tt2910904,The Dressmaker,The Dressmaker,2015-10-29,6.1833,6.997,1788,"[18, 35]",en,11930000,25003426,118,"White Hot Productions, Screen Australia, Film Art Media, Embankment Films, Ingenious Media, Universal Pictures"
+350499,tt4503906,Pokémon the Movie: Hoopa and the Clash of Ages,ポケモン・ザ・ムービーXY 光輪の超魔神 フーパ,2015-07-18,6.1602,6.833,320,"[10751, 12, 16, 28, 14]",ja,0,21815482,73,"Shogakukan-Shueisha Productions, OLM, TV Tokyo, The Pokémon Company, Shogakukan, TakaraTomy, jeki, Pikachu Project"
+256040,tt2631186,Bāhubali: The Beginning,బాహుబలి:ద బిగినింగ్,2015-07-10,6.1173,7.565,962,"[28, 18]",te,25130430,90747520,159,Arka Media Works
+257091,tt2561572,Get Hard,Get Hard,2015-03-26,6.1169,6.017,2975,"[35, 80]",en,40000000,111800000,100,"Gary Sanchez Productions, RatPac Entertainment"
+328425,tt4178092,The Gift,The Gift,2015-07-31,6.0946,6.703,3580,"[53, 9648, 18]",en,5000000,58978653,108,"Blumhouse Productions, Blue-Tongue Films, Ahimsa Films"
+241251,tt3181822,The Boy Next Door,The Boy Next Door,2015-01-23,6.0916,4.947,2136,[53],en,4000000,52425855,91,"Smart Entertainment, Blumhouse Productions, Nuyorican Productions"
+944537,,Hello Imperial Guard,Hello 锦衣卫,2015-02-14,6.0888,6.2,2,"[28, 35, 10749]",zh,0,0,58,
+86828,tt1727770,Absolutely Anything,Absolutely Anything,2015-02-13,6.0692,5.916,1686,"[35, 878]",en,0,6303792,85,"Phoenix Pictures, Bill and Ben Productions"
+510534,tt4089420,Rainbow Party,Regnbogapartý,2015-07-29,6.0338,3.75,4,[],is,0,0,15,
+359364,tt3327994,Human,Human,2015-09-12,5.9552,8.432,314,[99],fr,15483821,0,191,Humankind Production
+321741,tt3322364,Concussion,Concussion,2015-11-12,5.9448,7.077,2769,[18],en,35000000,50400000,123,"Village Roadshow Pictures, Columbia Pictures, The Cantillon Company, LStar Capital, The Shuman Company, Cara Films, Scott Free Productions"
+308369,tt2582496,Me and Earl and the Dying Girl,Me and Earl and the Dying Girl,2015-06-12,5.936,7.5,2823,"[18, 35]",en,0,0,105,"Indian Paintbrush, Rhode Island Ave. Productions"
+324807,tt2056771,A Bigger Splash,A Bigger Splash,2015-11-26,5.9277,6.1,872,"[18, 53, 10749]",en,0,7545758,125,"Frenesy Film, StudioCanal, COTA Films"
+348678,tt4080728,A Man Called Ove,En man som heter Ove,2015-12-25,5.8264,7.602,1362,"[35, 18]",sv,0,30692889,116,"Nordsvensk Filmunderhållning, SVT, Film i Väst, Tre Vänner, Nordisk Film Sweden, Fantefilm"
+325358,tt2933474,Superfast!,Superfast!,2015-03-05,5.8235,5.133,528,"[35, 28]",en,20000000,0,99,"The Safran Company, 3 in the Box"
+347671,tt3655598,Periscópio,Periscópio,2015-08-27,5.8132,2.2,4,[18],pt,0,0,85,
+391926,tt4823322,Silent Depression,Silent Depression,2015-06-19,5.7626,0.0,0,[18],en,15,0,11,
+360310,tt4991442,Tarântula,Tarântula,2015-09-17,5.6606,6.0,1,"[9648, 27]",pt,0,0,20,Grafo Audiovisual
+301351,tt3787590,We Are Your Friends,We Are Your Friends,2015-08-26,5.5974,6.809,2489,"[18, 10402, 10749, 35]",en,6000000,11100000,96,"Working Title, StudioCanal, Anton Capital Entertainment"
+338676,tt3467412,Extinction,Extinction,2015-08-07,5.5633,6.328,831,"[27, 878, 53]",en,7000000,2350695,110,"Vaca Films, La Ferme! Productions, Laokoon Filmgroup, Ombra Films, Telefónica Studios"
+272693,tt1666801,The DUFF,The DUFF,2015-02-20,5.5578,6.8,4496,"[10749, 35]",en,8500000,43528634,100,"Wonderland Sound and Vision, CBS Films, Vast Entertainment"
+348060,tt4232610,Antigang,Antigang,2015-08-19,5.526,5.862,373,"[28, 18]",fr,0,3056677,92,"W9, M6 Films, Capture The Flag Films, Vertigo Films, OCS, SND Films"
+375846,tt5304688,Bad Sister,Bad Sister,2015-08-24,5.5209,6.6,259,"[53, 10770]",en,0,0,85,"Johnson Production Group, Golden Oak Entertainment, Lifetime"
+333348,tt2279339,Love the Coopers,Love the Coopers,2015-11-12,5.4669,6.003,874,"[35, 10751, 18]",en,17000000,42426912,107,"Imagine Entertainment, Groundswell Productions, CBS Films, Handwritten Films"
+386370,tt4324130,"Farewell, Berlin Wall",Quyên,2015-06-19,5.4514,8.5,2,[18],vi,0,0,98,
+397500,,Sueño vagabundo,Sueño vagabundo,2015-01-31,5.4005,0.0,0,[18],es,0,0,8,
+360784,tt2131532,Hidden,Hidden,2015-09-15,5.3759,6.964,1238,"[53, 27]",en,0,0,83,"Primal Pictures, Warner Bros. Pictures, Vertigo Entertainment"
+982583,,Riot Ana,Riot Ana,2015-12-04,5.3672,0.0,0,[18],sl,0,0,24,"UL AGRFT, Teleking, RTV Slovenija"
+299710,tt3242418,Being 14,À 14 ans,2015-02-25,5.3472,4.1,65,[18],fr,0,0,90,Les Films du Lendemain
+290764,tt2401097,Tracers,Tracers,2015-01-15,5.3346,6.013,1134,[28],en,11000000,593683,94,"Cowtown Cinema Ventures, Temple Hill Entertainment"
+283235,tt2891174,99 Homes,99 Homes,2015-09-25,5.3333,6.812,882,"[18, 80]",en,8000000,1411927,112,"Hyde Park Entertainment, Noruz Films"
+357096,tt4530884,I Spit on Your Grave III: Vengeance Is Mine,I Spit on Your Grave III: Vengeance Is Mine,2015-10-01,5.3255,5.793,1090,[27],en,0,144420,91,CineTel Films
+304357,tt2404425,Woman in Gold,Woman in Gold,2015-03-20,5.3242,7.268,1479,[18],en,11000000,61619773,109,"Origin Pictures, BBC Film"
+243940,tt2918436,The Lazarus Effect,The Lazarus Effect,2015-01-29,5.3217,5.34,1572,"[27, 878, 53]",en,3300000,64110728,83,"Lionsgate, Blumhouse Productions, Chapter One Films, Relativity Media"
+388375,,Se Não...,Se Não...,2015-04-25,5.318,10.0,1,[18],pt,0,0,0,Visual Amazônico
+228205,tt2726560,The Longest Ride,The Longest Ride,2015-04-09,5.2915,7.637,3373,"[18, 10749]",en,34000000,63013281,128,"Fox 2000 Pictures, Temple Hill Entertainment, TSG Entertainment"
+314385,tt3707106,By the Sea,By the Sea,2015-11-12,5.2883,5.52,640,"[18, 10749]",en,10000000,3727746,122,"Pellikola, Plan B Entertainment, Jolie Pas"
+302429,tt4191054,Strange Magic,Strange Magic,2015-01-23,5.2679,7.256,596,"[10402, 16, 10751, 14]",en,100000000,13603453,99,"Lucasfilm Ltd., Lucasfilm Animation"
+386716,tt11941248,Young Mother 3,젊은 엄마3,2015-09-03,5.2663,6.028,18,[10749],ko,0,0,95,Golden Tide Pictures
+254172,tt2582502,Fathers and Daughters,Fathers and Daughters,2015-10-01,5.2447,7.182,1071,[18],en,22400000,0,116,"Andrea Leone Films, Fear of God Films, Busted Shark Productions"
+1045061,tt4815884,La Fabbricazione,La Fabbricazione,2015-05-15,5.2184,0.0,0,"[80, 27]",tr,0,0,0,
+323027,tt4324302,Justice League: Gods and Monsters,Justice League: Gods and Monsters,2015-06-18,6.8643,7.091,629,"[28, 16, 14, 12, 878]",en,0,0,76,"Warner Bros. Animation, DC"
+604282,tt10375772,Plyaska smerti,Plyaska smerti,2015-04-03,4.853,8.0,1,[18],ru,1000,0,25,Dream Light Studio
+293646,tt2006295,The 33,The 33,2015-08-06,5.1906,6.399,1014,"[18, 36]",en,25000000,27972023,120,Phoenix Pictures
+337115,tt3685554,Alias Maria,Alias María,2015-04-03,4.8125,5.0,10,"[10752, 18]",es,0,0,92,"Sudestada Cine, Rhayuela Cine, Axxon Films"
+386874,tt10098112,Bad Class,나쁜 수업,2015-12-31,5.2829,4.0,3,[18],ko,0,0,106,
+331576,tt3197766,SPL 2: A Time for Consequences,殺破狼2,2015-06-18,5.0271,6.981,291,"[28, 80, 53, 12, 18]",cn,0,0,120,"Maximum Gain Kapital Group, Sun Entertainment Culture, Sil-Metropole Organisation, Bona Film Group, Tin Tin Film Production"
+382517,tt4938374,Open Season: Scared Silly,Open Season: Scared Silly,2015-12-18,6.1783,5.935,397,"[16, 35, 10751, 12, 10770]",en,0,1774429,84,"Sony Pictures Animation, Rainmaker Entertainment"
+228203,tt2097298,"McFarland, USA","McFarland, USA",2015-02-20,5.2412,7.488,971,"[18, 10751]",en,17200000,45710059,128,"Mayhem Pictures, Walt Disney Pictures"
+301875,tt3289728,Equals,Equals,2015-07-15,5.5385,6.112,1466,"[18, 10749, 878]",en,16000000,2084628,102,"Infinite Studios, Freedom Media, Route One Entertainment, Scott Free Productions"
+297556,tt3878542,Justice League: Throne of Atlantis,Justice League: Throne of Atlantis,2015-01-13,6.682,6.965,1019,"[878, 28, 16, 12]",en,3500000,0,72,"Warner Bros. Animation, DC"
+308032,tt0420293,The Stanford Prison Experiment,The Stanford Prison Experiment,2015-07-17,5.5749,6.801,1014,"[53, 18, 36]",en,0,643557,122,"Abandon Pictures, Coup d'Etat Films, Sandbar Pictures, Priority Pictures, IFC FIlms"
+222936,tt1243974,Aloha,Aloha,2015-05-29,6.6186,5.515,2187,"[18, 35, 10749]",en,37000000,26250020,105,"Vinyl Films, Scott Rudin Productions"
+250734,tt2935476,Far from the Madding Crowd,Far from the Madding Crowd,2015-04-23,5.6307,7.026,1134,"[18, 10749]",en,14500000,30300000,119,"DNA Films, BBC Film, Fox Searchlight Pictures, TSG Entertainment"
+371893,tt4796848,The Classic,El Clásico,2015-10-17,4.8591,4.5,5,[18],ku,0,0,95,Hene Film
+315465,tt4272866,The Boy and the Beast,バケモノの子,2015-07-11,5.5191,7.909,1642,"[28, 12, 16, 18, 10751, 14]",ja,0,49714378,119,"Nippon Television Network Corporation, Studio Chizu, TOHO, VAP, dentsu, Yomiuri Telecasting Corporation, D.N. Dream Partners, Sapporo Television Broadcasting Company, Miyagi Television Broadcasting, Shizuoka Daiichi Television, Hiroshima Telecasting, Fukuoka Broadcasting System, KADOKAWA, Chukyo TV Broadcasting Company"
+354110,tt2271563,Forsaken,Forsaken,2015-09-16,5.2413,6.206,391,[37],en,11000000,0,90,"Moving Pictures Media, Minds Eye Entertainment, Panacea Entertainment, FilmWest Productions, Rollercoaster Films, Vortex Words + Pictures"
+293970,tt2118624,The Final Girls,The Final Girls,2015-10-09,5.3322,6.384,1437,"[35, 27]",en,0,4500000,91,"Ulterior Productions, Groundswell Productions, Studio Solutions, Ingenuity Studios, Stage 6 Films"
+290637,tt3733778,Pay the Ghost,Pay the Ghost,2015-09-16,5.899,5.386,828,"[27, 9648]",en,0,2160298,94,"Midnight Kitchen Productions, Voltage Pictures, PTG Nevada"
+453747,,Penghuni Lain,Penghuni Lain,2015-12-10,4.7441,0.0,0,[27],id,0,0,83,"Studio Sembilan Production, 0708 Films"
+415204,,Hungars Beach,Hungars Beach,2015-09-10,4.1382,0.0,0,[],en,0,0,3,
+254302,tt0462335,High-Rise,High-Rise,2015-11-22,5.118,5.608,1289,[18],en,0,4289074,119,"Recorded Picture Company, HanWay Films, Film4 Productions, BFI, Northern Ireland Screen, Ingenious Media, SCOPE Pictures, S Films"
+1291757,tt5049192,Lou,Lou,2015-03-24,5.5025,0.0,0,[18],en,500,0,10,
+390845,tt6077598,A Delicious Flight,맛있는 비행,2015-11-01,5.069,4.4,70,[10749],ko,0,0,97,
+646681,tt5189360,Ioana,Ioana,2015-05-08,4.7229,0.0,0,[18],de,0,0,29,"Hochschule für Gestaltung und Kunst Zürich, Hochschule für Fernsehen und Film München"
+480269,tt4768972,"Wake Up, Leviathan","Acorda, Leviatã",2015-10-09,5.096,6.0,1,"[878, 99]",pt,0,0,20,Mirabilis
+331160,tt3159618,Une Libération,Une Libération,2015-03-27,3.9473,5.5,2,[],en,0,0,16,Film Crewe Productions
+464806,tt3981868,What If..,Luftschloss,2015-10-08,4.5258,0.0,0,[18],de,96563,0,18,
+328480,tt3881700,Kept Woman,Kept Woman,2015-02-28,4.2467,6.5,80,"[53, 10770, 9648]",en,0,0,85,"Incendo Productions, Lifetime"
+335117,tt19316492,Delicious Delivery,맛있는 택배,2015-04-02,4.954,4.143,7,[10749],ko,0,0,84,Road House
+332672,tt3755362,Obsession,Rendez-Vous,2015-06-04,5.4783,6.3,231,"[10749, 53, 18]",nl,0,0,100,"Millstreet Films, FBO"
+287491,tt3119360,Itsi Bitsi,Steppeulven,2015-02-19,4.4814,4.923,13,[18],da,0,0,107,Nimbus Film
+952680,,Dependencies,Dependências,2015-04-07,4.8232,0.0,0,[],pt,0,0,9,Filmes da Noite
+355542,tt4971758,Rebels,Pøbler,2015-08-21,4.2353,7.0,3,[99],no,0,0,91,Fuglene
+429459,,Questioning,Interrogatório,2015-12-22,4.203,0.0,0,"[16, 35]",pt,0,0,2,Unisinos
+402578,tt4695434,The Coop,Kümes,2015-04-16,4.2442,5.0,6,[18],tr,0,0,86,
+343701,tt3375286,Bunny the Killer Thing,Bunny the Killer Thing,2015-11-06,4.7177,4.46,88,"[28, 35, 27]",fi,1000000,11082,88,"Black Lion Pictures, Jo-Jo the Dog Films, Bottomland Productions"
+721983,tt7206920,Night Drive,Passeio Noturno,2015-11-21,3.8355,0.0,0,[],pt,0,0,15,
+365222,tt2888046,Ip Man 3,葉問3,2015-12-24,5.3777,7.031,1975,"[28, 18, 36]",cn,36000000,157000000,105,"Dreams Salon Entertainment Culture, Pegasus Motion Pictures, Starbright Communications, Henan Film & TV Production Group, My Pictures Studio, Golden Harvest Productions"
+336004,tt3276924,Heist,Heist,2015-11-13,5.5272,6.1,1020,"[28, 80, 53, 18, 10770]",en,8900000,4100000,93,"Silver Plane Films, EFO Films, Mass Hysteria Entertainment, Tri Vision Pictures, Hannibal Classics"
+398222,tt13545344,Yongju Valley,용주골,2015-11-19,4.6643,4.6,7,"[18, 10749]",ko,0,0,94,
+347200,tt3354302,Code Geass: Akito the Exiled 3: The Brightness Falls,コードギアス 亡国のアキト 第3章「輝くもの天より堕つ」,2015-05-02,4.7878,6.359,64,"[28, 16, 878]",ja,0,834927,60,SUNRISE
+354857,tt4920274,Regular Show: The Movie,Regular Show: The Movie,2015-09-01,4.7774,7.943,451,"[16, 35, 878, 12]",en,3000000,0,69,Cartoon Network Studios
+318917,tt4176826,Look Who's Back,Er ist wieder da,2015-10-08,4.7734,6.793,1964,[35],de,3196621,25513752,116,"Constantin Film, Claussen+Wöbke Filmproduktion, Mythos Film"
+308639,tt3850214,Dope,Dope,2015-06-19,4.7695,7.041,1623,"[80, 18, 35]",en,7000000,17986781,103,"Revolt Films, Significant Productions, IamOTHER Entertainment"
+86835,tt2101383,Knight of Cups,Knight of Cups,2015-09-10,4.7588,5.7,740,"[18, 10749, 14]",en,0,566006,118,"Waypoint Entertainment, Dogwood Films"
+1765161,tt4864744,La Colombiana,La Colombiana,2015-03-13,4.7587,6.0,2,"[27, 35]",es,0,0,4,
+318256,tt4382552,Hot Girls Wanted,Hot Girls Wanted,2015-01-24,4.7463,6.122,744,[99],en,0,0,84,Two to Tangle Productions
+347187,tt3354306,Code Geass: Akito the Exiled 4: Memories of Hatred,コードギアス　亡国のアキト 第4章「憎しみの記憶から」,2015-07-04,4.7151,6.093,59,"[28, 16, 878]",ja,0,0,60,SUNRISE
+290751,tt1741273,Secret in Their Eyes,Secret in Their Eyes,2015-10-14,4.7138,6.363,1467,"[53, 9648, 80]",en,19500000,34854990,111,"Ingenious Media, Gran Via Productions, IM Global, STXfilms, Route One Entertainment, Union Investment Partners, SITE Productions, Willie's Movies"
+378059,tt4794790,Ms. Liliane,Mme Liliane,2015-09-20,4.7006,0.0,0,[18],fr,0,0,12,
+266294,tt1850457,Sisters,Sisters,2015-12-18,4.682,5.958,1498,[35],en,30000000,105000000,118,Little Stranger
+354251,tt4935334,Southbound,Southbound,2015-09-17,4.6746,5.9,703,"[14, 53, 27, 878]",en,0,35000,89,Willowbrook Regent Films
+346014,tt3980568,Intimate Witness,Testigo íntimo,2015-11-19,4.6737,5.3,3,"[80, 53]",es,0,0,90,Magma Cine
+271736,tt3083008,The Program,The Program,2015-09-16,4.6624,6.371,556,[18],en,0,3286448,103,"StudioCanal, Working Title"
+347969,tt2479478,The Ridiculous 6,The Ridiculous 6,2015-12-11,4.6553,5.24,1570,"[37, 35, 28, 12]",en,60000000,0,119,Happy Madison Productions
+356414,tt4497850,Agora: From Democracy to the Market,Agora: Από τη Δημοκρατία στις Αγορές,2015-01-15,4.6506,6.8,6,[99],el,0,0,117,"Al Jazeera, Small planet, WDR"
+1012263,tt5830190,Hepgece,Hepgece,2015-09-07,4.6169,0.0,0,"[18, 878]",tr,0,0,0,
+336050,tt3808342,Son of Saul,Saul fia,2015-06-11,4.6134,7.125,1196,"[10752, 18, 53]",hu,1000000,1777043,107,Laokoon Filmgroup
+347702,tt4093410,Packed In A Trunk: The Lost Art of Edith Lake Wilkinson,Packed In A Trunk: The Lost Art of Edith Lake Wilkinson,2015-07-20,4.6083,7.6,10,[99],en,0,0,77,
+332270,tt4084744,Battle for Sevastopol,Битва за Севастополь,2015-04-02,4.6026,7.272,513,"[10752, 18, 10749]",ru,5000000,0,110,"Kinorob, New People Film Company, Ukrainian State Film Agency, Algous studio, Ministry of Culture of the Russian Federation, Cinema Foundation of Russia"
+355525,tt4114944,Pigeon Flew Away,Güvercin Uçuverdi,2015-03-27,4.4786,5.2,5,[35],tr,0,183007,89,
+397526,tt4835196,Distorsión,Distorsión,2015-10-20,4.3064,4.0,1,[27],es,0,0,14,Fright Film Society
+972453,tt4389750,Schoolmates,Sošolki,2015-06-22,4.5105,0.0,0,[18],sl,0,0,26,RTV Slovenija
+354659,tt4460786,Aşk Olsun,Aşk Olsun,2015-04-10,4.0289,4.2,4,"[35, 10749]",tr,0,0,95,
+334298,tt3781476,Monster Hunt,捉妖记,2015-07-16,4.8025,6.5,381,"[35, 14, 12]",zh,0,387053506,118,"Edko Films, BDI Films Inc., Heyi Pictures, San-Le Films"
+413694,tt4761878,Palhaços,Palhaços,2015-07-24,4.1112,0.0,0,"[18, 27]",pt,1000,0,15,
+667959,tt5238574,The Eaters,Grykësit,2015-03-25,4.2371,0.0,0,[18],sq,0,0,3,Actfilms
+397560,,Mal día,Mal día,2015-05-20,3.917,0.0,0,[53],es,0,0,0,Pablo Castrillo Film
+579209,tt6010870,Último Gabinete,Último Gabinete,2015-01-01,3.9648,0.0,0,[18],es,0,0,27,Membrana Producciones
+347847,tt3399484,The Sand,The Sand,2015-08-28,4.3303,5.009,283,"[27, 878, 35]",en,0,0,84,"Scatena & Rosner Films, Allegra Pictures"
+291549,tt3501416,Assassination,암살,2015-07-22,4.2132,7.293,290,"[28, 53, 18, 36]",ko,0,96119773,140,"Caper Film, Showbox"
+355338,tt4941804,Riley's First Date?,Riley's First Date?,2015-11-03,4.7298,7.201,1125,"[16, 10751]",en,0,0,5,Pixar
+321528,tt4324274,Batman vs. Robin,Batman vs. Robin,2015-04-03,5.6721,7.219,1019,"[80, 28, 12, 16]",en,0,0,80,"Warner Bros. Animation, DC"
+288036,tt3165612,Sleeping with Other People,Sleeping with Other People,2015-06-26,4.7854,6.271,1006,"[35, 10749]",en,0,3214116,100,"Sidney Kimmel Entertainment, IM Global, Gloria Sanchez Productions"
+527588,,Show Down,Show Down,2015-04-19,3.5039,8.0,1,[18],en,0,0,122,Finelife Global Systems
+421266,tt5285304,Poulidor 1er,Poulidor 1er,2015-09-14,4.1651,7.7,3,[99],fr,0,0,0,France Télévisions
+245168,tt3077214,Suffragette,Suffragette,2015-10-16,5.3202,7.184,1689,"[18, 36]",en,14000000,16002420,106,"Pathé, Film4 Productions, BFI, Ingenious Media, Ruby Films"
+414053,tt4499312,Dross,Bundfældet,2015-04-30,4.3685,1.0,2,[],da,0,0,17,
+335462,tt3540136,Wolf Warrior,战狼,2015-04-02,4.8824,6.211,299,"[28, 10752]",zh,12000000,89911331,90,"Nanking Military Area Command Of The TV Art Centre, DF Pictures, Chunqiu Time Co."
+316002,tt1137470,Accidental Love,Accidental Love,2015-02-10,4.5667,4.3,359,"[10749, 35]",en,26000000,24487,101,"Kjam Media, Persistent Entertainment, Vocal Yokels, Voltage Pictures"
+374260,tt4842548,Hyvää joulua,Hyvää joulua,2015-10-29,4.1908,0.0,0,[35],fi,0,0,10,YLE
+366895,tt3624422,Wayward,Rodløs,2015-04-10,4.3151,4.0,4,[18],da,0,0,20,New Danish Screen
+115874,tt1382727,Second Origin,Segon origen,2015-10-09,5.2531,4.8,21,"[18, 878]",ca,6000000,0,102,"Antàrtida Produccions, Head Gear Films"
+275601,tt3623726,Ricki and the Flash,Ricki and the Flash,2015-07-10,5.2567,5.781,748,"[35, 18, 10402]",en,18000000,41325328,100,"LStar Capital, TriStar Pictures, Marc Platt Productions, Badwill Entertainment"
+278236,tt3149038,X+Y,X+Y,2015-03-13,3.9217,6.695,621,[18],en,0,1043620,111,"Original Pictures, Head Gear Films, Minnow Films, BBC Film, BFI"
+310133,tt3813310,Cop Car,Cop Car,2015-07-08,4.9219,5.989,943,"[80, 53]",en,800000,143658,88,"End Cue, Park Pictures Features, Audax Films, Dark Arts Film"
+282984,tt3715320,Irrational Man,Irrational Man,2015-07-17,5.0864,6.521,2513,"[18, 35]",en,11000000,27391084,95,"Perdido Productions, Gravier Productions"
+336313,tt2141773,Hell and Back,Hell and Back,2015-10-02,4.3921,5.275,218,"[14, 35, 16, 12]",en,0,157768,86,"ShadowMachine, Freestyle Releasing"
+268238,tt2555736,The Second Best Exotic Marigold Hotel,The Second Best Exotic Marigold Hotel,2015-02-26,5.1425,6.419,786,"[18, 35]",en,10000000,85979176,122,Blueprint Pictures
+407002,tt5048612,Bas Ek Chance,બસ એક Chance,2015-09-25,4.1256,7.0,1,"[10751, 18]",gu,0,0,152,Purple Wings
+374908,tt5236110,Ta mère !,Ta mère !,2015-12-30,4.3116,2.5,1,"[35, 18, 10749]",fr,0,0,78,VO2MAX
+515404,tt5272972,Broken Together,Broken Together,2015-01-22,3.3345,0.0,0,[],en,0,0,7,
+383250,tt6450136,Love Next Door 2,เลิฟ เน็กซ์ ดอร์ 2,2015-11-12,4.2478,4.563,8,"[10749, 35]",th,0,0,89,Love Next Door Production
+218784,tt1817771,Freaks of Nature,Freaks of Nature,2015-10-30,5.0194,6.119,631,"[878, 35, 27]",en,33000000,70958,92,"Columbia Pictures, Matt Tolmach Productions, LStar Capital"
+250225,tt2570858,The Duke of Burgundy,The Duke of Burgundy,2015-02-20,4.3309,6.3,389,"[18, 10749]",en,1000000,0,104,"Pioneer Pictures, Rook Films, Film4 Productions, Ripken Productions, BFI, Protagonist Pictures, Ingenious Media"
+351964,tt3793788,The Escort,The Escort,2015-11-05,5.3437,5.961,460,"[18, 35, 10749]",en,0,0,88,"Skyhook Productions, Cloverhill Pictures, Perspective Productions"
+323661,tt3858372,Mune: Guardian of the Moon,"Mune, le gardien de la lune",2015-02-05,5.2432,7.325,621,"[16, 10751, 12, 14]",fr,17000000,15730665,86,"Kinology, Orange Studio, ON Animation Studios"
+390962,,Immer müder,Immer müder,2015-04-15,4.0724,6.0,1,[],en,0,0,6,
+400193,,Lueurs,Lueurs,2015-06-15,4.1429,0.0,0,[18],fr,0,0,15,Mezzanine Films
+291270,tt2401878,Anomalisa,Anomalisa,2015-12-30,4.55,7.092,1871,"[16, 18, 10749, 35]",en,8000000,5700000,91,"Starburns Industries, Snoot Entertainment"
+316322,tt4215332,Barbie in Princess Power,Barbie in Princess Power,2015-01-29,4.611,6.1,230,"[16, 10751]",en,0,0,74,"Mattel Playground Productions, Mattel"
+322178,tt3875512,Vaastu Prakaara,Vaastu Prakaara,2015-05-01,3.9768,4.0,3,[35],kn,0,0,145,Yogaraj Movies
+360605,tt4420110,Invisible Sister,Invisible Sister,2015-12-10,4.8929,6.677,316,"[14, 12, 35, 10770]",en,0,0,78,"GWave Productions, Disney Channel"
+452848,tt4308326,Pájaros negros,Pájaros negros,2015-10-15,3.701,4.3,3,[53],es,0,0,0,"Del Toro Films, Lunfardo Films"
+351694,tt4644382,Monkey King: Hero Is Back,西游记之大圣归来,2015-07-10,4.0305,6.937,303,"[14, 16, 35]",zh,10000000,153000000,89,"Hengdian Chinese Film Production Co., Beijing Weiying Shidai Technology (WePiao), October Media, October Animation Studio, S&C Pictures, Shandong Film & TV Group, BIGBIGSUN, MAX DREAM"
+599139,,12 Deep Red Nights,십이야: 깊고 붉은 열두 개의 밤 Chapter1,2015-07-16,4.0894,5.0,2,"[27, 53, 9648, 80]",ko,0,0,74,"Dreamfact Entertainment, BULITTFILM"
+243938,tt2637294,Hot Tub Time Machine 2,Hot Tub Time Machine 2,2015-02-20,4.1533,5.191,1035,[35],en,36000000,64800000,93,"Paramount Pictures, Metro-Goldwyn-Mayer"
+997584,tt4488600,Elegy,Agi,2015-02-15,3.7482,0.0,0,[],fa,0,0,29,
+424225,tt3891370,The Sound of Concrete,Betonzaj,2015-03-25,3.8712,0.0,0,[18],hu,0,0,30,
+297291,tt3086386,The Scorpion King 4: Quest for Power,The Scorpion King 4: Quest for Power,2015-01-09,4.6951,5.13,250,"[28, 12, 14]",en,0,0,105,"Universal Pictures, Universal 1440 Entertainment"
+809561,tt14348664,The Doorkeeper,The Doorkeeper,2015-08-27,3.6828,0.0,0,[27],en,0,0,6,011 Productions
+157843,tt1837636,Queen of the Desert,Queen of the Desert,2015-09-03,4.3413,5.826,313,"[18, 12, 36]",en,15000000,1592853,128,"Benaroya Pictures, 120dB Films, Palmyra Films, Sierra/Affinity, Elevated Films"
+509219,tt2831326,Tomorrow,Jutri,2015-11-29,4.1808,0.0,0,[18],sl,0,0,115,White Balance
+1247464,,LUMEN - Всегда 17 — всегда война,LUMEN - Всегда 17 — всегда война,2015-05-26,3.8599,9.0,1,[10402],ru,0,0,0,
+174751,tt2140037,Jane Got a Gun,Jane Got a Gun,2015-12-31,5.6718,5.847,900,"[37, 28, 18]",en,25000000,3771345,98,"1821 Pictures, Handsomecharlie Films, Scott Pictures, Straight Up Films, Unanimous Pictures"
+455383,tt5420194,Heart of the Land,Toivola,2015-12-31,4.0403,7.5,2,[99],fi,0,0,30,Toivola-filmi
+241257,tt3319920,Regression,Regression,2015-10-01,4.6712,5.585,1921,"[27, 9648, 53]",en,20000000,17671101,106,"Mod Producciones, First Generation Films, FilmNation Entertainment, Himenóptero, Telefónica Studios, Telecinco Cinema"
+334376,tt4337072,Ghost in the Shell: The New Movie,攻殻機動隊 新劇場版,2015-06-20,4.3945,6.634,235,"[878, 16]",ja,0,1713406,100,Production I.G
+223485,tt3205376,Slow West,Slow West,2015-05-15,4.0594,6.683,1081,"[37, 18, 12, 10749, 53]",en,2000000,1617522,84,"Film4 Productions, BFI, New Zealand Film Commission, Cross City Films, HanWay Films, DMC Film, See-Saw Films"
+245706,tt2273657,True Story,True Story,2015-04-17,4.5796,6.264,2115,"[80, 18, 36]",en,0,5261595,99,"Plan B Entertainment, Regency Enterprises, New Regency Pictures"
+272878,tt3369806,Max,Max,2015-06-25,4.4132,7.116,957,"[12, 18, 10751]",en,20000000,43956255,111,"Reel Chefs Catering, Sunswept Entertainment, Metro-Goldwyn-Mayer, Warner Bros. Pictures"
+331781,tt2870648,Amy,Amy,2015-07-02,4.4664,7.6,1331,"[99, 10402]",en,0,23706386,128,"On the Corner Films, Globe Productions, Film4 Productions"
+264419,tt4643580,Huevos: Little Rooster's Egg-Cellent Adventure,Un gallo con muchos huevos,2015-09-04,4.6594,7.02,229,"[16, 12, 35, 10751]",es,5300000,26072723,99,"Simka Entertainment, Huevocartoon Producciones, Videocine"
+271714,tt0903657,Love & Mercy,Love & Mercy,2015-05-29,4.2799,7.059,785,"[18, 10402, 36]",en,10000000,28600000,120,"John Wells Productions, River Road Entertainment, Battle Mountain Films"
+367976,tt3604984,Les Fusillés,Les Fusillés,2015-02-07,3.8443,6.1,14,"[10770, 36]",fr,0,0,92,Mascaret Films
+321751,tt3577624,A Perfect Day,A Perfect Day,2015-08-28,5.0628,6.682,695,"[35, 18, 10752]",en,0,1702433,106,"Mediapro, Reposado Producciones, TV3, Canal+ España, TVE"
+336560,tt4497416,Lake Placid vs. Anaconda,Lake Placid vs. Anaconda,2015-04-25,4.6265,5.056,249,"[28, 35, 27, 53]",en,0,0,92,"Syfy, Curmudgeon Films, UFO Films"
+349048,tt4537412,Daughter of the Lake,Hija de la Laguna,2015-08-27,3.888,7.0,10,[99],es,0,0,87,Guarango
+157544,tt1524575,The Vatican Tapes,The Vatican Tapes,2015-07-23,4.4041,5.358,837,"[53, 27]",en,13000000,1784763,91,"Lionsgate, Lakeshore Entertainment, H2F Entertainment, Pantelion Films"
+360785,,Oslo's Rose,Oslos rose,2015-09-20,4.1439,0.0,0,"[35, 18]",no,0,0,7,Det Sporadiske Filmkollektivet
+300168,tt3672840,Dragon Blade,天將雄師,2015-02-19,3.9852,6.412,652,"[12, 36, 28, 14]",zh,65000000,121545703,127,"Visualizer Film Company, Shanghai Film Group, Jackie & JJ Productions, Sparkle Roll Media, Alibaba Pictures Group, Home Media & Entertainment Fund, Tencent Video, China Film & TV Capital, Huayi Brothers Pictures"
+1073720,,Riverscross VI,Riverscross VI,2015-06-20,3.62,0.0,0,[],en,5000,0,10,
+316873,tt3737650,Detective Conan: Sunflowers of Inferno,名探偵コナン 業火の向日葵,2015-04-18,5.0522,6.1,145,"[16, 80, 12, 9648]",ja,0,52920296,113,"TMS Entertainment, TOHO, Shogakukan, Yomiuri Telecasting Corporation, Nippon Television Network Corporation, V1 studio, Shogakukan-Shueisha Productions"
+539684,,The Road Movie,Kelio filmas,2015-09-06,3.6951,0.0,0,[],en,0,0,29,
+371080,tt4326646,LOST BIRDS,Yitik Kuşlar,2015-11-13,3.3462,4.0,1,"[18, 10751]",tr,0,0,0,Kara Kedi Film
+323272,tt3832914,War Room,War Room,2015-08-28,4.3964,7.853,600,[18],en,3000000,73267874,120,"FaithStep Films, Affirm Films, Provident Films, Red Sky Studios, TriStar Pictures, Kendrick Brothers"
+340357,tt3422078,April and the Extraordinary World,Avril et le monde truqué,2015-11-04,4.0718,7.066,365,"[53, 12, 16, 35, 14, 878]",fr,10000000,0,106,"StudioCanal, Je suis bien content, Kaïbou, Need Productions, ARTE France Cinéma, Jouror Distribution, RTBF, Proximus, Tchack"
+370804,tt5246586,Wake (Subic),Wake (Subic),2015-10-22,3.5374,6.0,3,[99],en,0,0,277,
+333381,tt2948790,Return to Sender,Return to Sender,2015-05-31,4.5636,6.109,1289,"[18, 53]",en,0,0,95,"Boo Pictures, Voltage Pictures"
+314405,tt3278330,Tale of Tales,Il racconto dei racconti,2015-05-14,4.8476,6.4,1756,"[10749, 14, 27]",it,12000000,5500277,134,"Archimede, Le Pacte, HanWay Films, New Sparta Films, Recorded Picture Company, RAI"
+432041,,Fisionomia Belém,Fisionomia Belém,2015-10-29,4.0372,10.0,1,[99],pt,0,0,48,Fóton Filmes
+349660,tt4826842,Song of Songs,Пiсня пiсень,2015-07-13,4.0343,8.0,1,"[10749, 18]",uk,0,0,76,1+1 Production
+386444,tt4576336,Wounded Night,Noche Herida,2015-03-24,4.0277,9.2,2,[99],es,0,0,86,
+228968,tt2917388,Kidnapping Mr. Heineken,Kidnapping Mr. Heineken,2015-03-12,4.0252,6.025,680,"[18, 28, 80, 53, 9648]",en,0,2633527,95,"uMedia, Splendid Film, Informant Europe SPRL, European Film Company, Informant Media"
+283587,tt1365050,Beasts of No Nation,Beasts of No Nation,2015-09-11,4.0046,7.585,1926,"[18, 10752]",en,6000000,9077700,137,"Participant, Red Crown Productions, Levante Filmes, Mutressa Movies, Primary Productions, Parliament of Owls"
+279690,tt2386404,He Never Died,He Never Died,2015-12-18,3.9991,6.219,537,"[35, 18, 14, 27, 53]",en,0,0,99,"Alternate Ending Studios, 108 Media"
+354743,tt4116030,Lady Chatterley's Lover,Lady Chatterley's Lover,2015-09-06,3.9935,6.282,126,"[10749, 18]",en,0,0,89,"Serena Cullen Productions, Hartswood Films"
+253450,tt3508840,The Assassin,刺客聶隱娘,2015-08-27,3.9913,6.384,576,"[28, 12, 36]",zh,15000000,11991669,105,"Sil-Metropole Organisation, Central Motion Picture Corporation, SpotFilms, Media Asia Films, China Dream Film Culture Industry, Huace Pictures, Wild Bunch"
+296100,tt3530002,The Night Before,The Night Before,2015-11-20,3.9905,6.09,1876,"[35, 12, 14]",en,25000000,52395996,101,"Good Universe, Point Grey Pictures, Columbia Pictures"
+336681,tt4603080,Impossible Love,Amor Impossível,2015-12-24,3.987,5.4,6,[18],pt,0,0,125,MGN Filmes
+167810,tt2366608,Lost River,Lost River,2015-04-08,3.9694,5.706,650,"[18, 14, 53]",en,2000000,45431,95,"Bold Films, Marc Platt Productions, Phantasma Films"
+391088,tt5239180,The Making of Trump,The Making of Trump,2015-11-30,3.965,4.417,6,[99],en,800000,0,86,"Peacock Productions, History"
+342878,tt2191765,One Wild Moment,Un moment d'égarement,2015-06-24,3.9637,5.836,1086,"[18, 10749]",fr,0,0,106,La Petite Reine
+350725,tt4473370,The Virgin Psychics,みんな！エスパーだよ！,2015-09-04,3.9576,5.45,70,"[35, 878]",ja,0,29117,115,TV Tokyo
+544152,tt5093910,Utopic Dystopia,Utopic Dystopia,2015-10-15,3.9484,7.0,1,[18],en,0,0,10,London Film Academy
+250124,tt3172532,The Diary of a Teenage Girl,The Diary of a Teenage Girl,2015-08-07,3.9448,6.571,806,"[18, 10749, 35]",en,2000000,1477002,102,"Archer Gray, Cold Iron Pictures, Caviar"
+305638,tt3022458,The Shamer's Daughter,Skammerens datter,2015-03-26,3.9407,5.833,189,"[14, 12, 18]",da,7500000,2348712,96,"Nepenthe Film, Storm Films, Truenorth, Sirena Film, Filmlance International, Nordisk Film Denmark, Vilaverdén Film"
+813801,tt5199668,5 Masks,5 Maschere,2015-06-04,3.936,0.0,1,"[28, 80, 53]",en,0,0,91,
+389446,tt4076956,Çekmeköy Underground,Çekmeköy Underground,2015-03-13,3.9321,5.0,3,"[18, 10402]",tr,0,0,0,
+363021,tt5537146,The Host,The Host,2015-10-15,3.9163,0.0,0,[],en,0,0,60,
+290762,tt2245003,Miss You Already,Miss You Already,2015-09-12,4.4638,7.394,719,"[35, 18]",en,0,8200000,112,"New Sparta Films, S Films"
+345775,tt2262345,Long Way North,Tout en haut du monde,2015-12-10,4.4427,7.4,189,"[12, 16, 18, 10751]",fr,0,0,81,"Maybe Movies, 2 Minutes, Noerlum Studios, France 3 Cinéma, Sacrebleu Productions"
+433169,tt5453036,Towards the End,Drejt Fundit,2015-10-22,3.6415,10.0,1,"[80, 28]",sq,0,0,122,DH Productions
+453242,,Eight Seasons,Åtta årstider,2015-01-01,4.6783,0.0,0,[99],sv,0,0,29,Bautafilm
+357458,,Young Mother: What's Wrong With My Age?,젊은엄마: 내 나이가 어때서,2015-04-30,3.498,5.4,5,"[35, 10749]",ko,0,0,94,
+294016,tt3203606,Trumbo,Trumbo,2015-10-27,4.8785,7.171,1723,[18],en,15000000,8235661,124,"Shivhans Pictures, Groundswell Productions, Inimitable Pictures"
+351097,tt4156152,The Apostate,El apóstata,2015-10-02,3.6797,5.355,38,"[35, 18]",es,0,0,80,"Banco Republica, Cinekdoque, FI - Fondos de Incentivo Cultural, Ferdydurke, Fona Uruguay, La Vie Est Belle Films Associés, Local Films, Montevideo Socio Audiovisual, Commission du Film Île-de-France"
+815543,tt4599648,El Pirata,El Pirata,2015-12-06,3.4949,7.5,2,[],es,0,0,0,Producciones Huizar
+346808,tt3181776,Momentum,Momentum,2015-10-15,4.2819,5.676,599,"[28, 80, 53]",en,20000000,133332,96,"Thaba Media, UFA, Azari Media"
+319070,tt1674785,Drunk Stoned Brilliant Dead,Drunk Stoned Brilliant Dead,2015-01-25,3.8847,6.654,68,"[36, 35, 99]",en,0,0,93,"4th Row Films, Magnolia Pictures, History Films, Diamond Docs"
+245906,tt1767372,She's Funny That Way,She's Funny That Way,2015-04-22,5.1227,5.9,723,"[35, 10749]",en,0,3118433,93,"Lagniappe Films, Venture Forth, TPC, Lailaps Pictures, Holly Wiersma Productions"
+390536,tt3184608,About Them,Ella & Él,2015-09-24,3.9607,0.0,0,"[10749, 18]",es,127000,0,78,Elefant Film
+529107,tt5297406,Inside 'Interstellar',Inside 'Interstellar',2015-03-31,3.3787,6.917,12,[99],en,0,0,122,Warner Bros. Home Entertainment
+387820,,Strange Hair Salon,수상한 미용실,2015-10-22,3.6185,6.7,12,"[10749, 18]",ko,0,0,84,
+253414,tt3164256,Rock the Kasbah,Rock the Kasbah,2015-10-22,3.9192,5.383,384,"[35, 10402, 10752]",en,15000000,3020664,100,"Shangri-La Entertainment, QED International, Dune Films, Venture Forth, Open Road Films"
+361897,tt5037996,Nausea,Bulantı,2015-10-02,3.5478,5.688,32,[18],tr,0,0,116,Mavi Film
+385029,tt4906834,Ashen,Cenizo,2015-09-10,3.6785,8.0,1,[18],es,0,0,10,
+240483,tt2145829,Robot Overlords,Robot Overlords,2015-01-29,4.6877,4.822,283,"[878, 12, 28]",en,21000000,0,90,"Umbra Telegraph Pictures, BFI, Northern Ireland Screen, Pinewood Studios, British Film Company, Tempo Productions"
+452997,tt5143270,Panteon Woods,Panteon Woods,2015-11-14,3.3988,3.0,3,[27],en,0,0,68,
+339669,tt3700456,Blinky Bill the Movie,Blinky Bill the Movie,2015-08-21,4.7184,5.446,46,"[10751, 16, 12]",en,12800000,4634032,93,"Studio 100 Animation, Flying Bark Productions, Telegael, Assemblage Entertainment, Screen Australia, Screen NSW, Studio 100 Film"
+329829,tt1254322,The Girl King,The Girl King,2015-12-11,4.035,6.228,184,"[18, 36, 10749]",en,0,0,106,"Anagram Film, Starhaus Filmproduktion, Triptych Media, Marianna Films, Galafilm"
+353405,tt3826696,Kajutaijuq,Kajutaijuq,2015-01-09,3.8661,0.0,0,"[18, 53]",iu,0,0,15,
+367108,tt5154100,Arrêt Pipi,Arrêt Pipi,2015-10-31,3.6097,5.8,15,[27],nl,0,0,5,DPPLR
+512387,tt5143402,Aashiqui - True Love,আশিকী: True Love,2015-09-18,3.6189,5.0,1,"[10749, 10402]",bn,0,0,0,"Jaaz Multimedia, Eskay Movies"
+387830,,Outing,외출,2015-06-11,3.5901,5.6,5,[10749],ko,0,0,80,Four Seasons of Younghwasa
+239573,tt2358925,Unfinished Business,Unfinished Business,2015-03-05,4.4106,5.445,893,[35],en,35000000,14431253,91,"New Regency Pictures, Escape Artists, Regency Enterprises, Studio Babelsberg"
+360728,tt4433560,San Cristóbal,San Cristóbal,2015-02-06,3.3187,3.667,3,"[10749, 18]",es,0,0,29,"La Medallita, Cinestación"
+317993,tt3907306,Broken Land,Broken Land,2015-01-29,3.7368,6.8,4,[99],en,0,0,75,Intermezzo Films
+253161,tt2334733,Madame Bovary,Madame Bovary,2015-06-04,4.1969,5.695,423,[18],en,8000000,658532,118,"Aleph Motion Pictures, Aden Film, SCOPE Pictures, Left Field Ventures, Gem Films, VP Finance, Occupant Entertainment, Radiant Films International, Altus Media, Prescience Film Finance"
+355582,tt2649210,Mangoré,Mangoré,2015-08-21,3.3745,7.7,7,"[36, 10402, 18]",es,1300000,0,93,Metatron Films
+360028,tt3494676,Decadencia,Decadencia,2015-11-22,3.801,3.625,28,"[10749, 18]",es,550000,0,91,Three Great Lights Films
+351523,tt5987506,Purpose of Reunion,동창회의 목적,2015-08-06,3.7443,6.328,32,"[10749, 18]",ko,0,0,100,
+372342,tt3188750,Indésirables,Indésirables,2015-03-18,3.3311,4.25,6,[18],fr,0,0,94,21ème Production
+927152,tt17048408,Irreversível,Irreversível,2015-12-07,3.804,0.0,0,[18],pt,0,0,120,Take04
+328589,tt3722070,The Lady in the Van,The Lady in the Van,2015-10-30,4.7836,6.404,818,"[35, 18]",en,6000000,41387687,104,"BBC Film, TriStar Pictures"
+345257,tt3094322,So Long Africa,Papa lumière,2015-07-29,4.0607,5.5,2,[18],fr,1000000,0,83,"Canal+, France 3 Cinéma"
+308403,tt3166500,Homesick,De nærmeste,2015-03-27,3.9728,5.246,61,[18],no,0,0,106,Maipo Film
+328010,tt3920498,The Loop,Petlja,2015-01-01,3.5878,0.0,0,[99],sr,0,0,42,IM Production
+228973,tt2944198,Backcountry,Backcountry,2015-03-20,4.1932,5.984,743,"[27, 53, 18]",en,0,0,92,Fella Films
+371303,tt4699954,Amor tóxico,Amor tóxico,2015-11-09,3.41,4.571,14,"[53, 18, 27, 10749]",es,0,0,113,Norberfilms
+334527,tt3687310,Criminal Activities,Criminal Activities,2015-11-20,3.5804,5.933,328,"[53, 80, 18]",en,7000000,0,94,"NeeNee Productions, Capacity Pictures, May Day Movies, JTP Films"
+397469,,New Folder 2,새폴더 2,2015-10-23,3.6353,5.1,5,[18],ko,0,0,88,
+387834,,Married Women,유부녀들,2015-10-14,3.6549,7.0,3,"[18, 10749]",ko,0,0,0,늘푸른시네마
+360404,tt4779496,"Monster High: Boo York, Boo York","Monster High: Boo York, Boo York",2015-10-19,4.0015,7.7,208,"[16, 10751, 10402]",en,0,0,72,"Mattel Playground Productions, Mattel, Nerd Corps Entertainment"
+422122,tt4012666,Harvest,Høsten,2015-04-20,3.1653,4.0,2,[27],da,0,0,19,Apotheosis Film
+329160,tt3255826,Drawers,Çekmeceler,2015-03-06,3.5876,4.647,17,"[18, 9648]",tr,0,0,127,CAM FILMS
+330764,tt3792960,The Brand New Testament,Le Tout Nouveau Testament,2015-09-02,4.5916,6.65,1791,"[35, 14]",fr,8700000,15709652,114,"Caviar, Climax Films, VOO, Orange Studio, Bac Cinema, Terra Incognita Films, Après le Déluge, Belga Productions, RTBF, BeTV, BNP Paribas Fortis"
+1153242,,Última Noite,Última Noite,2015-01-01,3.1304,0.0,0,[],pt,0,0,0,Escola Superior de Teatro e Cinema
+364778,tt4063826,Leberkäseland,Leberkäseland,2015-06-30,3.7597,4.2,5,[10770],de,0,0,90,
+362343,tt3500068,"Trenk, the Little Knight",Ritter Trenk,2015-11-05,3.765,5.462,13,"[16, 10751]",de,0,0,75,"ZDF, Blue Eyes Fiction, WunderWerk, Dor Film, UFA"
+258363,tt3147312,Desierto,Desierto,2015-04-12,3.705,6.165,403,"[53, 18]",en,0,4924990,88,"Itaca Films, Esperanto Kino, CG Cinéma, Orange Studio, Lava Bear Films"
+277355,tt1945084,Everly,Everly,2015-02-26,4.2495,5.5,596,"[53, 28]",en,10000000,358156,93,"Crime Scene Pictures, Vega Baby, Anonymous Content"
+251516,tt3472226,Kung Fury,Kung Fury,2015-05-22,3.7065,7.481,2008,"[28, 35, 878, 14]",en,630019,0,32,"Laser Unicorns, Lampray"
+370964,tt4057376,I Am Dragon,Он - дракон,2015-12-03,4.0374,7.199,425,"[14, 10749]",ru,18000000,10495305,110,"Splendid Film, Bazelevs, Mindstream Productions, Cinema Foundation of Russia"
+335578,tt3841424,Land of Mine,Under sandet,2015-12-03,4.0588,7.794,1513,"[10752, 18, 36]",da,5070773,0,100,"Nordisk Film Denmark, Amusement Park Films, Majgaard, K5 International, K5 Film, ZDF, Goethe Filmproduktion, Erfttal Film"
+273238,tt3727690,Zero Tolerance,Zero Tolerance,2015-09-01,3.9829,4.699,73,"[53, 28, 80]",en,5000000,0,89,"Lionsgate Home Entertainment, Zero Tolerance Films"
+348613,tt4430992,C'est Si Bon,쎄시봉,2015-02-05,3.4882,6.9,18,"[35, 10749, 18]",ko,0,0,120,CJ Entertainment
+911816,,Harám,Harám,2015-07-08,3.7275,0.0,0,[18],pt,0,0,13,
+405120,tt3096386,Home Guards,Veszettek,2015-10-22,3.2608,5.2,4,[18],hu,0,0,115,
+10317,tt1018765,Our Brand Is Crisis,Our Brand Is Crisis,2015-09-11,3.7993,5.866,536,"[35, 18]",en,28000000,7002261,107,"Participant, Smokehouse Pictures"
+302960,tt4215766,Scooby-Doo! Moon Monster Madness,Scooby-Doo! Moon Monster Madness,2015-02-03,4.1248,7.6,183,"[12, 16, 10751, 35, 9648, 878]",en,0,0,80,Warner Bros. Animation
+193687,tt1598642,Z for Zachariah,Z for Zachariah,2015-08-13,3.9878,5.698,1026,"[18, 10749, 878, 53]",en,0,121461,97,"Lucky Hat Entertainment, Silver Reel, Material Pictures, Zik Zak Filmworks, Night Fox Entertainment, Palomar Pictures"
+365172,tt3122014,Fever at Dawn,Hajnali láz,2015-11-06,3.2961,6.5,4,[18],hu,0,0,110,
+1200026,tt5467648,Black Tongue,Langue noire,2015-09-15,2.9147,0.0,0,[18],fr,0,0,18,
+322456,tt4189260,LEGO DC Comics Super Heroes: Justice League vs. Bizarro League,LEGO DC Comics Super Heroes: Justice League vs. Bizarro League,2015-02-10,3.9433,6.358,173,"[28, 12, 16, 10751, 35]",en,0,0,48,"Warner Bros. Animation, The LEGO Group, DC Entertainment"
+310534,tt3096778,Cássia,Cássia,2015-01-29,3.7646,7.4,19,"[99, 10402]",pt,0,0,120,Migdal Filmes
+338098,tt1683051,Forgiveness,Forgiveness,2015-03-10,3.6304,1.0,1,"[9648, 80, 18]",en,0,0,90,Picture That Productions
+1700188,,La Academia,La Academia,2015-01-01,3.6513,0.0,0,[],es,0,0,100,
+371876,tt8352808,Osvaldão,Osvaldão,2015-12-10,3.6225,7.0,1,[99],pt,0,0,80,Clementina Filmes e Criação
+343795,tt4337690,90 Minutes in Heaven,90 Minutes in Heaven,2015-09-11,4.5693,5.939,181,[18],en,5000000,4842699,122,"Giving Films, EFO Films"
+355111,tt4955162,Barbie in Rock 'N Royals,Barbie in Rock 'N Royals,2015-08-12,3.7534,6.9,323,"[16, 10402, 10751]",en,0,0,84,"Mattel, Rainmaker Entertainment"
+353463,tt4292420,Ville-Marie,Ville-Marie,2015-10-08,3.0792,5.4,27,"[18, 53]",fr,0,0,101,Max Films
+526742,tt10285118,Leagues,Leguas,2015-03-06,3.1986,6.0,3,[18],es,0,0,12,Canana
+546822,tt4423846,Detective Conan: The Disappearance of Conan Edogawa - The Worst Two Days in History,名探偵コナン 江戸川コナン失踪事件 〜史上最悪の2日間〜,2015-01-30,5.167,7.05,40,"[10770, 16, 9648]",ja,0,0,91,"TMS Entertainment, Yomiuri Telecasting Corporation, Nippon Television Network Corporation, Shogakukan, V1 studio"
+329365,tt4483100,Mobile Suit Gundam: The Origin I - Blue-Eyed Casval,機動戦士ガンダム THE ORIGIN I 青い瞳のキャスバル,2015-02-28,4.1788,6.864,55,"[28, 878, 16]",ja,0,0,63,SUNRISE
+469894,,Insónia,Insónia,2015-09-05,3.2959,0.0,0,"[18, 53]",pt,0,0,11,
+264337,tt3233418,Spare Parts,Spare Parts,2015-01-16,3.5456,7.221,226,[18],en,0,0,115,"Televisa, Brookwell-McNamara Entertainment, Circle of Confusion, Pantelion Films, Lionsgate"
+884324,,Summer tide,Summer tide,2015-12-30,3.317,0.0,0,[],de,0,0,0,
+308084,tt3824458,Tangerine,Tangerine,2015-07-10,4.0923,6.86,828,"[35, 18]",en,100000,925000,87,"Through Films, Duplass Brothers Productions, Cre Film, Freestyle Picture Company"
+487498,tt2343805,Black Ghosts,Trans Somnium,2015-08-08,3.3106,6.0,2,"[9648, 27]",sv,0,0,97,
+332502,tt3774790,400 Days,400 Days,2015-10-29,3.966,4.4,517,"[9648, 878, 53]",en,0,0,91,New Artists Alliance
+276839,tt2802136,Home Sweet Hell,Home Sweet Hell,2015-03-13,3.6605,5.435,502,"[35, 53]",en,3000000,0,98,"Passcode Entertainment, Darko Entertainment, Donnybrook4 Productions, Stage 6 Films"
+781986,,The Birthday Present,Födelsedagspresenten,2015-01-25,3.2566,0.0,0,[],sv,0,0,15,Film i Dalarna
+336845,tt4262142,Cleveland Abduction,Cleveland Abduction,2015-05-02,3.6059,7.235,441,"[80, 10770, 18]",en,0,0,88,"Woodridge Productions, Sony Pictures Television, Lifetime"
+519109,tt5133568,My Wonderland,Mi país,2015-07-19,3.0452,5.0,1,[10749],es,0,0,16,Escuela de Cine de Chile
+414549,tt5443622,Bank Robber's Serenade,Braquage Sérénade,2015-12-13,3.2435,10.0,1,"[10749, 35]",fr,0,0,23,Arts Premiers
+747685,,The Fairytale,Përalla,2015-01-01,3.3594,0.0,0,[18],sq,0,0,13,Vizioni Plus Production
+1156931,,La Vérité,La Vérité,2015-09-01,3.3819,8.0,1,[18],fr,0,0,0,Production Bourges
+312152,tt2442080,Chuck Norris vs Communism,Chuck Norris vs Comunism,2015-11-12,4.7189,7.15,60,"[99, 36]",ro,850000,0,80,"Impact Partners, Vernon Films, Passion Pictures, RatPac Documentary Films, 4 Proof Film, Openvizor, WDR, ARTE, Kloos & Co., HBO Europe"
+358900,tt3777384,Eva Nová,Eva Nová,2015-09-11,3.5183,7.0,10,[18],sk,0,0,106,"Artileria, Sirius Films, RTVS, Filmpark Production"
+346352,tt4679438,B,B,2015-09-18,3.3829,7.081,31,"[80, 18]",es,413,0,80,Inicia Films
+324812,tt4439804,Alien Tampon,Alien Tampon,2015-02-12,3.3358,6.5,6,"[27, 35]",de,0,0,3,Chinzilla Films
+284689,tt1441953,Testament of Youth,Testament of Youth,2015-01-16,3.6384,7.242,811,"[36, 18, 10752]",en,0,1822250,129,"BBC Film, Heyday Films, Nordisk Film Denmark, Lipsync Productions, BFI, Protagonist Pictures, Ingenious Media, Hotwells Productions"
+353686,tt2954474,Visions,Visions,2015-08-28,4.0382,5.338,458,"[27, 9648]",en,0,0,82,"Blumhouse Productions, Universal Pictures"
+402339,tt5081340,Kamen Rider × Kamen Rider Ghost & Drive: Super Movie Wars Genesis,仮面ライダー×仮面ライダー ゴースト＆ドライブ 超MOVIE大戦ジェネシス,2015-12-12,3.4625,6.143,7,"[878, 28, 12, 35, 14, 18]",ja,0,6500000,83,"Toei Company, Toei Films, TV Asahi, Toei Video Company, ADK, Kinoshita Group, Bandai, Toei TV Production"
+383251,tt4433962,Mother Virgin No More,Gri Bölge,2015-11-11,3.4523,4.0,1,[18],tr,0,0,7,"Colorbox, Cubu Film, Giyotin Film"
+1248850,tt6157398,Pata negra,Pata negra,2015-09-25,3.4244,0.0,0,[99],es,0,0,0,Terreno Verde
+353595,tt4938416,LEGO DC Comics Super Heroes: Justice League - Attack of the Legion of Doom!,LEGO DC Comics Super Heroes: Justice League - Attack of the Legion of Doom!,2015-08-25,4.5188,6.623,154,"[16, 28, 12, 10751, 35]",en,0,0,77,"Warner Bros. Animation, DC Entertainment, The LEGO Group"
+332340,tt3064298,Man Up,Man Up,2015-05-29,4.443,6.57,1088,"[10749, 35]",en,0,3000000,88,"Big Talk Studios, BBC Film, Anton Capital Entertainment, StudioCanal UK"
+344268,tt4466864,The New Adventures of Aladdin,Les Nouvelles Aventures d'Aladin,2015-10-14,3.9443,4.7,899,"[35, 14, 12]",fr,17800000,35800000,101,"Artémis Productions, M6 Films, 74 Films, Pathé, Canal+, Ciné+, M6, W9, La Wallonie, Shelter Prod, Cinémage"
+348892,tt3863552,Bajrangi Bhaijaan,बजरंगी भाईजान,2015-07-17,4.0846,7.816,576,"[35, 18, 12]",hi,13000000,150000000,159,"Rockline Entertainments, Kabir Khan Films, Salman Khan Films"
+311291,tt3544082,45 Years,45 Years,2015-05-29,3.5414,6.6,807,"[18, 10749]",en,0,4250507,95,"Film4 Productions, Creative England, BFI, The Bureau"
+271674,tt0900387,Suite Française,Suite Française,2015-03-12,4.2019,7.238,1156,"[18, 10749, 10752]",en,15000000,9104716,103,"TF1 Droits Audiovisuels, SCOPE Pictures, Canal+, Entertainment One"
+301748,tt2796678,The Opposite Sex,The Opposite Sex,2015-01-22,3.4801,4.5,53,[35],en,3300000,50206,96,"Verdi Productions, VMI WorldWide, Magna Group Entertainment"
+446061,tt4553168,Hippocampus,Denizatı,2015-11-25,3.4222,1.0,2,"[35, 18]",tr,0,0,17,
+436875,,I am sorry,Prepáčte mi,2015-01-01,3.0061,0.0,0,[],sk,0,0,16,
+317198,tt3856042,Bad Hair Day,Bad Hair Day,2015-02-13,3.5735,6.43,306,"[35, 12, 10770, 10751]",en,0,0,90,Muse Entertainment
+326425,tt4382872,Extraction,Extraction,2015-12-18,3.9905,4.511,416,"[28, 53]",en,0,16775,92,"EFO Films, Aperture Entertainment, Twirly Films, Ingenious Media, The Fyzz"
+320007,tt4226388,Victoria,Victoria,2015-06-11,3.78,7.577,1398,"[80, 53, 10749]",de,0,3191971,138,"MonkeyBoy, RadicalMedia, Deutschfilm, WDR, ARTE"
+340819,tt4946602,Love Clinic,연애의 맛,2015-05-07,3.311,6.717,23,"[18, 35, 10749]",ko,0,1520000,101,"WAW Pictures, Showbox, M-Line Distribution"
+318224,tt4257858,Going Clear: Scientology and the Prison of Belief,Going Clear: Scientology and the Prison of Belief,2015-01-25,4.0735,7.575,885,[99],en,0,0,120,"Sky Atlantic, Jigsaw Productions, HBO Documentary Films"
+407510,tt5266674,Beautiful Figure,Szép Alak,2015-01-01,3.3767,9.5,2,[],hu,0,0,15,
+358164,,Crème Anglaise,Crème Anglaise,2015-08-28,3.2576,0.0,0,"[99, 10402]",en,0,0,27,
+319337,tt1708135,13 Minutes,Elser – Er hätte die Welt verändert,2015-04-09,4.2885,6.835,316,"[36, 18]",de,0,1328233,114,"Philipp Filmproduction, Lucky Bird Pictures, Delphi Medien, ARD"
+434291,tt5230922,12 Weeks,12 Semaines,2015-11-20,3.1984,0.0,0,[18],fr,0,0,13,Vital Productions
+1311444,tt4921982,Mein Klagenfurt,Mein Klagenfurt,2015-08-02,2.7782,0.0,0,[99],de,0,0,60,"Felix Breisach Medienwerkstatt, ORF"
+335866,tt3118452,Circle,Circle,2015-05-28,3.359,6.018,2171,"[27, 878, 9648, 53]",en,250000,0,86,"Votiv Films, Taggart Productions, Felt Films"
+439976,tt3606848,Pretty Boy,Pretty Boy,2015-03-25,3.1002,7.519,53,[18],en,0,0,32,Cameron Thrower Film
+646384,tt4262248,Drag Mama,Drag Mama,2015-02-10,3.137,0.0,0,[],en,0,0,7,
+334304,tt4083850,Belle and Sebastian: The Adventure Continues,"Belle et Sébastien, l'aventure continue",2015-12-08,3.9122,6.904,360,"[12, 10751]",fr,15100000,14526807,97,"Epithète Films, Radar Films, Gaumont"
+364516,tt5033162,Yaktın Beni,Yaktın Beni,2015-10-16,3.2662,4.0,4,[35],tr,0,0,0,
+299824,tt4276752,Mojin: The Lost Legend,寻龙诀,2015-12-18,3.4463,6.2,267,"[28, 12, 14, 18, 27, 9648, 53]",zh,37000000,278300000,127,Beijing Enlight Pictures
+327418,tt4437640,Batman Unlimited: Animal Instincts,Batman Unlimited: Animal Instincts,2015-05-12,3.9425,5.908,173,"[28, 16, 10751]",en,0,0,78,"Warner Bros. Animation, DC"
+359790,tt4061010,Blackway,Blackway,2015-10-03,3.9398,5.308,415,"[53, 9648]",en,8000000,16458,90,"The Gotham Group, Enderby Entertainment"
+400668,tt5641138,KidPoker,KidPoker,2015-12-01,3.0148,6.818,11,[99],en,0,0,88,
+326284,tt3488328,Pound of Flesh,Pound of Flesh,2015-05-07,3.9613,5.758,266,[28],en,7500000,163080,104,"Rodin Entertainment, Odyssey Media, Chunqiu Time Culture Co., Ace Film Company"
+458740,tt7051022,Dias de Trovão,Dias de Trovão,2015-08-28,3.1164,0.0,0,"[10749, 18]",pt,0,0,45,O Quadro
+287689,tt3895884,7 Days in Hell,7 Days in Hell,2015-07-08,4.1726,6.482,436,"[10770, 35]",en,0,0,43,"HBO Films, Buss Co., Murray Miller ""Entertainment"", Young Sandwich"
+460104,,Young Lady,젊은 처제,2015-09-10,3.4568,4.0,1,"[35, 18, 10749]",ko,0,0,73,
+225728,tt2884018,Macbeth,Macbeth,2015-09-22,3.8006,6.43,1547,"[18, 10752]",en,15000000,16322067,113,"Anton Capital Entertainment, See-Saw Films, Creative Scotland, DMC Film, Film4 Productions, StudioCanal, The Weinstein Company"
+389714,tt4879948,Apolo 81,Apolo 81,2015-11-25,3.2753,7.0,4,"[35, 10749]",es,0,0,12,Nakamura Films
+688927,tt4882574,Hotel Infierno,Hotel Infierno,2015-10-31,2.8105,2.0,1,"[27, 18]",es,0,3784,83,
+302528,tt3704050,Remember,Remember,2015-10-23,3.7366,7.352,770,"[18, 53, 9648]",en,9600000,1986615,94,"Serendipity Point Films, Distant Horizon, Detalle Films, Egoli Tossell Film, Téléfilm Canada"
+300803,tt3829170,Dragonheart 3: The Sorcerer's Curse,Dragonheart 3: The Sorcerer's Curse,2015-02-24,4.0858,5.385,273,[14],en,0,0,97,"Raffaella Productions, Universal 1440 Entertainment"
+364324,tt4819498,Chronicles of the Ghostly Tribe,九层妖塔,2015-09-30,3.452,6.2,228,"[12, 28, 53]",zh,0,106380000,115,"Chuan Films, China Film Group Corporation"
+359246,tt4267026,Hell House LLC,Hell House LLC,2015-10-16,3.5941,6.482,679,"[27, 9648]",en,25000,0,91,"Cognetti Films, Marlyous' Boys"
+237756,tt2393845,Kill Me Three Times,Kill Me Three Times,2015-04-10,3.3522,5.633,596,"[35, 53, 9648]",en,0,0,90,"Cargo Films, Media House Capital, Parabolic Pictures, Stable Way Entertainment"
+252512,tt1791682,While We're Young,While We're Young,2015-03-27,4.2494,6.007,1220,"[35, 18]",en,10000000,17287309,97,"Scott Rudin Productions, IAC Films"
+232572,tt1178665,A Walk in the Woods,A Walk in the Woods,2015-09-02,3.6955,6.116,794,"[12, 35, 18]",en,8000000,37461274,104,"Wildwood Enterprises, Route One Entertainment, Broad Green Pictures"
+317744,tt1629242,Careful What You Wish For,Careful What You Wish For,2015-05-06,3.7229,6.126,442,"[18, 53]",en,8000000,82230,91,"Roberi Media, Troika Pictures, Merced Media Partners, Amasia Entertainment, Hyde Park Entertainment"
+309299,tt3726704,Experimenter,Experimenter,2015-10-16,3.4749,6.494,498,"[18, 36]",en,0,224145,97,"FJ Productions, BB Film Productions"
+644462,tt4936380,Night Crimes,Night Crimes,2015-11-15,3.1244,0.0,0,"[18, 80, 9648]",en,0,0,89,Moonlight Films
+461279,,Rising Nepal,Rising Nepal,2015-09-10,3.0377,0.0,0,[99],en,0,0,0,acca media
+324963,tt4137924,Monster High: Haunted,Monster High: Haunted,2015-03-02,3.364,7.5,205,"[16, 10751, 14]",en,0,0,75,"Mattel Playground Productions, Mattel, Nerd Corps Entertainment"
+299245,tt2309260,The Gallows,The Gallows,2015-07-09,3.3811,4.942,1007,[27],en,100000,42964410,81,"Tremendum Pictures, New Line Cinema, Blumhouse Productions, Management 360, Warner Bros. Pictures"
+267970,tt3689910,Miss Hokusai,百日紅 〜Miss HOKUSAI〜,2015-05-09,3.8484,6.7,158,"[16, 18, 36]",ja,0,0,90,"Production I.G, The Asahi Shimbun"
+274109,tt3202202,Palm Trees in the Snow,Palmeras en la nieve,2015-12-25,3.4949,7.365,549,"[18, 36, 10749]",es,11332619,0,164,"Nostromo Pictures, Atresmedia, Telefónica Studios, Warner Bros. Entertainment España, Cosmopolitan TV, Movistar Plus, Natixis Coficiné, Crea SGR"
+708741,,La internacional,La internacional,2015-01-01,3.3799,0.0,0,[],es,0,0,13,Antes Muerto Cine
+408536,tt5239436,Rattenkönig,Rattenkönig,2015-10-16,3.5681,6.2,5,[35],de,0,0,45,Ofura-Konzept Film
+442867,tt4221198,YúYú,YúYú,2015-02-10,2.8332,0.0,0,[],cn,0,0,15,
+1059778,tt5193294,Static,Static,2015-11-02,2.8776,0.0,0,[27],en,0,0,18,Smite Pictures
+394862,tt4270330,Coming Home,Coming Home,2015-10-30,2.5199,0.0,0,[18],en,400,0,33,Rianne Pictures
+1274443,,Puntos suspensivos,Puntos suspensivos,2015-07-27,3.0059,0.0,0,[],es,0,0,8,"Colectivo RECO, ETNO.MX, 2 VEINTE 22, Facultad de Humanidades UABC, Laboratorio Antropología Visual IIA-UNAM, LADVITE IIC-MUSEO UABC"
+325189,tt3764966,Teen Beach 2,Teen Beach 2,2015-06-26,3.8367,6.768,614,"[10770, 10751, 35, 14]",en,0,0,104,Rainforest Productions
+300602,tt3896100,Capture the Flag,Atrapa la bandera,2015-08-28,3.2686,6.092,261,"[35, 16, 12, 10751]",es,14000000,8306690,94,"4 Cats Pictures, Telefónica Studios, Los Rockets La Película, Ikiru Films, Lightbox Animation Studios, Telecinco Cinema"
+57876,tt1519461,Area 51,Area 51,2015-05-15,3.4286,5.0,663,"[27, 9648, 878]",en,5000000,7556,91,"Insurge Pictures, Blumhouse Productions, Aramid Entertainment, IM Global, Incentive Filmed Entertainment, Room 101, Solana Films"
+312831,tt2474976,The Hallow,The Hallow,2015-11-06,3.5283,5.733,699,"[27, 14]",en,0,0,97,"Fantastic Films, Hallow Films, Occupant Entertainment, Hyperion Media Group, Prescience, Altus Media (Five), Electric Shadow Company, Fís Éireann/Screen Ireland"
+346646,tt4768764,Veteran,베테랑,2015-08-05,3.4169,6.894,259,"[28, 80, 35, 53]",ko,7528230,87970000,123,"Filmmaker R&K, Froniter Works Comic, Stone Comics Entertainment, CJ Entertainment, filmK"
+345235,tt3594826,Monk Comes Down the Mountain,道士下山,2015-07-03,3.2286,5.158,114,[28],zh,0,64455686,113,Columbia Pictures
+323373,tt3705412,Deathgasm,Deathgasm,2015-08-28,3.5426,6.25,665,"[27, 35]",en,0,14685,86,"Timpson Films, MPI Media Group, Metalheads Ltd., New Zealand Film Commission"
+273243,tt2567688,Johnny Walker,Johnny Walker,2015-05-13,3.2544,0.0,0,"[18, 35]",en,0,0,85,
+363093,tt5066556,The Tiger,대호,2015-12-16,3.1361,7.65,289,"[28, 36, 12, 18]",ko,0,11083449,139,"Sanai Pictures, Next Entertainment World"
+253626,tt3297330,Good Kill,Good Kill,2015-04-09,3.4432,5.951,628,"[18, 53, 10752]",en,0,316472,104,"Sobini Films, Dune Films, Voltage Pictures, IFC FIlms"
+346470,tt6095944,Nineteen,나인틴: 쉿! 상상금지!,2015-04-20,3.1,5.2,6,"[18, 10749, 35]",ko,0,0,81,
+993400,tt5134258,Work for One Day,Tagelöhner Syndrom,2015-10-28,3.0384,0.0,0,[99],de,0,0,30,
+328901,tt3165630,The Benefactor,The Benefactor,2015-12-23,3.2883,4.865,256,[18],en,0,2159380,90,"Audax Films, Celerity Pictures, Follow Through Productions, Magnolia Entertainment, Soaring Flight Productions, TideRock Media, Treehouse Pictures"
+256962,tt1810683,Little Boy,Little Boy,2015-04-23,3.9635,7.24,575,"[35, 18, 10752]",en,20000000,6500000,106,"Santa Fe Films, Metanoia Films"
+335780,tt4134782,The Homecoming,Blóðberg,2015-04-10,2.9274,5.8,5,[18],is,0,0,109,"Pegasus Pictures, Vesturport"
+343977,tt4692656,Tom and Jerry: Spy Quest,Tom and Jerry: Spy Quest,2015-06-09,3.6959,5.985,67,"[16, 35, 10751]",en,0,0,73,"Warner Bros. Animation, Turner Entertainment Co."
+308024,tt3844362,The Overnight,The Overnight,2015-06-19,3.7503,5.9,371,"[9648, 35]",en,0,1100000,79,"Duplass Brothers Productions, Gettin' Rad Productions"
+342917,tt4729754,Batman Unlimited: Monster Mayhem,Batman Unlimited: Monster Mayhem,2015-08-18,4.0788,6.212,165,"[28, 16, 10751]",en,0,0,81,"Warner Bros. Animation, DC"
+371236,tt4691348,Crayon Shin-chan: My Moving Story! Cactus Large Attack!,クレヨンしんちゃん オラの引越し物語 サボテン大襲撃,2015-04-18,3.2104,7.031,49,"[12, 16, 35]",ja,0,33120366,103,"TOHO, Shin-Ei Animation"
+308638,tt2690138,The D Train,The D Train,2015-05-08,3.5127,4.901,268,"[35, 18]",en,447524,771317,101,"Rip Cord Productions, Ealing Studios, Electric Dynamite, Londinium Films"
+668311,tt3823810,Empyrean,Empyrean,2015-10-08,3.1076,0.0,0,"[18, 878]",en,0,0,76,
+381865,tt6038908,The Master,Isand,2015-10-09,3.0325,7.0,4,[16],et,0,0,18,Nukufilm
+418752,tt5180920,Verdi: Otello,Verdi: Otello,2015-10-16,3.1856,7.0,1,[10402],it,0,0,164,"Sony Classical, The Metropolitan Opera"
+366548,tt5148864,The Nobodies,Les Dissociés,2015-11-24,3.3055,7.295,202,[35],fr,150000,0,75,Suricate
+294741,tt3294200,The Falling,The Falling,2015-04-24,3.3813,5.1,200,"[18, 9648, 53]",en,952707,0,103,"Cannon and Morley Productions, Independent, BBC Film, BFI, Boudica Red, Lipsync Productions"
+311056,tt4531412,Beyond the Boundary: I'll Be Here – Past,劇場版 境界の彼方 -I'll Be Here- 過去篇,2015-03-15,3.4033,6.897,87,"[16, 14, 28, 18, 35]",ja,0,0,82,Kyoto Animation
+342474,tt3289712,Jenny's Wedding,Jenny's Wedding,2015-07-31,3.7337,5.649,439,"[35, 18]",en,0,0,94,"MM Productions, Merced Media Partners, PalmStar Media"
+361380,tt5042426,Barbie & Her Sisters in the Great Puppy Adventure,Barbie & Her Sisters in the Great Puppy Adventure,2015-10-07,4.0514,7.069,291,"[10751, 16, 12]",en,0,0,76,"Mattel, Arc Productions"
+349171,tt4612390,Ecco Homo,Ecco Homo,2015-08-14,2.7257,0.0,0,[99],en,0,0,102,
+348674,tt3830162,A War,Krigen,2015-09-10,3.436,6.6,240,"[18, 10752]",da,0,1113277,115,"AZ Celtic Films, Nordisk Film Denmark, StudioCanal, DR"
+157827,tt2217859,Louder Than Bombs,Louder Than Bombs,2015-10-01,3.7382,6.46,390,[18],en,11000000,1400000,109,"Motlys, Memento Production, Nimbus Film, Animal Kingdom, Beachside Films, Bona Fide Productions, ARTE France Cinéma, Don't Look Now"
+318373,tt3399042,Young Tiger,Bébé Tigre,2015-01-14,2.8688,6.4,14,[18],fr,0,0,87,"Dharamsala, Darius Films"
+375256,tt4710828,Fig,Fikon,2015-09-14,3.0653,9.5,1,[18],el,0,0,13,GötaFilm
+1754278,tt44692740,104 dagar,104 dagar,2015-01-08,2.978,0.0,0,[99],sv,0,0,59,SVT
+397530,,Two Friends,Dou Doost,2015-09-23,3.2546,0.8,2,[18],fa,0,0,0,Spahan Film
+322740,tt4427060,Seashore,Beira-Mar,2015-06-21,3.2753,6.23,183,"[18, 10749]",pt,0,0,83,Avante Filmes
+244117,tt3000308,Emily & Tim,Emily & Tim,2015-08-29,3.0136,5.636,11,[18],en,0,0,88,Tenafly Film Company
+323660,tt4296026,Avengers Grimm,Avengers Grimm,2015-03-17,2.994,4.12,133,"[28, 14]",en,0,0,90,The Asylum
+387839,tt15311134,Power Diary: Cow Farm Saedaek,전원일기: 젖소농장새댁,2015-12-15,3.3745,7.0,1,"[18, 10749]",ko,0,0,90,
+398838,tt5144436,Moloch,Moloch,2015-03-05,3.3154,2.0,2,[18],pl,0,0,32,"Better Film Productions, Studio Munka, Stowarzyszenie Filmowców Polskich, Human"
+254905,tt2893490,Manglehorn,Manglehorn,2015-06-03,3.3008,5.427,226,[18],en,4000000,143101,97,"Worldview Entertainment, Rough House Pictures"
+546247,,FUORIGIOCO,FUORIGIOCO,2015-06-04,2.9088,6.0,1,[18],it,0,0,0,Rio Film
+347477,tt3854802,Les Bêtises,Les Bêtises,2015-07-22,2.653,4.8,36,[35],fr,0,0,79,"A.S.A.P. Films, Rezo Productions"
+359944,tt3827900,The Youth,The Youth,2015-09-21,2.9587,7.0,1,[],en,0,0,16,
+527584,,Separate Lives,Separate Lives,2015-08-19,2.6502,0.0,0,[18],en,0,0,77,M31 Films
+284303,tt3086442,Goodnight Mommy,"Ich seh, Ich seh",2015-01-08,3.2313,6.677,1736,"[27, 9648, 53]",de,0,2193474,100,"Koch Media, Ulrich Seidl Filmproduktion, Radius Productions, OFI, ORF"
+460054,tt3321580,Ozone,Ozon,2015-10-31,3.1081,0.0,0,[878],sr,0,0,21,Ozone Production
+253406,tt3397754,"10,000 Saints","10,000 Saints",2015-08-14,3.9044,5.976,186,"[35, 18, 10402]",en,0,0,113,"Archer Gray Productions, Maven Screen Media"
+352161,tt4411504,The Clan,El clan,2015-08-13,3.4741,6.795,453,"[18, 36, 80]",es,3500000,20381995,109,"El Deseo, Matanza Cine, Telefe, K & S Films, INCAA, Telefónica Studios, VFX Boat, Film Factory, Fox International Productions Spain"
+1076451,,¿Dónde Estás?,¿Dónde Estás?,2015-11-09,2.7732,10.0,1,[53],es,0,0,0,Valkiria Producciones
+371492,tt4449576,Tomorrow,Demain,2015-11-15,2.9205,7.763,281,[99],fr,0,43471,118,France Film
+310569,tt3742378,The Second Mother,Que Horas Ela Volta?,2015-06-04,3.6743,8.0,795,[18],pt,0,0,112,"África Filmes, Gullane Entretenimento, Globo Filmes"
+296917,tt4219130,PSYCHO-PASS: The Movie,劇場版 PSYCHO-PASS サイコパス,2015-01-09,3.1414,6.99,247,"[16, 878, 28]",ja,0,0,113,"Production I.G, Fuji Television Network, TOHO, Sony Music Entertainment (Japan), Kyoraku Industrial Holdings, dentsu, Nitroplus"
+324630,tt3622134,Rumbling,Burácení,2015-01-01,3.2034,5.5,2,"[10749, 18]",cs,0,0,0,"Zipo Film Production, cool.pool.media"
+333097,tt3080844,Almost Holy,Almost Holy,2015-04-16,3.1988,7.019,27,"[99, 18]",en,0,23957,96,Animal
+325173,tt3511596,Close Range,Close Range,2015-11-19,3.2928,6.496,340,"[28, 80, 53]",en,3000000,36040116,80,"Entropy, Bleiberg Entertainment, Compound B, Underdogg Entertainment"
+881548,,Poem,Poem,2015-01-01,2.7948,0.0,0,[],en,0,0,3,
+333658,tt4103992,Seeds of Yesterday,Seeds of Yesterday,2015-04-12,3.4082,6.445,119,"[10770, 53, 18]",en,0,0,86,"Jane Startz Productions, EveryWhere Studios, Fries Film Company, A+E Global Media, Lifetime"
+972683,,Engagement Mortel,Engagement Mortel,2015-10-31,2.1543,0.0,0,[18],fr,0,0,0,
+374251,tt5095510,Stick Man,Stick Man,2015-12-07,3.6947,6.794,119,"[16, 10751, 10770]",en,0,1378503,27,"Magic Light Pictures, Orange Eyes"
+355651,tt4880510,The Student,De leerling,2015-09-27,3.9088,4.7,13,[18],nl,0,0,50,BIND
+729680,,Filters <3,Filters <3,2015-09-21,2.9943,0.0,0,[],en,0,0,3,
+331836,tt4400058,Babysitting 2,Babysitting 2,2015-12-02,3.371,6.329,1429,[35],fr,9458736,24563629,93,"M6 Films, Axel Films, Madame Films"
+337065,tt3239618,Lost Colony,Lost Colony,2015-04-15,3.2824,6.7,3,"[35, 18]",en,0,0,84,
+519323,tt5163236,Show Boat,Show Boat,2015-10-16,3.3642,0.0,0,[10402],en,0,0,141,
+365419,tt4093692,After Spring Comes Fall,Kafkanistan,2015-10-26,2.8089,2.0,2,[18],de,0,0,90,
+361745,tt5066870,Autumn Dreams,Autumn Dreams,2015-10-03,3.314,6.7,138,"[10770, 10749]",en,0,0,84,"Reunion Pictures, Storybox Entertainment, Hallmark Media, PorchLight Pictures"
+393478,tt5036442,Kiss of Life,Hayat Öpücüğü,2015-10-09,2.8038,4.4,26,"[10749, 35]",tr,0,0,102,BKM
+525215,,The Wicked Witch,Leak,2015-05-09,2.7841,0.0,0,[27],id,0,0,17,DREAD TEAM
+393007,tt5082424,Zweimal lebenslänglich,Zweimal lebenslänglich,2015-10-07,3.259,5.5,4,[18],de,0,0,89,"ARTE, A.Pictures Film & TV Production, ZDF"
+322922,tt3367686,Awaken,Awaken,2015-07-07,3.2236,3.821,56,"[27, 53, 28]",en,0,0,89,"7Heaven Productions, Archstone Entertainment"
+400328,tt4668834,Air Bound,GAMBA ガンバと仲間たち,2015-10-10,3.882,5.6,26,"[10751, 16]",ja,20000000,0,92,"Toei Animation, Shirogumi, Bang Zoom!, Arad Productions"
+345156,tt4321754,Çalsın Sazlar,Çalsın Sazlar,2015-01-09,2.8486,4.2,5,"[10749, 35]",tr,0,0,115,
+361263,tt4505830,Jesse Stone: Lost in Paradise,Jesse Stone: Lost in Paradise,2015-10-18,3.464,6.614,114,"[18, 10770, 80, 9648]",en,0,0,87,Sony Pictures Television
+364902,tt4247618,The Dresser,The Dresser,2015-10-31,3.8476,6.234,92,"[18, 10770]",en,0,0,109,"BBC, Playground Entertainment"
+437494,tt4367662,The Wall,Le Mur,2015-06-03,2.6182,10.0,1,"[18, 35]",fr,0,0,8,
+469988,tt5022336,Liked,Všečkana,2015-10-15,3.099,10.0,1,[18],sl,0,0,29,"Studio Production House, Slovenian Film Center"
+277558,tt2124787,Final Girl,Final Girl,2015-04-14,3.5986,5.2,751,"[28, 18, 53]",en,0,0,90,"Final Girl Productions, NGN Productions, Prospect Park, Hannibal Classics"
+1132080,,Sweety Valentin,Sweety Valentin,2015-11-25,2.6929,0.0,0,[],fr,0,0,25,
+420340,tt4707150,Red Mission,Red Mission,2015-05-21,2.757,4.8,4,"[53, 878]",en,0,0,24,
+821149,tt7071234,Remény,Remény,2015-12-24,2.9059,0.0,0,"[10402, 35]",hu,0,0,0,
+536367,tt4984864,Backyards,Dvorišta,2015-11-28,3.1929,0.0,0,[18],sr,0,0,20,Radiotelevizija Crne Gore
+207270,tt1891923,The Hoarder,The Hoarder,2015-05-21,3.5177,4.4,183,"[53, 27]",en,0,0,86,"Tall Man Films, Atlantic Picture Company, Sunny Day Media"
+351145,tt3169770,Retribution,El desconocido,2015-09-21,3.1444,6.722,469,"[53, 18]",es,4670099,0,101,"Vaca Films, Atresmedia, La Ferme! Productions, TVG"
+437452,tt5196184,Train to Adulthood,Reményvasút,2015-12-01,3.1725,5.0,2,[99],hu,0,0,79,"Éclipse Film, HBO Europe"
+842426,,Salomé,Salomé,2015-01-01,2.693,0.0,0,[],en,0,0,23,
+333112,tt3711622,Ghosthunters: On Icy Trails,Gespensterjäger,2015-04-02,3.7003,5.7,81,"[35, 10751, 14]",de,0,2097768,99,"Ripple World Pictures, Fish Blowing Bubbles, Lucky Bird Pictures, Immer Wieder Gerne Film, Lotus-Film, Sat.1, Warner Bros. Film Productions Germany"
+410977,tt5236958,Cop Class,Police Académie,2015-11-27,2.771,9.5,1,[99],fr,0,0,87,Les Productions Flow
+409284,,Stormy Affair,폭풍정사,2015-07-30,3.0194,0.0,0,[53],ko,0,0,75,
+562026,tt7154578,Family Outing,Tamasya Keluarga,2015-03-04,2.7297,0.0,0,"[18, 10751]",id,0,0,22,"Institut Kesenian Jakarta, MerahKuningFilms"
+383240,tt5503786,Father & Son,พ่อและลูกชาย,2015-11-12,2.7221,5.4,7,"[18, 14]",th,0,0,85,Demon666 Production
+333456,tt4519838,Sámi Bojá,Sámi Bojá,2015-01-01,2.7874,0.0,0,[],en,0,0,8,
+316042,tt4034452,Hyena Road,Hyena Road,2015-10-09,3.4062,6.853,276,"[10752, 18, 53, 28]",en,0,87768,120,"Rhombus Media, International Traders, Buffalo Gal Pictures, Triple 7 Films, Bron Studios, Whizbang Films"
+425998,,Puñeta,Puñeta,2015-01-02,3.1795,0.0,0,[99],es,0,0,43,Oyemirafilm
+370285,,The Reminder,The Reminder,2015-09-15,2.7794,0.0,0,[],en,0,0,1,
+398383,tt4976878,Struck,Foudroyés,2015-04-22,2.9855,6.0,2,"[35, 18]",fr,0,0,12,DoKo
+370417,tt3441816,Die Geschlechtskriegerinnen,Die Geschlechtskriegerinnen,2015-12-18,2.9193,1.9,4,[35],de,0,0,87,
+349176,tt3853452,Assassination Classroom,暗殺教室,2015-03-21,2.7867,7.169,219,"[28, 35, 878]",ja,0,25000000,110,"TOHO, Fuji Television Network, Robot Communications, J Storm, Shueisha"
+301846,tt2393827,Howl,Howl,2015-10-01,3.2538,5.598,583,[27],en,0,0,89,Starchild Pictures
+300153,tt2948840,Life,Life,2015-09-09,3.3691,5.971,378,[18],en,12000000,1231606,112,"See-Saw Films, Barry Films, First Generation Films, Film4 Productions, Screen Australia"
+331446,tt3899796,Sharknado 3: Oh Hell No!,Sharknado 3: Oh Hell No!,2015-07-22,3.6815,4.6,545,"[28, 35, 27, 878, 10770]",en,0,0,88,"Syfy, The Asylum"
+347688,tt4717798,Scooby-Doo! and KISS: Rock and Roll Mystery,Scooby-Doo! and KISS: Rock and Roll Mystery,2015-07-09,3.9488,7.9,358,"[10751, 16, 35, 9648]",en,0,0,79,Warner Bros. Animation
+362113,,The Last Vodunsi,A Última das Minas,2015-06-30,3.0754,0.0,0,[],pt,0,0,25,"Tambor Multiartes, Tu i Tam Filmes"
+368708,tt5377654,Mobile Suit Gundam: The Origin II - Artesia's Sorrow,機動戦士ガンダム THE ORIGIN II 哀しみのアルテイシア,2015-10-31,3.4926,7.417,36,"[16, 28, 878]",ja,0,0,58,SUNRISE
+320006,tt4359416,Taxi,تاکسی,2015-04-15,3.3673,7.1,493,"[35, 18]",fa,0,0,81,Jafar Panahi Productions
+241765,tt2198241,The Outsider,The Outsider,2015-06-21,3.442,4.479,72,"[28, 80, 18, 9648, 53]",en,4000000,0,94,"Hollywood Media Bridge, Zero Gravity Management, Premiere Entertainment Group"
+330405,tt4543720,Savaale Samaali,Savaale Samaali,2015-09-04,3.1171,3.3,3,"[10749, 35, 18]",ta,0,0,0,
+447476,,No humanos,No humanos,2015-01-15,2.8673,8.0,1,"[878, 53]",es,0,0,0,ANDROMEDA NEBULA GROUP
+368489,tt3777400,Perpetual,Mørke rum,2015-01-23,3.4729,5.222,18,"[18, 10749]",da,0,0,27,Zentropa Entertainments
+300693,tt3859076,Truth,Truth,2015-10-16,3.4896,6.546,535,[18],en,9600000,5383097,125,"Mythology Entertainment, Dirty Films"
+336029,tt1135989,A Tale of Love and Darkness,סיפור על אהבה וחושך,2015-09-03,2.9441,5.722,153,[18],he,4000000,572212,95,"Ram Bergman Productions, Black Bicycle Entertainment, Voltage Pictures, Movie Plus Productions"
+341744,tt3754940,Truman,Truman,2015-09-24,3.9572,7.0,405,"[18, 35]",es,0,9027600,105,"BD Cine, Imposible Films, K & S Films, Telefe, Canal+ España, TVE"
+333622,tt4539114,Beyond the Boundary: I'll Be Here – Future,劇場版 境界の彼方 -I'll Be Here- 未来篇,2015-04-25,3.3844,7.4,101,"[16, 28, 14, 18, 35]",ja,0,0,90,Kyoto Animation
+297721,tt3698118,Gangnam Blues,강남 1970,2015-01-21,3.2539,6.357,98,"[28, 80, 53]",ko,0,0,135,Showbox
+1156550,tt4828478,Anadolu Masalları,Anadolu Masalları,2015-11-05,2.8391,0.0,0,[99],tr,0,0,0,
+320588,tt3766394,"Hello, My Name Is Doris","Hello, My Name Is Doris",2015-11-27,3.6764,6.3,524,"[35, 18, 10749]",en,1000000,14659448,95,"Red Crown Productions, Haven Entertainment, Frame Switch, Semi-Formal Productions"
+373879,tt6609162,One Piece: Adventure of Nebulandia,ONE PIECE 〜アドベンチャー オブ ネブランディア〜,2015-12-19,3.2668,7.684,212,"[28, 16, 12, 35, 14, 10770]",ja,0,0,106,"Toei Animation, Fuji Television Network"
+1686589,,伊藤えみ みすど mis*dol,伊藤えみ みすど mis*dol,2015-12-18,2.3789,0.0,0,[],ja,0,0,120,@misty
+321666,tt3685622,600 Miles,600 millas,2015-12-03,3.2034,5.981,104,"[53, 18]",es,0,0,85,TEOREMA
+1206032,tt4520644,Catherine Adelaide,Catherine Adelaide,2015-03-03,2.7551,0.0,0,"[35, 18]",en,0,0,14,"BlueStone Blackwood, PB Productions"
+385136,tt4746594,Sorte måne,Sorte måne,2015-06-18,2.7205,3.667,3,[],da,51154,0,28,
+522118,tt4881610,Eastern Worker,Salarié oriental,2015-01-20,2.5328,0.0,0,[18],fr,0,0,19,Moscow School of New Cinema
+309242,tt2349144,Mississippi Grind,Mississippi Grind,2015-07-04,3.4663,6.04,587,"[35, 18]",en,7100000,130541,108,"Electric City Entertainment, Sycamore Pictures, Gowanus Projections"
+347183,tt5443130,Haikyu!! the Movie: The End and the Beginning,ハイキュー!! 終わりと始まり,2015-07-03,3.1578,8.402,46,"[16, 18]",ja,0,0,89,Production I.G
+368304,tt5371572,LEGO Marvel Super Heroes: Avengers Reassembled!,LEGO Marvel Super Heroes: Avengers Reassembled!,2015-11-16,3.4456,6.605,162,"[10751, 16, 878, 28]",en,0,0,22,"Arc Productions, Marvel Entertainment, The LEGO Group"
+277546,tt3687398,The Runner,The Runner,2015-08-07,3.6013,4.9,196,[18],en,6000000,0,90,"KGB Media, Paper Street Films, Back Lot Pictures"
+318541,tt4455690,Casa Amor: Exclusive for Ladies,워킹걸,2015-01-07,2.9901,5.7,22,"[35, 10749]",ko,28600000,998000,112,"Soo Film, Hong Film, Plus M Entertainment, kth"
+650670,tt4777030,Match 64: The Maracanã,Match 64: The Maracanã,2015-06-08,2.8881,3.5,2,[99],en,0,0,58,"Braziliant Filmes, Hargitay & Hargitay Pictures in Motion, Passion Pictures, ZDF"
+395883,tt4073890,Andron,Andron,2015-11-08,2.9669,3.633,154,"[28, 878]",en,0,0,100,AMBI Group
+339530,tt4180514,Tremors 5: Bloodlines,Tremors 5: Bloodlines,2015-10-06,3.6119,5.555,472,"[35, 27, 878]",en,0,0,99,Universal 1440 Entertainment
+336804,tt3966404,Mustang,Mustang,2015-06-17,3.1053,7.7,1489,[18],fr,1300000,5300000,97,"CG Cinéma, Vistamar Filmproduktion, Uhlandfilm, Bam Film, Kinology"
+310135,tt3672742,Turbo Kid,Turbo Kid,2015-08-14,2.7944,6.491,803,"[28, 35, 878]",en,0,67132,95,"EMAfilms, T&A Films, Téléfilm Canada, New Zealand Film Commission"
+771820,,The Monstrologist,O Monstrólogo,2015-08-15,2.7973,0.0,0,"[99, 27]",en,0,0,120,"Fábulas Filmes, Finordia"
+360055,tt4642044,Riot,Riot,2015-09-27,3.6175,5.6,196,[28],en,0,124358,88,"Mainstay Productions, Universal Pictures, Matthew Reese Films, VMI Worldwide"
+483685,tt5265536,Tokyo Ghoul: Jack,東京喰種トーキョーグール【JACK】,2015-09-05,2.8623,7.607,103,"[27, 28, 16, 18]",ja,0,0,30,Pierrot
+396860,,Show Boat,Show Boat,2015-06-29,3.2148,0.0,0,[10402],en,0,0,177,
+321494,tt3625152,The Man with the Iron Fists 2,The Man with the Iron Fists 2,2015-03-10,3.3165,5.469,273,"[28, 12]",en,0,0,90,"Living Films, Arcade Pictures, Iron Fists, Universal 1440 Entertainment, Strike Entertainment"
+324333,tt4442130,Wild Horses,Wild Horses,2015-06-05,3.3723,4.821,106,"[80, 18, 53]",en,0,0,100,"Patriot Pictures, Voltage Pictures"
+320736,tt2611652,Virgin Mountain,Fúsi,2015-03-20,3.1946,7.244,285,[18],is,0,0,90,"BlueEyes Productions, Nimbus Film, RVK Studios"
+623748,,Unos cuentos de Angustias y Paisajes,Unos cuentos de Angustias y Paisajes,2015-08-21,2.5104,0.0,0,[],es,5000,0,30,Sibú Films
+304372,tt3862750,The Perfect Guy,The Perfect Guy,2015-09-11,3.7392,5.737,344,"[18, 53]",en,12000000,60273173,100,"Screen Gems, Rocklin / Faust"
+815533,tt4596214,Las Mafiosas,Las Mafiosas,2015-06-11,2.5938,7.5,2,[],es,0,0,0,Producciones Huizar
+1486863,tt5645764,Florecer Lunar,Florecer Lunar,2015-09-15,2.5962,0.0,0,[18],es,0,0,0,Cinemarte
+287284,tt2243260,Swung,Swung,2015-06-19,3.5637,5.4,65,"[10749, 18]",en,0,0,87,"Boudica Films, Sigma Films"
+355998,tt4076164,In the Room,无限春光27,2015-09-15,3.0255,4.645,38,"[35, 18, 10749]",zh,0,0,90,Zhao Wei Films
+280391,tt1220911,Animal Kingdom: Let's Go Ape,Pourquoi j'ai pas mangé mon père,2015-04-08,3.5902,5.247,367,"[12, 35, 16]",fr,37580800,16294916,91,"Boréales, Pathé, Kissfilms, M6 Films, Cattleya, uFilm"
+519757,tt19723602,Hikiko-san vs. Sadako,ひきこさん VS 貞子,2015-08-05,2.9847,5.0,1,[27],ja,0,0,90,
+600842,tt4920116,Halla Gulla,ہلہ گلہ,2015-09-24,2.812,9.5,2,"[28, 35]",ur,0,0,120,S.E Films
+351901,tt3957956,12 Rounds 3: Lockdown,12 Rounds 3: Lockdown,2015-09-11,3.716,6.0,225,"[28, 53, 80]",en,0,0,90,"WWE Studios, Lionsgate"
+356814,tt4038108,Amateur Teens,Amateur Teens,2015-09-30,3.0434,4.75,22,[18],de,0,0,92,"Leaves & Leaches Pictures, A Film Company"
+321487,tt4971484,Initial D Legend 2: Racer,新劇場版「頭文字D」Legend2 -闘走-,2015-05-23,3.6151,7.9,82,"[16, 18, 28]",ja,0,220527,60,"Sanzigen, LIDENFILMS, avex pictures"
+399245,,Nhân Quả Cuộc Đời,Nhân Quả Cuộc Đời,2015-09-11,2.6165,0.0,0,[],vi,0,0,0,
+299553,tt4416518,Shark Lake,Shark Lake,2015-10-02,2.6364,3.544,80,[53],en,2000000,0,92,"Parkside Pictures, FLF Films, Bottom Line Entertainment, Almost Never Films"
+291869,tt3713030,I Am Michael,I Am Michael,2015-01-29,2.8447,5.514,221,[18],en,0,0,98,"Patriot Pictures, Rabbit Bandini Productions, Thats Hollywood"
+373200,tt5290882,Detective Chinatown,唐人街探案,2015-12-31,3.4097,6.822,163,"[35, 9648, 28, 12]",zh,15000000,125842935,135,"Heyi Pictures, Quidam Studios, Wu Zhou Film Distribution, As One Production, Mango Entertainment, Wanda Pictures"
+605495,tt4182386,Skora,Cкopa,2015-10-17,2.8063,0.0,0,"[35, 18]",mk,0,0,15,Four Frame Productions
+950818,tt4866424,Operation Orangutan,Operation Orangutan,2015-04-22,3.3342,7.0,2,[99],en,0,0,44,
+336744,tt4647788,Coin Locker Girl,차이나타운,2015-04-29,2.8522,6.987,114,"[18, 53]",ko,0,0,110,"Barunson, CGV Arthouse"
+577079,,inicial,inicial,2015-01-01,3.0083,0.0,0,[],es,0,0,3,
+1512124,,Silver Shoes,Silver Shoes,2015-01-13,3.1617,0.0,0,[18],en,0,0,73,
+323372,tt4441280,The Corpse of Anna Fritz,El cadáver de Anna Fritz,2015-03-15,3.3787,6.854,589,"[18, 53]",es,0,0,72,"Cine de Garage, A Contraluz Films, Benecé Produccions"
+503630,tt3282664,Pinch,Pinch,2015-07-29,2.9755,4.8,2,"[80, 18]",en,0,0,81,
+475499,,Muerte suspendida,Muerte suspendida,2015-09-13,2.7304,4.0,2,[28],es,0,0,0,
+412099,tt4032208,Ødeland,Ødeland,2015-03-27,2.5942,8.4,5,"[18, 878]",da,0,0,28,"Kameraudlejningen, Lysudlejningen, Zentropa Entertainments, FilmFyn, Det Danske Filminstitut, Meta Film, Odense Filmværksted"
+347548,tt3561236,Containment,Containment,2015-07-09,2.998,5.899,217,"[53, 27, 878]",en,0,0,77,"Bright Cold Day Films, Patchwork Productions, Bandoola Productions"
+526769,,Maschile-Roma,Maschile-Roma,2015-05-20,2.6364,0.0,0,[],en,0,0,3,
+357057,tt4769580,The Goodbye,El adiós,2015-09-13,2.62,6.5,2,[18],es,0,0,15,Lastor Media
+334781,tt1974252,Fala Sério!,Fala Sério!,2015-04-02,2.334,9.0,1,[],en,0,0,90,
+430605,tt4490326,Raúl,Raúl,2015-11-15,2.5986,7.0,3,[18],es,0,0,72,"Bisagra Cine, Escuela de Cine de Chile"
+347754,tt3212904,Curve,Curve,2015-08-31,3.2482,5.783,545,"[27, 53]",en,0,0,86,"Universal Pictures, Blumhouse Productions, Estrella Media, Ombra Films"
+397347,tt2719330,Backup Boyfriend,Backup Boyfriend,2015-01-24,2.8598,0.0,0,[35],en,0,0,91,
+356296,tt4025514,Suburra,Suburra,2015-10-14,3.3676,7.29,1319,"[80, 18, 53]",it,7000000,0,130,"Cattleya, La Chouve, RAI Cinema"
+316410,tt4145324,Bound,Bound,2015-01-09,2.9288,3.792,96,"[53, 18]",en,1130000,0,91,The Asylum
+377350,tt4485168,Welcome Home,Welcome Home,2015-08-09,2.8812,4.571,7,[18],fr,0,0,85,"A Private View, Iota Production"
+308077,tt3121332,Nasty Baby,Nasty Baby,2015-10-23,2.7252,5.216,58,"[35, 18]",en,0,0,101,"Versatile Film, Fabula, Funny Balloons, Killer Films"
+362884,tt5076032,October Kiss,October Kiss,2015-10-17,2.8934,6.494,87,"[10770, 35, 10749]",en,0,0,84,"Front Street Pictures, Side Street Post, Tempo Productions, Storybox Entertainment, Hallmark Media"
+693748,tt4387202,Meeting Paris,Meeting Paris,2015-05-01,2.6317,0.0,0,"[35, 18]",en,0,0,19,Toronto Metropolitan University
+1397256,tt8045184,El umbral,El umbral,2015-05-15,2.3213,0.0,0,[27],es,0,0,10,CineCacique
+309304,tt4270516,Grandma,Grandma,2015-06-04,3.2314,6.44,393,"[35, 18]",en,600000,7200000,78,"1821 Pictures, Depth of Field"
+465126,,Cuba Libre,Cuba Libre,2015-01-01,2.4243,0.0,0,"[36, 18]",en,0,0,120,ICAIC
+918195,,The Escape,A fuga,2015-07-15,2.7933,0.0,0,"[16, 36, 9648]",pt,0,0,10,
+1238300,,Casse Pied,Casse Pied,2015-01-01,2.8042,6.0,1,[16],fr,0,0,1,
+1077079,,Sol Branco,Sol Branco,2015-01-30,2.6087,5.0,1,[],fr,0,0,22,Fluxus Films
+272548,tt2718440,Moonwalkers,Moonwalkers,2015-03-14,3.4497,6.114,400,[35],en,0,0,107,"Nexus Factory, Partizan Films, Potemkin Productions"
+593630,,In Rome,In Rome,2015-04-09,2.5553,0.0,0,[],xx,0,0,3,
+855511,tt14214390,Sad Spirit,Droefgeest,2015-09-01,2.5476,1.0,2,"[14, 18]",nl,0,0,12,
+319075,tt4229236,Cobain: Montage of Heck,Cobain: Montage of Heck,2015-03-23,3.1678,7.622,762,"[99, 10402]",en,0,0,132,"Public Road Productions, HBO Documentary Films, End of Movie, Universal Pictures International France"
+300155,tt1837562,A Royal Night Out,A Royal Night Out,2015-05-14,3.8994,6.466,322,"[35, 18, 10749]",en,0,5094646,97,"SCOPE Pictures, Ecosse Films, Filmgate Films, North Light Film Studios, Screen Yorkshire"
+354759,tt4780662,Happy Hour,Happy Hour,2015-12-12,2.7067,7.4,96,[18],ja,0,0,317,"Kobe Workshop Cinema Project LLP, Fictive, Neopa"
+462513,tt0285792,No Film,No Film,2015-01-01,2.3228,7.0,1,[],fr,0,0,0,Institut des Arts de Diffusion
+1238292,tt8295474,Peephole,Peephole,2015-11-22,2.9542,0.0,0,[35],es,0,0,0,
+313462,tt4152148,Ressha Sentai ToQger vs. Kyoryuger: The Movie,烈車戦隊トッキュウジャーVSキョウリュウジャー THE MOVIE,2015-01-17,2.9651,6.9,11,"[878, 28, 12, 14]",ja,0,0,64,"Toei Company, TV Asahi, Toei Video Company, Toei Advertising, Kinoshita Group"
+299551,tt3280916,The Atticus Institute,The Atticus Institute,2015-01-05,2.9754,5.774,367,[27],en,1000000,0,92,"Poznan Film Group, The Safran Company"
+594932,,Mozart: Die Entführung aus dem Serail,Mozart: Die Entführung aus dem Serail,2015-07-19,2.5668,0.0,0,[10402],de,0,0,168,Opus Arte
+333463,,Burning Sun,Iðitsilba,2015-01-01,2.7896,0.0,0,[18],se,0,0,12,
+856298,,Cocaína,Cocaína,2015-06-05,2.9571,0.0,0,[],es,0,0,0,Universidad Autónoma de Aguascalientes
+687497,tt4131108,Love Me More,Mammas mann,2015-06-11,2.3316,0.0,0,[18],no,0,0,25,Eldorado Films
+356905,tt3401748,Oddball,Oddball,2015-09-17,3.1062,6.853,102,"[10751, 12, 35]",en,0,0,95,"Kmunications, The Film Company, Practical Pictures"
+341077,tt2911674,Tiger House,Tiger House,2015-08-24,2.6327,5.482,298,"[28, 80, 18, 53]",en,0,0,80,"Ten10 Films, Altitude Film Entertainment, Glass Man Films, Creativity Capital"
+323370,tt3603808,The Diabolical,The Diabolical,2015-03-16,3.0406,5.036,209,"[27, 878, 53]",en,0,0,86,Campfire LLC
+471372,tt5075888,María Bonita,María Bonita,2015-10-01,2.843,0.0,0,"[18, 35]",es,0,0,19,Mil Nubes-Cine
+1519067,,Offline,Offline,2015-03-18,2.8488,7.5,2,"[27, 878, 9648, 53, 18]",en,9000,0,47,Soprano Productions
+370785,tt4969816,Adrien,Le Garagiste,2015-10-30,2.785,5.6,4,[18],fr,0,0,97,Productions du moment
+437927,,Ilustrado Problems,Ilustrado Problems,2015-09-02,2.4221,0.0,0,"[36, 35]",tl,0,0,7,"Monoxide Works, Quantum Films"
+1571198,tt13732548,Backyard Bash,Backyard Bash,2015-01-01,2.3716,0.0,0,[99],en,0,0,30,"Free Body Productions, Naked Club"
+394340,tt4680666,The Walker,The Walker,2015-11-26,2.6316,6.0,1,[18],en,0,0,18,Frida Films
+372006,,Moses und Aron - Opéra National de Paris,Moses und Aron - Opéra National de Paris,2015-10-20,2.9602,10.0,1,"[18, 10402]",de,0,0,123,"ARTE, Opéra National de Paris, BelAir media"
+277154,tt2544766,Admiral,Michiel de Ruyter,2015-01-29,3.0463,6.4,211,"[12, 18, 36]",nl,0,0,128,"Ciné Cri De Cœur, Farmhouse Film"
+300666,tt2950052,Bravetown,Bravetown,2015-05-08,2.7818,6.686,309,"[18, 10402]",en,0,0,112,"Strings of Films, 2 Wolves Films"
+1537582,,Elisa Ilusa,Elisa Ilusa,2015-01-01,2.4208,0.0,0,[],es,0,0,0,"Cerebrero Films, One Take Media, Torve music and audio solutions, Vitro Parque el Manzano, Dark Mountain Creatividad Audiovisual, Noyolo, Energy Rental, Idea.me, Tiempos Felices S.A de C.V."
+646378,tt4556240,Dog Days,Dog Days,2015-03-25,2.7461,1.0,3,[],en,0,0,20,
+266639,tt3614530,Jem and the Holograms,Jem and the Holograms,2015-10-22,3.3316,5.475,404,"[18, 10402]",en,5000000,2333684,119,"Blumhouse Productions, Chu Studios, SB Projects"
+920672,tt5168304,The Fucking Liars,Los mentirosos,2015-11-05,2.4681,0.0,0,[],es,0,0,13,
+352162,tt4721400,From Afar,Desde allá,2015-09-10,2.8478,6.1,138,[18],es,0,30169,93,"Factor RH Producciones, Malandro Films"
+336195,,Our House,O Ka,2015-01-01,2.641,0.0,0,[99],bm,0,0,96,Les Films Cissé
+292040,tt3321300,Spooks: The Greater Good,Spooks: The Greater Good,2015-04-11,3.5503,6.0,646,"[53, 28]",en,0,1473809,104,"Creative England, BBC Film, Isle of Man Film, Shine Pictures, Pinewood Pictures, Kudos"
+309503,tt3346224,Zipper,Zipper,2015-08-28,2.2968,5.5,174,"[53, 18]",en,0,0,103,"Protozoa Pictures, 33 Pictures, Cargo Entertainment"
+362247,tt4494956,After Eden,After Eden,2015-09-25,3.0942,3.625,8,[18],en,0,0,80,COUNTERFORCE FILM PRODUCTIONS INC
+338729,tt4273886,The Beauty Inside,뷰티 인사이드,2015-08-20,3.36,7.7,292,"[14, 10749]",ko,0,14301869,127,"Yong Film, Next Entertainment World"
+648650,,Janji Hati,Janji Hati,2015-02-05,2.5031,5.0,1,"[18, 10749]",id,0,0,114,"PT Bumi Prasidhi Bi-Epsi, Underdog Fightback"
+363662,tt5499706,Harm,Seb,2015-08-14,3.1052,1.0,1,[99],en,0,0,52,
+335181,tt3784172,Morir Soñando,Morir Soñando,2015-05-01,2.4095,3.0,4,[],es,0,0,0,Bonter Media Group
+707814,tt4841806,Leona,Leona,2015-01-01,2.5729,0.0,0,[18],es,0,0,16,Kaan Films
+417988,tt4493924,The Seven Red Hoods,Taupes,2015-02-21,2.4413,8.0,2,[16],en,0,0,9,
+432406,tt7088014,Wildfire,Wildfire,2015-09-29,2.5299,0.0,0,"[16, 10751]",fr,0,0,4,Gobelins
+293771,tt3816458,Dead Rising: Watchtower,Dead Rising: Watchtower,2015-03-27,3.1408,5.163,390,"[27, 878, 28]",en,0,0,118,"di Bonaventura Pictures, Contradiction Films, Dead Rising Productions, Legendary Digital Media"
+329805,tt3478962,My King,Mon roi,2015-10-21,2.9786,7.138,816,"[18, 10749]",fr,10600000,8003331,125,"France 2 Cinéma, StudioCanal, Les Productions du Trésor, 120 Films, Arches Films, Les Films de Batna"
+421272,tt5058222,Most Likely,Most Likely,2015-11-12,2.5371,0.0,0,"[35, 18, 10749]",en,0,0,120,Bang! Films
+362682,tt5061814,Goodbye Mr. Loser,夏洛特烦恼,2015-09-30,3.1268,7.111,158,"[10749, 35]",zh,0,228549747,104,"Fun Age Pictures, New Classics Media, Tencent Pictures, Wanda Pictures"
+350550,tt3852436,Imprisoned,Presos,2015-05-14,2.6349,5.4,5,[18],es,0,0,97,"Proyección Films, Cinetel, Programa Ibermedia"
+1753232,,De twee gezichten van Ahmed Aboutaleb,De twee gezichten van Ahmed Aboutaleb,2015-12-30,2.5601,0.0,0,[99],nl,0,0,46,KRO-NCRV
+320296,tt4020230,Nepatyręs,Nepatyręs,2015-01-02,2.5525,7.2,5,[],lt,231000,0,90,
+473862,tt4757986,Minerva Monster,Minerva Monster,2015-05-16,2.4899,6.5,4,[99],en,7000,0,54,Small Town Monsters
+333812,tt3353138,Animus: The Tell-Tale Heart,Animus: The Tell-Tale Heart,2015-10-31,2.9272,4.0,4,"[53, 27]",en,10,0,95,
+350650,tt4788602,Doraemon: Nobita and the Space Heroes,映画ドラえもん のび太の宇宙英雄記,2015-03-07,3.4961,6.256,91,"[35, 16, 10751, 12, 878, 14]",ja,46597700,32700000,100,"Shin-Ei Animation, Fujiko Productions, Shogakukan, TV Asahi, ADK, Shogakukan-Shueisha Productions"
+296130,tt3397918,Harbinger Down,Harbinger Down,2015-08-07,3.0473,4.522,230,"[27, 878]",en,0,0,82,"Studio ADI, Dark Dunes Productions"
+433536,tt4558298,Shark Babes,Shark Babes,2015-10-01,2.5502,4.107,14,[35],en,0,0,86,Old Mill Entertainment
+205838,tt2309262,Sex Story: Fifty Shades of Grey,Sex Story: Fifty Shades of Grey,2015-02-13,2.7099,5.971,17,[99],en,0,0,47,"Mox Productions, Splice Post"
+257444,tt2443822,The Boy,The Boy,2015-08-14,2.7402,5.777,220,"[18, 27, 53]",en,0,0,105,"Chiller Films, SpectreVision"
+350779,tt2977546,The Bosses,Los jefes,2015-07-31,3.4095,7.322,76,"[80, 18, 53]",es,0,0,83,"Diablo Power, Solo Los Más Fuertes, Tirando Terror, Babilonia Films"
+363861,tt4161538,Par accident,Par accident,2015-10-14,2.3934,5.4,14,[18],fr,0,0,84,Elzévir Films
+429527,tt12452596,Broken Columns,Columnas quebradas,2015-06-18,2.9151,10.0,1,[99],es,0,0,0,Doce Gatos
+244316,tt1694021,Into the Grizzly Maze,Into the Grizzly Maze,2015-02-27,3.6612,5.422,328,"[28, 27, 53]",en,10000000,0,94,"Purple Pictures, Indomitable Entertainment, Paul Schiff Productions"
+397534,,Arghavan,Arghavan,2015-10-27,2.4475,0.0,0,[18],fa,0,0,0,Nimrouz Film
+373558,tt5297750,Taylor Swift: The 1989 World Tour - Live,Taylor Swift: The 1989 World Tour - Live,2015-12-20,3.4119,8.4,158,[10402],en,0,0,132,"Serial Pictures, FINCH"
+347186,tt5445056,Haikyu!! the Movie: The Winner and the Loser,ハイキュー!! 勝者と敗者,2015-09-18,2.7296,8.0,34,[16],ja,0,0,88,Production I.G
+1062578,tt3993120,Cocktail Apocalypse,Cocktail Apocalypse,2015-01-22,2.5234,0.0,0,[35],en,0,0,7,Stellarvoid Productions [SE]
+328999,tt4378464,Schwägereltern,Schwägereltern,2015-02-15,2.5888,2.75,4,"[10770, 35, 18]",de,0,0,89,Ninety-Minute Film
+379832,tt4334636,Eddie: Strongman,Eddie: Strongman,2015-08-08,2.412,6.8,13,[99],en,0,0,98,Wolfshoulder Film
+1280908,,Summer Beats,Summer Beats,2015-11-18,2.8243,0.0,0,[18],es,0,0,20,
+360287,tt3828378,A Childhood,Une enfance,2015-09-23,2.5861,6.9,30,[18],fr,0,0,100,Les Films du Losange
+381672,tt4645104,Downhill,Katifora,2015-09-26,2.5475,5.0,1,"[10751, 35, 18]",el,0,0,14,
+334312,tt3693878,The Tournament,Le tournoi,2015-04-29,2.5207,5.635,37,[18],fr,0,0,83,"France 2 Cinéma, 24 Mai Production"
+597970,tt5149154,Arachnids,Las Arácnidas,2015-02-08,2.6155,0.0,0,[27],es,0,0,10,
+1165800,tt4496588,"Hey, Brilliant!",Ay brilliant,2015-03-02,2.6904,0.0,0,"[35, 12]",az,88235,0,80,"Azad Azərbaycan Televiziyası, IlkMedia"
+367732,tt3163336,Uncle Nick,Uncle Nick,2015-12-04,2.68,5.814,35,[35],en,0,0,93,Chris Kasick Company
+332704,tt2784936,Backtrack,Backtrack,2015-07-25,2.9361,5.759,413,"[9648, 27, 53]",en,0,0,90,"Head Gear Films, Screen Australia, Metrol Technology, Bankside Films"
+797132,tt1811313,Disposable,Disposable,2015-01-20,2.542,1.0,1,"[18, 9648, 53]",en,0,0,101,
+329540,tt3528666,The Marine 4: Moving Target,The Marine 4: Moving Target,2015-04-10,2.6086,6.377,268,[28],en,1950000,0,90,WWE Studios
+353610,tt4151192,The Condemned 2,The Condemned 2,2015-11-06,2.7746,5.092,169,[28],en,0,0,90,WWE Studios
+382052,tt1517228,Not Alone,Not Alone,2015-10-05,2.7544,4.6,10,[27],en,0,0,80,"Happy Hour Films, Dead On Arrival Digital"
+363383,tt3788510,"My Night, Your Day",Az éjszakám a nappalod,2015-10-26,2.2738,10.0,1,"[80, 35]",hu,0,0,0,Új Budapest Filmstudió
+711677,tt4975400,Kanlı Postal,Kanlı Postal,2015-09-11,2.4085,0.0,0,[18],tr,0,88,0,"Özen Film, Fono Film, EBT Yapım"
+982131,tt5295698,The Interview,The Interview,2015-12-24,2.2807,0.0,0,[],en,0,0,30,
+336081,tt4319458,Cabaret Diabolique,Cabaret Diabolique,2015-03-27,2.4232,0.0,0,[27],en,0,0,0,
+372567,,Le Cœur,Le Cœur,2015-06-11,2.4016,0.0,0,[],fr,0,0,26,
+1628125,tt5027276,Candy Apple,Candy Apple,2015-10-25,2.8873,0.0,0,[],en,0,0,5,
+333549,tt4246850,Among Friends,Entre amis,2015-04-22,2.7691,5.219,130,[35],fr,0,0,90,"TF1 Production, Eskwad, Pathé"
+362583,tt3625516,MindGamers,MindGamers,2015-10-04,2.7671,4.7,37,"[28, 878, 53]",en,22800000,0,97,Terra Mater Factual Studios
+533155,tt5141052,Thafma: Miracle,Thafma: Miracle,2015-07-08,2.5421,0.0,0,[],en,0,0,22,
+333596,tt4183692,Woodlawn,Woodlawn,2015-10-15,2.8676,6.851,212,[18],en,12000000,14394097,123,Sony Pictures
+401653,tt5142496,The Digger,Al haffar,2015-11-10,2.3429,5.0,4,[],ar,0,0,24,
+254200,tt3305316,A Second Chance,En chance til,2015-01-15,2.9537,6.6,165,"[53, 18]",da,4700000,0,103,"Zentropa Entertainments, Zentropa International Sweden, Film i Väst, FilmFyn, DR, SVT"
+340176,tt4439120,Tag,リアル鬼ごっこ,2015-05-11,3.1462,6.4,422,"[27, 28, 878, 18, 14]",ja,1250000,995024,85,"Takao, Asmik Ace, NBCUniversal Entertainment Japan, Sedic Deux, Shochiku-Fuji Company"
+481540,,Cigarette,Cigarette,2015-09-11,2.4699,6.0,1,"[18, 35]",kn,0,0,127,
+374252,tt5174284,Shaun the Sheep: The Farmer's Llamas,Shaun the Sheep: The Farmer's Llamas,2015-11-13,2.8204,6.6,78,"[10770, 10751, 16, 35]",en,0,0,30,Aardman
+309425,tt4056738,Do You Believe?,Do You Believe?,2015-03-20,2.7962,6.719,155,[18],en,2300000,14410698,115,"Toy Gun Films, Believe Entertainment, 10 West Studios, Pure Flix Entertainment"
+328039,tt3165178,Half Brothers,Halbe Brüder,2015-04-09,2.3498,5.682,77,"[18, 35, 80]",de,0,0,117,"Bavaria Film, Syrreal Entertainment, Conradfilm"
+336201,tt4636042,The Chosen Ones,Las elegidas,2015-08-02,2.5725,6.302,81,[18],es,0,0,105,"Krafty Films, Manny Films, Televisa, Canana"
+296918,tt4219304,Arpeggio of Blue Steel -Ars Nova DC-,劇場版 蒼き鋼のアルペジオ -アルス・ノヴァ - DC,2015-01-31,3.1965,7.111,18,"[28, 16, 878]",ja,0,0,105,Sanzigen
+312804,tt4288636,James White,James White,2015-11-13,2.8073,6.595,131,[18],en,0,0,87,"Relic Pictures, BorderLine Films"
+453756,,Hantu Nancy,Hantu Nancy,2015-08-13,2.721,0.0,0,[27],id,0,0,88,Studio Sembilan Production
+925196,,Los indeseables: La venganza más amarga de un hombre sin paz,Los indeseables: La venganza más amarga de un hombre sin paz,2015-01-01,2.6701,0.0,0,[],es,0,0,0,
+363718,tt5584072,Blütenträume,Blütenträume,2015-10-07,2.4574,3.333,3,"[35, 18]",de,0,0,90,ARD
+363298,tt5270276,El Paso,El Paso,2015-10-25,2.4362,7.0,5,[99],es,0,0,76,"EFICINE 189, Consejo Nacional para la Cultura y las Artes, Fondo para la Producción Cinematográfica de Calidad, Artegios, Instituto Mexicano de Cinematografía"
+351510,,The Sisters' Room,자매의 방,2015-04-30,3.1859,7.5,2,[18],ko,0,0,97,
+353345,tt3800796,The Exorcism of Molly Hartley,The Exorcism of Molly Hartley,2015-10-09,2.9871,5.028,229,[27],en,0,0,96,WT Canada Productions
+306964,tt4163020,Tales of Halloween,Tales of Halloween,2015-10-16,2.7256,5.73,540,"[27, 35, 53, 12, 14]",en,0,416792,97,"Film Entertainment Services, Epic Pictures Group"
+699534,tt5256734,The Merger,The Merger,2015-12-24,2.942,8.0,1,[99],en,0,0,43,NFL Films
+434546,,Bridge,Jeser,2015-01-12,3.0238,0.0,0,[99],ar,0,0,5,
+359936,tt4486672,The Resort,The Resort,2015-05-14,2.4782,0.0,0,[],en,0,0,16,
+308187,tt4201004,The Manny,Der Nanny,2015-03-26,2.4169,6.263,139,[35],de,9000000,15772833,110,"Erfttal Film, ARRI Productions, Pantaleon Films, Warner Bros. Film Productions Germany"
+353257,tt3630556,Earthfall,Earthfall,2015-06-22,3.0038,5.023,87,"[28, 878, 10770]",en,0,0,89,"Syfy, CineTel Films"
+1122455,tt4063574,The Canary,The Canary,2015-05-12,2.5408,0.0,0,"[37, 53, 27]",en,0,0,19,Skybox Films
+370131,tt3691974,Absolute Zero,Absolute Zero,2015-06-01,2.7552,6.2,2,"[53, 28, 27]",en,12000,0,99,Screw Loose Productions
+318922,tt2474958,Kill Your Friends,Kill Your Friends,2015-11-06,2.9746,6.032,340,"[35, 80, 53]",en,0,0,104,"Altitude Film Entertainment, Unigram"
+493547,tt5877198,Clockwork Climate,Les apprentis sorciers du climat,2015-11-24,2.7273,7.5,3,[99],fr,0,0,85,"Artline Films, ARTE France Cinéma"
+298031,tt3610576,Hope Lost,Hope Lost,2015-02-01,2.9713,4.046,54,"[18, 53]",it,0,0,94,"Ambi Distribution, Iervolino Turco"
+1219867,,O Pai da Noite,O Pai da Noite,2015-11-05,2.4442,0.0,0,[27],pt,0,0,0,Heco Produções
+226458,tt1945044,Exeter,Exeter,2015-01-16,3.3291,4.704,206,"[53, 27]",en,0,489792,91,"Shallow Focus, Vicarious Entertainment, Bloodline Productions, GO Productions, Blumhouse Productions, Prescience and Row Productions"
+1554242,tt5130972,Motel Paradise,Motel Paradise,2015-06-17,2.4837,0.0,0,[],en,0,0,19,L'inis
+359305,tt4271918,An Inspector Calls,An Inspector Calls,2015-09-13,2.2881,7.393,270,"[18, 80, 53, 9648, 10770]",en,0,0,88,"Drama Republic, BBC"
+273153,tt4080768,Summertime,La Belle Saison,2015-08-19,2.9987,6.7,367,"[18, 10749]",fr,0,0,105,"France 3 Cinéma, Artémis Productions, CHAZ Productions"
+319979,tt3804350,King Lear,King Lear,2015-02-18,2.6651,8.3,3,[18],en,0,0,156,"Melbar Entertainment Group, Stratford Festival"
+352451,tt4882694,KL10 Pathu,KL10 പത്ത്,2015-07-18,2.8702,6.7,10,"[10749, 35]",ml,0,0,131,LJ Films
+366141,tt5242396,Cro Minion,Cro Minion,2015-11-04,2.7729,7.225,264,"[16, 10751]",en,0,0,5,Illumination
+344789,tt3892822,Café Derby,Café Derby,2015-09-16,2.6558,6.357,14,[18],nl,0,0,97,Menuet
+329967,tt3712088,Astragal,L'Astragale,2015-04-08,2.5739,5.5,41,"[10749, 18]",fr,0,0,97,Alfama Films
+453501,,Représailles,Représailles,2015-09-22,2.6693,7.2,3,[35],fr,0,0,0,
+396816,tt4511788,Gangbé!,Gangbé!,2015-04-01,2.6844,0.0,0,[99],fr,0,0,58,Intermezzo Films
+355406,tt4696010,Stair Dad,Merdiven Baba,2015-08-14,2.4688,5.4,8,"[10751, 35]",tr,0,0,0,MinT Production
+1278541,tt5671244,In Memoriam,In Memoriam,2015-10-21,2.6751,0.0,0,[],en,500,0,2,
+477744,,TRiplete PLástico,TRiplete PLástico,2015-01-01,2.3286,0.0,0,[],en,0,0,2,
+364111,tt4489416,The Anthem of the Heart,心が叫びたがってるんだ。,2015-09-19,2.6738,7.598,440,"[16, 18, 10402, 10749]",ja,0,8852989,119,"A-1 Pictures, Graphinica, Lawson Entertainment, Shogakukan, dentsu, Fuji Television Network, Aniplex"
+515142,tt5229092,Silent Sufferers,Silent Sufferers,2015-08-01,2.4106,0.0,0,[18],en,0,0,13,
+407527,tt5850452,Let Me Go,Déjame ir,2015-10-28,2.5323,2.0,1,[],es,0,0,11,
+296313,tt3877674,Men & Chicken,Mænd & høns,2015-02-05,2.8921,6.516,258,"[35, 18]",da,0,4765472,104,"M&M Productions, DCM Pictures, DR, Det Danske Filminstitut, Film Fyn, Film i Väst, DCM Productions, Nadcon Film, Studio Babelsberg"
+334354,tt3849938,Windstorm 2,Ostwind 2,2015-05-14,2.9489,7.3,226,"[10751, 12, 18, 10749]",de,0,0,103,"Constantin Film, SamFilm"
+283596,tt2552394,The Legend of Barney Thomson,The Legend of Barney Thomson,2015-07-24,2.8821,6.092,211,"[35, 18]",en,0,0,96,"Trinity Works Entertainment, Latitude Media, Sigma Films"
+234212,tt1841642,Demonic,Demonic,2015-02-12,2.9087,5.306,540,"[53, 27]",en,3000000,4668109,84,"Icon Entertainment International, Dimension Films, First Point Entertainment, IM Global"
+596657,tt5498882,Transparency,Stakleni čovjek,2015-01-01,2.35,0.0,0,[16],hr,0,0,6,"Kreativni sindikat, Zagreb Film"
+295592,tt3660770,Monkey Kingdom,Monkey Kingdom,2015-04-16,3.0026,7.045,155,[99],en,0,16661077,81,Disneynature
+360203,tt3593046,Lost in the Sun,Lost in the Sun,2015-11-06,2.8111,5.909,115,"[28, 80, 18, 53]",en,25000,25000,95,
+331588,tt1226766,The Great Gilly Hopkins,The Great Gilly Hopkins,2015-10-05,3.2678,6.594,250,"[35, 18, 10751]",en,5000000,97798,99,"Arcady Bay Entertainment, Inkling Entertainment"
+335832,tt4412240,Boonie Bears: A Mystical Winter,熊出没之雪岭熊风,2015-01-30,2.6124,7.7,15,"[16, 35, 10751]",zh,0,47581416,96,Huaqiang Fangte Animation
+336664,tt3784222,Paulina,La patota,2015-06-18,2.8566,6.4,58,"[18, 53]",es,0,0,103,"La Unión de los Ríos, Lita Stantic Producciones, Telefe"
+310121,tt3236120,I'll See You in My Dreams,I'll See You in My Dreams,2015-05-15,2.9752,6.285,193,"[18, 35]",en,1000000,7449681,92,"Jeff Rice Films, Two Flints, Northern Lights Films"
+349158,tt4450396,My Little Pony: Equestria Girls - Friendship Games,My Little Pony: Equestria Girls - Friendship Games,2015-10-24,2.6582,7.451,154,"[16, 10402, 10751]",en,0,222840,72,"Hasbro Studios, DHX Media"
+106845,tt1612319,Re-Kill,Re-Kill,2015-10-16,2.8112,5.972,176,"[27, 878]",en,9500000,0,87,"After Dark Films, Signature Pictures, Midsummer Films"
+311054,tt4125300,The Case of Hana & Alice,花とアリス殺人事件,2015-02-20,2.5895,7.302,174,"[16, 35, 9648]",ja,0,0,98,"Steve N'Steven, CoMix Wave Films, Production I.G"
+681688,,Rytířský lexikon,Rytířský lexikon,2015-01-01,2.3281,6.0,1,[18],cs,0,0,0,"FAMU, Česká televize"
+371081,tt4195920,Paranoid Girls,Paranoid Girls,2015-01-01,2.3655,4.0,1,[35],es,0,0,0,
+334299,tt3612984,Caprice,Caprice,2015-02-27,2.5699,5.4,106,"[35, 10749]",fr,0,0,100,"Moby Dick Films, ARTE France Cinéma"
+844454,tt5152178,Williamsport,Williamsport,2015-11-05,3.0273,0.0,0,"[35, 10751]",en,0,0,19,
+319373,tt4298958,Sweet Bean,あん,2015-05-30,2.7852,7.5,622,[18],ja,0,124518,113,"Comme des Cinémas, Nagoya Broadcasting Network, Twenty Twenty Vision Filmproduktion, Aeon Entertainment, Kumie, POPLAR Publishing, Hakuhodo, Elephant House, The Asahi Shimbun, ZDF/Arte, MAM, MAM FILM"
+694282,,The Pact,El Pacto,2015-07-01,2.3334,0.0,0,"[53, 9648]",en,0,0,10,"Escuela Nacional de Experimentación y Realización Cinematográfica, Colectivo Rutemberg"
+339359,tt4474766,Miles Away,Miles Away,2015-05-08,2.4723,0.0,0,[18],en,0,0,0,
+360072,tt5029258,Occidente,Occidente,2015-09-15,2.4568,6.333,9,[],pt,0,0,15,
+282070,tt3345474,Parasyte: Part 2,寄生獣 完結編,2015-04-25,2.912,6.991,216,"[878, 27, 28, 18]",ja,0,12828829,117,"KDDI, GYAO, dentsu, Abe Shuji, Kodansha, Nippan Group Holdings, Nippon Television Network Corporation, Robot Communications, Shirogumi, TOHO, VAP, Yahoo! Japan, Yomiuri Telecasting Corporation"
+397497,,Seis,Seis,2015-01-02,2.588,0.0,0,[18],es,0,0,0,"Atlantic University College, Filmes Umbra"
+880738,tt15548522,Laissez-faire,Laissez-faire,2015-01-30,2.5911,10.0,1,"[99, 36]",it,0,0,80,Vox Populi
+371242,,Heavenly Bodies,Heavenly Bodies,2015-12-05,2.5029,0.0,0,[],en,0,0,51,
+851278,tt7425322,Didochok,Дідочок,2015-10-14,2.2665,0.0,0,"[35, 18]",uk,26000,0,9,"FilmToaster production, Directory Films, mental dRive studio"
+1409882,tt8538900,La Trampa,La Trampa,2015-12-01,2.553,0.0,0,[18],es,0,0,11,
+929591,tt3327432,Rock Story,Rock Story,2015-08-01,2.3737,1.5,2,[10402],en,0,0,130,
+826018,,Me Leva,Me Leva,2015-05-04,2.3473,0.0,0,"[18, 10402]",en,0,0,10,Dueto Filmes
+340684,tt3899516,Those People,Those People,2015-05-16,2.6464,6.863,351,"[18, 10749]",en,0,0,89,"Wolfe Video, Little Big Horn Films"
+402880,,Hound,Hound,2015-12-16,2.5299,6.5,2,[16],en,0,0,5,
+366743,tt3344050,Absent,Absent,2015-11-10,2.5608,5.8,4,[99],ro,0,0,71,"Willona Prod, Iconoclastic Features, Western Transylvania Studios"
+504581,tt4546762,Broker,Broker,2015-06-13,2.3978,0.0,0,"[28, 80, 18, 53]",en,0,0,23,"Nederlandse Filmacademie, BNNVARA"
+1203247,tt7636002,Carpe Liam,Carpe Liam,2015-07-15,2.508,0.0,0,[18],en,0,0,9,
+954617,,The Public,El Público,2015-02-24,2.478,0.0,0,[10402],es,0,0,140,Teatro Real de Madrid
+895284,,Thanks Freedom,Thanks Freedom,2015-01-01,2.5361,0.0,0,[18],id,0,0,7,"Cinemora Pictures, Mawar Putih Pictures"
+1548780,tt5978540,The Burial,El Entierro,2015-09-04,2.6648,0.0,0,"[18, 9648, 27]",en,750,0,25,"Walt Nick's Pictures, A. J. Luna Producciones, A. J. luna, MAVV"
+814647,tt13937916,Xiyonat girdobi,Xiyonat girdobi,2015-02-03,2.5516,10.0,1,[],uz,0,0,0,
+360635,tt4226970,Hero,HERO,2015-07-18,3.0048,6.1,36,"[10749, 35, 18, 80]",ja,0,0,120,"Fuji Television Network, J-dream, TOHO, Hokkaido Cultural Broadcasting, Iwate Menkoi Television, Sendai Television, Akita Television, Sakuranbo Television Broadcasting Corporation, Fukushima Television Broadcasting, Niigata Sogo Television, Nagano Broadcasting System, Shizuoka Telecasting, Toyama Television, Ishikawa Television Broadcasting, Fukui Television Broadcasting, Tokai Television Broadcasting, Kansai Television, San-in Chuo Television Broadcasting, Okayama Broadcasting, Television Shin-Hiroshima System, Ehime Broadcasting, Kochi Sun Sun Broadcasting, Television Nishinippon Corporation, Saga Television Station, Television Nagasaki, Kumamoto Kenmin Televisions, Television Oita System, Miyazaki Telecasting, Kagoshima Television Station, Okinawa Television Broadcasting, Toho Eizo Bijutsu"
+359898,,From Dirt,From Dirt,2015-09-24,2.4172,0.0,0,[],en,0,0,12,
+1363060,,La Mula,La Mula,2015-10-03,2.3084,0.0,0,[],es,0,0,0,Escuela Veracruzana de Cine Luis Buñuel
+704691,tt5466936,Binary,Binario,2015-08-10,2.5806,0.0,0,[99],es,0,0,18,Escuela Veracruzana de Cine Luis Buñuel
+727034,tt4378774,Move On!,Move On!,2015-03-22,2.6618,0.0,0,"[99, 10402]",en,0,0,85,
+1666816,,Detective Marañón,Detective Marañón,2015-11-26,2.4437,0.0,0,"[53, 28]",es,0,0,0,
+366377,tt5375512,Credence,Credence,2015-11-02,2.4252,6.4,5,[18],en,0,0,29,"Creative Agency for Social Media, Shape History"
+1077338,,Tisoy,Tisoy,2015-08-14,2.5381,0.0,0,"[18, 10749]",tl,0,0,8,UP Film Institute
+526071,tt3839142,Tuk-Tuk,Tuk-Tuk,2015-04-26,2.5121,10.0,1,[99],ar,0,0,75,Romany Saad
+706299,tt8860792,Burn Burn Burn,Burn Burn Burn,2015-01-01,2.3806,0.0,0,[53],da,0,0,7,Lommefilm Production
+1670627,,Das Rheingold,Das Rheingold,2015-03-09,2.6679,0.0,0,"[18, 10402]",en,0,0,144,Arthaus Musik
+350549,tt4882692,Love 24x7,ലവ് 24X7,2015-07-18,2.3773,6.5,5,"[10749, 18]",ml,0,0,137,E4 Entertainments
+273899,tt3018070,Stonewall,Stonewall,2015-09-18,2.5748,6.0,150,"[18, 36]",en,13500000,187674,129,"Centropolis Entertainment, Lionsgate"
+1272035,,Los Hernández,Los Hernández,2015-01-01,2.5716,9.0,1,[18],es,0,0,0,BravoStudios
+387892,tt2097333,A.C.O.R.N.S.: Operation Crackdown,Get Squirrely,2015-03-01,2.5673,4.7,18,"[10751, 16, 35, 80]",en,8500000,0,85,"Awesometown Entertainment, Vanguard Animation, SC Films International"
+345950,tt4767884,Dracula Reborn,Dracula Reborn,2015-05-18,2.5672,3.0,16,[27],en,0,0,102,"Transylvania Productions, Shoreline Entertainment"
+346723,tt4026642,Home Care,Domácí péče,2015-07-16,2.567,5.438,16,"[18, 35]",cs,0,0,92,"Sokol Kollár, TVORBA films, Svoboda & Williams, Fog'n'Desire Films, Česká televize, RTVS"
+342169,tt3730510,Puerto Ricans in Paris,Puerto Ricans in Paris,2015-06-12,2.5667,5.7,40,[35],en,0,0,82,"PRIP Productions, Focus Features"
+543888,tt14437170,Family Offline,Семья Offline,2015-10-25,2.5644,0.0,0,[18],ru,0,0,20,SPUFT
+355392,,Ballone di Cannone,Ballone di Cannone,2015-09-25,2.564,0.0,0,[16],en,0,0,6,
+399883,tt4616120,New Life,Nueva vida,2015-08-10,2.5631,0.0,0,[],es,0,0,15,"Universidad del Cine, Socavón Cine"
+332706,tt3244446,Bleeding Heart,Bleeding Heart,2015-04-16,2.563,5.0,98,"[53, 18]",en,0,0,80,"Fido Features, Super Crispy Entertainment"
+347761,tt3833474,Never Let Go,Never Let Go,2015-08-28,2.5621,5.69,50,"[18, 28, 53]",en,0,0,93,"Kasbah-Film Tanger, Latitude Films, Mallorca Specials, Socially Organic"
+385379,tt3911554,Mad Tiger,Mad Tiger,2015-10-16,2.5613,6.7,3,"[99, 10402]",en,0,0,82,
+369769,tt5129818,Under the Sun,Im Strahl der Sonne,2015-10-30,2.5613,7.172,131,[99],de,0,0,110,"Hypermarket Film, Saxonia Entertainment, Česká televize, Vertov Studio, Vertov"
+359926,tt4329656,Aurora,Aurora,2015-04-11,2.5612,6.0,2,"[10751, 18]",es,0,0,21,Do More Productions
+554421,tt4353824,Unoccupied,Freiräume,2015-02-10,2.5591,0.0,0,[99],de,0,0,63,
+1525238,tt5001972,Revolución Piquetera,Revolución Piquetera,2015-08-15,2.5576,0.0,0,"[35, 28]",es,0,0,70,Margen Cine
+436903,tt6214170,Noite Escura de São Nunca,Noite Escura de São Nunca,2015-07-16,2.5572,0.0,0,[],pt,0,0,22,
+336222,tt3296658,Rams,Hrútar,2015-05-28,2.5556,6.977,311,[18],is,0,0,93,"Aeroplan Film, Det Danske Filminstitut, Icelandic Film Center, Netop Films, Profile Pictures"
+767292,,OT,OT,2015-10-30,2.5552,0.0,0,[27],tl,0,0,7,
+266353,tt3347518,In My Dreams,In My Dreams,2015-10-20,2.5549,6.4,234,"[10749, 18, 14, 10770]",en,0,0,94,"Hallmark Hall of Fame Productions, Sony Pictures Television"
+1678796,,村上友梨 みすど mis*dol エンドレスサマー,村上友梨 みすど mis*dol エンドレスサマー,2015-09-18,2.5543,0.0,0,[],ja,0,0,94,@misty
+572241,tt4938858,Taboo,تابو,2015-09-25,2.5533,3.0,1,[18],fa,0,0,108,
+363863,tt5028778,The Robot Chicken DC Comics Special III: Magical Friendship,The Robot Chicken DC Comics Special III: Magical Friendship,2015-10-18,2.5527,7.4,29,"[16, 35, 878, 28]",en,0,0,23,"Warner Bros. Animation, DC Entertainment, Stoopid Buddy Stoodios, Sony Pictures Television, Stoopid Monkey, Williams Street"
+393821,tt4967920,Dab6e: The Return,Dab6e,2015-09-11,2.5507,6.244,82,"[27, 53, 14]",tr,700000,3853240,153,"TAFF Pictures, J-Plan, Af Media"
+1341419,tt5126026,Conciliábulo,Conciliábulo,2015-10-01,2.5503,0.0,0,[27],es,0,0,0,
+458711,tt5594358,The Provider,The Provider,2015-03-06,2.5447,5.0,3,[99],en,0,0,23,
+1432398,tt4762166,Case Brief,Case Brief,2015-05-16,2.5433,0.0,0,[53],cs,0,0,8,Slunk Films
+370391,tt5112314,A Simple Goodbye,告别,2015-11-24,2.5418,6.0,2,"[18, 10751]",zh,0,0,100,CCTV-6 China Movie Channel 电影频道节目中心 (CMC)
+766547,tt5822174,Folsom Street,Folsom Street,2015-08-15,2.5386,0.0,0,[35],en,0,0,6,Dirtyglitter Productions
+339027,tt4666228,Propeller,Propeller,2015-05-05,2.538,7.3,3,[99],en,0,0,63,Vans (US)
+352173,tt4430212,Drishyam,दृश्यम्,2015-07-30,2.5368,7.537,511,"[9648, 53, 18, 80]",hi,4600000,18000000,163,"Panorama Studios, Viacom18 Studios"
+268693,tt2624396,Echo of the Mountain,Eco de la montaña,2015-06-11,2.5356,7.2,10,[99],es,0,0,94,"Cuadro Negro, Ithaca, Piano"
+327915,tt4901338,Sakalakala Vallavan,Sakalakala Vallavan,2015-07-31,2.5344,4.6,12,"[10749, 35, 18]",ta,0,0,145,Lakshmi Movie Makers
+683784,tt4551358,Body,O Corpo,2015-02-02,2.5327,2.0,2,[],pt,0,0,16,Sofá Verde Filmes
+581416,tt4504604,Climate Change: A Horizon Guide,Climate Change: A Horizon Guide,2015-03-04,2.5315,0.0,0,[99],en,0,0,60,
+376177,tt5104286,Natural Disorder,Naturens Uorden,2015-11-18,2.5303,6.0,4,[99],da,0,0,98,
+349498,tt4195368,Flying Colors,ビリギャル,2015-05-01,2.5301,7.541,171,"[35, 18]",ja,0,23600000,117,TOHO
+326827,tt2484068,Pitchipoï,Pitchipoï,2015-02-04,2.5295,5.0,1,"[35, 18]",en,0,0,100,
+361068,tt4881432,Story of a Feather,História de Uma Pena,2015-08-06,2.5282,0.0,0,[18],pt,0,0,31,Praia à Noite
+318954,tt2433040,Beyond the Mask,Beyond the Mask,2015-04-06,2.5277,5.514,105,"[28, 12, 18]",en,0,1236094,103,Burns Family Studios
+339355,tt2547172,Larry Gaye: Renegade Male Flight Attendant,Larry Gaye: Renegade Male Flight Attendant,2015-06-05,3.3084,4.639,54,[35],en,0,0,99,Ascot Elite Home Entertainment
+306745,tt1658801,Freeheld,Freeheld,2015-10-02,2.8891,7.2,681,"[10749, 18]",en,7000000,573335,103,"Double Feature Films, High Frequency Entertainment, Endgame Entertainment, Summit Entertainment"
+366756,,District Zero,District Zero,2015-11-05,2.5981,0.0,0,[99],en,0,0,65,Oxfam
+399902,tt25810174,Taboo: Forbidden Love,타부: 금지된 사랑,2015-09-03,2.6997,7.0,8,"[18, 10749]",ko,0,0,0,
+692855,tt5142938,Queen Nanny,Queen Nanny,2015-10-01,2.4481,4.0,1,[99],en,0,0,59,
+322792,tt3868430,Vybíjená,Vybíjená,2015-03-12,2.4322,4.714,7,"[18, 35]",cs,0,0,94,In Film Praha
+359678,tt3811428,Too Close to the Sun,Au plus près du soleil,2015-09-09,2.9676,5.75,18,[18],fr,0,0,103,Epithète Films
+747174,,Beki Love,Beki Love,2015-02-20,2.6199,5.0,1,[18],tl,0,0,0,GAV Films
+646186,tt5047158,Dime,Dix sous,2015-08-29,2.194,0.0,0,[],fr,0,0,3,
+325078,tt4200442,A Bone to Pick: An Aurora Teagarden Mystery,A Bone to Pick: An Aurora Teagarden Mystery,2015-04-04,2.235,6.9,113,"[9648, 80, 18, 10770]",en,0,0,83,"Muse Entertainment, Lighthouse Pictures, iCandy Production, Head First Productions"
+1569032,tt4500516,Mars Closer,Mars Closer,2015-04-20,2.2172,0.0,0,[99],de,0,0,17,"Nordpolaris, Hochschule für Fernsehen und Film München"
+357421,tt4356884,Isolated,Isolated,2015-01-12,2.6069,6.0,6,"[16, 27, 878]",en,0,0,6,"IAM Entertainment, Peak Pictures"
+329024,tt4221762,TransFatty Lives,TransFatty Lives,2015-04-05,2.1641,6.7,9,[99],en,0,0,83,
+331190,tt3268668,Captive,Captive,2015-09-17,2.6476,5.636,295,"[80, 18, 53]",en,2000000,2801508,97,"Itaca Films, BN Films, 1019 Entertainment, Brightside Entertainment, Yoruba Saxon"
+402435,tt5335492,cinéma concret,cinéma concret,2015-09-22,2.1828,6.5,1,[],en,0,0,24,
+1079021,tt8693338,Hotel Nocturne,Hotel Nocturne,2015-01-01,2.2645,0.0,0,"[35, 18]",en,10000,0,15,"BME Films, Old Quarter Films"
+1749122,,Das Gesäuse,Das Gesäuse,2015-01-01,2.5966,0.0,0,[99],en,0,0,50,"ED.GE Pictures, Red Bull Media House"
+1578275,tt5511418,The Neighbours,Les voisins,2015-07-02,2.5036,0.0,0,"[53, 35]",fr,0,0,39,Collectif COMET
+1086806,,Moorcheha,Moorcheha,2015-02-18,2.2772,0.0,0,"[18, 80, 28]",en,0,0,0,
+408756,tt5039776,The Diver,El buzo,2015-10-01,2.3515,7.2,5,[99],es,0,0,16,"UNAM, Centro Universitario de Estudios Cinematográficos (CUEC)"
+1535828,,Mission: Sahara,Misión: Sáhara,2015-01-01,2.512,0.0,0,[99],es,0,0,53,La Esgueva Films
+428059,tt5204130,Furry Fury,Furry Fury,2015-11-11,2.5118,2.0,1,"[878, 28, 35, 27]",en,0,0,6,LooKitt Productions
+249688,tt3416744,The End of the Tour,The End of the Tour,2015-07-31,2.5115,7.005,627,[18],en,0,3002884,106,"Anonymous Content, Kilburn Media, Modern Man Films"
+1606259,,Epic Climber,Epic Climber,2015-01-01,2.5113,0.0,0,[99],en,0,0,46,EpicTV
+370558,tt4627100,Next,Next,2015-11-30,2.5104,0.0,0,[99],es,0,0,0,La Panda
+361050,tt2788512,Death Valley,Death Valley,2015-10-20,2.5079,3.143,7,"[9648, 80, 18]",en,0,0,88,
+350505,tt2445178,Molly Moon and the Incredible Book of Hypnotism,Molly Moon and the Incredible Book of Hypnotism,2015-04-11,2.5062,5.287,94,"[14, 10751]",en,0,0,98,"Lipsync Productions, Amber Entertainment"
+342588,tt4235644,The Empire of Corpses,屍者の帝国,2015-10-02,2.5055,6.173,133,"[16, 27, 878, 53]",ja,0,0,120,"WIT STUDIO, Fuji Television Network, Aniplex, TOHO, Kansai Television, dentsu, Sony Music Entertainment (Japan), Kyoraku Industrial Holdings"
+358982,tt2488220,Eden Lodge,Eden Lodge,2015-08-24,2.5045,3.682,22,"[53, 27]",en,0,0,80,Lost Boy Pictures
+333674,tt4009278,Intruders,Intruders,2015-06-12,2.5028,5.893,525,"[18, 53, 27]",en,0,0,90,"Room 101, Vicarious Entertainment, Campbell Grobman Films, Jeff Rice Films, Black Fish Films"
+345323,tt2049636,Unity,Unity,2015-08-12,2.5026,7.5,36,[99],en,0,0,99,Nation Earth
+337083,tt2974624,Hope Bridge,Hope Bridge,2015-05-08,2.5018,4.875,8,[18],en,0,0,90,Rebel Pilgrim Productions
+309887,tt3525346,Bad Asses on the Bayou,Bad Asses on the Bayou,2015-03-06,2.5016,5.928,152,"[35, 28, 18]",en,5300000,0,85,"Sense and Sensibility Ventures, Silver Nitrate"
+357049,tt5059950,Bird Hearts,Fuglehjerter,2015-06-09,2.4987,3.0,2,[18],no,4000,0,25,Westerdals Oslo ACT
+367961,tt4075322,Savva. Heart of the Warrior,Савва. Сердце воина,2015-11-12,2.4963,5.455,55,"[14, 12, 16, 10751]",ru,30000000,0,85,"Art Pictures Studio, Glukoza Production, Sparky Animation Studio, Cinema Foundation of Russia"
+325257,tt4411456,Mina Walking,Mina Walking,2015-02-12,2.4953,10.0,1,[18],ps,0,0,125,Baraki Film
+746860,,Salgán & Salgán,Salgán & Salgán,2015-11-12,2.4949,0.0,0,[99],es,0,0,86,"Zona Audiovisual, INCAA"
+385174,tt5061570,Hostile Border,Hostile Border,2015-04-16,2.4942,5.733,15,[18],en,0,0,88,
+312797,tt2194826,The Barber,The Barber,2015-03-27,2.4934,5.636,99,[53],en,0,0,95,Chapman Filmed Entertainment
+340213,tt2630992,Darkest Day,Darkest Day,2015-05-15,2.4928,3.5,33,"[28, 12, 27]",en,0,0,90,Brighthelm Films
+320003,tt2711898,Diary of a Chambermaid,Journal d'une femme de chambre,2015-04-01,2.4925,5.203,172,[18],fr,0,0,96,"Les Films du Lendemain, JPG Films, Les Films du Fleuve"
+404871,tt5230412,Schwester Weiß,Schwester Weiß,2015-10-23,2.4921,4.8,5,[18],de,0,0,0,ARD
+473216,tt4142340,The Silence,The Silence,2015-01-01,2.4885,7.7,3,[99],en,5830,0,14,"Cinematique Creative, Voltaire Communications"
+362327,,Small World,Small World,2015-09-20,2.4877,0.0,0,"[12, 99]",en,0,0,53,Level 1 Productions
+1091547,tt4444382,Puerto Paticuá,Puerto Paticuá,2015-02-05,2.4841,0.0,0,[99],es,0,0,67,INCAA
+352025,tt1918911,Un + une,Un + une,2015-12-09,2.4838,5.796,199,"[35, 10749, 18]",fr,0,0,115,"Les Films 13, JD Prod, France 2 Cinéma, Canal+, Davis Films, Metropolitan Filmexport, Mister Smith Entertainment, Apostrophe 99, Andron Film, France Télévisions"
+333167,tt3544326,Empire of Lust,순수의 시대,2015-03-05,2.4835,6.8,55,"[10749, 18, 36]",ko,0,3191168,113,"Fineworks, CJ Entertainment"
+691690,tt7322134,End of Puberty,Kamaszkor vége,2015-01-01,2.4814,2.0,2,[],hu,0,0,13,
+946225,,"Favio, Aesthetics of Tenderness","Favio, la estética de la ternura",2015-09-10,2.4754,0.0,0,[99],es,0,0,95,
+705055,tt5037598,Fader vor,Fader vor,2015-09-14,2.4753,0.0,0,[],da,0,0,0,
+251387,tt3323638,The Night Crew,The Night Crew,2015-03-17,2.4731,5.032,77,"[53, 28, 9648]",en,3000000,0,89,Premiere Entertainment Group
+340746,tt4619940,The Chronicles of Evil,악의 연대기,2015-05-14,2.4729,7.211,76,"[53, 80]",ko,0,0,102,"CJ Entertainment, BA Entertainment"
+368194,tt4404238,Boys,Pojkarna,2015-01-25,2.4715,0.0,0,[18],sv,0,0,19,
+283698,tt3344922,Hungry Hearts,Hungry Hearts,2015-01-15,2.4703,6.489,225,[18],en,0,534549,109,"Wildside, RAI Cinema, Lupin Film, Atlantic Pictures"
+966975,tt4767246,The Guest,Гость,2015-05-25,2.4689,1.0,2,"[18, 9648, 12]",ru,0,0,105,Studio SLON
+332169,tt4331400,Persona3 THE MOVIE #3 Falling Down,PERSONA3 THE MOVIE —#3 Falling Down—,2015-04-04,2.4676,7.2,45,"[16, 14, 12]",ja,0,0,87,"Atlus, Aniplex, AIC A.S.T.A., A-1 Pictures"
+344120,tt4379180,Rabid Dogs,Enragés,2015-09-30,2.4658,5.513,113,"[28, 18, 53, 9648]",fr,0,0,100,"Transfilm International, J.S. Productions, Black Dynamite Films, Les Prodcutions Rabid Dogs, Cinéfrance 1888, Récifilms, Ciné+, Canal+, Wild Bunch, CNC, Téléfilm Canada, JD Prod, Hedgehog, Transfilm"
+451559,tt5462536,The Wheel,El Agla,2015-01-12,2.4649,0.0,0,[18],ar,0,0,14,
+900052,tt5118126,Cai Lan Gong,菜籃公,2015-10-22,2.4636,0.0,0,[27],id,0,0,0,Rexinema
+504364,tt6409486,Action Jasmine,Action Jasmine,2015-05-15,2.4628,0.0,0,[28],bn,0,0,137,
+501978,,Psychic Migrations,Psychic Migrations,2015-11-03,2.4628,0.0,0,[],en,0,0,58,
+1102535,,The Drift,La Sequía,2015-01-06,2.4624,0.0,0,[18],es,1500,3000,14,Sibú Films
+314389,tt3848892,Baby,Baby,2015-01-23,2.4555,6.84,200,"[28, 53]",hi,0,0,160,"T-Series, Cape of Good Films, Crouching Tiger Motion Pictures, Friday Filmworks"
+1394783,tt26766214,National Passion,Paixão Nacional,2015-05-24,2.4543,0.0,0,[18],pt,0,0,17,Gesto de Cinema
+362057,tt1663655,Martyrs,Martyrs,2015-10-09,2.4538,5.098,336,"[27, 9648]",en,0,1548909,86,"Temple Hill Entertainment, Blumhouse Productions, The Safran Company"
+781056,,Drama,Drama,2015-09-28,2.4537,9.5,1,[35],es,100,0,7,Rompecabezas producciones
+370289,,Waste Mandala,Waste Mandala,2015-08-20,2.2037,0.0,0,[99],en,0,0,0,"Docabout, Zenit Arti Audiovisive"
+308447,tt2948202,The Flintstones and WWE: Stone Age SmackDown!,The Flintstones and WWE: Stone Age SmackDown!,2015-03-17,2.4523,6.9,108,"[16, 35, 10751, 12, 28]",en,0,0,52,"Warner Bros. Animation, WWE Studios, Hanna-Barbera Cartoons"
+359869,tt3611052,Ghost Squad,Ghost Squad,2015-08-01,2.4507,5.5,14,"[10751, 12, 14]",en,0,0,87,Brand Inc. Entertainment
+692712,tt5761968,Tres Escapularios,Tres Escapularios,2015-03-13,2.4505,0.0,0,[18],es,200000,5152,0,Cinempresa
+309924,tt3717016,After the Ball,After the Ball,2015-02-27,2.45,6.3,269,[35],en,0,234417,101,"Don Carmody Productions, Myriad Pictures, Pacific Northwest Pictures, TVA Films, Martinelli Films, Jane Silverstone Segal Productions"
+508735,tt6984198,One Life of Two Women,Lardima,2015-12-30,2.4486,6.0,1,[],mn,0,0,95,Mongol Films Distribution
+348811,tt3779300,War Pigs,War Pigs,2015-08-03,2.4465,4.795,127,"[10752, 28]",en,0,0,92,"Schuetzle Company Productions, VMI Worldwide, Verdi Productions, The Fyzz"
+358505,tt4937156,Our Last Tango,Un tango más,2015-12-10,2.4461,6.033,30,[99],es,0,0,85,Lailaps Pictures
+319069,tt3457376,Censored Voices,Censored Voices,2015-01-24,2.4455,5.9,18,"[36, 99]",en,0,0,84,"kNow Productions, Impact Partners, Medalia Productions"
+291272,tt3520418,We Are Still Here,We Are Still Here,2015-06-05,2.4407,5.607,531,"[27, 9648]",en,0,0,83,"Dark Sky Films, Snowfort Pictures"
+1239956,,Nina,Nina,2015-01-01,2.4355,0.0,0,[16],fr,0,0,8,Atelier Graphoui
+337085,tt1929276,Estranged,Estranged,2015-08-28,2.4343,5.314,70,"[27, 53]",en,0,0,92,"Vicarious Entertainment, Face Films, Room 101"
+351192,tt2296747,Come What May,"En mai, fais ce qu'il te plaît",2015-11-04,2.4321,6.3,69,"[10752, 18]",fr,0,1309818,114,"Une Hirondelle Productions, Artémis Productions, France 2 Cinéma, Pathé, Nord-Ouest Films, Clap Trap"
+922846,,Hecate,Hecate,2015-12-17,2.4307,3.0,0,[16],en,0,0,1,Gobelins
+322469,tt4461038,Mülheim Texas – Helge Schneider hier und dort,Mülheim Texas – Helge Schneider hier und dort,2015-04-23,2.4307,8.0,4,[99],de,0,0,88,"A.M.A. Film, ZDF"
+343173,tt3923662,The Rezort,The Rezort,2015-06-15,2.4306,5.477,409,[27],en,0,0,87,"Gloucester Place Films, uMedia, Bulletproof Cupid, LWH Entertainment, The Kraken Films, Black Camel Pictures, Creative Scotland"
+321621,tt4076980,The Throwaways,The Throwaways,2015-01-30,2.4303,5.327,75,"[28, 53, 14]",en,0,0,90,"UFO International Productions, The Combine"
+730164,tt8368068,Show Globo 50 Anos,Show Globo 50 Anos,2015-04-25,2.4287,7.0,2,"[10402, 10770]",pt,0,0,83,"Estúdios Globo, Som Livre, Jornalismo Globo"
+330112,tt3774466,Ashby,Ashby,2015-04-19,2.4279,6.202,471,"[18, 10749, 35]",en,0,4631,102,"Metrol Technology, Head Gear Films, Langley Park Productions, Kreo Films"
+360603,tt5133572,Crown for Christmas,Crown for Christmas,2015-11-27,2.4255,6.947,206,"[10749, 10770]",en,0,0,84,"Brad Krevoy Television, Motion Picture Corporation of America"
+373877,tt6597356,One Piece Episode of Sabo: The Three Brothers' Bond - The Miraculous Reunion and the Inherited Will,ワンピース エピソード オブ サボ～3兄弟の絆 奇跡の再会と受け継がれる意志～,2015-08-22,2.4224,7.0,45,"[28, 16]",ja,0,0,107,Toei Animation
+1059033,tt6238108,The Cleaner,The Cleaner,2015-08-26,2.4218,7.0,1,[35],en,1050,0,7,
+706263,tt8861148,No Soldier,No Soldier,2015-01-01,2.4215,0.0,0,[10752],da,0,0,10,
+783184,tt4937814,Haldernablou - Triptyque,Haldernablou - Triptyque,2015-06-14,2.4207,0.0,0,[14],fr,0,0,31,Les Produits Frais
+309245,tt2872462,Mistress America,Mistress America,2015-08-14,2.4199,6.469,607,[35],en,0,2500431,84,"RT Features, Mobius Literary"
+421987,tt3980310,Alterverse (Occupants),Alterverse (Occupants),2015-12-14,2.4191,5.731,26,"[27, 878, 53]",en,0,0,81,"Starrunner, Running Tiger Films"
+496920,tt5222894,My Brother,Mi hermano,2015-11-01,2.4181,4.8,5,"[18, 10751]",es,0,0,23,"Parandroid Films, InOut Filmmakers"
+349045,tt4840666,Looney Tunes: Rabbits Run,Looney Tunes: Rabbits Run,2015-02-09,2.4181,5.7,54,"[35, 16]",en,0,0,73,Warner Bros. Animation
+333653,tt4058368,If There Be Thorns,If There Be Thorns,2015-04-05,2.4167,5.96,125,"[10770, 53, 18]",en,0,0,100,"Jane Startz Productions, EveryWhere Studios, Fries Film Company, A+E Global Media, Lifetime"
+342765,tt4329800,Carte Blanche,Carte Blanche,2015-01-23,2.4164,6.8,36,[18],pl,0,0,106,"Aurum Film, Orange Polska, Lightcraft"
+1643870,tt8197360,Retribution,Retribution,2015-05-12,2.4151,0.0,0,"[80, 18]",en,400,0,17,
+1070574,,Midnight Mass,Polnočná omša,2015-01-01,2.4146,0.0,0,[18],sk,0,0,0,RTVS
+375742,tt5278832,The Lure,Córki dancingu,2015-12-25,2.4133,6.152,303,"[27, 10402, 14]",pl,1300000,102986,93,"Telewizja Polska, Platige Image, Wytwórnia Filmów Dokumentalnych i Fabularnych"
+467082,,Duelo,Duelo,2015-09-05,2.4132,0.0,0,[],pt,0,0,0,

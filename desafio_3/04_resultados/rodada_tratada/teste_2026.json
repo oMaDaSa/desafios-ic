@@ -1,0 +1,29 @@
+{
+  "n": 395,
+  "n_in_date_window_before_vote_filter": 597,
+  "date_min": "2026-01-01",
+  "date_max": "2026-06-30",
+  "scores": {
+    "original": {
+      "mae": 0.7255551815032959,
+      "rmse": 0.9057328701019287
+    },
+    "tratada": {
+      "mae": 0.7265383005142212,
+      "rmse": 0.9064309000968933
+    },
+    "mediana": {
+      "mae": 0.8577646613121033,
+      "rmse": 1.061354637145996
+    }
+  },
+  "mae_improvement_same_films": -0.000983119010925293,
+  "relative_reduction_pct": -0.13549886155982568,
+  "zero_shared_ids_with_all_prior_splits": true,
+  "no_retuning_after_test": true,
+  "seed": 17,
+  "plan_sha256": "2676860754e2b7bdc74fee9edb8ce43bce06aee342e81ec830f68a8304b6f634",
+  "frozen_recipe_sha256": "c195e4067f2d3856533d1aa9b2549e9944ce31d9ce701ab9a37b6cc6869900e1",
+  "missing_runtime": 10,
+  "notes": "Um novo teste temporal em 2026, não nova coleta. Mesmo snapshot retrospectivo e amostra por popularidade."
+}

@@ -1,0 +1,383 @@
+id,imdb_id,title,original_title,release_date,popularity,vote_average,vote_count,genre_ids,original_language,budget,revenue,runtime,production_companies
+260488,tt0121288,The Dangers in a Fisherman’s Life,Fiskerlivets farer,1907-01-01,1.7143,7.0,0,[18],no,0,0,4,
+288060,tt0000618,Salaviinanpolttajat,Salaviinanpolttajat,1907-05-29,1.5618,2.0,1,[35],fi,0,0,20,Atelier Apollo
+196491,tt0173368,The Tulips,Les Tulipes,1907-11-03,1.4175,5.7,7,[14],fr,0,0,4,Pathé Frères
+779574,tt0139943,Comedy Cartoons,Comedy Cartoons,1907-04-12,1.4168,8.333,3,[16],en,0,0,4,Urban Trading Company
+196501,tt0245741,The Yawner,Le Bailleur,1907-01-22,1.4115,5.2,6,[35],xx,0,0,4,Pathé Frères
+114136,tt0000575,"20,000 Leagues Under the Sea",Deux Cents Mille Lieues sous les mers,1907-02-17,1.4001,5.117,30,"[12, 14]",fr,0,0,10,Star Film
+342713,tt3554462,Terrorist's Remorse,La Terroriste,1907-02-22,1.3975,5.9,5,[18],fr,0,0,12,Société des Etablissements Gaumont (FR)
+196509,tt0233471,College Chums,College Chums,1907-12-07,1.381,6.0,4,[35],en,0,0,11,Edison Studios
+281934,tt0000617,The Robber's Sweetheart,Røverens Brud,1907-03-12,1.3026,3.8,2,[18],da,0,0,12,Nordisk Film Denmark
+1037276,tt1909297,Een Jongmensch heeft zich opgehangen aan een boom in 't Muiderwoud,Een Jongmensch heeft zich opgehangen aan een boom in 't Muiderwoud,1907-01-14,1.2954,0.0,0,[18],nl,0,0,0,Alberts Frères
+139246,tt0000553,The Haunted Hotel,The Haunted Hotel,1907-02-23,1.2949,5.657,35,"[35, 16, 27]",en,0,0,7,Vitagraph Company of America
+196546,tt0234086,Laughing Gas,Laughing Gas,1907-12-14,1.2927,5.375,8,[35],en,0,0,8,Edison Studios
+150396,tt0000614,The Red Spectre,Le spectre rouge,1907-04-21,1.2837,6.1,59,"[14, 27]",fr,0,0,8,Pathé Frères
+356269,tt0212098,Diabolo Nightmare,Diabolo Nightmare,1907-10-24,1.2696,6.333,3,"[35, 14]",en,0,0,6,Charles Urban Trading Company
+127103,tt0234486,The Policemen's Little Run,La Course des sergents de ville,1907-01-18,1.2532,6.0,24,"[80, 35]",fr,0,0,6,Pathé Frères
+120037,tt0764909,Four-Year-Old Heroine,Une héroïne de quatre ans,1907-08-05,1.2522,5.875,16,[35],fr,0,0,7,Société des Etablissements L. Gaumont
+1759665,tt2044845,Prize Ski Jumping Contest,Prize Ski Jumping Contest,1907-01-01,1.2511,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+139245,tt0140331,Lightning Sketches,Lightning Sketches,1907-07-27,1.2413,4.688,8,"[35, 16]",en,0,0,2,Vitagraph Company of America
+138730,tt0449308,The Bewitched House,La Maison ensorcelée,1907-12-21,1.2402,6.619,84,"[35, 14, 16, 27]",xx,0,0,6,Pathé Frères
+1759693,tt2044041,The Matterhorn from the Viège-Zermatt Railway,The Matterhorn from the Viège-Zermatt Railway,1907-01-01,1.1964,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+931563,tt3658894,Boris Godunov,Борис Годунов,1907-08-01,0.9628,0.0,0,"[18, 36]",ru,0,0,0,A. Drankov's Atelier
+120005,tt1525789,"Alice Guy Films a 'Phonoscène' in the Studio at Buttes-Chaumont, Paris",Alice Guy tourne une phonoscène sur le théâtre de pose des Buttes-Chaumont,1907-01-09,1.1037,6.2,10,[99],fr,0,0,2,Gaumont
+196491,tt0173368,The Tulips,Les Tulipes,1907-11-03,1.4175,5.7,7,[14],fr,0,0,4,Pathé Frères
+205241,tt2594998,Fantaisies endiablées,Fantaisies endiablées,1907-07-04,1.1226,5.75,6,[14],fr,0,0,3,Pathé Frères
+1037276,tt1909297,Een Jongmensch heeft zich opgehangen aan een boom in 't Muiderwoud,Een Jongmensch heeft zich opgehangen aan een boom in 't Muiderwoud,1907-01-14,1.2954,0.0,0,[18],nl,0,0,0,Alberts Frères
+342713,tt3554462,Terrorist's Remorse,La Terroriste,1907-02-22,1.3975,5.9,5,[18],fr,0,0,12,Société des Etablissements Gaumont (FR)
+743501,tt0434242,Our Band's Going to the Competition,Not' fanfare concourt,1907-07-25,1.0518,5.5,2,[35],fr,0,0,5,Pathé Frères
+408669,tt0480212,Le Tic,Le Tic,1907-05-02,1.0956,7.5,2,[35],fr,0,0,8,Société des Etablissements Gaumont (FR)
+114145,tt0224304,Tunneling the English Channel,Le Tunnel sous la manche ou Le cauchemar franco-anglais,1907-04-22,1.0521,6.467,30,[12],fr,0,0,15,Star Film
+196504,tt0234609,Rivals,Rivals,1907-09-14,1.108,5.8,4,[35],en,0,0,13,Edison Manufacturing Company
+1759890,tt2085965,The Tyrol: Railway Trip in the Tyrol,The Tyrol: Railway Trip in the Tyrol,1907-05-08,1.0981,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+775895,tt0429590,Jim's Apprenticeship,Les Apprentissages de Boireau,1907-05-24,1.0884,6.0,2,[35],fr,0,0,11,Pathé Frères
+127103,tt0234486,The Policemen's Little Run,La Course des sergents de ville,1907-01-18,1.2532,6.0,24,"[80, 35]",fr,0,0,6,Pathé Frères
+196498,tt1988167,La Marseillaise,La Marseillaise,1907-05-23,1.016,5.429,7,"[10402, 99]",fr,0,0,3,
+196508,tt0449325,Easter Eggs,Les Œufs de Pâques,1907-07-25,1.0346,5.6,9,[14],fr,0,0,3,Pathé Frères
+196544,tt0434281,The Talisman,Le Pied de mouton,1907-11-29,1.098,6.545,11,[14],fr,0,0,15,Pathé Frères
+139245,tt0140331,Lightning Sketches,Lightning Sketches,1907-07-27,1.2413,4.688,8,"[35, 16]",en,0,0,2,Vitagraph Company of America
+332985,tt1821513,The Clock-Maker's Secret,Le Secret de l'horloger,1907-10-27,0.9868,5.1,7,"[27, 18, 14]",fr,0,0,11,Pathé Frères
+205270,tt0164493,Cinderella or the Glass Slipper,Cendrillon ou la Pantoufle merveilleuse,1907-01-03,0.9747,6.167,6,"[18, 14]",fr,0,0,15,Pathé Frères
+730444,tt2079489,Haunted Kitchen,Cuisine hantée,1907-02-18,1.0508,4.0,1,[35],fr,0,0,4,Pathé Frères
+730444,tt2079489,Haunted Kitchen,Cuisine hantée,1907-02-18,1.0508,4.0,1,[35],fr,0,0,4,Pathé Frères
+415791,tt0000598,"Hamlet, Prince of Denmark",Hamlet,1907-07-24,1.0422,1.8,2,[18],fr,0,0,10,Star Film
+196508,tt0449325,Easter Eggs,Les Œufs de Pâques,1907-07-25,1.0346,5.6,9,[14],fr,0,0,3,Pathé Frères
+206738,tt0000613,The Abduction of an Actress,O Rapto de uma Actriz,1907-09-02,1.0329,2.5,1,[18],pt,0,0,16,Teatro Principe Real
+49278,tt0215737,The Eclipse: Courtship of the Sun and Moon,L'Éclipse du soleil en pleine lune,1907-06-06,1.0238,6.0,56,"[35, 14, 10749]",fr,0,0,9,Star Film
+196541,tt0477330,The Little Girl Who Did Not Believe in Santa Claus,The Little Girl Who Did Not Believe in Santa Claus,1907-12-21,1.0229,6.9,9,"[10751, 14, 18]",en,0,0,14,Edison Manufacturing Company
+196498,tt1988167,La Marseillaise,La Marseillaise,1907-05-23,1.016,5.429,7,"[10402, 99]",fr,0,0,3,
+1759889,tt2102456,The Tyrol: Austrian Alps,The Tyrol: Austrian Alps,1907-04-23,1.0123,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+757986,tt0200562,"Daniel Boone; or, Pioneer Days in America","Daniel Boone; or, Pioneer Days in America",1907-04-06,1.0117,9.0,1,"[18, 12]",en,0,0,15,Edison Manufacturing Company
+196530,,La Terroriste,La Terroriste,1907-05-23,1.0029,0.0,0,[],fr,0,0,0,
+1759575,tt2096452,Firing Burmese Temple,Firing Burmese Temple,1907-01-01,0.9955,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1759678,tt2073062,Railway Panorama from Se En to Man Pwe,Railway Panorama from Se En to Man Pwe,1907-01-01,0.995,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1759672,tt2115381,Railway Panorama: Damascus to Beirut,Railway Panorama: Damascus to Beirut,1907-01-01,0.9912,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1759702,tt2044890,The Tyrol: Tyrolese Schuplatten Dance,The Tyrol: Tyrolese Schuplatten Dance,1907-01-01,0.9876,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+332985,tt1821513,The Clock-Maker's Secret,Le Secret de l'horloger,1907-10-27,0.9868,5.1,7,"[27, 18, 14]",fr,0,0,11,Pathé Frères
+127102,tt0171720,The Golden Beetle,Le Scarabée d'or,1907-02-06,0.9843,6.0,32,[14],fr,0,0,3,Pathé Frères
+205270,tt0164493,Cinderella or the Glass Slipper,Cendrillon ou la Pantoufle merveilleuse,1907-01-03,0.9747,6.167,6,"[18, 14]",fr,0,0,15,Pathé Frères
+1546557,,Oscar II's Funeral,Oscar II:s begravning,1907-01-01,0.9732,0.0,0,[99],xx,0,0,15,Pathé
+1759679,tt2073639,Railway Panorama: Jaffa to Jerusalem,Railway Panorama: Jaffa to Jerusalem,1907-01-01,0.9652,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+1653091,tt0221411,A Drama in Seaville,Un drame à Séville,1907-08-30,0.9649,10.0,1,[35],fr,0,0,0,Pathé Frères
+120041,tt0317427,On the Barricade,Sur la barricade,1907-08-23,0.9632,5.3,16,"[18, 36]",xx,0,0,6,Société des Etablissements Gaumont (FR)
+931563,tt3658894,Boris Godunov,Борис Годунов,1907-08-01,0.9628,0.0,0,"[18, 36]",ru,0,0,0,A. Drankov's Atelier
+120035,tt0759500,The Fur Hat,Le Bonnet à poil,1907-05-26,0.9625,4.8,10,[35],fr,0,0,6,Société des Etablissements Gaumont (FR)
+148511,tt0140772,The 'Teddy' Bears,The 'Teddy' Bears,1907-03-02,0.9607,5.6,33,"[35, 14]",en,0,0,14,Edison Manufacturing Company
+1759706,tt2063835,Through a Burmese Jungle,Through a Burmese Jungle,1907-01-01,0.9517,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+232709,tt0000495,The Pearl Fisherman,Le Pêcheur de perles,1907-10-20,0.9498,5.7,9,[14],fr,0,0,12,Pathé Frères
+120029,tt0759516,The Race for the Sausage,Course à la saucisse,1907-02-07,0.9444,5.891,23,[35],fr,0,0,4,Société des Etablissements Gaumont (FR)
+862054,tt0172340,The Doll's Revenge,The Doll's Revenge,1907-03-02,0.9392,6.2,7,"[14, 27]",en,0,0,3,Hepworth Picture Plays
+196533,tt0208414,The Colonel's Account,Le Récit du colonel,1907-12-16,0.9362,5.667,12,"[28, 35]",fr,0,0,4,Gaumont
+120039,tt0764858,The Irresistible Piano,Le Piano irrésistible,1907-08-21,0.9313,5.8,13,[35],fr,0,0,4,Société des Etablissements L. Gaumont
+726923,tt7274158,After Nine in the Evening,Abends nach Neune,1907-01-02,0.9299,5.0,1,"[10402, 99]",de,0,0,3,Deutsche Bioscope
+377590,tt1785512,A Little Jules Verne,Petit Jules Verne,1907-10-25,0.9193,6.3,3,"[14, 12]",fr,0,0,8,Pathé Frères
+1677666,tt0212794,Ballet from the Opera Mignon/Jössehärads Polka,Balett ur op. Mignon/Jössehäradspolska,1907-10-07,0.919,7.0,1,[99],sv,0,0,0,Apollo
+214305,tt0439135,The Cigar Box,La Boîte à cigares,1907-07-26,0.9133,5.3,6,[14],fr,0,0,4,Pathé Frères
+1759688,tt2081346,Railway Trip Through Norway,Railway Trip Through Norway,1907-01-01,0.9112,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+196522,tt1821512,The Express Sculptor,Le Sculpteur express,1907-07-05,0.8984,5.4,7,[35],fr,0,0,4,Pathé Frères
+929581,tt0234114,Liquid Electricity; or The Inventor's Galvanic Fluid,Liquid Electricity; or The Inventor's Galvanic Fluid,1907-09-07,0.8914,7.0,1,[35],en,0,0,8,Vitagraph Company of America
+113260,tt0000582,Ben Hur,Ben Hur,1907-12-07,0.8903,4.4,25,"[12, 18, 36]",en,500,0,15,Kalem Company
+917120,tt1775343,Police Dogs,Les Chiens policiers,1907-05-17,0.8769,7.0,1,[18],fr,0,0,11,Pathé Frères
+513896,tt0419270,Le Baiser de la sorcière,Le Baiser de la sorcière,1907-11-20,0.8718,10.0,1,"[14, 27]",fr,0,0,5,Pathé Frères
+1759893,tt2066149,Viège-Zermatt Railway Over the Alps 1907,Viège-Zermatt Railway Over the Alps 1907,1907-01-01,0.8063,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+148511,tt0140772,The 'Teddy' Bears,The 'Teddy' Bears,1907-03-02,0.9607,5.6,33,"[35, 14]",en,0,0,14,Edison Manufacturing Company
+232749,,Cattle Show in Haslev,Haslev Dyrskue,1907-11-03,0.774,4.0,1,[99],da,0,0,3,
+687307,tt0000596,The Tinderbox,Fyrtøjet,1907-10-03,0.8501,3.8,2,[14],da,0,0,11,Nordisk Films Kompagni
+917138,tt14596258,Roland und Viktoria,Roland und Viktoria,1907-12-17,0.8493,0.0,0,"[10402, 99]",de,0,0,3,Deutsche Bioscope
+757986,tt0200562,"Daniel Boone; or, Pioneer Days in America","Daniel Boone; or, Pioneer Days in America",1907-04-06,1.0117,9.0,1,"[18, 12]",en,0,0,15,Edison Manufacturing Company
+49278,tt0215737,The Eclipse: Courtship of the Sun and Moon,L'Éclipse du soleil en pleine lune,1907-06-06,1.0238,6.0,56,"[35, 14, 10749]",fr,0,0,9,Star Film
+196548,tt0223702,How Bridget's Lover Escaped,Le Mariage de Victorine,1907-03-17,0.7409,4.875,8,[35],fr,0,0,8,Star Film
+1677671,tt0213264,Stockholm’s Fire Brigade,Stockholms brandkår,1907-10-29,0.7473,10.0,1,"[28, 18]",sv,0,0,0,Apollo
+1759672,tt2115381,Railway Panorama: Damascus to Beirut,Railway Panorama: Damascus to Beirut,1907-01-01,0.9912,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+196533,tt0208414,The Colonel's Account,Le Récit du colonel,1907-12-16,0.9362,5.667,12,"[28, 35]",fr,0,0,4,Gaumont
+368778,tt0764867,The Flea,La Puce,1907-01-28,0.7734,0.0,0,[35],fr,0,0,1,Pathé Frères
+827811,tt0233904,The Hypnotist's Revenge,The Hypnotist's Revenge,1907-07-20,0.7441,10.0,1,[18],en,0,0,15,American Mutoscope and Biograph Company
+196512,tt0234914,"The Trainer’s Daughter, or A Race for Love","The Trainer’s Daughter, or A Race for Love",1907-11-23,1.1667,5.25,4,[18],en,0,0,12,Edison Studios
+418085,tt1815802,The Two Sisters,Les Deux sœurs,1907-04-13,0.7789,5.5,4,[18],fr,0,0,11,Pathé Frères
+665039,tt1849219,Work Made Easy,Work Made Easy,1907-12-28,0.7193,0.0,0,[],en,0,0,8,
+338639,tt0327822,The Gypsy's Warning,The Gypsy's Warning,1907-10-05,0.845,5.8,4,[18],en,0,0,11,Vitagraph Company of America
+196607,tt0223506,The Good Luck of a 'Souse',Il y a un dieu pour les ivrognes,1907-12-30,0.7318,4.909,11,[18],fr,0,0,3,Star Film
+113260,tt0000582,Ben Hur,Ben Hur,1907-12-07,0.8903,4.4,25,"[12, 18, 36]",en,500,0,15,Kalem Company
+550354,tt0184525,The Merry Widow,Den glada änkan,1907-08-28,0.7409,7.0,2,[99],sv,0,0,5,Apollo
+1728749,tt1800253,Bluebeard,Barbe-Bleue,1907-12-28,0.7939,0.0,0,[18],fr,0,0,0,Pathé Frères
+355552,tt0764729,The Life Cycle of a Song,Les chansons ont leur destin,1907-12-26,0.7896,5.0,2,[35],fr,0,0,4,Gaumont
+196534,tt0223896,Sightseeing Through Whisky,Pauvre John ou Les aventures d'un buveur de whiskey,1907-11-01,0.7886,5.214,21,[35],fr,0,0,6,Star Film
+408671,tt0208189,The Apache Strike,La Grève des apaches,1907-12-08,0.7824,7.5,2,[18],fr,0,0,10,Société des Etablissements Gaumont (FR)
+737432,tt1932690,"Panoramic View, Honolulu Harbor, Hawaiian Islands","Panoramic View, Honolulu Harbor, Hawaiian Islands",1907-02-01,0.7817,0.0,0,[99],en,0,0,3,Edison Studios
+418085,tt1815802,The Two Sisters,Les Deux sœurs,1907-04-13,0.7789,5.5,4,[18],fr,0,0,11,Pathé Frères
+396922,tt0000591,The Prodigal Son,L'Enfant prodigue,1907-08-16,0.7751,2.0,1,[18],fr,0,0,90,Pathé Frères
+232749,,Cattle Show in Haslev,Haslev Dyrskue,1907-11-03,0.774,4.0,1,[99],da,0,0,3,
+368778,tt0764867,The Flea,La Puce,1907-01-28,0.7734,0.0,0,[35],fr,0,0,1,Pathé Frères
+737449,tt1887835,"Pa-u Riders, Hawaiian Islands","Pa-u Riders, Hawaiian Islands",1907-02-01,0.7731,0.0,0,[99],en,0,0,2,Edison Studios
+232714,tt0449449,The Enchanted Pond,L'Étang enchanté,1907-09-29,0.7697,5.1,9,[14],fr,0,0,1,Pathé Frères
+330873,tt0212523,The Sorceror's Scissors,The Sorceror's Scissors,1907-10-20,0.7661,7.667,3,"[16, 14]",en,0,0,3,Urban Trading Company
+765389,tt0000578,"An Awful Skate; or, The Hobo on Rollers","An Awful Skate; or, The Hobo on Rollers",1907-07-31,0.7626,1.0,1,[35],en,0,0,0,The Essanay Film Manufacturing Company
+232717,tt0449269,The Fairy of the Black Rocks,La Fée des roches noires,1907-07-25,0.7615,5.0,5,[14],fr,0,0,4,Pathé Frères
+232718,tt0234955,The Unwritten Law: A Thrilling Drama Based on the Thaw-White Tragedy,The Unwritten Law: A Thrilling Drama Based on the Thaw-White Tragedy,1907-03-02,0.7537,4.0,7,"[18, 80]",en,0,0,13,S. Lubin
+196500,tt0249691,Harlequin's Story,La Légende de Polichinelle,1907-06-21,0.7535,5.4,5,"[10749, 14, 12, 18]",fr,0,0,8,Pathé Frères
+745508,tt1652309,Lucia di Lammermoor,Lucia di Lammermoor,1907-09-24,0.7527,0.0,1,"[10402, 99]",fr,0,0,4,Film Artistique Chantant
+1759169,tt2066846,"Burmah, Kyonske, Mandalay","Burmah, Kyonske, Mandalay",1907-01-01,0.7492,0.0,0,[99],en,0,0,0,Charles Urban Trading Company
+281935,tt0000583,The Lady with the Camelias,Kameliadamen,1907-10-16,0.7477,4.0,3,[18],da,0,0,14,Nordisk Film Denmark
+1677671,tt0213264,Stockholm’s Fire Brigade,Stockholms brandkår,1907-10-29,0.7473,10.0,1,"[28, 18]",sv,0,0,0,Apollo
+639161,tt0451965,The Village Fire Brigade,The Village Fire Brigade,1907-01-06,0.7462,5.667,3,[18],en,0,0,4,Williamson Kinematograph Company
+827811,tt0233904,The Hypnotist's Revenge,The Hypnotist's Revenge,1907-07-20,0.7441,10.0,1,[18],en,0,0,15,American Mutoscope and Biograph Company
+196463,tt0212612,Willie's Magic Wand,Willie's Magic Wand,1907-09-01,0.744,6.5,4,"[35, 14]",en,0,0,3,Charles Urban Trading Company
+196478,tt1032849,The Slave Market,Sklavenmarkt,1907-01-01,0.7437,3.667,9,[12],de,0,0,3,Saturn-Film
+550354,tt0184525,The Merry Widow,Den glada änkan,1907-08-28,0.7409,7.0,2,[99],sv,0,0,5,Apollo
+196548,tt0223702,How Bridget's Lover Escaped,Le Mariage de Victorine,1907-03-17,0.7409,4.875,8,[35],fr,0,0,8,Star Film
+196655,tt0225450,In the Bogie Man's Cave,La Cuisine de l'ogre,1907-12-06,0.7355,5.2,15,"[27, 14]",fr,0,0,5,Star Film
+49298,tt0215817,Good Glue Sticks,La colle universelle,1907-09-20,0.7346,4.942,26,[35],fr,0,0,5,Star Film
+196607,tt0223506,The Good Luck of a 'Souse',Il y a un dieu pour les ivrognes,1907-12-30,0.7318,4.909,11,[18],fr,0,0,3,Star Film
+284078,tt0233797,The Girl from Montana,The Girl from Montana,1907-03-09,0.7223,6.0,2,[37],en,0,0,2,Selig Polyscope Company
+418084,tt0234897,The Tired Tailor's Dream,The Tired Tailor's Dream,1907-08-31,0.7215,6.7,3,"[14, 35, 16]",en,0,0,8,American Mutoscope and Biograph Company
+665039,tt1849219,Work Made Easy,Work Made Easy,1907-12-28,0.7193,0.0,0,[],en,0,0,8,
+196538,tt0227434,Satan in Prison,Satan en prison,1907-09-30,0.7164,5.735,17,[35],fr,0,0,5,Star Film
+695108,tt0764751,Charitable Childhood,L'Enfance charitable,1907-12-24,0.7161,0.0,0,[18],fr,0,0,4,Société des Etablissements Gaumont (FR)
+337809,tt0211937,The Baffled Burglar,The Baffled Burglar,1907-06-04,0.7128,8.0,1,"[28, 35]",en,0,0,4,Charles Urban Trading Company
+232737,,Viking løber af Stabelen,Viking løber af Stabelen,1907-11-03,0.7106,4.0,1,[99],da,0,0,3,
+201934,tt1515780,Dr. Isnardi: Amputation,Dottor Isnardi: Amputazione,1907-01-01,0.7095,0.0,0,[99],it,0,0,3,Società Anonima Ambrosio
+1123560,tt0764886,Satan fait la noce,Satan fait la noce,1907-11-14,0.7073,0.0,0,[14],fr,0,0,8,Société des Etablissements Gaumont (FR)
+984938,tt0233580,The Disintegrated Convict,The Disintegrated Convict,1907-09-21,0.7069,7.0,4,[35],en,0,0,5,Vitagraph Company of America
+196462,tt1226777,Katsudō Shashin,活動写真,1907-05-23,0.7059,5.868,38,"[16, 10751]",ja,0,0,1,
+470712,tt0208513,The Janitor's Tea Party,Le Thé chez la concierge,1907-02-12,0.7052,10.0,1,[35],fr,0,0,6,Société des Etablissements Gaumont (FR)
+1116527,tt0212323,The Magical Press,The Magical Press,1907-04-14,0.7018,8.0,1,[35],en,0,0,4,Charles Urban Trading Company
+232763,,Sprængning af Træer i Dyrehaven,Sprængning af Træer i Dyrehaven,1907-01-01,0.701,6.0,1,[99],da,0,0,3,Peter Elfelt
+343379,tt1726002,Electrocuted,L'Électrocuté,1907-11-27,0.6986,0.0,0,[35],fr,0,0,3,Pathé Frères
+1285075,tt0385777,Inauguración del trafico internacional de Tehuantepec,Inauguración del trafico internacional de Tehuantepec,1907-01-01,0.6946,7.0,1,[99],en,0,0,16,
+666734,tt2006868,The Fatal Hand,The Fatal Hand,1907-04-18,0.693,4.0,1,"[80, 18]",en,0,0,7,Paul's Animatograph Works
+683790,tt0350845,The Boy with the Sixth Sense,Drengen med den sjette sans,1907-09-26,0.6901,8.0,1,[18],da,0,0,6,Nordisk Film Denmark
+967083,,Le Secret de la sorcière,Le Secret de la sorcière,1907-11-21,0.6899,0.0,0,[14],fr,0,0,2,Pathé Frères
+196459,tt1669236,Sunderland v Leicester Fosse,Sunderland v Leicester Fosse,1907-05-23,0.6883,4.5,2,[99],en,0,0,1,Mitchell & Kenyon
+348181,tt1275680,Ju-Jitsu,Ju-Jitsu,1907-09-11,0.6866,4.5,2,"[28, 35]",en,0,0,5,Gaumont-British Picture Corporation
+542401,tt0212267,A Juvenile Scientist,A Juvenile Scientist,1907-10-18,0.6865,7.0,1,[35],en,0,0,5,Charles Urban Trading Company
+232721,tt0234275,Mr. Hurry-up,Mr. Hurry-up,1907-02-08,0.6815,5.75,4,"[14, 35]",en,0,0,10,American Mutoscope and Biograph Company
+1110869,,Hawaiian Islands,Hawaiian Islands,1907-05-01,0.6792,0.0,0,[99],en,0,0,43,Edison Studios
+394437,tt0208005,The Banknote,Le Billet de banque,1907-04-08,0.6789,5.0,6,"[80, 35]",fr,0,0,11,Société des Etablissements Gaumont (FR)
+387383,tt0000592,Eureka Stockade,Eureka Stockade,1907-10-19,0.6694,2.5,1,[],en,0,0,7,Australasian Cinematograph Company
+232767,,Automobiler i Fredensborg,Automobiler i Fredensborg,1907-11-03,0.6645,4.0,1,[99],da,0,0,2,
+917130,tt1732020,The Old Walkers,Les Vieux marcheurs,1907-01-04,0.6618,0.0,0,[35],fr,0,0,7,Pathé Frères
+284796,tt3661012,Laplander Feeding His Reindeer,Laplander Feeding His Reindeer,1907-01-02,0.6614,0.0,0,[99],en,0,0,1,Robert W. Paul
+341758,tt1808177,Santos-Dumont Hydroplane,Hidroplano Santos Dumont,1907-01-01,0.6604,0.0,0,[99],fr,0,0,1,Pathé Frères
+166760,tt0225813,The Skipping Cheese,Les Fromages automobiles,1907-02-27,0.6599,5.833,12,"[80, 35]",fr,0,0,5,Star Film
+695102,tt0208540,A Restless Night,Une nuit agitée,1907-09-18,0.6585,6.2,2,[35],fr,0,0,9,Société des Etablissements L. Gaumont
+232883,,Skøjteløbning i Fredericia,Skøjteløbning i Fredericia,1907-11-03,0.6553,4.0,1,[99],da,0,0,3,
+719745,tt0000595,The Rose,Rosen,1907-05-11,0.651,1.0,1,"[18, 35]",da,0,0,9,Nordisk Film Denmark
+1546535,,The Kaiser at Swinemünde,Kejsaren i Swinemünde,1907-01-01,0.6461,0.0,0,[99],xx,0,0,0,
+1270009,,Opening of Accrington Electric Tramways,Opening of Accrington Electric Tramways,1907-08-01,0.6459,0.0,0,[99],xx,0,0,10,BFI
+196480,tt1032931,The Abduction of the Slave Women,Sklavenraub,1907-01-01,0.6458,5.083,12,"[12, 80]",de,0,0,5,Saturn-Film
+232884,tt0208212,Magnetized Man,Un monsieur aimanté,1907-06-23,0.6452,5.333,6,"[878, 35]",fr,0,0,7,Société des Etablissements Gaumont (FR)
+120038,tt0764812,The Rolling Bed,Le Lit à roulettes,1907-08-07,0.642,5.0,12,[35],fr,0,0,4,Société des Etablissements Gaumont (FR)
+470779,,Série 7 (Éclatements de bulles de savon),Série 7 (Éclatements de bulles de savon),1907-01-01,0.6368,0.0,0,[99],fr,0,0,5,
+196599,tt0000769,The Knight of Black Art,Le Tambourin fantastique,1907-11-22,0.6356,4.8,12,[14],fr,0,0,6,Star Film Company
+196473,tt1032853,An Exciting Hunt,Eine Aufregende Jagd,1907-05-23,0.6341,4.0,6,[35],xx,0,0,5,Saturn-Film
+684890,,Tunis,Tunis,1907-01-01,0.6339,1.0,1,[99],ar,0,0,4,
+778038,tt0000594,The Flight from the Seraglio,Flugten fra seraillet,1907-09-26,0.6336,2.0,1,"[18, 10749]",da,0,0,9,Nordisk Films Kompagni
+175120,tt0248995,Max Learns to Skate,Les Débuts d'un patineur,1907-04-15,0.6336,5.077,13,[35],fr,0,0,6,Pathé Frères
+1546540,,Wilhelm and Nicholas II Coming Aboard the “Deutschland”,Wilhelm II och Nikolaj II går ombord på ”Deutschland”,1907-01-01,0.6331,0.0,0,[99],xx,0,0,0,
+1620751,tt1498832,The Fountains of Rome,Le fontane di Roma,1907-01-02,0.633,6.0,1,[99],it,0,0,4,Società Italiana Cines
+232697,tt0484990,King Frederik VIII Travels to Iceland,Kong Frederik VIII besøger Island,1907-11-03,0.6319,6.5,2,[99],da,0,0,4,
+1492011,tt0227029,Chopin's Funeral March Burlesqued,La Marche funèbre de Chopin,1907-07-06,0.6316,8.0,1,[35],fr,0,0,0,Star Film
+196537,tt0223163,Rogues' Tricks,La Douche d'eau bouillante,1907-01-15,0.629,5.5,11,"[35, 28]",fr,0,0,4,Star Film
+415619,tt0200500,"The Boy, the Bust and the Bath","The Boy, the Bust and the Bath",1907-08-03,0.6278,6.75,4,[35],en,0,0,8,Vitagraph Company of America
+232725,tt0233871,His First Ride,His First Ride,1907-03-30,0.627,5.5,4,[35],en,0,0,10,Selig Polyscope Company
+1492319,tt0227078,"Shakespeare Writing ""Julius Caesar""",La Mort de Jules César (Shakespeare),1907-08-24,0.6236,9.0,1,[18],fr,0,0,0,Star Film Company
+1741129,,"Dancing Boxing Match, Montgomery and Stone","Dancing Boxing Match, Montgomery and Stone",1907-05-07,0.6188,0.0,0,[],en,0,0,1,The Winthrop Moving Picture Co.
+1573338,,Missions of California,Missions of California,1907-01-01,0.6173,0.0,0,"[36, 99]",en,0,0,16,Cine Art Productions
+196467,tt1032855,At the Photographer's,Beim Fotografen,1907-05-23,0.6172,5.091,11,[],de,0,0,7,
+566893,tt2942794,Jamestown Exposition,Jamestown Exposition,1907-05-01,0.6145,0.0,0,[99],en,0,0,12,American Mutoscope & Biograph
+790756,tt1799590,Life and Passion of Christ,Vie et Passion de notre Seigneur Jésus-Christ,1907-02-11,0.6132,6.5,4,"[18, 36]",fr,0,0,45,Pathé Frères
+196471,tt1032908,A Modern Marriage,Eine Moderne Ehe,1907-05-23,0.612,4.125,8,[10749],de,0,0,6,Saturn-Film
+668835,tt0280714,"The Scream of Dolores, or The Independence of Mexico",El Grito de Dolores o sea La Independencia de México,1907-09-12,0.6114,5.25,4,[36],es,0,0,2,Hermanos Alva
+196592,tt0225797,The King and the Jester,François Ier et Triboulet,1907-12-13,0.6111,5.125,12,[35],fr,0,0,5,Star Film
+624771,tt0255698,Why Girls Leave Home,Why Girls Leave Home,1907-01-01,0.6084,4.333,3,[],en,0,0,12,
+922125,tt0000588,Once Upon a Time,Der var engang,1907-09-25,0.6069,2.0,1,[18],da,0,0,10,Nordisk Film Denmark
+962598,tt0311861,Starving Artist,Starving Artist,1907-08-17,0.6068,9.0,1,[35],en,0,0,0,Vitagraph Company of America
+1148282,tt3016526,Torpedo Attack on H.M.S. Dreadnought,Torpedo Attack on H.M.S. Dreadnought,1907-08-01,0.6048,0.0,0,[99],en,0,0,3,Charles Urban Trading Company
+1578991,tt1717649,Le Bon grand-père,Le Bon grand-père,1907-07-12,0.6041,0.0,0,[18],xx,0,0,0,Pathé Frères
+196483,tt1032850,The Angler,Der Angler,1907-05-23,0.6034,4.0,7,[35],de,0,0,3,Saturn-Film
+339475,tt0451432,Métempsycose,Métempsycose,1907-04-13,0.6025,5.8,5,[14],fr,0,0,3,Pathé Frères
+196542,tt1252327,First Prize in Cello,Premier prix de violoncelle,1907-07-12,0.5976,6.083,12,[35],fr,0,0,3,Pathé Frères
+232775,,Engineer Corps Preparing for Explosions,Ingeniørerne graver Skandser og udfører Sprængninger,1907-11-03,0.5942,4.0,1,[99],da,0,0,1,
+196476,tt1032935,The Sculptor's Dream,Der Traum des Bildhauers,1907-05-23,0.5916,5.25,8,"[35, 14]",de,0,0,4,Saturn-Film
+196493,tt0000584,The Village Blind Man,El ciego de la aldea,1907-01-08,0.59,4.2,6,[18],es,0,0,8,Films Cuesta
+465494,tt0277960,Phial of Poison,L'Empoisonneuse,1907-01-12,0.5867,10.0,1,"[80, 10749]",fr,0,0,3,Pathé Frères
+1464543,tt0227149,A New Death Penalty,La Nouvelle peine de mort,1907-05-07,0.5864,8.0,1,"[80, 35]",fr,0,0,0,Star Film
+196502,tt0000597,Wonderful Mirrors,Les Glaces merveilleuses,1907-11-04,0.5854,4.143,7,"[35, 14]",fr,0,0,7,Pathé Frères
+283325,tt2007375,Dumb Sagacity,Dumb Sagacity,1907-09-07,0.582,4.0,1,"[18, 35]",en,0,0,7,Hepworth
+922122,tt2404176,The Merry Widow,Den glade enke,1907-09-17,0.5793,0.0,0,[35],da,0,0,8,Nordisk Film Denmark
+232738,,Shrovetide Celebrations at Mogensen's,"Fastelavnsløjer hos Mogensen i ""Napoli""",1907-11-03,0.5778,4.0,1,[99],da,0,0,3,
+196487,tt1032928,The Sand Bath,Das Sandbad,1907-01-01,0.5751,4.462,13,[35],de,0,0,1,Saturn-Film
+805856,,"Street Scenes in Perth, Western Australia","Street Scenes in Perth, Western Australia",1907-03-09,0.5735,0.0,0,[99],en,0,0,3,Leonard’s Biograph Company
+1121357,tt0350909,The Failure,Falliten,1907-01-19,0.5732,10.0,1,[18],da,0,0,5,Nordisk Films Kompagni
+214472,tt0335384,The Roller Skate Craze,The Roller Skate Craze,1907-08-03,0.5691,6.2,5,[35],en,0,0,1,Selig Polyscope Company
+1464561,tt0225581,Drink! A Great Temperance Story,Le Delirium tremens ou la Fin d'un alcoolique,1907-05-19,0.5671,8.0,1,[18],fr,0,0,0,Star Film
+759736,tt0200571,"The Despatch Bearer; or, Through the Enemy's Lines","The Despatch Bearer; or, Through the Enemy's Lines",1907-11-23,0.5668,8.0,1,[18],en,0,0,12,Vitagraph Company of America
+180139,tt0000621,That Fatal Sneeze,That Fatal Sneeze,1907-06-18,0.5663,5.656,32,"[35, 878]",en,0,0,6,Hepworth Picture Plays
+232742,,Badende Drenge i Skovshoved Havn,Badende Drenge i Skovshoved Havn,1907-11-03,0.5661,0.0,0,[99],da,0,0,1,
+232703,tt1256575,King Frederik VIII's Arrival in Berlin,Kong Frederik VIII's ankomst til Berlin,1907-11-03,0.5643,3.5,2,[99],da,0,0,2,Peter Elfelt
+669271,,The Spy: A Romantic Story of the Civil War,The Spy: A Romantic Story of the Civil War,1907-03-09,0.5629,0.0,0,[18],en,0,0,20,Vitagraph Company of America
+232747,,Engineers Building a Temporary Bridge,Vore Ingeniører slaar Pontonbro,1907-11-03,0.5621,5.0,1,[99],da,0,0,3,
+1011693,tt0486891,"Please Conductor, Don't Put Me Off the Train","Please Conductor, Don't Put Me Off the Train",1907-04-01,0.561,9.0,1,[99],en,0,0,0,Gaumont-British Picture Corporation
+1492315,tt0225172,A Forester Made King,Bernard le bûcheron ou le Miracle de saint Hubert,1907-08-10,0.5597,9.0,1,[18],fr,0,0,0,Star Film Company
+810349,tt1736546,Sambo as Footman,Bamboula valet de chambre,1907-05-29,0.5576,0.0,0,[35],fr,0,0,0,Pathé Frères
+273275,tt0135327,The Dancing Nig,The Dancing Nig,1907-09-21,0.5569,8.0,1,[35],en,0,0,4,The Essanay Film Manufacturing Company
+1463392,tt0225344,A Mischievous Sketch,Le Carton fantastique,1907-01-07,0.5564,8.0,1,"[14, 35]",fr,0,0,0,Star Film Company
+196515,tt0212884,Cohen’s Fire Sale,Cohen’s Fire Sale,1907-06-29,0.5541,4.667,6,"[35, 80]",en,0,0,13,Edison Manufacturing Company
+635549,tt0249372,At the Show,Au music-hall,1907-01-21,0.5536,6.5,2,[35],fr,0,0,5,Pathé Frères
+232734,,Fru Ellen Aggerholm,Fru Ellen Aggerholm,1907-11-03,0.5516,0.0,0,[99],da,0,0,3,
+196495,tt0234922,Trial Marriages,Trial Marriages,1907-01-17,0.5508,6.0,3,"[35, 10749]",en,0,0,12,American Mutoscope and Biograph Company
+232745,,Volunteer Boys' Association,Frivilligt Drenge Forbund,1907-11-03,0.55,4.0,1,[99],da,0,0,4,
+435250,tt3099008,The Short-Sighted Cyclist,Les Mésaventures d'un cycliste myope,1907-06-26,0.5494,0.0,0,[35],fr,0,0,5,Société Générale des Cinématographes Éclipse
+696444,tt1788374,There is a Barrel and a Barrel,Il y a tonneau et tonneau,1907-07-05,0.5459,5.0,1,[35],fr,0,0,3,Pathé Frères
+1140696,tt1603940,Un testamento originale,Un testamento originale,1907-06-22,0.5448,0.0,0,[35],it,0,0,9,Società Anonima Ambrosio
+1493666,tt0225211,Bakers in Trouble,La Boulangerie modèle,1907-10-22,0.5436,8.0,1,[35],fr,0,0,0,Star Film Company
+882063,tt0451416,Nurses' Strike,La Grève des nourrices,1907-07-29,0.5435,6.0,4,[35],fr,0,0,12,Pathé Frères
+196510,tt0331491,Fights of Nations,Fights of Nations,1907-03-02,0.5422,5.3,3,[18],en,0,0,11,American Mutoscope and Biograph Company
+232774,tt0445254,Children's Welfare Day in Copenhagen,Børnehjælpsdagen i København,1907-11-03,0.541,6.667,3,[99],da,0,0,3,
+873068,tt0000623,The Magic Bag,Tryllesækken,1907-10-01,0.5408,4.5,1,[35],da,0,0,4,Nordisk Films Kompagni
+1086420,tt2086801,The Ascent of Mont Blanc,L'Ascension du Mont Blanc,1907-01-07,0.5348,10.0,1,"[99, 12]",fr,0,0,14,Pathé
+460308,tt0212606,When the Devil Drives,When the Devil Drives,1907-10-21,0.5347,8.0,1,[14],en,0,0,10,Charles Urban Trading Company
+232762,,A Blasting Operation in Ordrup,Sprængning af Huse i Ordrup Krat,1907-11-03,0.5346,0.0,0,[99],da,0,0,2,
+738277,tt1872180,"The ""Float,"" Waikiki, Honolulu, Hawaiian Islands","The ""Float,"" Waikiki, Honolulu, Hawaiian Islands",1907-02-01,0.5328,0.0,0,[99],en,0,0,1,Edison Studios
+1406060,,"Pitou, bonne d'enfants","Pitou, bonne d'enfants",1907-07-25,0.5321,0.0,0,[35],fr,0,0,6,Pathé Frères
+415623,tt0233960,Jack the Kisser,Jack the Kisser,1907-10-19,0.5313,8.0,1,[35],en,0,0,5,Edison Manufacturing Company
+453232,tt3691638,Poor John,Poor John,1907-02-01,0.5287,4.0,1,"[10402, 99]",en,0,0,4,Edison Studios
+1235535,tt1754060,Daughter of corsica,La Fille du corse,1907-04-06,0.5276,0.0,0,[18],fr,0,0,0,Pathé Frères
+536058,tt0462754,An Arcadian Elopement,An Arcadian Elopement,1907-09-16,0.5273,6.0,2,[35],en,0,0,8,American Mutoscope and Biograph Company
+697248,tt0269089,Christy Mathewson and the New York National League Team,Christy Mathewson and the New York National League Team,1907-04-26,0.5268,10.0,1,[99],en,0,0,1,Winthrop Moving Picture Company
+196484,tt1449190,Games of Youth,Jugendspiele,1907-01-01,0.5268,3.9,10,[],de,0,0,1,Saturn-Film
+285950,tt1015399,For a Necklace,Pour un collier,1907-02-10,0.5263,0.0,0,[],fr,0,0,4,Pathé Frères
+809720,,The Orphan,Orpheline !,1907-03-24,0.5256,6.0,1,"[80, 18]",fr,0,0,9,Société des Etablissements Gaumont (FR)
+1677676,tt0212817,Pictures from Fryksdalen,Bilder från Fryksdalen,1907-11-16,0.5247,8.0,1,[99],sv,0,0,0,AB Biokronan
+205272,tt1821501,The Black Witch,La Sorcière noire,1907-11-06,0.5246,5.5,2,[14],fr,0,0,4,Pathé Frères
+1491283,tt0227274,The Bewildering Cabinet,Le Placard infernal,1907-06-21,0.5238,8.0,1,[35],fr,0,0,0,Star Film
+1087705,,King Frederik VIII Visits Iceland,Friðrik VII konungur heimsækir Ísland,1907-08-08,0.523,0.0,0,[99],is,0,0,5,Nordisk Films Kompagni
+232753,,Hestevæddeløb i Sverige,Hestevæddeløb i Sverige,1907-11-03,0.5228,0.0,0,[99],da,0,0,5,
+917017,tt0339946,A Military Prison,"À Biribi, disciplinaires français",1907-03-21,0.5195,8.0,1,[18],fr,0,0,12,Pathé Frères
+232769,tt1702997,May 1 demo in Slagelse,Maj-Demonstrationer i Slagelse,1907-05-01,0.5177,6.0,2,[99],da,0,0,4,
+914864,tt1882108,Midnight Ride of Paul Revere,Midnight Ride of Paul Revere,1907-11-02,0.5153,0.0,0,[18],en,0,0,15,Edison Manufacturing Company
+274973,tt0000533,The Wooing and Wedding of a Coon,The Wooing and Wedding of a Coon,1907-11-16,0.5141,6.8,2,[35],en,0,0,1,Selig Polyscope Company
+917124,tt1669177,The Counterfeiters,Les Faux monnayeurs,1907-01-10,0.5134,0.0,0,"[18, 80]",fr,0,0,8,Pathé Frères
+660062,,"Ride Through Vancouver, Canada","Ride Through Vancouver, Canada",1907-05-07,0.5133,0.0,0,[99],en,0,0,8,
+1405117,tt1754111,Les Apaches du Far-West,Les Apaches du Far-West,1907-01-11,0.513,0.0,0,[37],fr,0,0,10,Pathé Frères
+1148235,tt0212595,The Waif and the Statue,The Waif and the Statue,1907-03-20,0.5118,7.0,1,[14],xx,0,0,0,Charles Urban Trading Company
+1767514,tt2028561,The Anarchist and His Dog,The Anarchist and His Dog,1907-10-10,0.5102,0.0,0,[35],en,0,0,4,Walturdaw
+232746,,The Orchestra at Frederiksberg Theater,Orkestret paa Frederiksberg Teater,1907-11-03,0.5056,4.0,1,[99],da,0,0,4,Nordisk Films Kompagni
+1513799,tt0213041,War Pictures from Bohuslän,Krigsbilder från Bohuslän,1907-09-26,0.5054,10.0,1,[99],sv,0,0,16,AB Biokronan
+389921,tt1748084,Afraid of Microbes,La Peur des microbes,1907-12-14,0.5039,5.0,3,[35],fr,0,0,6,Pathé Frères
+743465,tt1881018,"Native Hawaiian Guards in Bayonet Exercises, H.I.","Native Hawaiian Guards in Bayonet Exercises, H.I.",1907-02-12,0.4741,0.0,0,[99],en,0,0,1,Edison Studios
+232707,tt0000555,The White Slave Girl,Den hvide slavinde,1907-01-12,0.5025,3.2,3,[18],da,0,0,8,Nordisk Film Denmark
+592463,,"International Contest for the Heavyweight Championship: Squires vs. Burns, Ocean View, Cal., July 4th, 1907","International Contest for the Heavyweight Championship: Squires vs. Burns, Ocean View, Cal., July 4th, 1907",1907-01-01,0.5021,0.0,0,[99],en,0,0,3,
+334565,tt1669171,The Inexhaustible Barrel,Le Tonneau inépuisable,1907-09-01,0.502,5.0,2,[35],fr,0,0,5,Pathé Frères
+917125,tt0451315,The Coachwomen,Les Femmes cochers,1907-02-15,0.5017,0.0,0,[35],fr,0,0,10,Pathé Frères
+1588076,tt1705939,The Baby's First Outing,Première sortie de bébé,1907-03-15,0.5014,0.0,0,[35],fr,0,0,0,Pathé Frères
+894894,,Fifth All-Sokol Rally in Prague,Pátý všesokolský slet v Praze,1907-01-01,0.5014,0.0,0,[99],cs,0,0,11,
+232698,,Kong Frederik VIII besøger Færøerne,Kong Frederik VIII besøger Færøerne,1907-11-03,0.501,0.0,0,[99],da,0,0,2,
+917119,tt1669168,Le Gendarme a du flair,Le Gendarme a du flair,1907-08-16,0.5004,0.0,0,[35],fr,0,0,5,Pathé Frères
+196465,,Landbrug i Danmark,Landbrug i Danmark,1907-05-23,0.5004,0.0,0,[99],da,0,0,8,
+737438,tt1867588,"Panoramic View, Crater of Haleakala, Hawaiian Islands","Panoramic View, Crater of Haleakala, Hawaiian Islands",1907-02-01,0.5003,0.0,0,[99],en,0,0,2,Edison Studios
+747428,tt2806634,For a Woman's Sake,Drama fra riddertiden,1907-08-27,0.5001,0.0,0,[18],da,0,0,7,Nordisk Film Denmark
+1677678,tt0213039,The Obsequies of King Oscar II,Konung Oscar II:s likbegängelse,1907-12-20,0.5,9.0,1,[99],sv,0,0,0,Nya London
+737439,tt1864401,"Loading Sugar, Kahului, Maui, Hawaiian Islands","Loading Sugar, Kahului, Maui, Hawaiian Islands",1907-02-01,0.4988,0.0,0,[99],en,0,0,1,Edison Studios
+1148180,tt0248312,A Diabolical Itching,Le Poil à gratter,1907-10-29,0.4978,9.0,1,[35],fr,0,0,0,Pathé Frères
+550758,,Hantverksmässan i Falkenberg,Hantverksmässan i Falkenberg,1907-01-01,0.4953,0.0,0,[99],sv,0,0,3,
+737685,tt1864451,"Panoramic View, Oahu Railroad, Haleiwa, Hawaiian Islands","Panoramic View, Oahu Railroad, Haleiwa, Hawaiian Islands",1907-02-01,0.4936,0.0,0,[99],en,0,0,2,Edison Studios
+477344,tt1799589,Victoire Is on Her Last Nerve,Victoire à ses nerfs,1907-03-29,0.4933,0.0,0,[35],fr,0,0,3,Pathé Frères
+917096,tt3599086,Moir-Burns Boxing Match,Moir-Burns Boxing Match,1907-12-17,0.4932,0.0,0,[99],en,0,0,30,Charles Urban Trading Company
+917074,tt1745712,Grandeur et décadence d'un chapeau,Grandeur et décadence d'un chapeau,1907-10-06,0.4916,0.0,0,[35],fr,0,0,6,Pathé Frères
+196464,tt0321892,"Dancing Boxing Match, Montgomery and Stone","Dancing Boxing Match, Montgomery and Stone",1907-05-07,0.4895,5.125,4,"[35, 99]",en,0,0,1,Winthrop Moving Picture Company
+407780,tt2113632,The Erudite Dogs,Les Chiens savants,1907-07-10,0.4894,0.0,0,[35],fr,0,0,5,Pathé Frères
+1767512,tt1270671,Our New Pillar Box,Our New Pillar Box,1907-02-25,0.4889,0.0,0,[35],en,0,0,5,Alpha Trading Company
+1239107,,Lokomotivzusammenstoss,Lokomotivzusammenstoss,1907-07-01,0.4888,0.0,0,[99],de,0,0,0,
+132380,tt0256727,The Dog and His Various Merits,Les chiens et ses services,1907-12-17,0.4883,6.143,14,[99],fr,0,0,2,Pathé Frères
+549747,tt1778877,Pédalard boit l'obstacle,Pédalard boit l'obstacle,1907-05-16,0.4873,5.0,1,[35],fr,0,0,5,Pathé Frères
+1414679,tt1736296,Dunhard After All,Pochard malgré lui,1907-07-27,0.4863,0.0,0,[35],fr,0,0,5,Pathé Frères
+917109,tt2102356,The Plank,La Planche,1907-09-26,0.4848,0.0,0,[35],fr,0,0,3,Pathé Frères
+536062,tt0233285,The Bandit King,The Bandit King,1907-06-29,0.4845,7.0,1,[37],en,0,0,12,Selig Polyscope Company
+738279,tt1869686,"Surf Board Riders, Waikiki, Honolulu, Hawaiian Islands","Surf Board Riders, Waikiki, Honolulu, Hawaiian Islands",1907-02-01,0.4841,0.0,0,[99],en,0,0,1,Edison Studios
+737435,tt1864484,"""Snap Shots"", Hawaiian Islands","""Snap Shots"", Hawaiian Islands",1907-02-01,0.4834,6.0,1,[99],en,0,0,4,Edison Studios
+232937,tt3141572,Buying a Cow,Un achat embarrassant,1907-11-02,0.4829,4.5,4,[35],fr,0,0,8,Société des Etablissements Gaumont (FR)
+733298,tt1874663,"Panoramic View of Waikiki Beach, Honolulu, H.I.","Panoramic View of Waikiki Beach, Honolulu, H.I.",1907-02-02,0.4827,0.0,0,[99],en,0,0,2,Edison Studios
+828738,tt1669154,Palmistry,L'Avenir par les lignes de la main,1907-04-25,0.4821,0.0,0,[],fr,0,0,5,Pathé Frères
+550496,tt1804562,The Smoking Chimney,La cheminée fume,1907-07-19,0.4821,4.0,2,[35],fr,0,0,5,Pathé Frères
+539139,tt1809394,A Trip Through British North Borneo,A Trip Through British North Borneo,1907-03-30,0.482,0.0,0,[99],en,0,0,8,Charles Urban Trading Company
+917102,tt0208073,Mother-in-Law's Race,La Course des belles-mères,1907-05-03,0.4819,8.0,1,[35],fr,0,0,5,Pathé Frères
+1677667,tt3598690,Norrköping’s Merry Widow,Norrköpings glada änka eller Grefve Danilo o. Hanna Glavari i föryngrad upplaga,1907-10-28,0.4814,0.0,0,[99],sv,0,0,0,
+737443,tt1908554,"S.S. ""Kinau"" Landing Passengers, Laupahoihoi, Hawaiian Islands","S.S. ""Kinau"" Landing Passengers, Laupahoihoi, Hawaiian Islands",1907-02-01,0.4814,0.0,0,[99],en,0,0,1,Edison Studios
+578881,tt1804495,Chaussure trop étroite,Chaussure trop étroite,1907-04-13,0.4799,0.0,0,[35],fr,0,0,7,Pathé Frères
+334566,tt1725977,Genevieve of Brabant,Geneviève de Brabant,1907-07-12,0.4798,5.5,2,"[18, 10749]",fr,0,0,11,Pathé Frères
+1631640,,Satan at Play,Satan s'amuse,1907-09-12,0.4784,0.0,0,"[14, 27]",en,0,0,10,Pathé Frères
+550759,,Les fleurs fantastiques,Les fleurs fantastiques,1907-01-01,0.477,0.0,0,[],fr,0,0,5,Pathé Frères
+237872,tt1814651,Boxers,Bokserparodi,1907-11-17,0.4766,3.0,1,[35],da,0,0,4,Nordisk Film Denmark
+1066461,tt2943770,The Coroner's Mistake,The Coroner's Mistake,1907-04-01,0.4756,0.0,0,"[35, 27]",xx,0,0,0,Internationale Kinematographen und Lichteffekt
+917135,tt1548606,A Case of Arson,Les Voleurs incendiaires,1907-07-17,0.475,0.0,0,[18],fr,0,0,10,Pathé Frères
+550351,tt2102365,Les éléphants de l'Inde,Les éléphants de l'Inde,1907-11-25,0.475,4.0,1,[99],fr,0,0,8,Pathé Frères
+917086,tt1705885,La Ceinture magnétique,La Ceinture magnétique,1907-03-27,0.4739,0.0,0,[35],fr,0,0,8,Pathé Frères
+1502691,,King Edward VII and Queen Alexandra Leave a University Graduation Ceremony,King Edward VII and Queen Alexandra Leave a University Graduation Ceremony,1907-10-01,0.4734,0.0,0,[99],xx,0,0,2,
+917077,tt0855842,Jealousy and Madness,Jalousie et folie,1907-02-13,0.4732,4.0,1,[18],fr,0,0,8,Pathé Frères
+917100,tt1788396,Lost Umbrella,La Course au parasol,1907-07-26,0.4728,0.0,0,[35],fr,0,0,4,Pathé Frères
+1677673,tt0239392,The Festivities at Lützen on the 6th of November 1907,Festligheterna vid Lützen den 6 november 1907,1907-11-09,0.4714,7.0,1,[99],sv,0,0,0,Numa Petersons Handels- och Fabriks-AB (SE)
+1558150,tt0386302,Aventuras de Tip Top en Chapultepec,Aventuras de Tip Top en Chapultepec,1907-07-26,0.4708,9.0,1,[],en,0,0,0,
+917094,tt1802162,Chasing a Motorist,La Chasse à l'automobiliste,1907-06-28,0.4697,0.0,0,[35],fr,0,0,3,Pathé Frères
+453837,tt3583560,"Marceline, the World-Renowned Clown of the N.Y. Hippodrome","Marceline, the World-Renowned Clown of the N.Y. Hippodrome",1907-04-22,0.4696,4.0,1,[99],en,0,0,1,Winthrop Moving Picture Company
+1631147,tt1736589,L'Automobile emballée,L'Automobile emballée,1907-04-12,0.4691,0.0,0,[],fr,0,0,4,Pathé Frères
+1405158,tt1825043,Little Red Riding Hood,Le Petit chaperon rouge.,1907-09-06,0.4691,0.0,0,[14],fr,0,0,0,Pathé Frères
+737434,tt1872840,"Scenes on a Sugar Plantation, Hawaiian Islands","Scenes on a Sugar Plantation, Hawaiian Islands",1907-02-01,0.4691,0.0,0,[99],en,0,0,5,Edison Studios
+284541,tt1864378,Jamaica Negroes Doing a Two-Step,Jamaica Negroes Doing a Two-Step,1907-01-02,0.4682,0.0,0,[99],en,0,0,1,
+737441,tt1872175,"Surf Scene, Laupahoihoi, Hawaiian Islands","Surf Scene, Laupahoihoi, Hawaiian Islands",1907-02-01,0.4681,0.0,0,[99],en,0,0,2,Edison Studios
+285822,tt1774466,The Pirates,Les Forbans,1907-09-28,0.4677,0.0,0,"[18, 12]",fr,0,0,9,Pathé Frères
+1147786,,By the Side of the Zuyder Zee,By the Side of the Zuyder Zee,1907-01-01,0.4675,0.0,0,[99],en,0,0,0,Walturdaw Company
+1148227,tt1767359,The Poor Old Couple,Pauvres vieux,1907-08-25,0.4658,0.0,0,[18],xx,0,0,6,Pathé Frères
+626442,tt0125893,Die Macht des Walzers,Die Macht des Walzers,1907-01-02,0.4648,7.0,1,[35],de,0,0,4,Deutsche Mutoskop und Biograph
+697252,tt2102299,Danses andalouses,Danses andalouses,1907-09-06,0.4638,0.0,0,[99],fr,0,0,4,Pathé Frères
+341425,,Kong Frederik VIII's første Kongerevue,Kong Frederik VIII's første Kongerevue,1907-09-09,0.4636,0.0,0,[99],da,0,0,4,Nordisk Film Denmark
+917139,tt1821592,Rouget le braconnier,Rouget le braconnier,1907-08-09,0.4632,0.0,0,[18],fr,0,0,7,Pathé Frères
+1203078,tt3732570,Yūrei Kagami,幽霊かがみ,1907-12-10,0.4629,0.0,0,"[27, 18]",ja,0,0,0,Yoshizawa Shoten
+737440,tt1882131,"Shipping Cattle, Kawaihae, Hawaiian Islands","Shipping Cattle, Kawaihae, Hawaiian Islands",1907-02-01,0.4626,0.0,0,[99],en,0,0,2,Edison Studios
+389178,,The Bashful Mr. Brown,The Bashful Mr. Brown,1907-04-01,0.4626,0.0,0,[35],en,0,0,2,Leonard’s Biograph Company
+846740,tt1819526,Jealous Wife,Femme jalouse,1907-06-02,0.4586,0.0,0,[],fr,0,0,3,Pathé Frères
+477353,tt1732010,The Incendiary Foreman,Le Contremaître incendiaire,1907-12-21,0.4584,5.0,1,[18],fr,0,0,14,Pathé Frères
+795832,tt2951720,Making Faces,Grimes et grimaces,1907-07-02,0.4571,0.0,0,[35],fr,0,0,5,Théophile Pathé Cinématograph et Cie
+935600,,Female Wrestlers,Kvindelige brydere,1907-01-01,0.4569,0.0,0,[99],da,0,0,7,Nordisk Film Denmark
+577223,tt3599098,Naval Attack on Portsmouth,Naval Attack on Portsmouth,1907-01-23,0.4569,0.0,0,[99],en,0,0,4,Charles Urban Trading Company
+955208,,Le Grand Prix de L'Automobile Club de France,Le Grand Prix de L'Automobile Club de France,1907-01-01,0.4564,0.0,0,[99],xx,0,0,14,Éclipse Film
+285134,tt0234210,The Masher,The Masher,1907-06-15,0.4564,7.0,1,[35],en,0,0,1,Selig Polyscope Company
+780266,tt1717670,Spot at the 'Phone,Médor au téléphone,1907-01-20,0.4558,5.0,1,[35],fr,0,0,3,Pathé Frères
+1483421,,Spårvagnsresa Linnégatan - Västra Hamngatan,Spårvagnsresa Linnégatan - Västra Hamngatan,1907-01-01,0.4544,0.0,0,[99],xx,0,0,5,
+427504,tt1725939,Modern Burglars,Cambrioleurs modernes,1907-01-13,0.4541,5.0,1,[35],fr,0,0,4,Pathé Frères
+286340,tt1015405,The Husband's Trick,Ruse de mari,1907-03-07,0.4519,0.0,0,[35],fr,0,0,5,Pathé Frères
+917114,tt1660614,I'll Dance the Cakewalk,Le Cake-walk forcé,1907-07-26,0.4515,6.0,1,[35],fr,0,0,5,Pathé Frères
+415625,tt0235038,When We Were Boys,When We Were Boys,1907-02-09,0.4501,8.0,1,[35],en,0,0,2,Selig Polyscope Company
+460188,tt3691680,"Squires, Australian Champion, in His Training Quarters","Squires, Australian Champion, in His Training Quarters",1907-06-01,0.45,5.0,1,[99],en,0,0,1,
+1275230,tt1872858,"The Flat Dwellers: Or, The House of Too Much Trouble","The Flat Dwellers: Or, The House of Too Much Trouble",1907-04-27,0.4495,4.0,1,[35],en,0,0,6,Vitagraph Company of America
+1081352,,L'Astrologue,L'Astrologue,1907-09-08,0.4488,0.0,0,[],xx,0,0,0,Société des Établissements Gaumont SA
+369496,tt2006842,Sister Mary Jane's Top Note,Sister Mary Jane's Top Note,1907-06-13,0.4478,0.0,0,[35],en,0,0,3,Hepworth Picture Plays
+1371380,,Joseph Rosenstein's Wrouwelijke Worstelaars,Joseph Rosenstein's Wrouwelijke Worstelaars,1907-01-01,0.447,0.0,0,[99],en,0,0,2,
+549746,tt1660666,Une lettre pressée,Une lettre pressée,1907-08-29,0.4469,5.0,1,[18],fr,0,0,5,Pathé Frères
+737446,tt1880304,"Panoramic View, Oahu Railroad, Pearl Harbor, Hawaiian Islands","Panoramic View, Oahu Railroad, Pearl Harbor, Hawaiian Islands",1907-02-01,0.4467,0.0,0,[99],en,0,0,3,Edison Studios
+846302,tt1813274,The Priest's Devotion,Dévouement De Prêtre,1907-01-31,0.4465,0.0,0,[18],fr,0,0,10,Pathé Frères
+694390,tt1295016,Remember Remember the Fifth of November,Remember Remember the Fifth of November,1907-10-12,0.4441,5.0,1,[35],en,0,0,7,Gaumont-British Picture Corporation
+917142,tt1717689,Terror in Russia,Terreur en Russie,1907-06-07,0.4428,0.0,0,[18],fr,0,0,6,Pathé Frères
+521601,tt1804571,Seaman's Widow,La Veuve du marin,1907-06-28,0.4419,0.0,0,[18],fr,0,0,7,Pathé Frères
+1203073,,Kaidan Yagyu,怪談夜泣巖,1907-08-11,0.4416,0.0,0,[27],ja,0,0,0,
+928059,tt0235029,Western Justice,Western Justice,1907-06-22,0.4403,7.0,1,[37],en,0,0,11,Selig Polyscope Company
+351188,tt1736600,The Children's Camp,Le Bagne des gosses,1907-07-26,0.4394,5.5,2,[18],xx,0,0,11,Pathé Frères
+1201076,tt1802172,Le Boudoir mystérieux,Le Boudoir mystérieux,1907-09-20,0.4388,0.0,0,[35],fr,0,0,2,Pathé Frères
+550500,tt1785331,At the Dentist,Chez le dentiste,1907-04-17,0.4376,5.3,3,[35],fr,0,0,5,Pathé Frères
+1506635,,Oscar II i Marstrand,Oscar II i Marstrand,1907-06-01,0.4375,0.0,0,[99],sv,0,0,4,
+1502758,,Dignitaries Arrive at Equestrian Event,Dignitaries Arrive at Equestrian Event,1907-01-01,0.4372,0.0,0,[99],en,0,0,1,
+884160,tt2709192,"Katsura River, Picturesque Japan","Katsura River, Picturesque Japan",1907-01-01,0.4364,0.0,0,[99],fr,0,0,11,Pathé Frères
+580451,,A Visit to the Champagne Factory Mercier,Ein Besuch in der Champagnerfabrik Mercier,1907-12-01,0.4364,0.0,0,[99],de,0,0,9,
+285166,tt1985240,The Merry Widow,The Merry Widow,1907-12-28,0.433,0.0,0,"[35, 10749]",en,0,0,10,Kalem Company
+917023,tt3660580,Bury St. Edmunds Pageant,Bury St. Edmunds Pageant,1907-12-17,0.4319,0.0,0,[99],en,0,0,11,Gaumont-British Picture Corporation
+1099321,,Die schönsten Wasserfälle der Ostalpen,Die schönsten Wasserfälle der Ostalpen,1907-01-01,0.4302,0.0,0,[99],en,0,0,5,
+743508,tt3662410,The Egg Harvest of Flamborough Head,The Egg Harvest of Flamborough Head,1907-09-23,0.4286,0.0,0,[99],en,0,0,9,Cricks & Sharp
+196466,tt1032862,Diana Bathing,Diana im Bade,1907-05-23,0.4272,3.688,8,[18],de,0,0,2,Saturn-Film
+871966,tt1888539,"Jamestown Exposition International Naval Review, Hampton Roads, Virginia","Jamestown Exposition International Naval Review, Hampton Roads, Virginia",1907-05-08,0.4257,0.0,0,[99],en,0,0,2,Edison Studios
+232624,tt3583572,Jim Jeffries on His California Ranch,Jim Jeffries on His California Ranch,1907-11-03,0.4225,5.0,1,[99],en,0,0,3,
+968432,tt2984416,"The Faithful Dog; or, True to the End","The Faithful Dog; or, True to the End",1907-06-01,0.4219,0.0,0,[],en,0,0,8,Société Générale des Cinématographes Éclipse
+1576638,tt1828994,L'Otage,L'Otage,1907-11-13,0.4192,0.0,0,[37],fr,0,0,10,Pathé Frères
+1148186,tt1721042,Poor Jacket,Pauvre jaquette,1907-05-15,0.4188,0.0,0,[35],xx,0,0,2,Pathé Frères
+1102153,,The Visit of the Khedive Abbas Helmi to the Scientific Institute of the Sidi AboulAbbas Mosque,زيارة الخديوي عباس حلمي للمعهد العلمي بمسجد سيدي أبو العباس,1907-06-19,0.4152,2.0,1,[99],ar,0,0,0,
+735508,,An Introduction to the Actual Condition of Taiwan,台湾実況紹介,1907-05-08,0.4141,0.0,0,[99],ja,0,0,220,Taiwan Dōjinsha
+1000778,,Fête de gondoles à Venise,Fête de gondoles à Venise,1907-01-01,0.4118,0.0,0,[99],fr,0,0,4,

@@ -1,0 +1,33 @@
+{
+  "scope": "Novo protocolo D3 nos atributos congelados após ablação",
+  "baseline": "Mesmo Adam 0.001 constante da referência inicial, agora nos novos atributos; separa efeito de dados do de otimizador",
+  "test_evaluated": true,
+  "original_test_2023_2025_reevaluated": false,
+  "new_test_2026_receipt": "../teste_2026.json",
+  "reason": "2023–2025 já visto e preservado. Após congelar a receita, um adendo reservou o primeiro semestre de 2026, excluído de todas as partições anteriores, para avaliação única. O ganho de validação não se confirmou; não houve retunagem após o teste.",
+  "selected_features": {
+    "name": "duracao",
+    "numeric": [
+      "runtime"
+    ],
+    "credits": [],
+    "train_votes": 10,
+    "window": "2021_2022",
+    "n_features": 45,
+    "n_train": 35527,
+    "n_val": 1274,
+    "values": [
+      0.5309258699417114,
+      0.5320062041282654,
+      0.5335565209388733
+    ],
+    "mean": 0.5321628650029501,
+    "std": 0.0013223041024892493,
+    "folder": "melhoria_dados/variantes/duracao",
+    "run_ids": [
+      "duracao_s17",
+      "duracao_s29",
+      "duracao_s43"
+    ]
+  }
+}

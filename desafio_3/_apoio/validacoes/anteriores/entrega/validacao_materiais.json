@@ -1,0 +1,122 @@
+{
+  "html": [
+    {
+      "width": 1600,
+      "scroll": 1600,
+      "images": true,
+      "file": "guia_desafio3.html"
+    },
+    {
+      "width": 1600,
+      "scroll": 1600,
+      "images": true,
+      "file": "apresentacao_desafio3.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "file": "guia_desafio3.html"
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "images": true,
+      "file": "apresentacao_desafio3.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "file": "guia_desafio3.html"
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "images": true,
+      "file": "apresentacao_desafio3.html"
+    }
+  ],
+  "pdf": {
+    "slide.pdf": {
+      "pages": 1,
+      "out_of_page_text": [],
+      "sha256": "ad87516fa9087a1cd77af3a259b16bb5d89b3746e4c1b9facdadaa91edcedc46"
+    },
+    "painel.pdf": {
+      "pages": 10,
+      "out_of_page_text": [],
+      "sha256": "5dafdd3f06c420954735d542ff46ce3eabf382d6ebc9db9bb7747795cac397cb"
+    }
+  },
+  "broken_local_links": [],
+  "local_links_checked": 473,
+  "pending_archive_link": 0,
+  "browser_errors": [],
+  "external_requests": [],
+  "fullscreen_tested": true,
+  "existing_training_sources_logs_models_tensors_metrics_unchanged": true,
+  "new_training_runs": 0,
+  "interactions_tested": [
+    "duration: positive, zero, missing, disable/enable input",
+    "four alternative buttons",
+    "fullscreen toggle"
+  ],
+  "content_available_without_javascript": true,
+  "status": "passed",
+  "fullscreen_fit": [
+    {
+      "viewport": [
+        1600,
+        900
+      ],
+      "sheet_box": {
+        "x": 74.6875,
+        "y": 7.796875,
+        "width": 1450.609375,
+        "height": 884.390625
+      },
+      "all_slide_inside_viewport": true
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "sheet_box": {
+        "x": 62.375,
+        "y": 6.75,
+        "width": 1155.234375,
+        "height": 706.484375
+      },
+      "all_slide_inside_viewport": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "sheet_box": {
+        "x": 8,
+        "y": 205.609375,
+        "width": 374,
+        "height": 432.78125
+      },
+      "all_slide_inside_viewport": true
+    }
+  ],
+  "visual_review": {
+    "guide_desktop_mobile": true,
+    "slide_pdf": true,
+    "all_pdf_text_inside_page": true,
+    "fullscreen_desktop": true
+  },
+  "current_files_sha256": {
+    "guia_desafio3.html": "5a5ad52548dd0e16953fe2ed31ccf23fe49e3ac57bb21c79ca6040c0322a05aa",
+    "apresentacao_desafio3.html": "d7f46600ba5203356d7b5763b00ea920354831d3bbb8b87963bab46e4e4c7ddb",
+    "materiais/estilo.css": "9048aaf0847c2dea73e391cd20b18472da9afeaa53d5a129197b9afd8106510b",
+    "materiais/interacoes.js": "c6975c5c81441ae402b945204be9df8cdcca1fd3665856c93226c337578d23ba",
+    "materiais/ablacoes_slide.svg": "934ee103665fbbb6ac394f32d8b4bd116a7dfc4cb71a90967a6c19113af44a24"
+  },
+  "historical_updated_archive_sha256_unchanged": true
+}

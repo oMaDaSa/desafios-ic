@@ -1,0 +1,23 @@
+{
+  "name": "janela_base",
+  "numeric": [],
+  "credits": [],
+  "train_votes": 10,
+  "window": "2019_2020",
+  "n_features": 42,
+  "n_train": 34348,
+  "n_val": 1179,
+  "values": [
+    0.6192616820335388,
+    0.5992294549942017,
+    0.6295107007026672
+  ],
+  "mean": 0.6160006125768026,
+  "std": 0.015401765837570696,
+  "folder": "melhoria_dados/variantes/janela_base",
+  "run_ids": [
+    "janela_base_s17",
+    "janela_base_s29",
+    "janela_base_s43"
+  ]
+}
