@@ -1,0 +1,32 @@
+{
+  "role": "referência básica adicional; executada depois da campanha original",
+  "optimizer": "SGD",
+  "momentum": 0.0,
+  "nesterov": false,
+  "schedule": "constant",
+  "lr_selected": 0.03162277660168379,
+  "selection": "menor MAE após 800 passos, semente 17; ampliar grade se melhor na borda",
+  "screen_steps": 800,
+  "full_steps": 2400,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "values": [
+    0.5325958728790283,
+    0.5418587327003479,
+    0.5281890034675598
+  ],
+  "mean": 0.5342145363489786,
+  "std": 0.006977136081240575,
+  "runs": [
+    "sgd_plain_base_s17",
+    "sgd_plain_base_s29",
+    "sgd_plain_base_s43"
+  ],
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "dataset_npz_sha256": "2849e6415d142028a3f9cc9fbff3c637e2d961e8b5ba465f9c92862f703c19f2",
+  "source_sha256": "bde9b5ad5a3ec57ad900efecd205451e659a421d25bc28f1871b1fb6b6611eb2",
+  "core_sha256": "ae4aba15df453a7983f2e5cf84efa82b8966fb912b4793e28d6afec7fcfa330d"
+}

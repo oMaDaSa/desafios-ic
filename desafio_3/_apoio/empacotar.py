@@ -61,7 +61,7 @@ def package():
         assert name not in entries, name
         entries[name] = path.read_bytes()
 
-    for name in ("treino.py", "protocolo.py", "melhorar_dados.py", "duracao_completa.py",
+    for name in ("treino.py", "sgd_referencia.py", "protocolo.py", "melhorar_dados.py", "duracao_completa.py",
                  "reproduzir.py", "requirements.txt"):
         add(D3 / "03_codigo" / name, name)
     add(D3 / "02_apresentacao/slide.pdf", "slide.pdf")
@@ -82,7 +82,7 @@ def package():
     for name in ("resumo.json", "receita_recomendada.json", "predicoes_2026_retrospectivo.csv",
                  "predicoes_2023_2025_retrospectivo.csv"):
         add(ROUND / name, "avaliacao/" + name)
-    for name in ("receita_congelada.json", "plano.json", "selecao_taxas.json", "candidatos.json"):
+    for name in ("receita_congelada.json", "plano.json", "selecao_taxas.json", "candidatos.json", "sgd_plain_resumo.json"):
         add(ROUND / "protocolo_final" / name, "avaliacao/" + name)
     entries["README.md"] = (f"""# Desafio 3 — Matheus Dantas e Vanessa Dias
 
@@ -95,7 +95,9 @@ python -m pip install -r requirements.txt
 python reproduzir.py
 ```
 
-Na validação de 1.272 filmes, o primeiro treino com Adam teve MAE médio 0,5319 e o AdamW constante recomendado, 0,5271, em três sementes. Nos 2.028 filmes elegíveis de 2023–2025, o MAE da receita recomendada foi 0,5286; nos 385 de 2026, 0,7052. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. O controle automático do protocolo e a recomendação final estão em `avaliacao/`.
+Na validação de 1.272 filmes, a base com SGD sem momento teve MAE médio 0,5342 e o AdamW constante recomendado, 0,5271, em três sementes. A diferença variou entre sementes e não demonstra vantagem consistente. Nos 2.028 filmes elegíveis de 2023–2025, o MAE da receita recomendada foi 0,5286; nos 385 de 2026, 0,7052. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. O controle automático do protocolo e a recomendação final estão em `avaliacao/`.
+
+A base de comparação do MLP é SGD sem momento, com oito execuções: cinco taxas em treino curto e três sementes na taxa escolhida, todos com esquema constante. Os resultados estão em `avaliacao/sgd_plain_resumo.json` e o código em `sgd_referencia.py`. O SGD da comparação obrigatória usa momento 0,9. `schedule` designa o esquema de variação da taxa de aprendizado; os quatro esquemas foram comparados para AdamW e Muon após a busca de taxas.
 
 `slide.pdf` resume a apresentação. `painel.pdf` mostra perda, gradiente, pesos, taxa, comparação por camada e busca/confirmação. A reprodução usa o snapshot de `treino.py` e o tensor cujo hash consta na configuração. Os CSVs brutos não estão no ZIP; são preservados no workspace `ic/tmdb/`. O envio ao repositório do grupo é separado desta geração local.
 """).encode("utf-8")
