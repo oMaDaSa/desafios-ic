@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import zipfile
 
+import numpy as np
+
 D3 = Path(__file__).resolve().parent.parent
 RESULTS = D3 / "04_resultados"
 ROUND = RESULTS / "rodada_duracao_completa"
@@ -51,8 +53,6 @@ def csv_bytes(data):
 
 
 def package():
-    found = campaign_rows()
-    (RESULTS / "experimentos.csv").write_bytes(csv_bytes(index_rows()))
     entries = {}
 
     def add(path, name):
@@ -61,49 +61,12 @@ def package():
         assert name not in entries, name
         entries[name] = path.read_bytes()
 
-    for name in ("treino.py", "sgd_referencia.py", "completar_sgd_camadas.py", "avaliar_finalista.py", "protocolo.py", "melhorar_dados.py", "duracao_completa.py",
-                 "reproduzir.py", "requirements.txt"):
-        add(D3 / "03_codigo" / name, name)
-    add(D3 / "02_apresentacao/slide.pdf", "slide.pdf")
-    add(RESULTS / "painel.pdf", "painel.pdf")
-    entries["experimentos.csv"] = csv_bytes(index_rows(packaged=True))
-    for group, folder, row in found:
-        log = folder / "logs" / row["run_id"]
-        for path in log.iterdir():
-            if path.is_file():
-                name = "logs/" + group + "/" + row["run_id"] + "/" + path.name
-                if name not in entries: add(path, name)
-        source = "treino_" + row["source_sha256"] + ".py"
-        name = "logs/" + group + "/codigo/" + source
-        if name not in entries: add(folder / "logs/codigo" / source, name)
-    for group, folder in GROUPS:
-        for name in ("dataset.npz", "preprocessamento.json", "auditoria.json", "particoes.csv"):
-            add(folder / "dados" / name, f"dados/{group}/{name}")
-    for name in ("resumo.json", "receita_recomendada.json", "predicoes_2026_retrospectivo.csv",
-                 "predicoes_2023_2025_retrospectivo.csv"):
-        add(ROUND / name, "avaliacao/controle_anterior/" + name)
-    for name in ("resumo.json", "predicoes_2026_retrospectivo.csv",
-                 "predicoes_2023_2025_retrospectivo.csv"):
-        add(ROUND / "finalista_muon" / name, "avaliacao/finalista_muon/" + name)
-    for name in ("receita_congelada.json", "plano.json", "selecao_taxas.json", "candidatos.json", "sgd_plain_resumo.json"):
-        add(ROUND / "protocolo_final" / name, "avaliacao/" + name)
-    entries["README.md"] = (f"""# Desafio 3 — Matheus Dantas e Vanessa Dias
-
-Esta entrega usa apenas filmes com `runtime` positiva e finita. Não há substituição pela mediana: 57 filmes saíram do treino e 2 da validação. O MLP atual recebe 44 entradas, uma delas a duração transformada.
-
-Os {len(found)} treinos deste ZIP incluem controles adicionais e o protocolo completo de otimizadores. O índice `experimentos.csv` aponta dados, configurações, logs, curvas e checkpoints. Para reproduzir a receita escolhida entre os três finalistas (Muon com aquecimento + cosseno, semente 17):
-
-```powershell
-python -m pip install -r requirements.txt
-python reproduzir.py
-```
-
-Na validação de 1.272 filmes, a base com SGD sem momento teve MAE médio 0,5342 e o Muon escolhido entre os finalistas, 0,5245, em três sementes. Uma semente favoreceu SGD; não há vantagem consistente demonstrada. Nos 2.028 filmes elegíveis de 2023–2025, o MAE do checkpoint Muon da semente 17 foi 0,5122; nos 385 de 2026, 0,6806. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. A revisão da escolha está em `avaliacao/finalista_muon/`; os controles anteriores ficam em `avaliacao/controle_anterior/`. `avaliacao/receita_congelada.json` preserva a escolha automática original, diferente da revisão explicada no resumo do Muon.
-
-A base de comparação do MLP é SGD sem momento, com oito execuções: cinco taxas em treino curto e três sementes na taxa escolhida, todos com esquema constante. Os resultados estão em `avaliacao/sgd_plain_resumo.json` e o código em `sgd_referencia.py`. Os registros globais originais foram preservados; `camadas_replay.csv` e `camadas_replay.json` em cada pasta SGD contêm medidas por camada geradas por repetição determinística e conferidas contra os sinais globais. `completar_sgd_camadas.py` reproduz essa conferência. O SGD da comparação obrigatória usa momento 0,9. `schedule` designa o esquema de variação da taxa de aprendizado; os quatro esquemas foram comparados para AdamW e Muon após a busca de taxas.
-
-`slide.pdf` resume a apresentação. `painel.pdf` mostra perda, gradiente, pesos, taxa, comparação por camada e busca/confirmação. A reprodução usa o snapshot de `treino.py` e o tensor cujo hash consta na configuração. Os CSVs brutos não estão no ZIP; são preservados no workspace `ic/tmdb/`. O envio ao repositório do grupo é separado desta geração local.
-""").encode("utf-8")
+    add(D3 / "03_codigo/treinar_modelo.py", "treinar_modelo.py")
+    entries["base_treino.csv"] = prepared_csv_bytes()
+    entries["execucoes.csv"] = summary_csv_bytes()
+    entries["sinais.csv"] = signal_csv_bytes()
+    add(D3 / "04_resultados/painel.pdf", "painel.pdf")
+    add(D3 / "02_apresentacao/slide.pdf", "apresentacao.pdf")
     target = D3 / "05_entrega/desafio3.zip"
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for name, value in sorted(entries.items()):
@@ -114,12 +77,141 @@ A base de comparação do MLP é SGD sem momento, com oito execuções: cinco ta
         for name, value in entries.items():
             assert archive.read("desafio3/" + name) == value
     receipt = {"arquivo": "05_entrega/desafio3.zip", "arquivos": len(entries),
-               "execucoes": len(found), "bytes": target.stat().st_size,
+               "itens": sorted(entries), "bytes": target.stat().st_size,
                "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
                "zip_crc": True, "conteudo_conferido_byte_a_byte": True}
     (D3 / "_apoio/validacoes/pacote.json").write_text(
         json.dumps(receipt, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(receipt, ensure_ascii=False))
+
+
+def prepared_csv_bytes():
+    """Exporta exatamente as entradas do modelo e seus alvos para CSV legível."""
+    folder = ROUND / "protocolo_final/dados"
+    prep = json.loads((folder / "preprocessamento.json").read_text(encoding="utf-8"))
+    columns = prep["feature_names"]
+    npz = np.load(folder / "dataset.npz")
+
+    partitions = {}
+    with (folder / "particoes.csv").open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            partitions[int(row["id"])] = row
+
+    genres = {
+        "12": "aventura", "14": "fantasia", "16": "animacao", "18": "drama",
+        "27": "terror", "28": "acao", "35": "comedia", "36": "historia",
+        "37": "faroeste", "53": "suspense", "80": "crime", "99": "documentario",
+        "878": "ficcao_cientifica", "9648": "misterio", "10402": "musica",
+        "10749": "romance", "10751": "familia", "10752": "guerra", "10770": "filme_tv",
+    }
+
+    def header(name):
+        if name == "year_z": return "ano_lancamento_z"
+        if name == "month_sin": return "mes_seno"
+        if name == "month_cos": return "mes_cosseno"
+        if name.startswith("genre_"):
+            suffix = name.removeprefix("genre_")
+            return "genero_ausente" if suffix == "missing" else (
+                "genero_desconhecido" if suffix == "unknown" else
+                "genero_" + genres.get(suffix, suffix)
+            )
+        if name.startswith("lang_"):
+            suffix = name.removeprefix("lang_")
+            return "genero_ausente" if suffix == "missing" else (
+                "genero_desconhecido" if suffix == "unknown" else
+                "idioma_outro" if suffix == "other" else "idioma_" + suffix
+            )
+        if name == "runtime_log_z": return "duracao_log_z"
+        return name
+
+    # Lookup das durações brutas pelas referências de origem gravadas na partição.
+    runtime_lookup = {}
+    for source in sorted({row["source"] for row in partitions.values()}):
+        used = {int(row["source_row"]): int(row["id"])
+                for row in partitions.values() if row["source"] == source}
+        path = D3.parent / "tmdb" / source
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            for index, row in enumerate(csv.DictReader(stream)):
+                if index in used:
+                    value = float(row["runtime"])
+                    if not np.isfinite(value) or value <= 0:
+                        raise ValueError(f"Duração inválida no filme {used[index]}")
+                    runtime_lookup[used[index]] = value
+                if index >= max(used, default=-1):
+                    break
+
+    output = io.StringIO(newline="")
+    names = ["id", "split", "vote_average", "duracao_minutos"] + [header(c) for c in columns]
+    writer = csv.DictWriter(output, fieldnames=names)
+    writer.writeheader()
+    total = 0
+    for split in ("train", "val"):
+        ids = npz[f"id_{split}"]
+        x, y = npz[f"x_{split}"], npz[f"y_{split}"]
+        for i, identifier in enumerate(ids):
+            identifier = int(identifier)
+            if identifier not in runtime_lookup or partitions[identifier]["split"] != split:
+                raise ValueError(f"Partição/duração ausente para {identifier}")
+            row = {"id": identifier, "split": split, "vote_average": f"{float(y[i]):.9g}",
+                   "duracao_minutos": f"{runtime_lookup[identifier]:.7g}"}
+            row.update({header(name): f"{float(value):.9g}" for name, value in zip(columns, x[i])})
+            writer.writerow(row)
+            total += 1
+    if total != 36742:
+        raise ValueError(f"Quantidade inesperada de linhas na base preparada: {total}")
+    return output.getvalue().encode("utf-8")
+
+
+def summary_csv_bytes():
+    source = RESULTS / "experimentos.csv"
+    fields = ["execucao", "optimizer", "lr", "schedule", "seed", "steps",
+              "val_mae", "diverged", "seconds"]
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=fields)
+    writer.writeheader()
+    with source.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            writer.writerow({
+                "execucao": row["execucao"], "optimizer": row["optimizer"],
+                "lr": row["lr"], "schedule": row["schedule"], "seed": row["seed"],
+                "steps": row["steps"], "val_mae": row["val_mae"],
+                "diverged": row["diverged"], "seconds": row["seconds"],
+            })
+    return output.getvalue().encode("utf-8")
+
+
+def signal_csv_bytes():
+    final = ROUND / "protocolo_final"
+    run_summary = json.loads((ROUND / "resumo.json").read_text(encoding="utf-8"))
+    chosen = json.loads((ROUND / "finalista_muon/resumo.json").read_text(encoding="utf-8"))["chosen_finalist"]
+    selected = [
+        ("baseline_sgd", "sgd_plain_base_s17"),
+        ("adamw_finalista", run_summary["protocol_auto_selected"]["run_ids"][0]),
+        ("melhor_muon", chosen["run_ids"][0]),
+        ("teste_instabilidade", "diagnostico_adam_lr1_s17"),
+    ]
+    merged = []
+    fields = ["papel", "execucao"]
+    for role, run_id in selected:
+        folder = final / "logs" / run_id
+        with (folder / "curvas.csv").open(encoding="utf-8", newline="") as stream:
+            records = list(csv.DictReader(stream))
+        if run_id == "sgd_plain_base_s17":
+            with (folder / "camadas_replay.csv").open(encoding="utf-8", newline="") as stream:
+                layer_rows = {int(row["step"]): row for row in csv.DictReader(stream)}
+            for row in records:
+                row.update({k: v for k, v in layer_rows[int(row["step"])].items() if k != "step"})
+        for row in records:
+            item = {"papel": role, "execucao": run_id, **row}
+            merged.append(item)
+            for key in item:
+                if key not in fields:
+                    fields.append(key)
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(merged)
+    return output.getvalue().encode("utf-8")
 
 
 if __name__ == "__main__":

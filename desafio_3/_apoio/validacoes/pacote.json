@@ -1,9 +1,16 @@
 {
   "arquivo": "05_entrega/desafio3.zip",
-  "arquivos": 320,
-  "execucoes": 67,
-  "bytes": 5343551,
-  "sha256": "bfcd03b9f472e45ebcd9dac6adeb9f1af97c18b3fe3f71243be18d44c7803262",
+  "arquivos": 6,
+  "itens": [
+    "apresentacao.pdf",
+    "base_treino.csv",
+    "execucoes.csv",
+    "painel.pdf",
+    "sinais.csv",
+    "treinar_modelo.py"
+  ],
+  "bytes": 944648,
+  "sha256": "7cd810913b4882c48c9789bc98b08c7eb751420e22ce028634aafccf7d324ca0",
   "zip_crc": true,
   "conteudo_conferido_byte_a_byte": true
 }

@@ -2,10 +2,13 @@
 
 Abra primeiro o [guia](../01_estudo/guia_desafio3.html). Ele mostra os trechos centrais junto da explicação.
 
+Para a entrega, o ZIP contém seis arquivos: código configurável, base preparada, resumo das execuções, sinais registrados, painel e um slide. O PDF não define nomes rígidos; os nomes descrevem o conteúdo e ficam na pasta `desafio3/`. Para reproduzir o treino incluído, execute `python treinar_modelo.py` na pasta extraída. O script lê as 44 entradas de `base_treino.csv`, confere partições e durações, e grava medições globais e por camada em `resultados_treino/`.
+
 | Arquivo | Função |
 | --- | --- |
 | [duracao_completa.py](duracao_completa.py) | Regra atual: exclui filmes sem duração positiva, prepara 44 entradas e registra a avaliação retrospectiva. O arquivo também guarda controles exploratórios que não entram na explicação principal. |
 | [treino.py](treino.py) | MLP, otimizadores, esquemas de variação da taxa de aprendizado, cálculo do erro, atualização e logs. Sua função `prepare` é da primeira rodada histórica de 43 entradas; a preparação atual está em `duracao_completa.py`. |
+| [treinar_modelo.py](treinar_modelo.py) | Script configurável da entrega. Aceita otimizador, esquema de taxa, semente, taxa, passos, lote e intervalo de registro; por padrão roda Muon com aquecimento + cosseno. Salva curvas e resumo em `resultados_treino/`. |
 | [protocolo.py](protocolo.py) | Busca das taxas, comparação de quatro esquemas para os dois melhores otimizadores e confirmação de três combinações em três sementes. |
 | [reproduzir.py](reproduzir.py) | Reproduz uma linha do índice atual com o snapshot do código e os dados correspondentes. |
 | [sgd_referencia.py](sgd_referencia.py) | Busca uma taxa constante e treina a referência básica, SGD sem momento, no mesmo MLP e nos mesmos dados; execução adicional à campanha original. |

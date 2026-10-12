@@ -87,7 +87,10 @@ def plot():
     axes[0].legend(loc="upper right")
     axes[-1].set_xlabel("Passos de treino")
     fig.suptitle("Desafio 3 — sinais do treino sem duração ausente", fontsize=16)
-    fig.tight_layout(rect=(0, 0, 1, .96))
+    fig.text(.08, .015,
+             "Leitura: a perda deve cair; a linha tracejada é o lote e oscila mais. Gradiente e pesos mostram magnitudes; a taxa mostra o tamanho programado do passo.",
+             ha="left", va="bottom", fontsize=8, wrap=True)
+    fig.tight_layout(rect=(0, .06, 1, .96))
     svg = OUT / "sinais.svg"
     fig.savefig(svg, metadata={"Date": None})
     svg.write_text("\n".join(line.rstrip() for line in svg.read_text(encoding="utf-8").splitlines()) + "\n", encoding="utf-8")
@@ -104,7 +107,10 @@ def plot():
             ax.set_title(label); ax.set_xlabel("Passos"); ax.grid(alpha=.25)
         axes[0, 0].legend(fontsize=8)
         fig.suptitle("Receita escolhida — medidas por camada", fontsize=16)
-        fig.tight_layout(rect=(0, 0, 1, .95)); pdf.savefig(fig); plt.close(fig)
+        fig.text(.08, .015,
+                 "Cada cor é uma camada. Norma do gradiente e dos pesos: tamanho dos valores; atualização/pesos: quanto a camada mudou em relação ao que já tinha.",
+                 ha="left", va="bottom", fontsize=8, wrap=True)
+        fig.tight_layout(rect=(0, .06, 1, .95)); pdf.savefig(fig); plt.close(fig)
         fig, axes = plt.subplots(4, 1, figsize=(11.7, 8.3), sharex=True)
         for ax, layer in zip(axes, ("hidden1", "hidden2", "hidden3", "head")):
             ax.plot(basic.step, basic[f"rho_{layer}"], label="SGD básico", color="#9b6b34")
@@ -114,7 +120,10 @@ def plot():
         axes[0].legend(loc="upper right")
         axes[-1].set_xlabel("Passos de treino")
         fig.suptitle("Razão de atualização por camada — SGD e finalistas, semente 17", fontsize=16)
-        fig.tight_layout(rect=(0, 0, 1, .95)); pdf.savefig(fig); plt.close(fig)
+        fig.text(.08, .015,
+                 "Razão alta = mudança grande em relação aos pesos da camada; razão baixa = mudança pequena. Compare as curvas com cautela: cada receita também usa uma taxa própria.",
+                 ha="left", va="bottom", fontsize=8, wrap=True)
+        fig.tight_layout(rect=(0, .06, 1, .95)); pdf.savefig(fig); plt.close(fig)
         fig, axes = plt.subplots(1, 2, figsize=(11.7, 8.3))
         lr = runs.query("phase == 'lr' and status == 'complete'")
         for optimizer, part in lr.groupby("optimizer"):
@@ -130,7 +139,10 @@ def plot():
         axes[1].set_title("Confirmação dos três finalistas: 2.400 passos")
         axes[1].grid(axis="x", alpha=.25)
         fig.suptitle("Busca e confirmação: mesma validação de 1.272 filmes", fontsize=16)
-        fig.tight_layout(rect=(0, 0, 1, .95)); pdf.savefig(fig); plt.close(fig)
+        fig.text(.08, .015,
+                 "Esquerda: triagem de taxas após 800 passos. Direita: média ± desvio em três sementes após 2.400 passos; menor MAE é melhor, e barras sobrepostas indicam resultados próximos.",
+                 ha="left", va="bottom", fontsize=8, wrap=True)
+        fig.tight_layout(rect=(0, .06, 1, .95)); pdf.savefig(fig); plt.close(fig)
         fig, axes = plt.subplots(5, 1, figsize=(11.7, 8.3), sharex=True)
         for ax, column, label in zip(axes,
             ["val_mse", "grad_global", "theta_global", "rho_global", "lr"],
@@ -142,7 +154,10 @@ def plot():
                 ax.set_title("Perda: validação (cheia) e lote de treino (tracejada)")
         axes[-1].set_xlabel("Passos de treino")
         fig.suptitle("Diagnóstico: Adam com taxa 1,0", fontsize=16)
-        fig.tight_layout(rect=(0, 0, 1, .95)); pdf.savefig(fig); plt.close(fig)
+        fig.text(.08, .015,
+                 "Este foi um teste de estresse, não candidato à seleção. O salto na perda e na razão de atualização indica que a taxa 1,0 produziu passos grandes demais.",
+                 ha="left", va="bottom", fontsize=8, wrap=True)
+        fig.tight_layout(rect=(0, .06, 1, .95)); pdf.savefig(fig); plt.close(fig)
 
 
 def generate():
