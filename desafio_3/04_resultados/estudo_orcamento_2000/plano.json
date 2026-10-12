@@ -1,0 +1,117 @@
+{
+  "question": "Orcamento corrigido pela inflacao, idiomas agrupados e estudios ajudam nos mesmos filmes com campos completos?",
+  "date_window": {
+    "train": "1920-2020",
+    "val": "2021-2022"
+  },
+  "target": "vote_average",
+  "metric": "MAE da validacao no ultimo passo, menor e melhor",
+  "test_policy": "Nenhum teste de 2023-2025 ou 2026 sera consultado; ambos ja expostos em campanhas anteriores",
+  "selection": "Comparacoes pareadas por semente em coortes identicas; ganho deve superar o desvio das diferencas e ter sinal positivo nas tres sementes para ser chamado consistente",
+  "model_recipe": {
+    "optimizer": "adamw",
+    "lr": 0.01,
+    "schedule": "warmup_cosine",
+    "seed": 17,
+    "steps": 2400,
+    "batch_size": 128,
+    "log_every": 20,
+    "weight_decay": 0.01,
+    "clip_norm": 5.0,
+    "aux_lr": 0.001,
+    "warmup_fraction": 0.1,
+    "min_lr_factor": 0.01
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "cases": [
+    [
+      "base_idiomas100",
+      "core",
+      100,
+      "none",
+      false
+    ],
+    [
+      "base_idiomas300",
+      "core",
+      300,
+      "none",
+      false
+    ],
+    [
+      "orcamento_nominal",
+      "core",
+      100,
+      "nominal",
+      false
+    ],
+    [
+      "orcamento_2000",
+      "core",
+      100,
+      "cpi2000",
+      false
+    ],
+    [
+      "orcamento_2000_idiomas300",
+      "core",
+      300,
+      "cpi2000",
+      false
+    ],
+    [
+      "estudio_controle",
+      "studio",
+      300,
+      "cpi2000",
+      false
+    ],
+    [
+      "estudio_incluido",
+      "studio",
+      300,
+      "cpi2000",
+      true
+    ]
+  ],
+  "budget_rule": "Apenas positivo; ajustar a dolares de 2000 via CPI-U anual pela data de estreia, depois log1p e padronizar com treino",
+  "studio_rule": "Exigir pelo menos um estudio para coorte studio; vocabulario no treino, minimo 20 aparicoes, maximo 64",
+  "cpi_source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS",
+  "cpi_reference": "https://www.bls.gov/cpi/factsheets/purchasing-power-constant-dollars.htm",
+  "cpi_file_sha256": "f79e3a78837142293449cee4a1a9b1da7be677fb3e989ffb2ef48e8e7cf4cdd7",
+  "cpi_2000": 172.20000000000002,
+  "source_code_sha256": "164ae2bcce6529b8762dd6bff77c33d993306e72cecdf8fd337e76d931541730",
+  "raw_data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "currency_assumption": "Valores do TMDB tratados como USD; moeda de cada registro nao foi verificada",
+  "time_assumption": "Ano de estreia aproxima ano do gasto; CPI anual pode nao estar disponivel antes da estreia",
+  "coverage": {
+    "train": {
+      "original": 35527,
+      "valid_fields": {
+        "runtime": 35470,
+        "budget": 10729,
+        "genre_ids": 35474,
+        "original_language": 35527,
+        "production_companies": 34298
+      },
+      "core": 10724,
+      "studio": 10650
+    },
+    "val": {
+      "original": 1274,
+      "valid_fields": {
+        "runtime": 1272,
+        "budget": 410,
+        "genre_ids": 1274,
+        "original_language": 1274,
+        "production_companies": 1251
+      },
+      "core": 410,
+      "studio": 407
+    }
+  }
+}

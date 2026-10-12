@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "screen_steps": 800,
+  "full_steps": 2400,
+  "batch_size": 128,
+  "metric": "val_mae no último passo",
+  "test": "receita congelada; semente 17 predefinida",
+  "baseline": "Adam lr=0.001 constante: referência inicial TMDB, nenhuma receita anterior treinada",
+  "controls": "mesmos dados, MLP 3x32 ReLU, inicialização, lotes por semente, weight_decay=0.01 em matrizes, clipping=5",
+  "hypotheses": {
+    "lr": "taxas intermediárias equilibram progresso e instabilidade",
+    "schedule": "decaimento final pode reduzir oscilações e melhorar MAE",
+    "confirm": "diferenças de uma semente podem não superar a variação"
+  },
+  "choice": "menor média na confirmação; diferença precisa superar desvio pareado para alegar vantagem; se empate, receita mais simples dentro de um desvio pareado da melhor",
+  "grid_extension": "multiplicar/dividir por sqrt(10) até melhor LR ser interior; falhas permanecem na grade",
+  "source_sha256": "546767a53a4befcf43a206755c9475ce43fad12f9b3ed2146c01d20df2994523"
+}

@@ -1,0 +1,15 @@
+{
+  "data_sha256": "ad85d6c6e9d8b8183ab60a1698932fff52c79e9ee56ff26bab25a8d66eca6157",
+  "n_features": 94,
+  "cohort": "studio",
+  "splits": {
+    "train": {
+      "n": 10650
+    },
+    "val": {
+      "n": 407
+    }
+  },
+  "test_not_loaded": true,
+  "complete_cases_only": true
+}

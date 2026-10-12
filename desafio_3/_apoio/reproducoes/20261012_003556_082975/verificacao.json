@@ -1,0 +1,10 @@
+{
+  "original_config": "C:\\Users\\matheus\\Documents\\codex\\ic\\desafio_3\\04_resultados\\rodada_duracao_completa\\protocolo_final\\logs\\adamw_constant_s17\\config.json",
+  "codigo_sha256": "ae4aba15df453a7983f2e5cf84efa82b8966fb912b4793e28d6afec7fcfa330d",
+  "dataset_sha256": "2849e6415d142028a3f9cc9fbff3c637e2d961e8b5ba465f9c92862f703c19f2",
+  "curvas_identicas_byte_a_byte": true,
+  "metricas_identicas": true,
+  "inicializacao_identica": true,
+  "lotes_identicos": true,
+  "teste_reavaliado": false
+}

@@ -1,0 +1,46 @@
+{
+  "evidencias_preservadas": 664,
+  "codigo_numerico_sem_edicoes": true,
+  "links_e_ancoras_validos": 100,
+  "mae_conferido_pelas_predicoes": 0.7265383477173164,
+  "filmes_ate_meio_ponto": 167,
+  "filmes_ate_um_ponto": 291,
+  "altura_slide_impressao": 883.328125,
+  "layouts": [
+    {
+      "arquivo": "guia_desafio3.html",
+      "width": 1600,
+      "body": 1600,
+      "images": true
+    },
+    {
+      "arquivo": "guia_desafio3.html",
+      "width": 390,
+      "body": 390,
+      "images": true
+    },
+    {
+      "arquivo": "apresentacao_desafio3.html",
+      "width": 1600,
+      "body": 1600,
+      "images": true
+    },
+    {
+      "arquivo": "apresentacao_desafio3.html",
+      "width": 390,
+      "body": 390,
+      "images": true
+    }
+  ],
+  "javascript_sem_erros": true,
+  "leitura_sem_javascript": true,
+  "slide_pdf_paginas": 1,
+  "zip_126_execucoes_e_pdfs_atualizados": true,
+  "status": "passed",
+  "novos_treinamentos": false,
+  "pasta_revisao_visual": "C:\\Users\\matheus\\AppData\\Local\\Temp\\ic-d3-revisao-final-qd6d4zuk",
+  "slide_pdf_revisado_visualmente": true,
+  "leitura_mobile_revisada_visualmente": true,
+  "funcoes_treino_identicas_ao_original": true,
+  "links_revisados_incluindo_historico": 255
+}

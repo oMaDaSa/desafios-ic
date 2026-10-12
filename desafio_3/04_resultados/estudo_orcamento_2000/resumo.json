@@ -1,0 +1,185 @@
+{
+  "coverage": {
+    "train": {
+      "original": 35527,
+      "valid_fields": {
+        "runtime": 35470,
+        "budget": 10729,
+        "genre_ids": 35474,
+        "original_language": 35527,
+        "production_companies": 34298
+      },
+      "core": 10724,
+      "studio": 10650
+    },
+    "val": {
+      "original": 1274,
+      "valid_fields": {
+        "runtime": 1272,
+        "budget": 410,
+        "genre_ids": 1274,
+        "original_language": 1274,
+        "production_companies": 1251
+      },
+      "core": 410,
+      "studio": 407
+    }
+  },
+  "annual_cpi_2000": 172.20000000000002,
+  "cases": {
+    "base_idiomas100": {
+      "n_train": 10724,
+      "n_val": 410,
+      "n_features": 31,
+      "languages": 5,
+      "values": [
+        0.5231427550315857,
+        0.5325850248336792,
+        0.5198386907577515
+      ],
+      "mae_mean": 0.5251888235410055,
+      "mae_std": 0.006614911590695565
+    },
+    "base_idiomas300": {
+      "n_train": 10724,
+      "n_val": 410,
+      "n_features": 28,
+      "languages": 2,
+      "values": [
+        0.5311200022697449,
+        0.528390109539032,
+        0.554341197013855
+      ],
+      "mae_mean": 0.5379504362742106,
+      "mae_std": 0.014260289506125047
+    },
+    "orcamento_nominal": {
+      "n_train": 10724,
+      "n_val": 410,
+      "n_features": 32,
+      "languages": 5,
+      "values": [
+        0.5566092729568481,
+        0.5411290526390076,
+        0.534933865070343
+      ],
+      "mae_mean": 0.5442240635553995,
+      "mae_std": 0.011164235136856954
+    },
+    "orcamento_2000": {
+      "n_train": 10724,
+      "n_val": 410,
+      "n_features": 32,
+      "languages": 5,
+      "values": [
+        0.5407593250274658,
+        0.5367081761360168,
+        0.5335656404495239
+      ],
+      "mae_mean": 0.5370110472043356,
+      "mae_std": 0.0036063932972913723
+    },
+    "orcamento_2000_idiomas300": {
+      "n_train": 10724,
+      "n_val": 410,
+      "n_features": 29,
+      "languages": 2,
+      "values": [
+        0.5414026379585266,
+        0.5261534452438354,
+        0.5244721174240112
+      ],
+      "mae_mean": 0.5306760668754578,
+      "mae_std": 0.009327443980508558
+    },
+    "estudio_controle": {
+      "n_train": 10650,
+      "n_val": 407,
+      "n_features": 29,
+      "languages": 2,
+      "values": [
+        0.5296462774276733,
+        0.5076063275337219,
+        0.534961998462677
+      ],
+      "mae_mean": 0.5240715344746908,
+      "mae_std": 0.014504878566785426
+    },
+    "estudio_incluido": {
+      "n_train": 10650,
+      "n_val": 407,
+      "n_features": 94,
+      "languages": 2,
+      "values": [
+        0.5520312786102295,
+        0.5722301602363586,
+        0.5427805185317993
+      ],
+      "mae_mean": 0.5556806524594625,
+      "mae_std": 0.0150601725172831
+    }
+  },
+  "comparisons": {
+    "base_idiomas100__to__base_idiomas300": {
+      "mean": -0.01276161273320516,
+      "std": 0.019787375358085436,
+      "values": [
+        -0.00797724723815918,
+        0.004194915294647217,
+        -0.034502506256103516
+      ],
+      "consistent_by_plan": false
+    },
+    "base_idiomas100__to__orcamento_nominal": {
+      "mean": -0.019035240014394123,
+      "std": 0.012919973558233148,
+      "values": [
+        -0.03346651792526245,
+        -0.00854402780532837,
+        -0.015095174312591553
+      ],
+      "consistent_by_plan": false
+    },
+    "orcamento_nominal__to__orcamento_2000": {
+      "mean": 0.007213016351064046,
+      "std": 0.007633944668049743,
+      "values": [
+        0.015849947929382324,
+        0.004420876502990723,
+        0.0013682246208190918
+      ],
+      "consistent_by_plan": false
+    },
+    "base_idiomas100__to__orcamento_2000": {
+      "mean": -0.011822223663330078,
+      "std": 0.0069454354033696,
+      "values": [
+        -0.017616569995880127,
+        -0.0041231513023376465,
+        -0.013726949691772461
+      ],
+      "consistent_by_plan": false
+    },
+    "orcamento_2000__to__orcamento_2000_idiomas300": {
+      "mean": 0.006334980328877767,
+      "std": 0.006087381598329577,
+      "values": [
+        -0.000643312931060791,
+        0.010554730892181396,
+        0.009093523025512695
+      ],
+      "consistent_by_plan": false
+    },
+    "estudio_controle__to__estudio_incluido": {
+      "mean": -0.03160911798477173,
+      "std": 0.029504645972007776,
+      "values": [
+        -0.022385001182556152,
+        -0.06462383270263672,
+        -0.007818520069122314
+      ],
+      "consistent_by_plan": false
+    }
+  },
+  "test_evaluated": false
+}

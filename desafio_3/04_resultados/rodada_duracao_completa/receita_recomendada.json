@@ -1,0 +1,19 @@
+{
+  "optimizer": "adamw",
+  "schedule": "constant",
+  "lr": 0.0031622776601683794,
+  "values": [
+    0.5259701013565063,
+    0.5256110429763794,
+    0.5296708345413208
+  ],
+  "mean": 0.5270839929580688,
+  "std": 0.002247452505107939,
+  "run_ids": [
+    "adamw_constant_s17",
+    "adamw_constant_s29",
+    "adamw_constant_s43"
+  ],
+  "reason": "Menor MAE que a escolha automática; diferença para o melhor Muon abaixo da variação pareada; receita mais simples",
+  "chosen_on": "validation_only"
+}

@@ -1,10 +1,9 @@
 {
   "arquivo": "05_entrega/desafio3.zip",
-  "arquivos": 575,
-  "execucoes": 126,
-  "bytes": 18484077,
-  "sha256": "f0e2a6ddecd68ee417eacec0daad619df8b380a4abb798cfe76e9a378fb97e10",
+  "arquivos": 264,
+  "execucoes": 59,
+  "bytes": 4891725,
+  "sha256": "9e41c6d5181d0dbb272e15f38556ec82ecff89c266c6b4670eb4cc89dc418d41",
   "zip_crc": true,
-  "conteudo_conferido_byte_a_byte": true,
-  "sem_aulas_outros_zips_ou_apoio": true
+  "conteudo_conferido_byte_a_byte": true
 }

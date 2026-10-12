@@ -1,0 +1,141 @@
+{
+  "question": "Excluir duração ausente e manter só um número de duração, sem imputação",
+  "removed": {
+    "train": 57,
+    "val": 2
+  },
+  "counts": {
+    "train": 35470,
+    "val": 1272
+  },
+  "features": {
+    "control": 43,
+    "selected": 44
+  },
+  "comparisons": {
+    "first_train_43": {
+      "values": [
+        0.5806992053985596,
+        0.5650784969329834,
+        0.5784611701965332
+      ],
+      "mean": 0.574746290842692,
+      "std": 0.008447004185024842
+    },
+    "old_recipe_43": {
+      "values": [
+        0.5595866441726685,
+        0.5628960132598877,
+        0.5465293526649475
+      ],
+      "mean": 0.5563373366991679,
+      "std": 0.008653634730591647
+    },
+    "old_recipe_44": {
+      "values": [
+        0.5259701013565063,
+        0.5256110429763794,
+        0.5296708345413208
+      ],
+      "mean": 0.5270839929580688,
+      "std": 0.002247452505107939
+    },
+    "baseline_44": {
+      "values": [
+        0.523125171661377,
+        0.533126711845398,
+        0.5394483208656311
+      ],
+      "mean": 0.5319000681241354,
+      "std": 0.008230418646719646
+    },
+    "chosen_44": {
+      "values": [
+        0.5439561605453491,
+        0.5389938354492188,
+        0.5316718220710754
+      ],
+      "mean": 0.5382072726885477,
+      "std": 0.0061798263462645876
+    },
+    "duration_gain_same_films": {
+      "values": [
+        0.03361654281616211,
+        0.0372849702835083,
+        0.01685851812362671
+      ],
+      "mean": 0.02925334374109904,
+      "std": 0.01088981710528034
+    }
+  },
+  "protocol_auto_selected": {
+    "optimizer": "adamw",
+    "schedule": "warmup_cosine",
+    "mean": 0.5382072726885477,
+    "std": 0.0061798263462645876,
+    "values": [
+      0.5439561605453491,
+      0.5389938354492188,
+      0.5316718220710754
+    ],
+    "run_ids": [
+      "confirm_adamw_warmup_cosine_s17",
+      "confirm_adamw_warmup_cosine_s29",
+      "confirm_adamw_warmup_cosine_s43"
+    ]
+  },
+  "recommended": {
+    "optimizer": "adamw",
+    "schedule": "constant",
+    "lr": 0.0031622776601683794,
+    "values": [
+      0.5259701013565063,
+      0.5256110429763794,
+      0.5296708345413208
+    ],
+    "mean": 0.5270839929580688,
+    "std": 0.002247452505107939,
+    "run_ids": [
+      "adamw_constant_s17",
+      "adamw_constant_s29",
+      "adamw_constant_s43"
+    ],
+    "reason": "Menor MAE que a escolha automática; diferença para o melhor Muon abaixo da variação pareada; receita mais simples",
+    "chosen_on": "validation_only"
+  },
+  "lowest_confirmation": {
+    "optimizer": "muon",
+    "schedule": "warmup_cosine",
+    "mean": 0.5245335102081299,
+    "std": 0.009730879723934627,
+    "values": [
+      0.5173004865646362,
+      0.5207033753395081,
+      0.5355966687202454
+    ],
+    "run_ids": [
+      "confirm_muon_warmup_cosine_s17",
+      "confirm_muon_warmup_cosine_s29",
+      "confirm_muon_warmup_cosine_s43"
+    ]
+  },
+  "test_2026": {
+    "n": 385,
+    "excluded_runtime": 10,
+    "mae": {
+      "absolute_error_new": 0.7051545977592468,
+      "absolute_error_previous": 0.7252845996424415,
+      "absolute_error_old_43": 0.7251270181322077
+    },
+    "status": "retrospectivo: teste 2026 já consultado, sem novo teste independente"
+  },
+  "test_2023_2025": {
+    "n": 2028,
+    "excluded_runtime": 6,
+    "mae_new": 0.528556764125824,
+    "mae_previous": 0.5519559871201775,
+    "status": "retrospectivo: teste 2023–2025 já consultado, sem novo teste independente"
+  },
+  "selection_policy": "Somente treino até 2020 e validação 2021–2022; teste não escolheu receita",
+  "historical_results": "rodada_inicial e rodada_tratada preservadas"
+}

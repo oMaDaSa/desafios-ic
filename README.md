@@ -14,7 +14,9 @@ Esta pasta reúne materiais de estudo e entregas da disciplina GBC073, mais uma 
 
 ## Executar os desafios
 
-O Desafio 3 tem 51 execuções iniciais e 75 novas, documentadas em 07–08/10/2026. Duração tratada e novo ajuste reduziram o MAE médio da mesma validação de 0,5620 para 0,5293. O ganho não se confirmou no teste reservado de 2026: nos mesmos 395 filmes, MAE 0,7256 original e 0,7265 tratado. Os resultados iniciais e o teste de 2023–2025 foram preservados. O [histórico do projeto TMDB](historico_projeto_tmdb.html) resume a contribuição e os limites. O mapa em `desafio_3/README.md` separa estudo, apresentação, código, resultados e entrega nas pastas numeradas de 01 a 05. Ferramentas auxiliares e histórico ficam em `_apoio/`. O pacote atual contém somente o D3, sem aulas nem ZIPs antigos. O commit de entrega ao repositório do grupo permanece pendente.
+O Desafio 3 usa atualmente apenas filmes com duração positiva, sem substituir valores ausentes: 35.470 no treino e 1.272 na validação. São 44 entradas, com uma para duração. Nos mesmos filmes de validação, o MAE médio do AdamW constante foi de 0,5563 sem duração e 0,5271 com duração, em três sementes. A rodada atual tem 59 execuções; as 51 iniciais e 75 da campanha anterior permanecem preservadas. O MAE atual foi 0,5286 nos 2.028 filmes elegíveis de 2023–2025 e 0,7052 nos 385 de 2026. Ambos os períodos já tinham sido consultados; essas comparações são retrospectivas. O [histórico do projeto TMDB](historico_projeto_tmdb.html) e o [mapa do D3](desafio_3/README.md) explicam as campanhas e os arquivos. O commit de entrega ao repositório do grupo permanece pendente.
+
+Em 12/10/2026, o guia, a fala, o painel, o slide e o pacote foram atualizados para a regra de excluir duração ausente. O guia começa pelo problema e mostra o filtro no código, o vetor de 44 entradas e as comparações no mesmo conjunto. Campanhas com substituição pela mediana seguem identificadas como históricas.
 
 É necessário Python com PyTorch. O Desafio 2 também usa `torchvision` para carregar MNIST, FashionMNIST e CIFAR-10; os dados aparecem em mais de uma subpasta `dados/`.
 
