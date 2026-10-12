@@ -61,7 +61,7 @@ def package():
         assert name not in entries, name
         entries[name] = path.read_bytes()
 
-    for name in ("treino.py", "sgd_referencia.py", "protocolo.py", "melhorar_dados.py", "duracao_completa.py",
+    for name in ("treino.py", "sgd_referencia.py", "completar_sgd_camadas.py", "avaliar_finalista.py", "protocolo.py", "melhorar_dados.py", "duracao_completa.py",
                  "reproduzir.py", "requirements.txt"):
         add(D3 / "03_codigo" / name, name)
     add(D3 / "02_apresentacao/slide.pdf", "slide.pdf")
@@ -81,23 +81,26 @@ def package():
             add(folder / "dados" / name, f"dados/{group}/{name}")
     for name in ("resumo.json", "receita_recomendada.json", "predicoes_2026_retrospectivo.csv",
                  "predicoes_2023_2025_retrospectivo.csv"):
-        add(ROUND / name, "avaliacao/" + name)
+        add(ROUND / name, "avaliacao/controle_anterior/" + name)
+    for name in ("resumo.json", "predicoes_2026_retrospectivo.csv",
+                 "predicoes_2023_2025_retrospectivo.csv"):
+        add(ROUND / "finalista_muon" / name, "avaliacao/finalista_muon/" + name)
     for name in ("receita_congelada.json", "plano.json", "selecao_taxas.json", "candidatos.json", "sgd_plain_resumo.json"):
         add(ROUND / "protocolo_final" / name, "avaliacao/" + name)
     entries["README.md"] = (f"""# Desafio 3 — Matheus Dantas e Vanessa Dias
 
 Esta entrega usa apenas filmes com `runtime` positiva e finita. Não há substituição pela mediana: 57 filmes saíram do treino e 2 da validação. O MLP atual recebe 44 entradas, uma delas a duração transformada.
 
-Os {len(found)} treinos deste ZIP incluem controles no mesmo conjunto e o protocolo completo de otimizadores. O índice `experimentos.csv` aponta dados, configurações, logs, curvas e checkpoints. Para reproduzir a receita escolhida (AdamW constante, semente 17):
+Os {len(found)} treinos deste ZIP incluem controles adicionais e o protocolo completo de otimizadores. O índice `experimentos.csv` aponta dados, configurações, logs, curvas e checkpoints. Para reproduzir a receita escolhida entre os três finalistas (Muon com aquecimento + cosseno, semente 17):
 
 ```powershell
 python -m pip install -r requirements.txt
 python reproduzir.py
 ```
 
-Na validação de 1.272 filmes, a base com SGD sem momento teve MAE médio 0,5342 e o AdamW constante recomendado, 0,5271, em três sementes. A diferença variou entre sementes e não demonstra vantagem consistente. Nos 2.028 filmes elegíveis de 2023–2025, o MAE da receita recomendada foi 0,5286; nos 385 de 2026, 0,7052. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. O controle automático do protocolo e a recomendação final estão em `avaliacao/`.
+Na validação de 1.272 filmes, a base com SGD sem momento teve MAE médio 0,5342 e o Muon escolhido entre os finalistas, 0,5245, em três sementes. Uma semente favoreceu SGD; não há vantagem consistente demonstrada. Nos 2.028 filmes elegíveis de 2023–2025, o MAE do checkpoint Muon da semente 17 foi 0,5122; nos 385 de 2026, 0,6806. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. A revisão da escolha está em `avaliacao/finalista_muon/`; os controles anteriores ficam em `avaliacao/controle_anterior/`. `avaliacao/receita_congelada.json` preserva a escolha automática original, diferente da revisão explicada no resumo do Muon.
 
-A base de comparação do MLP é SGD sem momento, com oito execuções: cinco taxas em treino curto e três sementes na taxa escolhida, todos com esquema constante. Os resultados estão em `avaliacao/sgd_plain_resumo.json` e o código em `sgd_referencia.py`. O SGD da comparação obrigatória usa momento 0,9. `schedule` designa o esquema de variação da taxa de aprendizado; os quatro esquemas foram comparados para AdamW e Muon após a busca de taxas.
+A base de comparação do MLP é SGD sem momento, com oito execuções: cinco taxas em treino curto e três sementes na taxa escolhida, todos com esquema constante. Os resultados estão em `avaliacao/sgd_plain_resumo.json` e o código em `sgd_referencia.py`. Os registros globais originais foram preservados; `camadas_replay.csv` e `camadas_replay.json` em cada pasta SGD contêm medidas por camada geradas por repetição determinística e conferidas contra os sinais globais. `completar_sgd_camadas.py` reproduz essa conferência. O SGD da comparação obrigatória usa momento 0,9. `schedule` designa o esquema de variação da taxa de aprendizado; os quatro esquemas foram comparados para AdamW e Muon após a busca de taxas.
 
 `slide.pdf` resume a apresentação. `painel.pdf` mostra perda, gradiente, pesos, taxa, comparação por camada e busca/confirmação. A reprodução usa o snapshot de `treino.py` e o tensor cujo hash consta na configuração. Os CSVs brutos não estão no ZIP; são preservados no workspace `ic/tmdb/`. O envio ao repositório do grupo é separado desta geração local.
 """).encode("utf-8")

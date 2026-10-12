@@ -1,3 +1,89 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>D3 — apresentação atual</title><link rel="stylesheet" href="../_apoio/recursos/estilo.css"></head><body class="presentation"><nav class="toolbar"><div class="links"><a href="../01_estudo/guia_desafio3.html">Guia</a><a href="slide.pdf">Slide PDF</a><a href="../04_resultados/painel.pdf">Painel</a><a href="#roteiro">Roteiro</a></div></nav><main class="sheet"><header class="sheet-header"><div><p class="eyebrow">Desafio 3 · GBC073</p><h1>Prever notas de filmes <span class="accent">sem inventar duração</span></h1></div><div class="authors">Matheus Dantas &amp; Vanessa Dias<br><small>TMDB · MLP · PyTorch</small></div></header><div class="cards"><div class="card"><h3>Filmes sem duração excluídos</h3><span class="metric">57 + 2</span><small>Treino + validação · duração precisa ser positiva</small></div><div class="card"><h3>MAE na validação</h3><span class="metric">0,5271</span><small>AdamW constante · 44 entradas · 3 sementes</small></div><div class="card"><h3>2026, retrospectivo</h3><span class="metric">0,7052</span><small>385 filmes com duração válida · período já consultado</small></div></div><div class="slide-columns"><div class="slide-stack"><section class="card"><h3>1 / Dados e rede</h3><p>Data, gêneros, idioma e duração → <b>44 números</b> → MLP 32–32–32 → nota de 0 a 10.</p><p><b>Sem média/mediana de duração:</b> se faltar ou for ≤0, o filme sai. 35.470 treino; 1.272 validação.</p></section><section class="card"><h3>2 / Comparação obrigatória</h3><p>SGD com momento, Nesterov, Adam, AdamW e Muon. ≥5 taxas por otimizador, 4 esquemas para 2 finalistas, 3 combinações × 3 sementes. Busca: 800 passos; confirmação: 2.400.</p><pre><code>erro = ((previsao - nota) ** 2).mean()
-erro.backward()
-optimizer.step()</code></pre></section></div><div class="slide-stack"><section class="card"><h3>3 / Resultado na validação</h3><p>SGD básico, taxa 0,0316228 constante (base): <b>0,5342</b>.<br>Receita escolhida, AdamW constante: <b>0,5271</b>.<br>Muon na confirmação: <b>0,5245</b>. Todos com os mesmos 1.272 filmes e três sementes.</p><p>MAE = soma das distâncias entre previsão e nota ÷ número de filmes. Menor é melhor.</p></section><section class="card recipe"><h3>4 / Escolha simples e defensável</h3><p>Muon teve menor média: <b>0,5245</b>. A diferença para AdamW constante foi pequena diante da variação pareada. Escolhemos <b>AdamW constante</b>, taxa 0,003162, sem alegar vitória estatística.</p><p>Em 2026, o MAE foi 0,7052 nos 385 filmes elegíveis. <b>É uma avaliação retrospectiva.</b></p></section></div></div><div class="diagnosis"><strong>SINAIS REGISTRADOS</strong> · Perda, gradiente, tamanho dos pesos, taxa e medidas por camada no <a href="../04_resultados/painel.pdf">painel PDF</a>. O controle com taxa 1 gerou salto no erro.</div><div class="test-banner"><div><strong>CONCLUSÃO</strong><br>Com filmes de duração válida, o AdamW constante teve MAE 0,5271 na validação. Não há teste novo independente de desempenho futuro.</div><div class="test-numbers">0,5271<small>MAE · validação</small></div></div><div class="slide-bottom"><span>Avaliação de 2026 rotulada retrospectiva.</span><span>67 registros nesta rodada · logs reproduzíveis</span></div></main><section class="speaker-notes" id="roteiro"><h2>Roteiro de cerca de três minutos</h2><ol><li><b>Problema:</b> prever a nota média TMDB, de 0 a 10, a partir de quatro grupos de características. MAE soma as distâncias entre previsão e nota real e divide pelo número de filmes; por isso é um erro médio em pontos.</li><li><b>Dados:</b> mantivemos apenas filmes com duração positiva. Saíram 57 do treino e 2 da validação. Não usamos uma duração inventada.</li><li><b>Rede:</b> transformamos cada filme em 44 números e passamos pelo MLP de três camadas de 32 neurônios.</li><li><b>Protocolo:</b> comparamos os cinco otimizadores, taxas, quatro esquemas de variação da taxa para AdamW e Muon e três sementes na confirmação. Partimos da base com SGD sem momento e taxa constante 0,0316228, escolhida entre cinco taxas por 800 passos; depois aplicamos as comparações exigidas pelo desafio.</li><li><b>Resultado:</b> na mesma validação, o SGD básico teve MAE médio 0,5342; o AdamW constante, 0,5271; e Muon, 0,5245. A diferença entre Muon e AdamW foi pequena diante da variação, então mantivemos o AdamW mais simples.</li><li><b>Limite:</b> no grupo de 385 filmes de 2026, o MAE atual foi 0,7052. Esse teste já era conhecido; não serve como confirmação independente.</li></ol><p><a href="../01_estudo/guia_desafio3.html">O guia explica cada passo</a>. Evidência: <a href="../04_resultados/rodada_duracao_completa/resumo.json">resumo</a>, <a href="../04_resultados/rodada_duracao_completa/protocolo_final/experimentos.csv">execuções</a> e <a href="../04_resultados/painel.pdf">gráficos</a>. Formato do slide: enunciado, p. 3.</p></section></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Desafio 3 — apresentação</title>
+  <link rel="stylesheet" href="../_apoio/recursos/estilo.css">
+  <link rel="stylesheet" href="../_apoio/recursos/python.css">
+  <link rel="stylesheet" href="../_apoio/recursos/apresentacao.css">
+</head>
+<body class="presentation">
+  <nav class="toolbar no-print" aria-label="Materiais">
+    <div class="links">
+      <a href="../01_estudo/guia_desafio3.html">Guia</a>
+      <a href="slide.pdf">PDF</a>
+      <a href="../04_resultados/painel.pdf">Gráficos</a>
+    </div>
+  </nav>
+  <main class="sheet slide-v2">
+    <header class="sheet-header">
+      <div>
+        <p class="eyebrow">GBC073 · Desafio 3</p>
+        <h1>Prever notas de filmes <span class="accent">com MLP</span></h1>
+        <p class="slide-subtitle">TMDB · comparação de otimizadores e taxas de aprendizado</p>
+      </div>
+      <div class="authors">Matheus Dantas &amp; Vanessa Dias</div>
+    </header>
+
+    <div class="slide-facts" aria-label="Dados do experimento">
+      <div><strong>35.470</strong><span>filmes de treino</span></div>
+      <div><strong>1.272</strong><span>filmes de validação</span></div>
+      <div><strong>44</strong><span>entradas por filme</span></div>
+      <div><strong>2.400</strong><span>passos na confirmação</span></div>
+    </div>
+
+    <div class="slide-grid">
+      <section class="slide-panel">
+        <h2><span>01</span> Dados e rede</h2>
+        <div class="slide-flow"><span>Data</span><span>Gêneros</span><span>Idioma</span><span>Duração</span><b>→ MLP 32–32–32 → Nota</b></div>
+        <ul class="slide-points">
+          <li>Duração ausente ou ≤ 0: <strong>filme excluído</strong></li>
+          <li>Saíram <strong>57</strong> do treino e <strong>2</strong> da validação</li>
+          <li>Treino: <strong>MSE</strong> · avaliação: <strong>MAE</strong></li>
+        </ul>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>02</span> Como comparamos</h2>
+        <ol class="slide-stages">
+          <li><b>Base</b><span>SGD sem momento · taxa constante 0,0316228</span></li>
+          <li><b>Busca</b><span>5 otimizadores · ≥5 taxas cada · 800 passos</span></li>
+          <li><b>Esquemas</b><span>AdamW e Muon · 4 formas de variar a taxa</span></li>
+          <li><b>Confirmação</b><span>3 combinações · 3 sementes · 2.400 passos</span></li>
+        </ol>
+        <pre><code class="language-python code-python"><span class="py-n">erro</span> <span class="py-o">=</span> <span class="py-p">((</span><span class="py-n">previsao</span> <span class="py-o">-</span> <span class="py-n">nota</span><span class="py-p">)</span> <span class="py-o">**</span> <span class="py-mi">2</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">erro</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
+<span class="py-n">optimizer</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>03</span> MAE na validação <small>menor é melhor</small></h2>
+        <div class="slide-scores">
+          <div><span>SGD básico</span><strong>0,5342</strong></div>
+          <div class="winner"><span>Muon · aquecimento + cosseno</span><strong>0,5245</strong></div>
+          <div><span>Muon · cosseno</span><strong>0,5283</strong></div>
+          <div><span>AdamW · aquecimento + cosseno</span><strong>0,5382</strong></div>
+        </div>
+        <p class="slide-panel-note">Mesmos filmes · três sementes · MAE médio no passo final</p>
+      </section>
+
+      <section class="slide-panel slide-choice">
+        <h2><span>04</span> Escolha</h2>
+        <div class="slide-winner"><strong>Muon</strong><span>aquecimento + cosseno</span></div>
+        <ul class="slide-points">
+          <li>Menor média entre os <strong>três finalistas</strong></li>
+          <li>Taxa das matrizes: <strong>0,031623</strong></li>
+          <li>Melhor que SGD em <strong>2 de 3</strong> sementes</li>
+        </ul>
+        <p class="slide-limit">A diferença variou entre sementes. Não demonstramos vantagem consistente.</p>
+      </section>
+    </div>
+
+    <footer class="slide-footer">
+      <div><span>2026 · retrospectivo</span><strong>0,6806</strong><small>MAE em 385 filmes; período já consultado</small></div>
+      <p>Perda, gradientes, pesos e atualizações registrados a cada <strong>20 passos</strong>, globalmente e por camada.</p>
+    </footer>
+  </main>
+</body>
+</html>

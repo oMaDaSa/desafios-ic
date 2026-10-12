@@ -1,0 +1,13 @@
+/* Classes geradas pelo Pygments; os trechos permanecem legíveis sem CSS. */
+pre code.code-python { color: #dbeafe; }
+.code-python .py-n { color: #9cdcfe; }
+.code-python .py-c, .code-python .py-c1, .code-python .py-cm { color: #8fa3b8; font-style: italic; }
+.code-python .py-k, .code-python .py-kc, .code-python .py-kd, .code-python .py-kn,
+.code-python .py-kp, .code-python .py-kr { color: #c792ea; font-weight: 650; }
+.code-python .py-s, .code-python .py-s1, .code-python .py-s2, .code-python .py-sa,
+.code-python .py-sb, .code-python .py-sc, .code-python .py-sd, .code-python .py-si,
+.code-python .py-sr { color: #a5d6a7; }
+.code-python .py-mi, .code-python .py-mf, .code-python .py-mh, .code-python .py-mb { color: #ffcb6b; }
+.code-python .py-nb, .code-python .py-nf, .code-python .py-nc, .code-python .py-nd { color: #82aaff; }
+.code-python .py-o, .code-python .py-ow { color: #89ddff; }
+.code-python .py-p { color: #cbd5e1; }

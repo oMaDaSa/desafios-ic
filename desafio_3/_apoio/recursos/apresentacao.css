@@ -1,0 +1,114 @@
+/* Slide único de 1600 × 900; o roteiro fica em outro HTML. */
+.presentation { padding: 20px; }
+.presentation .toolbar { margin-bottom: 14px; }
+.presentation .slide-v2 {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+  min-height: calc(100dvh - 76px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 34px 24px;
+}
+.slide-v2 .sheet-header { margin: 0; align-items: center; }
+.slide-v2 .sheet-header h1 { font-size: clamp(38px, 3vw, 49px); margin: 3px 0; }
+.slide-v2 .sheet-header .eyebrow { font-size: 13px; margin: 0; }
+.slide-subtitle { font-size: 17px; color: var(--muted); margin: 0; }
+.slide-v2 .authors { font-size: 16px; }
+.slide-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.slide-facts>div {
+  border: 1px solid var(--border);
+  background: #111a2c;
+  border-radius: 12px;
+  padding: 11px 16px;
+  display: flex;
+  align-items: baseline;
+  gap: 11px;
+}
+.slide-facts strong { color: var(--blue); font-size: 31px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.slide-facts span { color: var(--muted); font-size: 14px; }
+.slide-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; flex: 1; min-height: 0; }
+.slide-panel { min-width: 0; border: 1px solid var(--border); border-radius: 13px; background: var(--card); padding: 17px 21px; }
+.slide-panel h2 { color: var(--blue); font-size: 23px; margin: 0 0 13px; display: flex; align-items: baseline; gap: 12px; }
+.slide-panel h2>span { color: var(--muted); font: 700 15px var(--mono); }
+.slide-panel h2 small { font-size: 13px; font-weight: 500; margin-left: auto; }
+.slide-flow { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 5px 0 15px; }
+.slide-flow span { font-size: 15px; border: 1px solid #345475; border-radius: 7px; background: #0e2940; padding: 4px 8px; }
+.slide-flow b { color: var(--green); font-size: 16px; margin-left: 4px; }
+.slide-points { margin: 0; padding-left: 22px; font-size: 17px; line-height: 1.38; }
+.slide-points li { padding: 4px 0; }
+.slide-points li::marker { color: var(--blue); }
+.slide-stages { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 5px; }
+.slide-stages li { display: grid; grid-template-columns: 108px 1fr; align-items: start; gap: 8px; font-size: 15px; line-height: 1.35; padding: 2px 0; }
+.slide-stages b { color: var(--green); }
+.slide-v2 pre { margin: 11px 0 0; padding: 9px 13px; border-color: #345475; line-height: 1.42; }
+.slide-v2 pre code { font-size: 14px; }
+.slide-scores { display: grid; gap: 7px; }
+.slide-scores>div { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 16px; }
+.slide-scores strong { color: var(--text); font-size: 21px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.slide-scores .winner { border-color: #267563; background: #10342e; }
+.slide-scores .winner span, .slide-scores .winner strong { color: var(--green); font-weight: 750; }
+.slide-panel-note { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+.slide-choice { background: #102622; border-color: #276556; }
+.slide-choice h2 { color: var(--green); }
+.slide-winner { display: flex; align-items: baseline; gap: 13px; margin: 4px 0 10px; }
+.slide-winner strong { color: var(--green); font-size: 35px; line-height: 1; }
+.slide-winner span { font-size: 17px; color: #d8f7e9; }
+.slide-choice .slide-points li::marker { color: var(--green); }
+.slide-limit { color: #d8e8e1; font-size: 15px; line-height: 1.35; border-top: 1px solid #276556; padding-top: 8px; margin: 8px 0 0; }
+.slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 28px; border: 1px solid #806127; border-left: 4px solid var(--amber); background: #282315; border-radius: 9px; padding: 10px 16px; }
+.slide-footer>div { display: flex; align-items: baseline; gap: 11px; white-space: nowrap; }
+.slide-footer>div span { color: var(--amber); font-size: 15px; font-weight: 700; }
+.slide-footer>div strong { color: var(--amber); font-size: 25px; line-height: 1; }
+.slide-footer small { font-size: 13px; }
+.slide-footer p { font-size: 14px; line-height: 1.35; margin: 0; max-width: 520px; }
+.script-content { max-width: 950px; padding: 32px 28px 80px; margin: 0 auto; }
+.script-content section { padding: 17px 0 28px; border-bottom: 1px solid var(--border); }
+.script-content h2 { font-size: 27px; margin: 0 0 8px; }
+@media(max-width:1100px) {
+  .presentation .slide-v2 { min-height: 0; }
+  .slide-facts { grid-template-columns: repeat(2, 1fr); }
+  .slide-grid { grid-template-rows: auto auto; }
+  .slide-panel { padding: 18px; }
+}
+@media(max-width:760px) {
+  .slide-grid { grid-template-columns: 1fr; }
+  .slide-facts { gap: 8px; }
+  .slide-facts>div { display: block; }
+  .slide-facts strong { display: block; font-size: 26px; }
+  .slide-v2 .sheet-header h1 { font-size: 32px; }
+  .slide-v2 .authors { text-align: left; }
+  .slide-footer, .slide-footer>div { display: block; white-space: normal; }
+  .slide-footer>div>* { margin-right: 8px; }
+  .slide-footer p { margin-top: 8px; }
+}
+@media print {
+  .presentation { padding: 0; }
+  .presentation .slide-v2 {
+    width: 1600px;
+    height: 900px;
+    min-height: 900px;
+    max-width: none;
+    border: 0;
+    border-top: 5px solid var(--blue);
+    border-radius: 0;
+    box-shadow: none;
+    gap: 10px;
+    padding: 17px 34px 14px;
+  }
+  .presentation .slide-v2 .sheet-header h1 { font-size: 42px; }
+  .presentation .slide-facts>div { padding: 8px 15px; }
+  .presentation .slide-grid { gap: 10px; }
+  .presentation .slide-panel { background: var(--card); border-color: var(--border); padding: 13px 17px; }
+  .presentation .slide-panel h2 { margin-bottom: 8px; }
+  .presentation .slide-flow { margin-bottom: 10px; }
+  .presentation .slide-points li { padding: 2px 0; }
+  .presentation .slide-scores>div { padding: 4px 11px; }
+  .presentation .slide-footer { padding: 8px 14px; }
+  .presentation .slide-choice { background: #102622; border-color: #276556; }
+  .presentation .slide-choice h2, .presentation .slide-winner strong { color: var(--green); }
+  .presentation .slide-facts>div { background: #111a2c; }
+  .presentation .slide-scores .winner { background: #10342e; border-color: #267563; }
+  .presentation .slide-footer { background: #282315; }
+  .presentation .slide-v2 pre code { color: #dbeafe; }
+}

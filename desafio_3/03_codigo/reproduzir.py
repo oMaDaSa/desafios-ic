@@ -19,7 +19,7 @@ CODE = Path(__file__).resolve().parent
 WORKSPACE = CODE.name == "03_codigo"
 BASE = CODE.parent if WORKSPACE else CODE
 INDEX = BASE / ("04_resultados/experimentos.csv" if WORKSPACE else "experimentos.csv")
-DEFAULT = "final__adamw_constant_s17"
+DEFAULT = "final__confirm_muon_warmup_cosine_s17"
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()

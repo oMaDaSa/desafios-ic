@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Desafio 3 — roteiro para ensaio</title>
+  <link rel="stylesheet" href="../_apoio/recursos/estilo.css">
+  <link rel="stylesheet" href="../_apoio/recursos/python.css">
+  <link rel="stylesheet" href="../_apoio/recursos/apresentacao.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Uso da equipe · Desafio 3</p>
+    <h1>Roteiro para <span class="accent">ensaiar</span></h1>
+    <p class="lead">A apresentação que será mostrada ao professor está em outro arquivo. Este roteiro ajuda a explicar o slide em cerca de três minutos.</p>
+    <div class="links"><a class="button" href="apresentacao_desafio3.html">Abrir apresentação</a><a class="button" href="../01_estudo/guia_desafio3.html">Consultar guia</a></div>
+  </header>
+  <main class="script-content">
+    <section><h2>1. Problema e dados</h2><p>Queremos prever a nota média de um filme no TMDB usando data, gêneros, idioma e duração. Cada filme vira um vetor de 44 números. Filmes sem duração positiva saíram: 57 do treino e 2 da validação. Treinamos um MLP de três camadas internas, com 32 neurônios cada.</p></section>
+    <section><h2>2. Experimentos</h2><p>Começamos a explicação com uma base simples: SGD sem momento e taxa constante {{SGD_LR}}. O MAE médio dessa base foi {{SGD_MAE}}. Depois seguimos o protocolo: pelo menos cinco taxas para cada um dos cinco otimizadores; quatro esquemas de taxa para AdamW e Muon; e três combinações confirmadas em três sementes por 2.400 passos.</p><p>O MSE orienta o treino. Para comparar os resultados, usamos MAE, que é a distância média entre previsão e nota real, em pontos da escala de 0 a 10.</p></section>
+    <section><h2>3. Resultado e escolha</h2><p>Entre os três finalistas, Muon com aquecimento + cosseno teve a menor média de MAE: {{MUON_MAE}}. A taxa das matrizes foi {{MUON_LR}}; na parte auxiliar AdamW, {{AUX_LR}}. Ele ficou melhor que o SGD básico em duas das três sementes. Como uma semente favoreceu SGD, apresentamos a menor média observada sem afirmar que houve melhora consistente.</p></section>
+    <section><h2>4. Teste e limite</h2><p>Com o checkpoint Muon da semente 17, o MAE nos 385 filmes elegíveis de 2026 foi {{TEST_MAE}}. Esse período já tinha sido consultado, então a avaliação é retrospectiva. Os sinais de treino foram registrados a cada 20 passos, globalmente e por camada: perda, norma do gradiente, tamanho dos parâmetros e razão de atualização.</p></section>
+    <section><h2>Se perguntarem sobre código</h2><pre><code>erro = ((previsao - nota) ** 2).mean()
+erro.backward()
+optimizer.step()</code></pre><p><code>backward()</code> calcula os gradientes; <code>step()</code> altera os pesos segundo o otimizador escolhido.</p></section>
+  </main>
+</body>
+</html>

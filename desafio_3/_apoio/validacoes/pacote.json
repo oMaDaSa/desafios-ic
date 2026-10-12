@@ -1,9 +1,9 @@
 {
   "arquivo": "05_entrega/desafio3.zip",
-  "arquivos": 299,
+  "arquivos": 320,
   "execucoes": 67,
-  "bytes": 5088511,
-  "sha256": "62467d1cdf9e40a0ddae0dbb29523e7ae9c8a78e67b41100e457cb2e773f3197",
+  "bytes": 5343551,
+  "sha256": "bfcd03b9f472e45ebcd9dac6adeb9f1af97c18b3fe3f71243be18d44c7803262",
   "zip_crc": true,
   "conteudo_conferido_byte_a_byte": true
 }

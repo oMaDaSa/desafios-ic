@@ -1,0 +1,126 @@
+{
+  "status": "exploratorio, validacao apenas; nao integra o protocolo original",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "steps": 2400,
+  "batch_size": 128,
+  "baseline_sgd": [
+    0.5325958728790283,
+    0.5418587327003479,
+    0.5281890034675598
+  ],
+  "recommended_adamw": [
+    0.5259701013565063,
+    0.5256110429763794,
+    0.5296708345413208
+  ],
+  "recipes": [
+    {
+      "name": "adamw_const_0p01",
+      "optimizer": "adamw",
+      "schedule": "constant",
+      "lr": 0.01,
+      "aux_lr": 0.001,
+      "run_ids": [
+        "adamw_const_0p01_s17",
+        "adamw_const_0p01_s29",
+        "adamw_const_0p01_s43"
+      ],
+      "val_mae": [
+        0.5192998051643372,
+        0.5362860560417175,
+        0.5474632978439331
+      ],
+      "mean": 0.5343497196833292,
+      "std": 0.014181242147570355,
+      "gain_over_sgd_by_seed": [
+        0.013296067714691162,
+        0.005572676658630371,
+        -0.01927429437637329
+      ],
+      "paired_gain_mean": -0.00013518333435058594,
+      "paired_gain_std": 0.01701886808693124
+    },
+    {
+      "name": "adamw_aquec_cos_0p0316",
+      "optimizer": "adamw",
+      "schedule": "warmup_cosine",
+      "lr": 0.03162277660168379,
+      "aux_lr": 0.001,
+      "run_ids": [
+        "adamw_aquec_cos_0p0316_s17",
+        "adamw_aquec_cos_0p0316_s29",
+        "adamw_aquec_cos_0p0316_s43"
+      ],
+      "val_mae": [
+        0.5255421996116638,
+        0.5275178551673889,
+        0.522570013999939
+      ],
+      "mean": 0.5252100229263306,
+      "std": 0.0024905901042297915,
+      "gain_over_sgd_by_seed": [
+        0.007053673267364502,
+        0.014340877532958984,
+        0.00561898946762085
+      ],
+      "paired_gain_mean": 0.009004513422648111,
+      "paired_gain_std": 0.004676768739169405
+    },
+    {
+      "name": "muon_aquec_cos_0p01",
+      "optimizer": "muon",
+      "schedule": "warmup_cosine",
+      "lr": 0.01,
+      "aux_lr": 0.1,
+      "run_ids": [
+        "muon_aquec_cos_0p01_s17",
+        "muon_aquec_cos_0p01_s29",
+        "muon_aquec_cos_0p01_s43"
+      ],
+      "val_mae": [
+        0.526423454284668,
+        0.5215041637420654,
+        0.5283882021903992
+      ],
+      "mean": 0.5254386067390442,
+      "std": 0.0035461161649930745,
+      "gain_over_sgd_by_seed": [
+        0.0061724185943603516,
+        0.02035456895828247,
+        -0.00019919872283935547
+      ],
+      "paired_gain_mean": 0.008775929609934488,
+      "paired_gain_std": 0.010521313781013468
+    },
+    {
+      "name": "sgd_momento_const_0p0316",
+      "optimizer": "sgd",
+      "schedule": "constant",
+      "lr": 0.03162277660168379,
+      "aux_lr": 0.001,
+      "run_ids": [
+        "sgd_momento_const_0p0316_s17",
+        "sgd_momento_const_0p0316_s29",
+        "sgd_momento_const_0p0316_s43"
+      ],
+      "val_mae": [
+        0.529826283454895,
+        0.5357937812805176,
+        0.5423119068145752
+      ],
+      "mean": 0.535977323849996,
+      "std": 0.006244834951866691,
+      "gain_over_sgd_by_seed": [
+        0.0027695894241333008,
+        0.006064951419830322,
+        -0.01412290334701538
+      ],
+      "paired_gain_mean": -0.0017627875010172527,
+      "paired_gain_std": 0.010830244709402534
+    }
+  ]
+}
