@@ -4,7 +4,7 @@ Abra primeiro o [guia](../01_estudo/guia_desafio3.html). Ele mostra os trechos c
 
 | Arquivo | Função |
 | --- | --- |
-| [duracao_completa.py](duracao_completa.py) | Regra atual: exclui filmes sem duração positiva, prepara 43/44 entradas, treina comparadores e registra o resultado retrospectivo. |
+| [duracao_completa.py](duracao_completa.py) | Regra atual: exclui filmes sem duração positiva, prepara 44 entradas e registra a avaliação retrospectiva. O arquivo também guarda controles exploratórios que não entram na explicação principal. |
 | [treino.py](treino.py) | MLP, otimizadores, agendas, cálculo do erro, atualização e logs. Sua função `prepare` é da primeira rodada histórica de 43 entradas; a preparação atual está em `duracao_completa.py`. |
 | [protocolo.py](protocolo.py) | Busca das taxas, quatro agendas e confirmação em três sementes. |
 | [reproduzir.py](reproduzir.py) | Reproduz uma linha do índice atual com o snapshot do código e os dados correspondentes. |

@@ -10,7 +10,7 @@
 
 **Regra atual:** só participam filmes com duração numérica, finita e maior que zero. Não substituímos duração ausente por média ou mediana. Saíram 57 filmes do treino e 2 da validação; restaram 35.470 e 1.272. O modelo atual usa 44 entradas: data, gêneros, idioma e uma para duração.
 
-Nos mesmos 1.272 filmes de validação, AdamW constante teve MAE médio **0,5563 sem duração** e **0,5271 com duração**, em três sementes. A menor média da confirmação foi Muon 0,5245, mas a diferença para AdamW constante ficou abaixo da variação pareada; a receita simples é a recomendada. O MAE atual foi 0,5286 nos 2.028 filmes elegíveis de 2023–2025 e 0,7052 nos 385 de 2026. Essas comparações são **retrospectivas**: ambos os períodos já tinham sido consultados nas rodadas anteriores.
+Na validação de 1.272 filmes, o primeiro treino com Adam teve MAE médio **0,5319** e a receita recomendada, AdamW constante, **0,5271**, em três sementes. Muon teve a menor média na confirmação, **0,5245**, mas sua diferença para AdamW ficou abaixo da variação entre sementes; mantivemos a receita mais simples. O MAE da receita recomendada foi **0,5286** nos 2.028 filmes elegíveis de 2023–2025 e **0,7052** nos 385 de 2026. Essas avaliações são **retrospectivas**: ambos os períodos já tinham sido consultados.
 
 Os 59 treinos da rodada atual, os dados preparados, as curvas e os checkpoints estão em [rodada_duracao_completa](04_resultados/rodada_duracao_completa/). O [índice atual](04_resultados/experimentos.csv) e o ZIP apontam apenas esses treinos; as campanhas antigas permanecem em `rodada_inicial/` e `rodada_tratada/`. O [estudo posterior sobre orçamento corrigido, idiomas e estúdio](04_resultados/estudo_orcamento_2000/analise.html) continua separado e não muda a receita escolhida.
 

@@ -95,7 +95,7 @@ python -m pip install -r requirements.txt
 python reproduzir.py
 ```
 
-MAE médio da validação: 0,5563 sem duração e 0,5271 com duração, nos mesmos 1.272 filmes e com AdamW constante. Nos 2.028 filmes de 2023–2025 com duração válida, MAE 0,5286; nos 385 de 2026, MAE 0,7052. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. O controle automático do protocolo e a recomendação final estão ambos em `avaliacao/`.
+Na validação de 1.272 filmes, o primeiro treino com Adam teve MAE médio 0,5319 e o AdamW constante recomendado, 0,5271, em três sementes. Nos 2.028 filmes elegíveis de 2023–2025, o MAE da receita recomendada foi 0,5286; nos 385 de 2026, 0,7052. Ambos os resultados são retrospectivos, pois os períodos já tinham sido consultados antes. O controle automático do protocolo e a recomendação final estão em `avaliacao/`.
 
 `slide.pdf` resume a apresentação. `painel.pdf` mostra perda, gradiente, pesos, taxa, comparação por camada e busca/confirmação. A reprodução usa o snapshot de `treino.py` e o tensor cujo hash consta na configuração. Os CSVs brutos não estão no ZIP; são preservados no workspace `ic/tmdb/`. O envio ao repositório do grupo é separado desta geração local.
 """).encode("utf-8")
