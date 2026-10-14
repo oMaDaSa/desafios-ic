@@ -40,9 +40,21 @@ def render_template(name, values):
     document = (D3 / "_apoio/recursos" / name).read_text(encoding="utf-8")
     for key, value in values.items():
         document = document.replace("{{" + key + "}}", html.escape(str(value)))
-    if re.search(r"\{\{[A-Z_]+\}\}", document):
+    if re.search(r"\{\{[A-Z0-9_]+\}\}", document):
         raise ValueError(f"Campo não preenchido em {name}")
-    return highlight_code_blocks(document)
+    document = highlight_code_blocks(document)
+    if name in ("apresentacao_template.html", "roteiro_template.html"):
+        # Slide e roteiro mantêm o estilo mesmo se copiados para outra pasta.
+        stylesheets = ["estilo.css", "python.css", "apresentacao.css"]
+        if name == "roteiro_template.html":
+            stylesheets.append("roteiro.css")
+        for stylesheet in stylesheets:
+            css = (D3 / "_apoio/recursos" / stylesheet).read_text(encoding="utf-8")
+            document = document.replace(
+                f'<link rel="stylesheet" href="../_apoio/recursos/{stylesheet}">',
+                f'<style>\n{css}\n</style>',
+            )
+    return document
 
 
 def read(path):
@@ -333,31 +345,84 @@ mae = erros.mean()                       # média das distâncias</code></pre><h
     (D3 / "01_estudo/guia_desafio3.html").write_text(
         highlight_code_blocks(guide), encoding="utf-8"
     )
-    muon_cosine = next(item for item in confirmation
-                       if item["optimizer"] == "muon" and item["schedule"] == "cosine")
-    values = {
-        "SGD_LR": basic_lr,
-        "SGD_MAE": n(sgd["mean"]),
-        "MUON_MAE": n(rec["mean"]),
-        "MUON_COS_MAE": n(muon_cosine["mean"]),
-        "ADAMW_MAE": n(s["protocol_auto_selected"]["mean"]),
-        "MUON_LR": chosen_lr,
-        "AUX_LR": rate(rec["aux_lr"]),
-        "TEST_MAE": n(test_scores["absolute_error_new"]),
-    }
-    (D3 / "02_apresentacao/apresentacao_desafio3.html").write_text(
-        render_template("apresentacao_template.html", values), encoding="utf-8"
-    )
-    (D3 / "02_apresentacao/roteiro_desafio3.html").write_text(
-        render_template("roteiro_template.html", values), encoding="utf-8"
-    )
+    generate_presentation()
     plot()
-    import sys
-    sys.path.insert(0, str(D3 / "_apoio"))
     from gerar_materiais import export_pdf
     export_pdf()
     print("Guia, apresentação, painel e slide atualizados a partir da nova rodada.")
 
 
+def generate_presentation(*, only_script=False):
+    """Atualiza só o slide e o roteiro, sem reescrever guia, painel ou resultados."""
+    s = read(OUT / "resumo.json")
+    selection = read(OUT / "finalista_muon/resumo.json")
+    rec = selection["chosen_finalist"]
+    sgd = read(FINAL / "sgd_plain_resumo.json")
+    prep = read(FINAL / "dados/preprocessamento.json")
+    audit = read(FINAL / "dados/auditoria.json")
+    curve = pd.read_csv(FINAL / "logs" / rec["run_ids"][0] / "curvas.csv")
+    peak = curve.loc[curve.step.eq(240)].iloc[0]
+    end = curve.loc[curve.step.eq(2400)].iloc[0]
+    confirmation = read(FINAL / "receita_congelada.json")["confirmation"]
+    genre_count = len(prep["genres"]) + 2
+    lang_count = len(prep["languages_min100_train"]) + 1
+    assert genre_count + lang_count + 4 == len(prep["feature_names"]) == 44
+    muon_cosine = next(item for item in confirmation
+                       if item["optimizer"] == "muon" and item["schedule"] == "cosine")
+    values = {
+        "TRAIN_YEARS": audit["splits"]["train"]["date_min"][:4] + "–" + audit["splits"]["train"]["date_max"][:4],
+        "VAL_YEARS": audit["splits"]["val"]["date_min"][:4] + "–" + audit["splits"]["val"]["date_max"][:4],
+        "SGD_LR": f"{sgd['lr_selected']:.6g}".replace(".", ","),
+        "SGD_MAE": n(sgd["mean"]),
+        "MUON_MAE": n(rec["mean"]),
+        "MUON_COS_MAE": n(muon_cosine["mean"]),
+        "ADAMW_MAE": n(s["protocol_auto_selected"]["mean"]),
+        "MUON_LR": n(rec["lr"], 6),
+        "AUX_LR": f"{rec['aux_lr']:.6g}".replace(".", ","),
+        "TEST_MAE": n(selection["test_2026"]["mae"]["absolute_error_new"]),
+        "GENRE_KNOWN": len(prep["genres"]),
+        "LANG_KNOWN": len(prep["languages_min100_train"]),
+        "GENRE_COUNT": genre_count,
+        "LANG_COUNT": lang_count,
+        "GAIN_MEAN": n(selection["paired_gain_mean"]),
+        "GAIN_STD": n(selection["paired_gain_std"]),
+        "MUON_LR_CODE": f"{rec['lr']:.4g}",
+        "AUX_LR_CODE": f"{rec['aux_lr']:.4g}",
+        "SIGNAL_LR_PEAK": n(peak.lr, 6),
+        "SIGNAL_LR_END": n(end.lr, 6),
+        "SIGNAL_GRAD_PEAK": n(peak.grad_global),
+        "SIGNAL_GRAD_END": n(end.grad_global),
+        "SIGNAL_RHO_PEAK": n(peak.rho_global, 6),
+        "SIGNAL_RHO_END": n(end.rho_global, 6),
+    }
+    for seed, base_mae, muon_mae in zip(sgd["seeds"], sgd["values"], rec["values"], strict=True):
+        values[f"SGD_S{seed}"] = n(base_mae)
+        values[f"MUON_S{seed}"] = n(muon_mae)
+        values[f"GAIN_S{seed}"] = n(base_mae - muon_mae)
+    if not only_script:
+        (D3 / "02_apresentacao/apresentacao_desafio3.html").write_text(
+            render_template("apresentacao_template.html", values), encoding="utf-8"
+        )
+    (D3 / "02_apresentacao/roteiro_desafio3.html").write_text(
+        render_template("roteiro_template.html", values), encoding="utf-8"
+    )
+
+
 if __name__ == "__main__":
-    generate()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--apresentacao", action="store_true",
+                       help="Atualiza apenas apresentação, roteiro e slide.pdf")
+    scope.add_argument("--roteiro", action="store_true",
+                       help="Atualiza apenas o roteiro de fala, sem exportar o slide")
+    args = parser.parse_args()
+    if args.roteiro:
+        generate_presentation(only_script=True)
+        print("Roteiro em dupla atualizado a partir dos resultados salvos.")
+    elif args.apresentacao:
+        generate_presentation()
+        from gerar_materiais import export_pdf
+        export_pdf()
+    else:
+        generate()

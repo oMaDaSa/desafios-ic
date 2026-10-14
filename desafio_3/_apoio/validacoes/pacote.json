@@ -9,8 +9,8 @@
     "sinais.csv",
     "treinar_modelo.py"
   ],
-  "bytes": 944648,
-  "sha256": "7cd810913b4882c48c9789bc98b08c7eb751420e22ce028634aafccf7d324ca0",
+  "bytes": 967063,
+  "sha256": "ffc4d5676bc0a0311f3b2bd3c978d6fbf6b2579bcb06c62c0c6c7117382ef3ed",
   "zip_crc": true,
   "conteudo_conferido_byte_a_byte": true
 }

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Desafio 3 — apresentação</title>
+  <link rel="stylesheet" href="../_apoio/recursos/estilo.css">
+  <link rel="stylesheet" href="../_apoio/recursos/python.css">
+  <link rel="stylesheet" href="../_apoio/recursos/apresentacao.css">
+</head>
+<body class="presentation">
+  <nav class="toolbar no-print" aria-label="Materiais">
+    <div class="links">
+      <a href="../01_estudo/guia_desafio3.html">Guia</a>
+      <a href="slide.pdf">PDF</a>
+      <a href="../04_resultados/painel.pdf">Gráficos</a>
+    </div>
+  </nav>
+  <main class="sheet slide-v2">
+    <header class="sheet-header">
+      <div>
+        <p class="eyebrow">GBC073 · Desafio 3</p>
+        <h1>Prever notas de filmes <span class="accent">com MLP</span></h1>
+        <p class="slide-subtitle">TMDB · comparação de otimizadores e taxas de aprendizado</p>
+      </div>
+      <div class="authors">Matheus Dantas &amp; Vanessa Dias</div>
+    </header>
+
+    <div class="slide-facts" aria-label="Dados do experimento">
+      <div><strong>35.470</strong><span>filmes de treino</span></div>
+      <div><strong>1.272</strong><span>filmes de validação</span></div>
+      <div><strong>44</strong><span>entradas por filme</span></div>
+      <div><strong>2.400</strong><span>passos na confirmação</span></div>
+    </div>
+
+    <div class="slide-grid">
+      <section class="slide-panel">
+        <h2><span>01</span> Dados e rede</h2>
+        <div class="slide-flow"><span>Data</span><span>Gêneros</span><span>Idioma</span><span>Duração</span><b>→ MLP 32–32–32 → Nota</b></div>
+        <ul class="slide-points">
+          <li>Duração ausente ou ≤ 0: <strong>filme excluído</strong></li>
+          <li>Saíram <strong>57</strong> do treino e <strong>2</strong> da validação</li>
+          <li>Treino: <strong>MSE</strong> · avaliação: <strong>MAE</strong></li>
+        </ul>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>02</span> Como comparamos</h2>
+        <ol class="slide-stages">
+          <li><b>Base</b><span>SGD sem momento · taxa constante 0,0316228</span></li>
+          <li><b>Busca</b><span>5 otimizadores · ≥5 taxas cada · 800 passos</span></li>
+          <li><b>Esquemas</b><span>AdamW e Muon · 4 formas de variar a taxa</span></li>
+          <li><b>Confirmação</b><span>3 combinações · 3 sementes · 2.400 passos</span></li>
+        </ol>
+        <pre><code class="language-python code-python"><span class="py-n">erro</span> <span class="py-o">=</span> <span class="py-p">((</span><span class="py-n">previsao</span> <span class="py-o">-</span> <span class="py-n">nota</span><span class="py-p">)</span> <span class="py-o">**</span> <span class="py-mi">2</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">erro</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
+<span class="py-n">optimizer</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>03</span> MAE na validação <small>menor é melhor</small></h2>
+        <div class="slide-scores">
+          <div><span>SGD básico</span><strong>0,5342</strong></div>
+          <div class="winner"><span>Muon · aquecimento + cosseno</span><strong>0,5245</strong></div>
+          <div><span>Muon · cosseno</span><strong>0,5283</strong></div>
+          <div><span>AdamW · aquecimento + cosseno</span><strong>0,5382</strong></div>
+        </div>
+        <p class="slide-panel-note">Mesmos filmes · três sementes · MAE médio no passo final</p>
+      </section>
+
+      <section class="slide-panel slide-choice">
+        <h2><span>04</span> Escolha</h2>
+        <div class="slide-winner"><strong>Muon</strong><span>aquecimento + cosseno</span></div>
+        <ul class="slide-points">
+          <li>Menor média entre os <strong>três finalistas</strong></li>
+          <li>Taxa das matrizes: <strong>0,031623</strong></li>
+          <li>Melhor que SGD em <strong>2 de 3</strong> sementes</li>
+        </ul>
+        <p class="slide-limit">A diferença variou entre sementes. Não demonstramos vantagem consistente.</p>
+      </section>
+    </div>
+
+    <footer class="slide-footer">
+      <div><span>2026 · retrospectivo</span><strong>0,6806</strong><small>MAE em 385 filmes; período já consultado</small></div>
+      <p>Perda, gradientes, pesos e atualizações registrados a cada <strong>20 passos</strong>, globalmente e por camada.</p>
+    </footer>
+  </main>
+</body>
+</html>

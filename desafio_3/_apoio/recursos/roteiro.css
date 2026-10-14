@@ -1,0 +1,76 @@
+.rehearsal .hero { max-width: 1140px; padding: 40px 28px 30px; }
+.rehearsal .hero h1 { font-size: clamp(32px, 4vw, 48px); margin: 12px 0 18px; }
+.rehearsal .hero .lead { font-size: 18px; max-width: 920px; margin-bottom: 20px; }
+.rehearsal .script-content { max-width: 1140px; padding-top: 24px; }
+.speaker-plan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.speaker-plan a { display: grid; gap: 6px; padding: 18px 20px; border: 1px solid #345475; border-radius: 12px; background: #102235; text-decoration: none; }
+.speaker-plan a:last-child { border-color: #276556; background: #102622; }
+.speaker-name { font-size: 21px; font-weight: 750; color: var(--blue); }
+.speaker-plan a:last-child .speaker-name { color: var(--green); }
+.speaker-plan strong { color: var(--text); font: 700 22px var(--mono); }
+.speaker-plan a > span:last-child { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.rehearsal-note { color: var(--muted); font-size: 15px; margin: 14px 0 20px; }
+.cue-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.cue-controls .button { font-size: 14px; }
+.speaker-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.speaker-heading .eyebrow { margin: 0 0 8px; }
+.speaker-heading h2 { font-size: clamp(25px, 3vw, 32px); margin: 0; }
+.speaker-duration { color: var(--blue); font: 700 22px var(--mono); white-space: nowrap; }
+#matheus .speaker-duration, #matheus .speaker-heading .eyebrow { color: var(--green); }
+.section-guide { color: var(--muted); font-size: 15px; margin: 10px 0 20px; }
+.cue-list { list-style: none; padding: 0; margin: 0; }
+.cue-list > li { padding: 0; margin: 12px 0; }
+.rehearsal .talk-cue { padding: 0; margin: 0; background: #101827; border-radius: 12px; }
+.talk-cue summary { position: relative; display: grid; gap: 5px; padding: 16px 20px 16px 46px; list-style: none; }
+.talk-cue summary::-webkit-details-marker { display: none; }
+.talk-cue summary::before { content: '+'; position: absolute; left: 18px; top: 17px; color: var(--blue); font: 700 22px var(--mono); }
+.talk-cue[open] summary::before { content: '−'; }
+.rehearsal .talk-cue[open] summary { margin: 0; border-bottom: 1px solid var(--border); }
+.talk-cue summary strong { font-size: 18px; color: var(--text); line-height: 1.4; }
+.cue-time { font: 600 13px/1.4 var(--mono); color: var(--blue); }
+#matheus .cue-time, #matheus .talk-cue summary::before { color: var(--green); }
+.cue-reminder { font-size: 15px; color: #b8dfff; font-weight: 400; line-height: 1.5; }
+#matheus .cue-reminder { color: #c2eade; }
+.cue-body { padding: 18px 22px 20px; }
+.cue-label { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: 1px; color: var(--blue); margin: 0 0 12px; }
+.cue-speech { font-size: 18px; line-height: 1.7; margin: 0; }
+.cue-understand { font-size: 15px; color: #b7c5d9; line-height: 1.65; border-top: 1px solid var(--border); padding-top: 14px; margin: 16px 0 0; }
+.cue-point { font-size: 14px; line-height: 1.5; color: var(--amber); margin: 12px 0 0; }
+.cue-study { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 4px; }
+.cue-study h3 { color: var(--blue); font-size: 21px; margin: 24px 0 12px; }
+.cue-study p, .cue-study li { font-size: 16px; line-height: 1.65; }
+.cue-study .table-wrap { margin: 16px 0; }
+.cue-study th, .cue-study td { padding: 10px 12px; }
+.cue-study .evidence { font-size: 13px; }
+.handoff-cue { border-color: #806127; }
+.rehearsal-tips li { font-size: 16px; }
+.extra-questions summary { font-size: 16px; }
+.extra-questions p { font-size: 16px; }
+@media(max-width:760px) {
+  .rehearsal .hero { padding: 30px 20px 24px; }
+  .rehearsal .script-content { padding: 20px 16px 50px; }
+  .speaker-plan { grid-template-columns: 1fr; gap: 10px; }
+  .speaker-heading { align-items: start; gap: 12px; }
+  .speaker-duration { font-size: 17px; padding-top: 3px; }
+  .talk-cue summary { padding: 14px 14px 14px 38px; }
+  .talk-cue summary::before { left: 12px; top: 15px; }
+  .talk-cue summary strong { font-size: 17px; }
+  .cue-reminder { font-size: 14px; }
+  .cue-body { padding: 16px; }
+  .cue-speech { font-size: 17px; }
+}
+@media print {
+  .rehearsal .hero { padding: 0 0 18px; }
+  .rehearsal .hero h1 { font-size: 27pt; }
+  .rehearsal .hero .lead, .speaker-plan a > span:last-child, .rehearsal-note, .section-guide { color: #40516a; }
+  .rehearsal .script-content { padding: 18px 0 0; }
+  .speaker-plan a, .speaker-plan a:last-child, .rehearsal .talk-cue { background: #f3f6fb; border-color: #b2c5da; }
+  .speaker-name, .speaker-plan a:last-child .speaker-name, .speaker-plan strong, .speaker-duration,
+  #matheus .speaker-duration, #matheus .speaker-heading .eyebrow, .cue-time, #matheus .cue-time { color: #146485; }
+  .talk-cue summary strong { color: #152238; }
+  .cue-reminder, #matheus .cue-reminder, .cue-understand { color: #40516a; }
+  .cue-point { color: #735415; }
+  .cue-body { display: block !important; }
+  .cue-list > li { break-inside: avoid; }
+  .talk-cue summary { border-bottom: 1px solid #b2c5da; }
+}
