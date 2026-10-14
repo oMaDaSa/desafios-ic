@@ -63,6 +63,8 @@
 .slide-limit { color: #d8e8e1; font-size: 15px; line-height: 1.35; border-top: 1px solid #276556; padding-top: 8px; margin: 8px 0 0; }
 .slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 28px; border: 1px solid #806127; border-left: 4px solid var(--amber); background: #282315; border-radius: 9px; padding: 10px 16px; }
 .slide-footer>div { display: flex; align-items: baseline; gap: 11px; white-space: nowrap; }
+.slide-footer>.slide-footer-model { display: block; white-space: normal; max-width: 340px; }
+.slide-footer-model small { display: block; line-height: 1.4; margin-top: 2px; }
 .slide-footer>div span { color: var(--amber); font-size: 15px; font-weight: 700; }
 .slide-footer>div strong { color: var(--amber); font-size: 25px; line-height: 1; }
 .slide-footer small { font-size: 13px; }
@@ -99,7 +101,7 @@
     border-radius: 0;
     box-shadow: none;
     gap: 6px;
-    padding: 15px 34px 12px;
+    padding: 15px 34px 8px;
   }
   .presentation .slide-v2 .sheet-header h1 { font-size: 42px; }
   .presentation .slide-facts>div { padding: 8px 15px; }

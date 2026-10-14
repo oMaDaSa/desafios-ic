@@ -29,8 +29,8 @@
     <div class="slide-facts" aria-label="Dados do experimento">
       <div><strong>35.470</strong><span>treino · {{TRAIN_YEARS}}</span></div>
       <div><strong>1.272</strong><span>validação · {{VAL_YEARS}}</span></div>
-      <div><strong>44</strong><span>entradas por filme</span></div>
-      <div><strong>2.400</strong><span>passos na confirmação</span></div>
+      <div><strong>{{EVAL_N}}</strong><span>avaliação · 2023–2025</span></div>
+      <div><strong>{{TEST_N}}</strong><span>avaliação · jan–jun 2026</span></div>
     </div>
 
     <div class="slide-grid">
@@ -90,7 +90,9 @@ AdamW(saida_e_vieses, lr={{AUX_LR_CODE}})  # saída + vieses</code></pre>
     </div>
 
     <footer class="slide-footer">
-      <div><span>2026 · jan–jun · retrospectivo</span><strong>{{TEST_MAE}}</strong><small>MAE · 385 filmes · Muon + aquecimento/cosseno · semente 17</small></div>
+      <div class="slide-footer-model"><span>Avaliação · mesmo modelo</span><small>Muon + aquecimento/cosseno · semente 17</small></div>
+      <div><span>2023–2025</span><strong>{{EVAL_MAE}}</strong><small>MAE · {{EVAL_N}} filmes</small></div>
+      <div><span>Jan–jun 2026</span><strong>{{TEST_MAE}}</strong><small>MAE · {{TEST_N}} filmes</small></div>
     </footer>
   </main>
 </body>

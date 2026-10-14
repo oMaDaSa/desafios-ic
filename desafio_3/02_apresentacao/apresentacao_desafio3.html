@@ -102,6 +102,8 @@ pre code.code-python { color: #dbeafe; }
 .slide-limit { color: #d8e8e1; font-size: 15px; line-height: 1.35; border-top: 1px solid #276556; padding-top: 8px; margin: 8px 0 0; }
 .slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 28px; border: 1px solid #806127; border-left: 4px solid var(--amber); background: #282315; border-radius: 9px; padding: 10px 16px; }
 .slide-footer>div { display: flex; align-items: baseline; gap: 11px; white-space: nowrap; }
+.slide-footer>.slide-footer-model { display: block; white-space: normal; max-width: 340px; }
+.slide-footer-model small { display: block; line-height: 1.4; margin-top: 2px; }
 .slide-footer>div span { color: var(--amber); font-size: 15px; font-weight: 700; }
 .slide-footer>div strong { color: var(--amber); font-size: 25px; line-height: 1; }
 .slide-footer small { font-size: 13px; }
@@ -138,7 +140,7 @@ pre code.code-python { color: #dbeafe; }
     border-radius: 0;
     box-shadow: none;
     gap: 6px;
-    padding: 15px 34px 12px;
+    padding: 15px 34px 8px;
   }
   .presentation .slide-v2 .sheet-header h1 { font-size: 42px; }
   .presentation .slide-facts>div { padding: 8px 15px; }
@@ -182,8 +184,8 @@ pre code.code-python { color: #dbeafe; }
     <div class="slide-facts" aria-label="Dados do experimento">
       <div><strong>35.470</strong><span>treino · 1920–2020</span></div>
       <div><strong>1.272</strong><span>validação · 2021–2022</span></div>
-      <div><strong>44</strong><span>entradas por filme</span></div>
-      <div><strong>2.400</strong><span>passos na confirmação</span></div>
+      <div><strong>2.028</strong><span>avaliação · 2023–2025</span></div>
+      <div><strong>385</strong><span>avaliação · jan–jun 2026</span></div>
     </div>
 
     <div class="slide-grid">
@@ -243,7 +245,9 @@ pre code.code-python { color: #dbeafe; }
     </div>
 
     <footer class="slide-footer">
-      <div><span>2026 · jan–jun · retrospectivo</span><strong>0,6806</strong><small>MAE · 385 filmes · Muon + aquecimento/cosseno · semente 17</small></div>
+      <div class="slide-footer-model"><span>Avaliação · mesmo modelo</span><small>Muon + aquecimento/cosseno · semente 17</small></div>
+      <div><span>2023–2025</span><strong>0,5122</strong><small>MAE · 2.028 filmes</small></div>
+      <div><span>Jan–jun 2026</span><strong>0,6806</strong><small>MAE · 385 filmes</small></div>
     </footer>
   </main>
 </body>
