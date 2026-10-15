@@ -66,9 +66,13 @@ pre code.code-python { color: #dbeafe; }
 }
 .slide-facts strong { color: var(--blue); font-size: 31px; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .slide-facts span { color: var(--muted); font-size: 14px; }
-.slide-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 14px; flex: 1; min-height: 0; }
+.slide-grid { display: grid; grid-template-columns: .95fr 1.1fr 1.1fr; grid-template-rows: auto auto; gap: 14px; flex: 1; min-height: 0; }
+.slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+.slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+.slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+.slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
 .slide-panel { min-width: 0; border: 1px solid var(--border); border-radius: 13px; background: var(--card); padding: 17px 21px; }
-.slide-panel h2 { color: var(--blue); font-size: 23px; margin: 0 0 13px; display: flex; align-items: baseline; gap: 12px; }
+.slide-panel h2 { color: var(--blue); font-size: 21px; margin: 0 0 13px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 10px; }
 .slide-panel h2>span { color: var(--muted); font: 700 15px var(--mono); }
 .slide-panel h2 small { font-size: 13px; font-weight: 500; margin-left: auto; }
 .slide-flow { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 5px 0 15px; }
@@ -111,10 +115,25 @@ pre code.code-python { color: #dbeafe; }
 .script-content { max-width: 950px; padding: 32px 28px 80px; margin: 0 auto; }
 .script-content section { padding: 17px 0 28px; border-bottom: 1px solid var(--border); }
 .script-content h2 { font-size: 27px; margin: 0 0 8px; }
+.slide-objective { font-size: 18px; line-height: 1.45; margin: 0 0 12px; }
+.slide-inputs { font-size: 16px; margin: 10px 0; color: #b8dfff; }
+.slide-model-note { font-size: 16px; line-height: 1.45; margin: 12px 0 0; }
+.slide-prediction { padding: 9px 12px; border: 1px solid #345475; border-radius: 8px; background: #0e2940; color: #b8dfff; font-weight: 700; font-size: 17px; }
+.slide-example { font-size: 16px; margin: 9px 0 0; color: #b8dfff; }
+.slide-stages { gap: 9px; }
+.slide-stages li { grid-template-columns: 1fr; gap: 3px; font-size: 16px; }
+.slide-stages small { display: block; font-size: 13px; line-height: 1.4; margin-top: 3px; }
+.slide-stages li + li { border-top: 1px solid var(--border); padding-top: 8px; }
+.slide-recipe { font-size: 13px; line-height: 1.4; color: #d8e8e1; margin: 10px 0 0; }
+.slide-gain { font-size: 17px; margin: 9px 0; color: var(--green); }
+.slide-choice .slide-limit { font-size: 14px; }
+.slide-choice .slide-diagnosis { font-size: 13px; }
+.slide-choice .slide-panel-note a { color: var(--blue); font-size: 14px; font-weight: 600; }
 @media(max-width:1100px) {
   .presentation .slide-v2 { min-height: 0; }
   .slide-facts { grid-template-columns: repeat(2, 1fr); }
-  .slide-grid { grid-template-rows: auto auto; }
+  .slide-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+  .slide-panel:nth-child(n) { grid-column: auto; grid-row: auto; }
   .slide-panel { padding: 18px; }
 }
 @media(max-width:760px) {
@@ -128,6 +147,9 @@ pre code.code-python { color: #dbeafe; }
   .slide-footer, .slide-footer>div { display: block; white-space: normal; }
   .slide-footer>div>* { margin-right: 8px; }
   .slide-footer p { margin-top: 8px; }
+  .slide-stages li { grid-template-columns: 1fr; gap: 2px; }
+  .slide-panel h2 { flex-wrap: wrap; }
+  .slide-panel h2 small { margin-left: 0; }
 }
 @media print {
   .presentation { padding: 0; }
@@ -159,6 +181,22 @@ pre code.code-python { color: #dbeafe; }
   .presentation .slide-scores .winner { background: #10342e; border-color: #267563; }
   .presentation .slide-footer { background: #282315; }
   .presentation .slide-v2 pre code { color: #dbeafe; }
+  .presentation .slide-grid { grid-template-columns: .95fr 1.1fr 1.1fr; }
+  .presentation .slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .presentation .slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+  .presentation .slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+  .presentation .slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
+  .presentation .slide-stages { gap: 5px; }
+  .presentation .slide-stages li + li { padding-top: 6px; }
+  .presentation .slide-stages small { color: var(--muted); }
+  .presentation .slide-gain { color: var(--green); }
+  .presentation .slide-prediction { background: #0e2940; color: #b8dfff; }
+  .presentation .slide-objective { font-size: 17px; line-height: 1.35; margin-bottom: 8px; }
+  .presentation .slide-model-note { font-size: 15px; line-height: 1.35; margin-top: 8px; }
+  .presentation .slide-panel-note { font-size: 12px; line-height: 1.4; margin-top: 6px; }
+  .presentation .slide-inputs { font-size: 15px; margin: 7px 0; }
+  .presentation .slide-prediction { font-size: 16px; padding: 7px 10px; }
+  .presentation .slide-example { font-size: 15px; margin-top: 7px; }
 }
 
 </style>
@@ -169,6 +207,7 @@ pre code.code-python { color: #dbeafe; }
       <a href="../01_estudo/guia_desafio3.html">Guia</a>
       <a href="slide.pdf">PDF</a>
       <a href="../04_resultados/painel.pdf">Gráficos</a>
+      <a href="roteiro_desafio3.html">Roteiro de 3 minutos</a>
     </div>
   </nav>
   <main class="sheet slide-v2">
@@ -190,62 +229,53 @@ pre code.code-python { color: #dbeafe; }
 
     <div class="slide-grid">
       <section class="slide-panel">
-        <h2><span>01</span> Dados e rede</h2>
-        <ul class="slide-points slide-features">
-          <li><strong>Data → 3:</strong> ano normalizado + seno e cosseno do mês</li>
-          <li><strong>Gêneros → 21:</strong> 19 indicadores 0/1 + vazio e desconhecido</li>
-          <li><strong>Idioma → 19:</strong> 18 frequentes + “outro”; só uma posição vale 1</li>
-          <li><strong>Duração → 1:</strong> log(1 + minutos), depois normalização</li>
-        </ul>
-        <div class="slide-flow"><span>3 + 21 + 19 + 1 = 44</span><b>→ MLP 32–32–32 → Nota</b></div>
-        <pre><code class="language-python code-python"><span class="py-k">for</span> <span class="py-n">layer</span> <span class="py-ow">in</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">hidden</span><span class="py-p">:</span>  <span class="py-c1"># 44 → 32 → 32 → 32, com ReLU</span>
-    <span class="py-n">x</span> <span class="py-o">=</span> <span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">relu</span><span class="py-p">(</span><span class="py-n">layer</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">))</span>
-<span class="py-k">return</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">head</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">squeeze</span><span class="py-p">(</span><span class="py-o">-</span><span class="py-mi">1</span><span class="py-p">)</span>  <span class="py-c1"># 32 → 1</span></code></pre>
+        <h2><span>01</span> O problema e o modelo</h2>
+        <p class="slide-objective">Estimar a <strong>nota média de um filme no TMDB</strong>.</p>
+        <p class="slide-inputs">Data (3) + gêneros (21) + idioma (19) + duração (1)</p>
+        <div class="slide-flow"><span>44 entradas</span><b>→ 32 → 32 → 32 → 1 ajuste</b></div>
+        <p class="slide-model-note"><strong>MLP · três camadas ocultas de 32 · ReLU</strong></p>
       </section>
 
       <section class="slide-panel">
-        <h2><span>02</span> Como comparamos</h2>
+        <h2><span>02</span> Da média à nota prevista</h2>
+        <p class="slide-objective">A rede aprende <strong>quanto somar ou subtrair da média do treino</strong>.</p>
+        <div class="slide-prediction">Nota prevista = média do treino + ajuste da rede</div>
+        <pre><code class="language-python code-python"><span class="py-n">alvo</span> <span class="py-o">=</span> <span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span>
+<span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">-</span> <span class="py-n">alvo</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span></code></pre>
+        <p class="slide-panel-note"><code>model(x)</code>: ajuste previsto · <code>y − y_mean</code>: ajuste real<br><code>y_mean</code> = 6,19 · média fixa, calculada só no treino</p>
+        <p class="slide-example">Exemplo: ajuste <strong>+0,80</strong> → nota <strong>6,99</strong></p>
+        <p class="slide-model-note"><strong>MSE</strong> para treinar · <strong>MAE</strong> para comparar, em pontos de nota</p>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>03</span> O caminho dos experimentos</h2>
         <ol class="slide-stages">
-          <li><b>Base</b><span>SGD sem momento · taxa constante 0,0316228</span></li>
-          <li><b>Busca</b><span>5 otimizadores · ≥5 taxas cada · 800 passos</span></li>
-          <li><b>Esquemas</b><span>AdamW e Muon · 4 formas de variar a taxa</span></li>
-          <li><b>Confirmação</b><span>3 combinações · 3 sementes · 2.400 passos</span></li>
+          <li><b>1 · Baseline</b><span>Adam · taxa constante 0,001<small>3 sementes · 2.400 passos → MAE 0,5319</small></span></li>
+          <li><b>2 · Otimizadores<br>e taxas</b><span>SGD com momento, Nesterov, Adam, AdamW e Muon<small>≥5 taxas cada · aquecimento + cosseno · 800 passos · 1 semente</small></span></li>
+          <li><b>3 · Agendas</b><span>Melhores da busca: AdamW e Muon → 4 agendas<small>Constante, cosseno, aquecimento + cosseno, degraus · 800 passos</small></span></li>
+          <li><b>4 · Confirmação</b><span>3 melhores combinações de otimizador + agenda<small>3 sementes cada · 2.400 passos → médias no quadro 04</small></span></li>
         </ol>
-        <p class="slide-panel-note">Treino: <strong>MSE</strong> · avaliação: <strong>MAE</strong>, em pontos de nota</p>
-        <pre><code class="language-python code-python"><span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">-</span> <span class="py-p">(</span><span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span><span class="py-p">))</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
-<span class="py-n">loss</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
-<span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">nn</span><span class="py-o">.</span><span class="py-n">utils</span><span class="py-o">.</span><span class="py-n">clip_grad_norm_</span><span class="py-p">(</span><span class="py-n">model</span><span class="py-o">.</span><span class="py-n">parameters</span><span class="py-p">(),</span> <span class="py-mf">5.0</span><span class="py-p">)</span>
-<span class="py-k">for</span> <span class="py-n">opt</span> <span class="py-ow">in</span> <span class="py-n">opts</span><span class="py-p">:</span> <span class="py-n">opt</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre>
+        <p class="slide-panel-note">Mesmos filmes, rede e lote de 128 · orçamento igual dentro de cada etapa</p>
       </section>
 
-      <section class="slide-panel">
-        <h2><span>03</span> MAE na validação <small>menor é melhor</small></h2>
+      <section class="slide-panel slide-choice">
+        <h2><span>04</span> Escolha e evidência <small>MAE · menor é melhor</small></h2>
+        <p class="slide-panel-note">Médias de três sementes · 2.400 passos por treino</p>
         <div class="slide-scores">
-          <div><span>SGD básico</span><strong>0,5342</strong></div>
+          <div><span>Baseline · Adam constante</span><strong>0,5319</strong></div>
           <div class="winner"><span>Muon · aquecimento + cosseno</span><strong>0,5245</strong></div>
           <div><span>Muon · cosseno</span><strong>0,5283</strong></div>
           <div><span>AdamW · aquecimento + cosseno</span><strong>0,5382</strong></div>
         </div>
-        <p class="slide-panel-note">Mesma validação · três sementes · MAE no passo final · sinais a cada 20 passos</p>
-        <p class="slide-diagnosis"><strong>Como lemos as curvas:</strong> no fim do cosseno, a taxa diminuiu e os pesos mudaram menos por passo. O gradiente ainda era diferente de zero.</p>
-      </section>
-
-      <section class="slide-panel slide-choice">
-        <h2><span>04</span> Escolha</h2>
-        <div class="slide-winner"><strong>Muon</strong><span>aquecimento + cosseno</span></div>
-        <ul class="slide-points">
-          <li>Menor média entre finalistas (<strong>0,5245</strong>)</li>
-          <li>Melhor que SGD em <strong>2 de 3</strong> sementes</li>
-          <li>Redução do MAE (± desvio): <strong>0,0097 ± 0,0151</strong> ponto</li>
-        </ul>
-        <pre><code class="language-python code-python"><span class="py-n">Muon</span><span class="py-p">(</span><span class="py-n">pesos_ocultos_2d</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.03162</span><span class="py-p">,</span> <span class="py-n">momentum</span><span class="py-o">=</span><span class="py-mf">0.95</span><span class="py-p">)</span>
-<span class="py-n">AdamW</span><span class="py-p">(</span><span class="py-n">saida_e_vieses</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.1</span><span class="py-p">)</span>  <span class="py-c1"># saída + vieses</span></code></pre>
-        <p class="slide-limit">Muon foi melhor em 2 sementes; SGD, em 1. O ganho médio foi menor que a variação dos ganhos entre as repetições.</p>
+        <p class="slide-recipe">Escolhida: <strong>Muon 0,0316</strong> nas matrizes ocultas + <strong>AdamW 0,1</strong> na saída e nos vieses · aquecimento 10% + cosseno</p>
+        <p class="slide-gain">Redução do MAE sobre a baseline:<br><strong>0,0074 ± 0,0045</strong> ponto</p>
+        <p class="slide-limit">Muon errou menos que a baseline nas <strong>3 sementes</strong>.<br>O ganho médio foi maior que o desvio dos ganhos; evidência limitada a três repetições.</p>
+        <p class="slide-panel-note"><a href="../04_resultados/painel.pdf">Abrir painel de gráficos ↗</a></p>
       </section>
     </div>
 
     <footer class="slide-footer">
-      <div class="slide-footer-model"><span>Avaliação · mesmo modelo</span><small>Muon + aquecimento/cosseno · semente 17</small></div>
+      <div class="slide-footer-model"><span>Avaliação · mesmo Muon, semente 17</span><small>Períodos já consultados · resultados retrospectivos</small></div>
       <div><span>2023–2025</span><strong>0,5122</strong><small>MAE · 2.028 filmes</small></div>
       <div><span>Jan–jun 2026</span><strong>0,6806</strong><small>MAE · 385 filmes</small></div>
     </footer>

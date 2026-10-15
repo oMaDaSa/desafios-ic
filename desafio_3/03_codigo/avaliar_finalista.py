@@ -10,6 +10,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
+import pandas as pd
 
 import duracao_completa as campaign
 from treino import write_json
@@ -30,7 +31,11 @@ def main():
     assert any(item["run_ids"] == winner["run_ids"] for item in frozen["confirmation"])
     run_id = winner["run_ids"][0]
     config = read(FINAL / "logs" / run_id / "config.json")["config"]
-    basic = read(FINAL / "sgd_plain_resumo.json")
+    runs = pd.read_csv(FINAL / "experimentos.csv")
+    rows = runs.loc[runs.phase.eq("baseline")].sort_values("seed")
+    basic = {"optimizer": "adam", "schedule": "constant", "lr": .001,
+             "values": rows.val_mae.tolist(), "mean": float(rows.val_mae.mean()),
+             "std": float(rows.val_mae.std(ddof=1)), "run_ids": rows.run_id.tolist()}
     diff = np.asarray(basic["values"]) - np.asarray(winner["values"])
 
     # As funções antigas gravam em campaign.OUT. Apontamos apenas os arquivos
@@ -45,8 +50,8 @@ def main():
         "criterion": "menor MAE medio entre as tres combinacoes confirmadas",
         "original_frozen_choice": frozen["selected"],
         "chosen_finalist": {**winner, "lr": config["lr"], "aux_lr": config["aux_lr"]},
-        "sgd_plain": {"values": basic["values"], "mean": basic["mean"], "std": basic["std"]},
-        "paired_gain_over_sgd": diff.tolist(),
+        "baseline": basic,
+        "paired_gain_over_baseline": diff.tolist(),
         "paired_gain_mean": float(diff.mean()),
         "paired_gain_std": float(diff.std(ddof=1)),
         "positive_seed_count": int((diff > 0).sum()),

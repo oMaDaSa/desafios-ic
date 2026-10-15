@@ -34,6 +34,7 @@ def index_rows(packaged=False):
         prefix = f"logs/{group}" if packaged else folder.relative_to(D3).as_posix() + "/logs"
         data = f"dados/{group}" if packaged else folder.relative_to(D3).as_posix() + "/dados"
         row.update({"execucao": key, "campaign": group,
+                    "n_entradas": len(json.loads((folder / "dados/preprocessamento.json").read_text(encoding="utf-8"))["feature_names"]),
                     "config_path": prefix + "/" + row["run_id"] + "/config.json",
                     "dados_path": data,
                     "command": "python " + ("" if packaged else "03_codigo/")
@@ -61,12 +62,29 @@ def package():
         assert name not in entries, name
         entries[name] = path.read_bytes()
 
-    add(D3 / "03_codigo/treinar_modelo.py", "treinar_modelo.py")
+    add(D3 / "03_codigo/treinar_modelo.py", "treino.py")
+    add(D3 / "03_codigo/reproduzir.py", "reproduzir.py")
     entries["base_treino.csv"] = prepared_csv_bytes()
-    entries["execucoes.csv"] = summary_csv_bytes()
-    entries["sinais.csv"] = signal_csv_bytes()
+    records = index_rows(packaged=True)
+    entries["experimentos.csv"] = csv_bytes(records)
+    (RESULTS / "experimentos.csv").write_bytes(csv_bytes(index_rows()))
+    entries["requirements.txt"] = b"numpy==2.5.3\npandas==3.0.6\ntorch==2.14.0\n"
     add(D3 / "04_resultados/painel.pdf", "painel.pdf")
-    add(D3 / "02_apresentacao/slide.pdf", "apresentacao.pdf")
+    add(D3 / "02_apresentacao/slide.pdf", "slide.pdf")
+    add(ROUND / "resumo_apresentacao.json", "resumo.json")
+    add(D3 / "_apoio/recursos/README_entrega.md", "README.md")
+    for group, folder in GROUPS:
+        for name in ["dataset.npz", "preprocessamento.json", "auditoria.json", "particoes.csv"]:
+            add(folder / "dados" / name, f"dados/{group}/{name}")
+        for row in rows(folder / "experimentos.csv"):
+            logdir = folder / "logs" / row["run_id"]
+            for name in ["config.json", "curvas.csv", "resultado.json", "modelo.pt"]:
+                add(logdir / name, f"logs/{group}/{row['run_id']}/{name}")
+            for name in ["camadas_replay.csv", "camadas_replay.json"]:
+                if (logdir / name).exists():
+                    add(logdir / name, f"logs/{group}/{row['run_id']}/{name}")
+        for source in sorted((folder / "logs/codigo").glob("treino_*.py")):
+            add(source, f"logs/{group}/codigo/{source.name}")
     target = D3 / "05_entrega/desafio3.zip"
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for name, value in sorted(entries.items()):
@@ -77,8 +95,8 @@ def package():
         for name, value in entries.items():
             assert archive.read("desafio3/" + name) == value
     receipt = {"arquivo": "05_entrega/desafio3.zip", "arquivos": len(entries),
-               "itens": sorted(entries), "bytes": target.stat().st_size,
-               "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
+               "execucoes_com_logs": len(records), "entradas": sorted({r["n_entradas"] for r in records}),
+               "bytes": target.stat().st_size, "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
                "zip_crc": True, "conteudo_conferido_byte_a_byte": True}
     (D3 / "_apoio/validacoes/pacote.json").write_text(
         json.dumps(receipt, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -159,58 +177,6 @@ def prepared_csv_bytes():
             total += 1
     if total != 36742:
         raise ValueError(f"Quantidade inesperada de linhas na base preparada: {total}")
-    return output.getvalue().encode("utf-8")
-
-
-def summary_csv_bytes():
-    source = RESULTS / "experimentos.csv"
-    fields = ["execucao", "optimizer", "lr", "schedule", "seed", "steps",
-              "val_mae", "diverged", "seconds"]
-    output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=fields)
-    writer.writeheader()
-    with source.open(encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
-            writer.writerow({
-                "execucao": row["execucao"], "optimizer": row["optimizer"],
-                "lr": row["lr"], "schedule": row["schedule"], "seed": row["seed"],
-                "steps": row["steps"], "val_mae": row["val_mae"],
-                "diverged": row["diverged"], "seconds": row["seconds"],
-            })
-    return output.getvalue().encode("utf-8")
-
-
-def signal_csv_bytes():
-    final = ROUND / "protocolo_final"
-    run_summary = json.loads((ROUND / "resumo.json").read_text(encoding="utf-8"))
-    chosen = json.loads((ROUND / "finalista_muon/resumo.json").read_text(encoding="utf-8"))["chosen_finalist"]
-    selected = [
-        ("baseline_sgd", "sgd_plain_base_s17"),
-        ("adamw_finalista", run_summary["protocol_auto_selected"]["run_ids"][0]),
-        ("melhor_muon", chosen["run_ids"][0]),
-        ("teste_instabilidade", "diagnostico_adam_lr1_s17"),
-    ]
-    merged = []
-    fields = ["papel", "execucao"]
-    for role, run_id in selected:
-        folder = final / "logs" / run_id
-        with (folder / "curvas.csv").open(encoding="utf-8", newline="") as stream:
-            records = list(csv.DictReader(stream))
-        if run_id == "sgd_plain_base_s17":
-            with (folder / "camadas_replay.csv").open(encoding="utf-8", newline="") as stream:
-                layer_rows = {int(row["step"]): row for row in csv.DictReader(stream)}
-            for row in records:
-                row.update({k: v for k, v in layer_rows[int(row["step"])].items() if k != "step"})
-        for row in records:
-            item = {"papel": role, "execucao": run_id, **row}
-            merged.append(item)
-            for key in item:
-                if key not in fields:
-                    fields.append(key)
-    output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
-    writer.writeheader()
-    writer.writerows(merged)
     return output.getvalue().encode("utf-8")
 
 

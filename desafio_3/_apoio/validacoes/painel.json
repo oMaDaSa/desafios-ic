@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "runs": [
+        "lr_adamw_0p0001",
+        "lr_adamw_0p00031622777",
+        "lr_adamw_0p001",
+        "lr_adamw_0p0031622777",
+        "lr_adamw_0p01",
+        "lr_adamw_0p031622777",
+        "lr_adamw_0p1",
+        "lr_adamw_0p31622777",
+        "lr_adam_0p0001",
+        "lr_adam_0p00031622777",
+        "lr_adam_0p001",
+        "lr_adam_0p0031622777",
+        "lr_adam_0p01",
+        "lr_adam_0p031622777",
+        "lr_sgd_0p001",
+        "lr_sgd_0p0031622777",
+        "lr_sgd_0p01",
+        "lr_sgd_0p031622777",
+        "lr_sgd_0p1",
+        "lr_nesterov_0p001",
+        "lr_nesterov_0p0031622777",
+        "lr_nesterov_0p01",
+        "lr_nesterov_0p031622777",
+        "lr_nesterov_0p1",
+        "lr_muon_0p001",
+        "lr_muon_0p0031622777",
+        "lr_muon_0p01",
+        "lr_muon_0p031622777",
+        "lr_muon_0p1"
+      ]
+    },
+    {
+      "page": 2,
+      "runs": [
+        "agenda_muon_constant",
+        "agenda_muon_cosine",
+        "agenda_muon_warmup_cosine",
+        "agenda_muon_step",
+        "agenda_adamw_constant",
+        "agenda_adamw_cosine",
+        "agenda_adamw_warmup_cosine",
+        "agenda_adamw_step"
+      ]
+    },
+    {
+      "page": 3,
+      "runs": [
+        "baseline_s17",
+        "baseline_s29",
+        "baseline_s43",
+        "confirm_muon_warmup_cosine_s17",
+        "confirm_muon_warmup_cosine_s29",
+        "confirm_muon_warmup_cosine_s43",
+        "confirm_muon_cosine_s17",
+        "confirm_muon_cosine_s29",
+        "confirm_muon_cosine_s43",
+        "confirm_adamw_warmup_cosine_s17",
+        "confirm_adamw_warmup_cosine_s29",
+        "confirm_adamw_warmup_cosine_s43"
+      ]
+    },
+    {
+      "page": 4,
+      "runs": [
+        "baseline_s17",
+        "confirm_muon_warmup_cosine_s17"
+      ]
+    },
+    {
+      "page": 5,
+      "runs": [
+        "lr_adamw_0p31622777"
+      ]
+    },
+    {
+      "page": 6,
+      "runs": [
+        "confirm_muon_warmup_cosine_s17",
+        "confirm_adamw_warmup_cosine_s17"
+      ]
+    }
+  ],
+  "unstable_run": "lr_adamw_0p31622777",
+  "unstable_status": "complete; oscilação observada, sem divergência numérica",
+  "chosen_run": "confirm_muon_warmup_cosine_s17",
+  "baseline_run": "baseline_s17",
+  "adamw_run": "confirm_adamw_warmup_cosine_s17",
+  "training_executed": false
+}

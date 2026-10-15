@@ -14,6 +14,7 @@
       <a href="../01_estudo/guia_desafio3.html">Guia</a>
       <a href="slide.pdf">PDF</a>
       <a href="../04_resultados/painel.pdf">Gráficos</a>
+      <a href="roteiro_desafio3.html">Roteiro de 3 minutos</a>
     </div>
   </nav>
   <main class="sheet slide-v2">
@@ -35,62 +36,53 @@
 
     <div class="slide-grid">
       <section class="slide-panel">
-        <h2><span>01</span> Dados e rede</h2>
-        <ul class="slide-points slide-features">
-          <li><strong>Data → 3:</strong> ano normalizado + seno e cosseno do mês</li>
-          <li><strong>Gêneros → {{GENRE_COUNT}}:</strong> {{GENRE_KNOWN}} indicadores 0/1 + vazio e desconhecido</li>
-          <li><strong>Idioma → {{LANG_COUNT}}:</strong> {{LANG_KNOWN}} frequentes + “outro”; só uma posição vale 1</li>
-          <li><strong>Duração → 1:</strong> log(1 + minutos), depois normalização</li>
-        </ul>
-        <div class="slide-flow"><span>3 + {{GENRE_COUNT}} + {{LANG_COUNT}} + 1 = 44</span><b>→ MLP 32–32–32 → Nota</b></div>
-        <pre><code>for layer in self.hidden:  # 44 → 32 → 32 → 32, com ReLU
-    x = torch.relu(layer(x))
-return self.head(x).squeeze(-1)  # 32 → 1</code></pre>
+        <h2><span>01</span> O problema e o modelo</h2>
+        <p class="slide-objective">Estimar a <strong>nota média de um filme no TMDB</strong>.</p>
+        <p class="slide-inputs">Data (3) + gêneros ({{GENRE_COUNT}}) + idioma ({{LANG_COUNT}}) + duração (1)</p>
+        <div class="slide-flow"><span>44 entradas</span><b>→ 32 → 32 → 32 → 1 ajuste</b></div>
+        <p class="slide-model-note"><strong>MLP · três camadas ocultas de 32 · ReLU</strong></p>
       </section>
 
       <section class="slide-panel">
-        <h2><span>02</span> Como comparamos</h2>
+        <h2><span>02</span> Da média à nota prevista</h2>
+        <p class="slide-objective">A rede aprende <strong>quanto somar ou subtrair da média do treino</strong>.</p>
+        <div class="slide-prediction">Nota prevista = média do treino + ajuste da rede</div>
+        <pre><code>alvo = y - y_mean
+loss = (model(x) - alvo).square().mean()</code></pre>
+        <p class="slide-panel-note"><code>model(x)</code>: ajuste previsto · <code>y − y_mean</code>: ajuste real<br><code>y_mean</code> = {{TARGET_MEAN}} · média fixa, calculada só no treino</p>
+        <p class="slide-example">Exemplo: ajuste <strong>+0,80</strong> → nota <strong>{{PRED_EXAMPLE}}</strong></p>
+        <p class="slide-model-note"><strong>MSE</strong> para treinar · <strong>MAE</strong> para comparar, em pontos de nota</p>
+      </section>
+
+      <section class="slide-panel">
+        <h2><span>03</span> O caminho dos experimentos</h2>
         <ol class="slide-stages">
-          <li><b>Base</b><span>SGD sem momento · taxa constante {{SGD_LR}}</span></li>
-          <li><b>Busca</b><span>5 otimizadores · ≥5 taxas cada · 800 passos</span></li>
-          <li><b>Esquemas</b><span>AdamW e Muon · 4 formas de variar a taxa</span></li>
-          <li><b>Confirmação</b><span>3 combinações · 3 sementes · 2.400 passos</span></li>
+          <li><b>1 · Baseline</b><span>Adam · taxa constante {{BASELINE_LR}}<small>3 sementes · 2.400 passos → MAE {{BASELINE_MAE}}</small></span></li>
+          <li><b>2 · Otimizadores<br>e taxas</b><span>SGD com momento, Nesterov, Adam, AdamW e Muon<small>≥5 taxas cada · aquecimento + cosseno · 800 passos · 1 semente</small></span></li>
+          <li><b>3 · Agendas</b><span>Melhores da busca: AdamW e Muon → 4 agendas<small>Constante, cosseno, aquecimento + cosseno, degraus · 800 passos</small></span></li>
+          <li><b>4 · Confirmação</b><span>3 melhores combinações de otimizador + agenda<small>3 sementes cada · 2.400 passos → médias no quadro 04</small></span></li>
         </ol>
-        <p class="slide-panel-note">Treino: <strong>MSE</strong> · avaliação: <strong>MAE</strong>, em pontos de nota</p>
-        <pre><code>loss = (model(x) - (y - y_mean)).square().mean()
-loss.backward()
-torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
-for opt in opts: opt.step()</code></pre>
+        <p class="slide-panel-note">Mesmos filmes, rede e lote de 128 · orçamento igual dentro de cada etapa</p>
       </section>
 
-      <section class="slide-panel">
-        <h2><span>03</span> MAE na validação <small>menor é melhor</small></h2>
+      <section class="slide-panel slide-choice">
+        <h2><span>04</span> Escolha e evidência <small>MAE · menor é melhor</small></h2>
+        <p class="slide-panel-note">Médias de três sementes · 2.400 passos por treino</p>
         <div class="slide-scores">
-          <div><span>SGD básico</span><strong>{{SGD_MAE}}</strong></div>
+          <div><span>Baseline · Adam constante</span><strong>{{BASELINE_MAE}}</strong></div>
           <div class="winner"><span>Muon · aquecimento + cosseno</span><strong>{{MUON_MAE}}</strong></div>
           <div><span>Muon · cosseno</span><strong>{{MUON_COS_MAE}}</strong></div>
           <div><span>AdamW · aquecimento + cosseno</span><strong>{{ADAMW_MAE}}</strong></div>
         </div>
-        <p class="slide-panel-note">Mesma validação · três sementes · MAE no passo final · sinais a cada 20 passos</p>
-        <p class="slide-diagnosis"><strong>Como lemos as curvas:</strong> no fim do cosseno, a taxa diminuiu e os pesos mudaram menos por passo. O gradiente ainda era diferente de zero.</p>
-      </section>
-
-      <section class="slide-panel slide-choice">
-        <h2><span>04</span> Escolha</h2>
-        <div class="slide-winner"><strong>Muon</strong><span>aquecimento + cosseno</span></div>
-        <ul class="slide-points">
-          <li>Menor média entre finalistas (<strong>{{MUON_MAE}}</strong>)</li>
-          <li>Melhor que SGD em <strong>2 de 3</strong> sementes</li>
-          <li>Redução do MAE (± desvio): <strong>{{GAIN_MEAN}} ± {{GAIN_STD}}</strong> ponto</li>
-        </ul>
-        <pre><code>Muon(pesos_ocultos_2d, lr={{MUON_LR_CODE}}, momentum=0.95)
-AdamW(saida_e_vieses, lr={{AUX_LR_CODE}})  # saída + vieses</code></pre>
-        <p class="slide-limit">Muon foi melhor em 2 sementes; SGD, em 1. O ganho médio foi menor que a variação dos ganhos entre as repetições.</p>
+        <p class="slide-recipe">Escolhida: <strong>Muon {{MUON_LR_SHORT}}</strong> nas matrizes ocultas + <strong>AdamW {{AUX_LR}}</strong> na saída e nos vieses · aquecimento 10% + cosseno</p>
+        <p class="slide-gain">Redução do MAE sobre a baseline:<br><strong>{{GAIN_MEAN}} ± {{GAIN_STD}}</strong> ponto</p>
+        <p class="slide-limit">Muon errou menos que a baseline nas <strong>3 sementes</strong>.<br>O ganho médio foi maior que o desvio dos ganhos; evidência limitada a três repetições.</p>
+        <p class="slide-panel-note"><a href="../04_resultados/painel.pdf">Abrir painel de gráficos ↗</a></p>
       </section>
     </div>
 
     <footer class="slide-footer">
-      <div class="slide-footer-model"><span>Avaliação · mesmo modelo</span><small>Muon + aquecimento/cosseno · semente 17</small></div>
+      <div class="slide-footer-model"><span>Avaliação · mesmo Muon, semente 17</span><small>Períodos já consultados · resultados retrospectivos</small></div>
       <div><span>2023–2025</span><strong>{{EVAL_MAE}}</strong><small>MAE · {{EVAL_N}} filmes</small></div>
       <div><span>Jan–jun 2026</span><strong>{{TEST_MAE}}</strong><small>MAE · {{TEST_N}} filmes</small></div>
     </footer>

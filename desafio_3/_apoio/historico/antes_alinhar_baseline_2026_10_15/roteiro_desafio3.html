@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Desafio 3 — roteiro em dupla · 3 minutos</title>
+  <style>
+:root{color-scheme:dark;--bg:#0b0f19;--card:#151d2e;--code:#070a12;--border:#28344c;--text:#f1f5f9;--muted:#a4b2c8;--blue:#38bdf8;--green:#34d399;--amber:#fbbf24;--red:#f87171;--sans:'Segoe UI',system-ui,sans-serif;--mono:Consolas,'Cascadia Code',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 var(--sans)}a{color:var(--blue);text-underline-offset:4px}a:hover{color:#b1e7ff}button,input{font:inherit}button,a,input{touch-action:manipulation}:focus-visible{outline:3px solid var(--amber);outline-offset:4px}h1,h2,h3{line-height:1.18;letter-spacing:-.025em}h1{font-size:clamp(34px,4.4vw,64px);margin:16px 0 24px;font-weight:800}h2{font-size:clamp(25px,3vw,36px);margin:0 0 22px}h3{font-size:22px;margin:28px 0 14px}p{margin:14px 0}strong,b{font-weight:700}small,.muted{color:var(--muted)}code{font:0.9em var(--mono);overflow-wrap:anywhere;color:#b8dfff}pre{margin:18px 0;background:var(--code);border:1px solid var(--border);border-radius:12px;padding:20px;overflow:auto;line-height:1.65}pre code{font-size:14px;white-space:pre;overflow-wrap:normal;color:#dbeafe}ul,ol{padding-left:24px}li{padding:3px 0}.eyebrow{font:700 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:1.7px;color:var(--blue);margin:0 0 15px}.accent{color:var(--blue)}.green{color:var(--green)}.amber{color:var(--amber)}.skip{position:absolute;left:12px;top:-100px}.skip:focus{top:12px;background:var(--card);padding:12px;z-index:20}.links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--border);border-radius:9px;padding:9px 16px;background:var(--card);color:var(--text);font-weight:600;text-decoration:none;cursor:pointer}.button:hover{background:#1d2c43;color:#fff}.button.primary{background:var(--blue);border-color:var(--blue);color:#07101c}.hero{max-width:1280px;margin:0 auto;padding:66px 36px 46px;border-bottom:1px solid var(--border)}.hero .lead{font-size:21px;max-width:900px;color:#cbd5e1;margin-bottom:28px}.study-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;max-width:1280px;margin:36px auto;padding:0 36px 60px}.toc{position:sticky;top:24px;align-self:start;font-size:14px}.toc strong{display:block;color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:1px;margin:8px 12px 16px}.toc a{display:block;padding:7px 12px;text-decoration:none;color:var(--muted);border-left:2px solid var(--border)}.toc a:hover,.toc a[aria-current]{color:var(--blue);background:#101c2e;border-color:var(--blue)}.study-content{min-width:0}.study-content>section{padding:14px 0 42px;margin-bottom:32px;border-bottom:1px solid var(--border)}.section-number{display:block;font:600 12px var(--mono);color:var(--blue);letter-spacing:2px;margin-bottom:12px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:25px 0}.card{border:1px solid var(--border);background:var(--card);border-radius:13px;padding:20px;min-width:0}.card h3{margin:0 0 12px;font-size:18px;color:var(--blue)}.metric{display:block;font-size:29px;font-weight:800;color:var(--blue);line-height:1.2;margin:8px 0}.card small{font-size:13px;display:block;line-height:1.5}.callout{padding:19px 22px;border:1px solid #245476;border-left:4px solid var(--blue);border-radius:10px;background:#102235;margin:24px 0}.callout p{margin:8px 0 0}.callout.warning{border-color:#806127;border-left-color:var(--amber);background:#282315}.callout.good{border-color:#215e51;border-left-color:var(--green);background:#102824}.flow{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0;align-items:center}.flow span{border:1px solid var(--border);border-radius:8px;padding:8px 11px;background:var(--card);font-size:14px}.flow i{font-style:normal;color:var(--blue)}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.formula{font:17px/1.7 var(--mono);padding:18px;background:var(--code);border:1px solid var(--border);border-radius:10px;overflow-wrap:anywhere;color:#b8dfff}.table-wrap{overflow:auto;max-width:100%;border:1px solid var(--border);border-radius:10px;margin:22px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}caption{padding:12px;text-align:left;color:var(--muted)}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}th{color:var(--blue);font-size:12px;letter-spacing:.4px;background:#111c2b}tr:last-child td{border-bottom:0}tr.selected td{background:#102d2b}td.numeric{white-space:nowrap;font-variant-numeric:tabular-nums}figure{margin:26px 0}figure img{display:block;width:100%;height:auto;border-radius:12px;background:white}figcaption{font-size:13px;color:var(--muted);line-height:1.5;margin-top:12px}.evidence{font-size:13px;color:var(--muted)}details{border:1px solid var(--border);border-radius:10px;padding:15px 18px;margin:15px 0;background:#101827}summary{cursor:pointer;font-weight:600;line-height:1.5;color:#d9eaff}details[open] summary{margin-bottom:18px}details p:last-child{margin-bottom:0}.timeline{list-style:none;counter-reset:journey;padding:0}.timeline li{counter-increment:journey;position:relative;padding:4px 0 23px 45px;border-left:1px solid var(--border);margin-left:15px}.timeline li::before{content:counter(journey);position:absolute;left:-15px;top:0;width:29px;height:29px;border:1px solid var(--blue);border-radius:50%;background:var(--bg);color:var(--blue);text-align:center;font-size:14px;line-height:27px}.timeline h3{margin:0 0 10px;font-size:19px}.timeline p{margin:5px 0;font-size:16px}.practice{padding:20px;border:1px solid var(--border);border-radius:12px;background:var(--card)}.practice label{display:inline-flex;align-items:center;gap:10px;margin:8px 18px 8px 0}.practice input[type=number]{background:var(--code);border:1px solid var(--border);border-radius:6px;padding:8px;color:var(--text);width:115px}.practice output{display:block;font:16px/1.7 var(--mono);color:var(--green);margin-top:14px}.footer{color:var(--muted);font-size:13px;margin-top:30px}.code-note{font-size:13px;color:var(--muted)}
+/* Um slide, na mesma linguagem visual dos desafios 1 e 2. */
+.presentation{padding:26px 24px;background:#060911}.presentation .toolbar{max-width:1540px;margin:0 auto 20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;font-size:13px}.sheet{max-width:1540px;margin:0 auto;background:var(--bg);border:1px solid var(--border);border-radius:18px;box-shadow:0 24px 70px #0005;padding:30px 36px 26px;position:relative;border-top:5px solid var(--blue)}.sheet-header{display:flex;align-items:start;justify-content:space-between;gap:20px;margin-bottom:20px}.sheet-header h1{font-size:34px;margin:8px 0 0}.sheet-header .eyebrow{margin:0;font-size:11px}.authors{text-align:right;color:var(--blue);font-size:14px;line-height:1.5;padding-top:3px;flex-shrink:0}.authors small{font-size:12px}.sheet .cards{margin:0 0 18px;gap:13px}.sheet .metric{font-size:32px;margin:6px 0}.sheet .card{padding:15px 18px}.sheet .card h3{font-size:14px;letter-spacing:0;margin:0 0 6px}.sheet .card p{font-size:14px;line-height:1.5;margin:6px 0}.slide-columns{display:grid;grid-template-columns:1fr 1.07fr;gap:18px;align-items:start}.slide-stack{display:flex;flex-direction:column;gap:14px;min-width:0}.sheet .flow{margin:12px 0;gap:5px}.sheet .flow span{font-size:13px;padding:6px 10px;background:var(--code)}.sheet pre{padding:12px 16px;margin:10px 0 0;border-color:#294463;line-height:1.5}.sheet pre code{font-size:13px}.sheet .code-note{font-size:12px;margin-top:8px}.sheet .chart-card{padding:15px 16px}.sheet .chart-card img{display:block;width:100%;height:auto;background:transparent;margin:0}.sheet .chart-card h3{margin:0 0 8px}.sheet .tabs{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.tab{background:var(--code);border:1px solid var(--border);border-radius:6px;color:var(--muted);font-size:12px;padding:5px 9px;cursor:pointer}.tab[aria-pressed=true]{border-color:var(--blue);color:var(--blue);background:#102b40}.choice-panel{font-size:13px;line-height:1.5;margin-top:8px;min-height:39px}.choice-panel p{font-size:13px!important;margin:0!important}.sheet .recipe{border-color:#276556;background:#0e2623}.sheet .recipe h3{color:var(--green)}.sheet .recipe strong{color:#f2fff9}.diagnosis{margin-top:16px;border-top:1px solid var(--border);padding-top:12px;font-size:14px;line-height:1.5;color:#c5d1e4}.diagnosis strong{color:var(--blue)}.test-banner{margin-top:14px;background:#282315;border:1px solid #806127;border-left:4px solid var(--amber);border-radius:8px;padding:11px 15px;display:flex;gap:16px;align-items:center;justify-content:space-between;font-size:13px;line-height:1.5}.test-banner strong{color:var(--amber)}.test-numbers{white-space:nowrap;font-size:23px;font-weight:800;color:var(--amber)}.slide-bottom{display:flex;justify-content:space-between;gap:14px;font-size:11px;color:var(--muted);margin-top:12px}.speaker-notes{max-width:1050px;margin:40px auto;padding:25px 16px}.speaker-notes h2{font-size:28px}.speaker-notes .table-wrap{font-size:16px}.focus-step .slide-stack>.card,.focus-step .diagnosis,.focus-step .test-banner{transition:opacity .2s}.focus-step[data-step="1"] .chart-card,.focus-step[data-step="1"] .recipe,.focus-step[data-step="1"] .diagnosis{opacity:.45}.focus-step[data-step="2"] .slide-stack:first-child .card,.focus-step[data-step="2"] .diagnosis{opacity:.45}.focus-step[data-step="3"] .slide-columns{opacity:.55}[hidden]{display:none!important}
+@media(max-width:1100px){.study-layout{grid-template-columns:1fr;gap:22px}.toc{position:static;display:flex;flex-wrap:wrap;gap:6px}.toc strong{width:100%;margin:0 0 8px}.toc a{display:inline-block;border:1px solid var(--border);border-radius:7px;padding:6px 9px}.sheet-header h1{font-size:28px}.authors{font-size:12px}.sheet .metric{font-size:26px}.sheet{padding:24px}.slide-columns{gap:12px}.sheet .card{padding:13px}.sheet .flow span{font-size:12px;padding:5px}.presentation{padding:16px}}
+@media(max-width:760px){body{font-size:16px}.hero{padding:38px 20px 30px}.hero .lead{font-size:18px}.study-layout{padding:0 20px 30px;margin-top:24px}.cards,.columns,.slide-columns{grid-template-columns:1fr}.card{padding:18px}.cards{gap:10px}h3{font-size:20px}.table-wrap{border-radius:7px}pre{padding:15px}pre code{font-size:12px}.presentation{padding:12px}.sheet{padding:20px 15px;border-radius:12px}.sheet-header{display:block}.authors{text-align:left;margin-top:15px}.sheet .cards{grid-template-columns:1fr;gap:8px}.sheet .metric{font-size:29px}.test-banner{display:block}.test-numbers{margin-top:8px;display:block}.slide-bottom{display:block}.sheet-header h1{font-size:29px}.speaker-notes{padding:18px 8px}.practice label{display:flex;margin-right:0}.focus-step .slide-stack>.card,.focus-step .slide-columns,.focus-step .diagnosis{opacity:1!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{html{scroll-behavior:auto;color-scheme:light}body{background:white;color:#152238;font-size:11pt}.hero{padding:0 0 20px}.hero h1{font-size:30pt}.hero .lead,.muted,small,figcaption,.footer{color:#40516a}.study-layout{display:block;margin:0;padding:0}.toc,.toolbar,.skip,.no-print{display:none!important}.study-content>section{break-before:auto;padding-top:18px;margin-bottom:20px}.card,.callout,details,.practice{background:#f3f6fb;border-color:#b2c5da;color:#132238}.card small{color:#40516a}.card h3,.accent,.metric,h2,h3{color:#146485}.formula,pre{background:#eef4fa;border-color:#b2c5da;color:#132238}.formula,pre code,code{color:#164b72}a{color:#146485}th{background:#edf3fa;color:#164b72}th,td{border-color:#b2c5da}figure{break-inside:avoid}.presentation{background:var(--bg);color:var(--text);padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.presentation .sheet{width:1600px;max-width:none;border-radius:0;box-shadow:none;border:0;border-top:5px solid var(--blue);padding:24px 32px 20px;margin:0}.presentation .sheet-header h1{font-size:33px}.presentation .sheet .card{background:var(--card);color:var(--text);border-color:var(--border)}.presentation .sheet .card h3,.presentation .metric{color:var(--blue)}.presentation .sheet small{color:var(--muted)}.presentation .sheet pre{background:var(--code);border-color:var(--border)}.presentation .sheet code{color:#dbeafe}.presentation .sheet .recipe{background:#0e2623;border-color:#276556}.presentation .sheet .recipe h3{color:var(--green)}.presentation .tabs,.presentation .speaker-notes{display:none!important}.presentation .choice-panel{min-height:0;margin-top:7px}.presentation .sheet .chart-card img{max-height:240px;object-fit:contain}.presentation .slide-stack>.card,.presentation .slide-columns,.presentation .diagnosis{opacity:1!important}.presentation .sheet-header{margin-bottom:14px}.presentation .sheet .cards{margin-bottom:14px}.presentation .sheet .card{padding:14px 16px}.presentation .slide-stack{gap:12px}.presentation .test-banner{margin-top:12px}.presentation .slide-bottom{margin-top:10px}}
+.sheet .flow{margin:8px 0}.test-numbers{line-height:1.2}.test-numbers small{display:block;line-height:1.4}.sheet .card p{font-size:13px;line-height:1.45}.sheet .card{padding:13px 16px}.sheet pre{line-height:1.4}.sheet .cards .card{padding:12px 16px}.sheet .chart-card img{max-height:230px;object-fit:contain}@media print{.presentation .sheet .card{padding:12px 15px}.presentation .sheet .chart-card img{max-height:220px}.presentation .sheet pre{padding:10px 14px}.presentation .sheet-header{margin-bottom:12px}.presentation .sheet .cards{margin-bottom:12px}}
+@media print{.presentation .accent{color:var(--blue)}.presentation .muted{color:var(--muted)}}
+.fullscreen-exit{display:none}.presentation.presenting{padding:0;display:flex;align-items:center;justify-content:center;min-height:100dvh}.presenting .toolbar,.presenting .speaker-notes{display:none}.presenting .sheet{width:1600px;max-width:none;flex-shrink:0;zoom:var(--slide-scale,1);margin:0}.presenting .fullscreen-exit{display:block;position:fixed;top:6px;right:8px;z-index:30;font-size:11px;padding:4px 8px}
+.test-numbers small{font-size:11px;font-weight:400;color:var(--amber)}
+@media print{.presentation .sheet{padding:18px 28px 16px}.presentation .sheet-header{margin-bottom:10px}.presentation .sheet .cards{margin-bottom:10px}.presentation .sheet .card{padding:10px 14px}.presentation .sheet pre{padding:8px 12px;line-height:1.35}.presentation .slide-stack{gap:10px}.presentation .sheet .chart-card img{max-height:205px}.presentation .diagnosis{margin-top:12px;padding-top:10px}}
+
+</style>
+  <style>
+/* Classes geradas pelo Pygments; os trechos permanecem legíveis sem CSS. */
+pre code.code-python { color: #dbeafe; }
+.code-python .py-n { color: #9cdcfe; }
+.code-python .py-c, .code-python .py-c1, .code-python .py-cm { color: #8fa3b8; font-style: italic; }
+.code-python .py-k, .code-python .py-kc, .code-python .py-kd, .code-python .py-kn,
+.code-python .py-kp, .code-python .py-kr { color: #c792ea; font-weight: 650; }
+.code-python .py-s, .code-python .py-s1, .code-python .py-s2, .code-python .py-sa,
+.code-python .py-sb, .code-python .py-sc, .code-python .py-sd, .code-python .py-si,
+.code-python .py-sr { color: #a5d6a7; }
+.code-python .py-mi, .code-python .py-mf, .code-python .py-mh, .code-python .py-mb { color: #ffcb6b; }
+.code-python .py-nb, .code-python .py-nf, .code-python .py-nc, .code-python .py-nd { color: #82aaff; }
+.code-python .py-o, .code-python .py-ow { color: #89ddff; }
+.code-python .py-p { color: #cbd5e1; }
+
+</style>
+  <style>
+/* Slide único de 1600 × 900; o roteiro fica em outro HTML. */
+.presentation { padding: 20px; }
+.presentation .toolbar { margin-bottom: 14px; }
+.presentation .slide-v2 {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+  min-height: calc(100dvh - 76px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 34px 24px;
+}
+.slide-v2 .sheet-header { margin: 0; align-items: center; }
+.slide-v2 .sheet-header h1 { font-size: clamp(38px, 3vw, 49px); margin: 3px 0; }
+.slide-v2 .sheet-header .eyebrow { font-size: 13px; margin: 0; }
+.slide-subtitle { font-size: 17px; color: var(--muted); margin: 0; }
+.slide-v2 .authors { font-size: 16px; }
+.slide-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.slide-facts>div {
+  border: 1px solid var(--border);
+  background: #111a2c;
+  border-radius: 12px;
+  padding: 11px 16px;
+  display: flex;
+  align-items: baseline;
+  gap: 11px;
+}
+.slide-facts strong { color: var(--blue); font-size: 31px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.slide-facts span { color: var(--muted); font-size: 14px; }
+.slide-grid { display: grid; grid-template-columns: .95fr 1.1fr 1.1fr; grid-template-rows: auto auto; gap: 14px; flex: 1; min-height: 0; }
+.slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+.slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+.slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+.slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
+.slide-panel { min-width: 0; border: 1px solid var(--border); border-radius: 13px; background: var(--card); padding: 17px 21px; }
+.slide-panel h2 { color: var(--blue); font-size: 21px; margin: 0 0 13px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 10px; }
+.slide-panel h2>span { color: var(--muted); font: 700 15px var(--mono); }
+.slide-panel h2 small { font-size: 13px; font-weight: 500; margin-left: auto; }
+.slide-flow { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 5px 0 15px; }
+.slide-flow span { font-size: 15px; border: 1px solid #345475; border-radius: 7px; background: #0e2940; padding: 4px 8px; }
+.slide-flow b { color: var(--green); font-size: 16px; margin-left: 4px; }
+.slide-points { margin: 0; padding-left: 22px; font-size: 17px; line-height: 1.38; }
+.slide-points li { padding: 4px 0; }
+.slide-points li::marker { color: var(--blue); }
+.slide-features { font-size: 16px; line-height: 1.35; }
+.slide-features strong { color: #b8dfff; }
+.slide-features + .slide-flow { margin: 9px 0 0; }
+.slide-stages { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 5px; }
+.slide-stages li { display: grid; grid-template-columns: 108px 1fr; align-items: start; gap: 8px; font-size: 15px; line-height: 1.35; padding: 2px 0; }
+.slide-stages b { color: var(--green); }
+.slide-v2 pre { margin: 11px 0 0; padding: 9px 13px; border-color: #345475; line-height: 1.42; }
+.slide-v2 pre code { font-size: 14px; }
+.slide-scores { display: grid; gap: 7px; }
+.slide-scores>div { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 16px; }
+.slide-scores strong { color: var(--text); font-size: 21px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.slide-scores .winner { border-color: #267563; background: #10342e; }
+.slide-scores .winner span, .slide-scores .winner strong { color: var(--green); font-weight: 750; }
+.slide-panel-note { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+.slide-diagnosis { color: #cbd5e1; font-size: 14px; line-height: 1.4; margin: 11px 0 0; padding-top: 9px; border-top: 1px solid var(--border); }
+.slide-diagnosis strong { color: var(--blue); }
+.slide-choice { background: #102622; border-color: #276556; }
+.slide-choice h2 { color: var(--green); }
+.slide-winner { display: flex; align-items: baseline; gap: 13px; margin: 4px 0 10px; }
+.slide-winner strong { color: var(--green); font-size: 35px; line-height: 1; }
+.slide-winner span { font-size: 17px; color: #d8f7e9; }
+.slide-choice .slide-points li::marker { color: var(--green); }
+.slide-limit { color: #d8e8e1; font-size: 15px; line-height: 1.35; border-top: 1px solid #276556; padding-top: 8px; margin: 8px 0 0; }
+.slide-footer { display: flex; align-items: center; justify-content: space-between; gap: 28px; border: 1px solid #806127; border-left: 4px solid var(--amber); background: #282315; border-radius: 9px; padding: 10px 16px; }
+.slide-footer>div { display: flex; align-items: baseline; gap: 11px; white-space: nowrap; }
+.slide-footer>.slide-footer-model { display: block; white-space: normal; max-width: 340px; }
+.slide-footer-model small { display: block; line-height: 1.4; margin-top: 2px; }
+.slide-footer>div span { color: var(--amber); font-size: 15px; font-weight: 700; }
+.slide-footer>div strong { color: var(--amber); font-size: 25px; line-height: 1; }
+.slide-footer small { font-size: 13px; }
+.slide-footer p { font-size: 14px; line-height: 1.35; margin: 0; max-width: 520px; }
+.script-content { max-width: 950px; padding: 32px 28px 80px; margin: 0 auto; }
+.script-content section { padding: 17px 0 28px; border-bottom: 1px solid var(--border); }
+.script-content h2 { font-size: 27px; margin: 0 0 8px; }
+.slide-objective { font-size: 18px; line-height: 1.45; margin: 0 0 12px; }
+.slide-inputs { font-size: 16px; margin: 10px 0; color: #b8dfff; }
+.slide-model-note { font-size: 16px; line-height: 1.45; margin: 12px 0 0; }
+.slide-prediction { padding: 9px 12px; border: 1px solid #345475; border-radius: 8px; background: #0e2940; color: #b8dfff; font-weight: 700; font-size: 17px; }
+.slide-example { font-size: 16px; margin: 9px 0 0; color: #b8dfff; }
+.slide-stages { gap: 9px; }
+.slide-stages li { grid-template-columns: 1fr; gap: 3px; font-size: 16px; }
+.slide-stages small { display: block; font-size: 13px; line-height: 1.4; margin-top: 3px; }
+.slide-stages li + li { border-top: 1px solid var(--border); padding-top: 8px; }
+.slide-recipe { font-size: 13px; line-height: 1.4; color: #d8e8e1; margin: 10px 0 0; }
+.slide-gain { font-size: 17px; margin: 9px 0; color: var(--green); }
+.slide-choice .slide-limit { font-size: 14px; }
+.slide-choice .slide-diagnosis { font-size: 13px; }
+.slide-choice .slide-panel-note a { color: var(--blue); font-size: 14px; font-weight: 600; }
+@media(max-width:1100px) {
+  .presentation .slide-v2 { min-height: 0; }
+  .slide-facts { grid-template-columns: repeat(2, 1fr); }
+  .slide-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+  .slide-panel:nth-child(n) { grid-column: auto; grid-row: auto; }
+  .slide-panel { padding: 18px; }
+}
+@media(max-width:760px) {
+  .presentation .slide-v2 { padding: 20px 15px; }
+  .slide-grid { grid-template-columns: 1fr; }
+  .slide-facts { gap: 8px; }
+  .slide-facts>div { display: block; }
+  .slide-facts strong { display: block; font-size: 26px; }
+  .slide-v2 .sheet-header h1 { font-size: 32px; }
+  .slide-v2 .authors { text-align: left; }
+  .slide-footer, .slide-footer>div { display: block; white-space: normal; }
+  .slide-footer>div>* { margin-right: 8px; }
+  .slide-footer p { margin-top: 8px; }
+  .slide-stages li { grid-template-columns: 1fr; gap: 2px; }
+  .slide-panel h2 { flex-wrap: wrap; }
+  .slide-panel h2 small { margin-left: 0; }
+}
+@media print {
+  .presentation { padding: 0; }
+  .presentation .slide-v2 {
+    width: 1600px;
+    min-height: 900px;
+    max-width: none;
+    border: 0;
+    border-top: 5px solid var(--blue);
+    border-radius: 0;
+    box-shadow: none;
+    gap: 6px;
+    padding: 15px 34px 8px;
+  }
+  .presentation .slide-v2 .sheet-header h1 { font-size: 42px; }
+  .presentation .slide-facts>div { padding: 8px 15px; }
+  .presentation .slide-grid { gap: 8px; }
+  .presentation .slide-panel { background: var(--card); border-color: var(--border); padding: 11px 17px; }
+  .presentation .slide-panel h2 { margin-bottom: 6px; }
+  .presentation .slide-flow { margin-bottom: 10px; }
+  .presentation .slide-features + .slide-flow { margin-bottom: 0; }
+  .presentation .slide-points li { padding: 1px 0; }
+  .presentation .slide-v2 pre { margin-top: 8px; padding: 8px 12px; line-height: 1.38; }
+  .presentation .slide-scores>div { padding: 4px 11px; }
+  .presentation .slide-footer { padding: 8px 14px; }
+  .presentation .slide-choice { background: #102622; border-color: #276556; }
+  .presentation .slide-choice h2, .presentation .slide-winner strong { color: var(--green); }
+  .presentation .slide-facts>div { background: #111a2c; }
+  .presentation .slide-scores .winner { background: #10342e; border-color: #267563; }
+  .presentation .slide-footer { background: #282315; }
+  .presentation .slide-v2 pre code { color: #dbeafe; }
+  .presentation .slide-grid { grid-template-columns: .95fr 1.1fr 1.1fr; }
+  .presentation .slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .presentation .slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+  .presentation .slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+  .presentation .slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
+  .presentation .slide-stages { gap: 5px; }
+  .presentation .slide-stages li + li { padding-top: 6px; }
+  .presentation .slide-stages small { color: var(--muted); }
+  .presentation .slide-gain { color: var(--green); }
+  .presentation .slide-prediction { background: #0e2940; color: #b8dfff; }
+  .presentation .slide-objective { font-size: 17px; line-height: 1.35; margin-bottom: 8px; }
+  .presentation .slide-model-note { font-size: 15px; line-height: 1.35; margin-top: 8px; }
+  .presentation .slide-panel-note { font-size: 12px; line-height: 1.4; margin-top: 6px; }
+  .presentation .slide-inputs { font-size: 15px; margin: 7px 0; }
+  .presentation .slide-prediction { font-size: 16px; padding: 7px 10px; }
+  .presentation .slide-example { font-size: 15px; margin-top: 7px; }
+}
+
+</style>
+  <style>
+.rehearsal .hero { max-width: 1140px; padding: 40px 28px 30px; }
+.rehearsal .hero h1 { font-size: clamp(32px, 4vw, 48px); margin: 12px 0 18px; }
+.rehearsal .hero .lead { font-size: 18px; max-width: 920px; margin-bottom: 20px; }
+.rehearsal .script-content { max-width: 1140px; padding-top: 24px; }
+.speaker-plan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.speaker-plan a { display: grid; gap: 6px; padding: 18px 20px; border: 1px solid #345475; border-radius: 12px; background: #102235; text-decoration: none; }
+.speaker-plan a:last-child { border-color: #276556; background: #102622; }
+.speaker-name { font-size: 21px; font-weight: 750; color: var(--blue); }
+.speaker-plan a:last-child .speaker-name { color: var(--green); }
+.speaker-plan strong { color: var(--text); font: 700 22px var(--mono); }
+.speaker-plan a > span:last-child { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.rehearsal-note { color: var(--muted); font-size: 15px; margin: 14px 0 20px; }
+.cue-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.cue-controls .button { font-size: 14px; }
+.speaker-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.speaker-heading .eyebrow { margin: 0 0 8px; }
+.speaker-heading h2 { font-size: clamp(25px, 3vw, 32px); margin: 0; }
+.speaker-duration { color: var(--blue); font: 700 22px var(--mono); white-space: nowrap; }
+#matheus .speaker-duration, #matheus .speaker-heading .eyebrow { color: var(--green); }
+.section-guide { color: var(--muted); font-size: 15px; margin: 10px 0 20px; }
+.cue-list { list-style: none; padding: 0; margin: 0; }
+.cue-list > li { padding: 0; margin: 12px 0; }
+.rehearsal .talk-cue { padding: 0; margin: 0; background: #101827; border-radius: 12px; }
+.talk-cue summary { position: relative; display: grid; gap: 5px; padding: 16px 20px 16px 46px; list-style: none; }
+.talk-cue summary::-webkit-details-marker { display: none; }
+.talk-cue summary::before { content: '+'; position: absolute; left: 18px; top: 17px; color: var(--blue); font: 700 22px var(--mono); }
+.talk-cue[open] summary::before { content: '−'; }
+.rehearsal .talk-cue[open] summary { margin: 0; border-bottom: 1px solid var(--border); }
+.talk-cue summary strong { font-size: 18px; color: var(--text); line-height: 1.4; }
+.cue-time { font: 600 13px/1.4 var(--mono); color: var(--blue); }
+#matheus .cue-time, #matheus .talk-cue summary::before { color: var(--green); }
+.cue-reminder { font-size: 15px; color: #b8dfff; font-weight: 400; line-height: 1.5; }
+#matheus .cue-reminder { color: #c2eade; }
+.cue-body { padding: 18px 22px 20px; }
+.cue-label { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: 1px; color: var(--blue); margin: 0 0 12px; }
+.cue-speech { font-size: 18px; line-height: 1.7; margin: 0; }
+.cue-understand { font-size: 15px; color: #b7c5d9; line-height: 1.65; border-top: 1px solid var(--border); padding-top: 14px; margin: 16px 0 0; }
+.cue-point { font-size: 14px; line-height: 1.5; color: var(--amber); margin: 12px 0 0; }
+.cue-study { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 4px; }
+.cue-study h3 { color: var(--blue); font-size: 21px; margin: 24px 0 12px; }
+.cue-study p, .cue-study li { font-size: 16px; line-height: 1.65; }
+.cue-study .table-wrap { margin: 16px 0; }
+.cue-study th, .cue-study td { padding: 10px 12px; }
+.cue-study .evidence { font-size: 13px; }
+.handoff-cue { border-color: #806127; }
+.rehearsal-tips li { font-size: 16px; }
+.extra-questions summary { font-size: 16px; }
+.extra-questions p { font-size: 16px; }
+@media(max-width:760px) {
+  .rehearsal .hero { padding: 30px 20px 24px; }
+  .rehearsal .script-content { padding: 20px 16px 50px; }
+  .speaker-plan { grid-template-columns: 1fr; gap: 10px; }
+  .speaker-heading { align-items: start; gap: 12px; }
+  .speaker-duration { font-size: 17px; padding-top: 3px; }
+  .talk-cue summary { padding: 14px 14px 14px 38px; }
+  .talk-cue summary::before { left: 12px; top: 15px; }
+  .talk-cue summary strong { font-size: 17px; }
+  .cue-reminder { font-size: 14px; }
+  .cue-body { padding: 16px; }
+  .cue-speech { font-size: 17px; }
+}
+@media print {
+  .rehearsal .hero { padding: 0 0 18px; }
+  .rehearsal .hero h1 { font-size: 27pt; }
+  .rehearsal .hero .lead, .speaker-plan a > span:last-child, .rehearsal-note, .section-guide { color: #40516a; }
+  .rehearsal .script-content { padding: 18px 0 0; }
+  .speaker-plan a, .speaker-plan a:last-child, .rehearsal .talk-cue { background: #f3f6fb; border-color: #b2c5da; }
+  .speaker-name, .speaker-plan a:last-child .speaker-name, .speaker-plan strong, .speaker-duration,
+  #matheus .speaker-duration, #matheus .speaker-heading .eyebrow, .cue-time, #matheus .cue-time { color: #146485; }
+  .talk-cue summary strong { color: #152238; }
+  .cue-reminder, #matheus .cue-reminder, .cue-understand { color: #40516a; }
+  .cue-point { color: #735415; }
+  .cue-body { display: block !important; }
+  .cue-list > li { break-inside: avoid; }
+  .talk-cue summary { border-bottom: 1px solid #b2c5da; }
+}
+
+</style>
+</head>
+<body class="rehearsal">
+  <header class="hero">
+    <p class="eyebrow">Uso da equipe · GBC073 · Desafio 3</p>
+    <h1>Uma fala em dupla, <span class="accent">3 minutos</span></h1>
+    <p class="lead">Use os tópicos fechados como lembretes. Abra cada um para ensaiar a fala sugerida e entender a etapa. Os tempos são metas de ensaio; reserve pequenas pausas para apontar no slide.</p>
+    <div class="links"><a class="button" href="apresentacao_desafio3.html">Abrir slide</a><a class="button" href="slide.pdf">PDF do slide</a><a class="button" href="../01_estudo/guia_desafio3.html">Guia completo</a></div>
+  </header>
+  <main class="script-content">
+    <nav class="speaker-plan" aria-label="Divisão da apresentação">
+      <a href="#vanessa"><span class="speaker-name">Vanessa</span><strong>0:00 → 1:30</strong><span>Problema e rede · ajuste à média · referência · otimizadores e taxas</span></a>
+      <a href="#matheus"><span class="speaker-name">Matheus</span><strong>1:30 → 3:00</strong><span>Esquemas · confirmação · escolha · sinais · limite</span></a>
+    </nav>
+    <p class="rehearsal-note">Ordem sugerida: Vanessa abre e Matheus fecha, com uma única troca aos 1min30. Cada pessoa fica responsável por uma sequência completa de ideias.</p>
+    <div class="cue-controls no-print" hidden>
+      <button type="button" class="button" data-cues="open">Abrir todas as falas</button>
+      <button type="button" class="button" data-cues="close">Mostrar só lembretes</button>
+    </div>
+
+    <section id="vanessa" class="speaker-block">
+      <div class="speaker-heading"><div><p class="eyebrow">Pessoa 1 · primeira metade</p><h2>Vanessa: o problema e a busca</h2></div><span class="speaker-duration">1min30</span></div>
+      <p class="section-guide">No slide: quadros 01 e 02, depois as etapas 1 e 2 do quadro 03.</p>
+      <ol class="cue-list">
+        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">0:00–0:15 · 15 s</span><strong>Objetivo: prever a nota de um filme</strong><span class="cue-reminder">TMDB · MLP · três camadas de 32 · MSE no treino, MAE na avaliação</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Queremos prever a nota média de filmes do TMDB a partir de metadados. Usamos uma MLP com três camadas ocultas de 32 neurônios, ReLU e uma saída linear. A mesma rede foi mantida em todas as comparações.”</p>
+          <p class="cue-understand"><strong>Entenda:</strong> é regressão: a rede produz um número, não uma classe. MSE é o erro ao quadrado usado para ajustar os pesos; MAE comunica o erro em pontos da escala de 0 a 10. A validação compara as opções de treino.</p>
+          <div class="cue-study"><h3>Por que treinar com MSE e avaliar com MAE?</h3>
+          <ul><li><b>MSE = média de (previsão − nota)².</b> O quadrado faz erros grandes pesarem mais: erro de 2 pontos contribui 4; erro de 1 ponto contribui 1. Sua derivada cresce com o erro, dando mais pressão para corrigir previsões muito distantes. É a função que usamos no <code>backward()</code>.</li><li><b>MAE = média de |previsão − nota|.</b> Mantém a unidade em pontos da nota, por isso é mais fácil de comunicar. Um MAE de 0,5245 significa distância média de aproximadamente meio ponto; não significa que todos os filmes erraram esse valor.</li><li><b>Exemplo didático:</b> para erros de 1 e 2 pontos, MSE = (1² + 2²)/2 = 2,5; MAE = (1 + 2)/2 = 1,5 ponto. Não comparamos numericamente MSE com MAE, pois medem o erro de formas diferentes.</li><li><b>Escolha do nosso trabalho:</b> MSE orienta as atualizações; MAE da validação no último passo seleciona taxas e receitas. Também registramos MSE na validação para acompanhar as curvas. Seria possível treinar com MAE; não fizemos uma comparação de perdas para afirmar que MSE seria melhor.</li></ul></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="10"><summary><span class="cue-time">0:15–0:25 · 10 s</span><strong>Dados: 44 entradas por filme</strong><span class="cue-reminder">Data · gêneros · idioma · duração · treino e validação separados por ano</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Data, gêneros, idioma e duração viram 44 entradas. Separamos os filmes por ano: cerca de 35 mil para treinar e 1.272 para validar as escolhas.”</p>
+          <p class="cue-understand"><strong>Entenda:</strong> gêneros têm 19 posições conhecidas, mais vazio e desconhecido; vários indicadores podem valer 1. Idioma tem 18 categorias frequentes e “outro”; só uma vale 1. Seno e cosseno representam o ciclo dos meses. A duração usa log(1 + minutos). Ajustar a preparação apenas no treino evita usar informação da validação para construir as entradas.</p>
+          <p class="cue-point">Aponte para as entradas do quadro 01 e para treino e validação no topo. As transformações detalhadas ficam na consulta abaixo, fora da fala.</p>
+          <div class="cue-study"><h3>Por que seno e cosseno do mês?</h3>
+          <p>O mês é cíclico: depois de dezembro vem janeiro. Se usássemos apenas 1 a 12, dezembro e janeiro pareceriam muito distantes (12 − 1 = 11), apesar de serem vizinhos. Representamos o mês como um ponto numa circunferência: <code>seno = sin(2π × mês/12)</code> e <code>cosseno = cos(2π × mês/12)</code>. Assim, dezembro fica próximo de janeiro, e os 12 meses mantêm sua ordem no ciclo.</p>
+          <div class="table-wrap"><table><thead><tr><th>Mês</th><th>Seno</th><th>Cosseno</th><th>O que mostra</th></tr></thead><tbody><tr><td>Janeiro (1)</td><td>0,500</td><td>0,866</td><td>Vizinho de dezembro no círculo</td></tr><tr><td>Maio (5)</td><td>0,500</td><td>−0,866</td><td>Mesmo seno de janeiro, cosseno diferente</td></tr><tr><td>Dezembro (12)</td><td>≈ 0</td><td>1,000</td><td>O ciclo volta ao começo</td></tr></tbody></table></div>
+          <p><b>Por que os dois?</b> só o seno confundiria janeiro com maio; o par distingue as posições no círculo. Isso oferece à rede uma representação da época do ano. Não provamos, por uma comparação separada, que essa codificação melhora o MAE. O ano é outra entrada e permite distinguir janeiro de anos diferentes.</p>
+          <h3>Por que gênero vazio e desconhecido têm colunas separadas?</h3>
+          <p><b>Vazio</b> significa que a lista não contém gênero algum. <b>Desconhecido</b> significa que existe pelo menos um ID de gênero que não apareceu no vocabulário aprendido no treino. São informações diferentes: falta de informação e informação presente que nossa codificação não reconhece.</p>
+          <div class="table-wrap"><table><thead><tr><th>Exemplo com vocabulário [ação, drama]</th><th>Ação</th><th>Drama</th><th>Vazio</th><th>Desconhecido</th></tr></thead><tbody><tr><td>Lista vazia []</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>[gênero novo]</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>[ação, gênero novo]</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody></table></div>
+          <p>Uma coluna única marcaria os dois primeiros casos do mesmo jeito. Separar preserva a diferença e permite sinalizar um gênero novo junto de um gênero conhecido. Não é obrigatório usar duas colunas, nem demonstramos ganho por isso. Como o vocabulário contém todos os gêneros do treino, “desconhecido” fica 0 nesse conjunto: a rede não aprende ali um efeito específico para essa categoria. No idioma, adotamos uma simplificação diferente: raros e não reconhecidos vão para “outro”.</p>
+          <h3>Por que log(1 + minutos) e depois normalização?</h3>
+          <ul><li><b>Logaritmo:</b> comprime diferenças grandes de duração. O dobro de minutos deixa de representar o dobro do valor de entrada; isso reduz a influência de durações muito longas na escala numérica.</li><li><b>O “1 +”:</b> define a transformação <code>log1p</code>, que também é definida em zero e é calculada com precisão para valores pequenos. Nossos minutos são positivos, então somar 1 não era necessário para evitar log(0) nesta rodada; mantivemos essa transformação convencional. Não significa acrescentar um minuto real ao filme.</li><li><b>Normalização:</b> depois do log, subtraímos a média e dividimos pelo desvio do treino: <code>z = (log(1 + minutos) − média_log_treino) / desvio_log_treino</code>. O resultado fica centrado em zero e numa escala de variação próxima de 1 no treino. Isso facilita lidar com entradas numéricas de escalas diferentes; não garante melhor resultado por si só.</li><li><b>Exemplo com nossas estatísticas:</b> média do log ≈ 4,4417; desvio ≈ 0,5914. Um filme de 90 min vira log(91) ≈ 4,511 e depois z ≈ 0,117. Um de 180 min vira log(181) ≈ 5,198 e depois z ≈ 1,280. São valores calculados pela preparação, não previsões de nota.</li><li><b>Mesma regra nos outros conjuntos:</b> validação e 2026 usam a média e o desvio do treino. Recalcular essas estatísticas nos outros conjuntos mudaria o significado da entrada.</li></ul>
+          <h3>Consulta: implementação da rede, fora do slide</h3>
+          <pre><code class="language-python code-python"><span class="py-k">for</span> <span class="py-n">layer</span> <span class="py-ow">in</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">hidden</span><span class="py-p">:</span>  <span class="py-c1"># 44 → 32 → 32 → 32, com ReLU</span>
+    <span class="py-n">x</span> <span class="py-o">=</span> <span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">relu</span><span class="py-p">(</span><span class="py-n">layer</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">))</span>
+<span class="py-k">return</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">head</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">squeeze</span><span class="py-p">(</span><span class="py-o">-</span><span class="py-mi">1</span><span class="py-p">)</span>  <span class="py-c1"># 32 → 1</span></code></pre>
+          <ul><li><code>x</code> começa como uma tabela numérica de tamanho <code>[lote, 44]</code>: uma linha por filme.</li><li><code>self.hidden</code> contém três camadas: <code>Linear(44, 32)</code>, <code>Linear(32, 32)</code> e <code>Linear(32, 32)</code>. Cada <code>layer(x)</code> calcula combinações ponderadas das entradas e acrescenta os vieses.</li><li><code>torch.relu(...)</code> mantém valores positivos e troca negativos por zero. A não linearidade permite aprender relações que uma única transformação linear não representaria.</li><li><code>self.head(x)</code> transforma os 32 valores internos numa saída por filme, de tamanho <code>[lote, 1]</code>. <code>squeeze(-1)</code> remove só a dimensão final de tamanho 1: a saída fica <code>[lote]</code>. Não é média dos filmes.</li><li>No nosso treino, essa saída representa a diferença em relação à média das notas do treino. Somamos essa média para obter a previsão na escala de notas. A saída é linear; não usamos uma classificação nem impomos aqui um limite de 0 a 10.</li></ul>
+          <h3>Quais filmes entram em cada etapa?</h3>
+          <div class="table-wrap"><table><thead><tr><th>Uso</th><th>Estreias</th><th>Filmes</th><th>Função</th></tr></thead><tbody><tr><td>Treino de todas as receitas</td><td>1920–2020</td><td>35.470</td><td>Ajustar pesos e aprender a preparação</td></tr><tr><td>Validação de todas as etapas</td><td>2021–2022</td><td>1.272</td><td>Escolher taxas, agendas e comparar resultados</td></tr><tr><td>Avaliação em 2023–2025</td><td>2023–2025</td><td>2.028</td><td>Medir o MAE do mesmo modelo salvo: 0,5122</td></tr><tr><td>Avaliação em 2026</td><td>Janeiro–junho de 2026</td><td>385</td><td>Medir o MAE do mesmo modelo salvo: 0,6806</td></tr><tr><td><b>Total utilizado</b></td><td>Quatro grupos distintos</td><td><b>39.155</b></td><td>Somente os 35.470 do treino ajustaram os pesos</td></tr></tbody></table></div>
+          <p>Busca de taxas, agendas e confirmação não usam grupos diferentes de filmes: usam as mesmas partições de treino e validação. O que muda entre as etapas é a receita avaliada, o número de passos e o número de sementes. Os 2.028 filmes de 2023–2025 e os 385 de 2026 foram usados para avaliar, não para ajustar os pesos. Não há IDs repetidos entre os quatro grupos: o total é 39.155.</p></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">0:25–0:50 · 25 s</span><strong>A rede aprende um ajuste à média</strong><span class="cue-reminder">Nota = média do treino + ajuste · alvo centrado y − y_mean · loss MSE</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“A saída aprende quanto somar ou subtrair da média das notas do treino, que é 6,19. Com ajuste de mais 0,80, a previsão seria 6,99. Na loss, comparamos esse ajuste com a nota real menos a média, usando MSE. Para comparar os treinos, usamos MAE em pontos de nota.”</p>
+          <p class="cue-point">Aponte para a fórmula e para as duas linhas do quadro 02: <code>alvo = y − y_mean</code>, depois MSE de <code>model(x) − alvo</code>. É o único bloco de código do slide.</p>
+          <div class="cue-study"><h3>Por que isso ainda é uma previsão da nota?</h3><p><code>model(x)</code> devolve um ajuste diferente para cada filme, que pode ser positivo ou negativo. A média <code>y_mean</code> é um único número fixo, calculado nos filmes de treino. Somar a média ao ajuste recupera a nota prevista. A rede continua aprendendo uma função dos metadados; não estamos prevendo a mesma média para todos.</p>
+          <pre><code class="language-python code-python"><span class="py-n">ajuste_previsto</span> <span class="py-o">=</span> <span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span>
+<span class="py-n">ajuste_real</span> <span class="py-o">=</span> <span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span>
+<span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">ajuste_previsto</span> <span class="py-o">-</span> <span class="py-n">ajuste_real</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">previsao</span> <span class="py-o">=</span> <span class="py-n">y_mean</span> <span class="py-o">+</span> <span class="py-n">ajuste_previsto</span></code></pre><p>É a mesma conta do slide, escrita em partes. Algebricamente, <code>ajuste − (nota − média) = (média + ajuste) − nota</code>. Portanto o MSE no ajuste equivale ao MSE entre a nota prevista e a nota real. Centrar o alvo não muda a unidade do erro nem garante uma melhora de desempenho; não fizemos uma comparação para provar isso.</p><p>O exemplo de +0,80 é didático, não uma previsão extraída de um filme. Com a média exata do treino, 6,1860, ele dá 6,9860, arredondado para 6,99. Os valores apresentados no slide são arredondados.</p></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">0:50–1:05 · 15 s</span><strong>Etapa 1: SGD sem momento como referência</strong><span class="cue-reminder">Taxa ajustada · 2.400 passos · três sementes · MAE 0,5342</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Usamos como referência o SGD sem momento, com taxa constante ajustada na validação. Em três sementes e 2.400 passos, o MAE médio foi 0,5342. Essa é a base para medir a melhora.”</p>
+          <p class="cue-understand"><strong>Entenda:</strong> testamos cinco taxas constantes por 800 passos na semente 17; 0,0316228 teve o menor MAE. Depois repetimos essa taxa no orçamento completo. Essa referência é diferente do SGD com momento da comparação obrigatória e do palpite fixo pela mediana.</p>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">1:05–1:25 · 20 s</span><strong>Etapa 2: comparar cinco otimizadores com taxas ajustadas</strong><span class="cue-reminder">SGD com momento · Nesterov · Adam · AdamW · Muon → avançam AdamW e Muon</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Depois comparamos os cinco otimizadores do quadro 03. Para cada um, testamos pelo menos cinco taxas, com aquecimento e cosseno, uma semente e 800 passos. Só depois desse ajuste comparamos seus melhores resultados: AdamW e Muon avançaram.”</p>
+          <p class="cue-understand"><strong>Por que essa etapa?</strong> a taxa controla o tamanho do ajuste dos pesos. Uma taxa ruim pode prejudicar um otimizador; por isso cada um recebe sua própria busca. Os valores foram espaçados por multiplicação, cobrindo taxas pequenas e grandes. Quando o melhor ficou na borda, a grade foi ampliada: Adam teve seis taxas e AdamW, oito. O lote foi de 128 filmes. No Muon, ajustamos primeiro a taxa auxiliar do AdamW e depois buscamos a taxa das matrizes ocultas.</p>
+          <div class="cue-study"><h3>Por que alguns otimizadores tiveram mais de cinco taxas?</h3>
+          <p>Cinco é o mínimo da busca, não um limite. Se a melhor taxa é a menor ou a maior da lista, ainda não sabemos se o resultado melhora além da borda. O enunciado pede estender a grade. Continuamos até a melhor taxa ficar entre valores menores e maiores também testados.</p>
+          <ul><li><b>SGD com momento, Nesterov e Muon:</b> cinco taxas cada, de 0,001 a 0,1.</li><li><b>Adam:</b> começou de 0,0001 a 0,01. Como 0,01 foi o melhor valor e estava na borda, testamos também 0,0316228: seis taxas no total.</li><li><b>AdamW:</b> começou na mesma faixa do Adam e precisou de ampliações até 0,316228: oito taxas. A melhor foi 0,1, agora com um valor maior testado também.</li></ul>
+          <p>O número de tentativas variou, mas cada tentativa dessa etapa manteve 800 passos e o mesmo lote. A extensão seguiu a mesma regra para todos. Mais tentativas não significa mais passos numa execução nem que “quanto maior a taxa, melhor”.</p>
+          <h3>A ideia por trás dos cinco otimizadores</h3>
+          <p>O gradiente indica como o erro muda quando mudamos cada peso. O otimizador decide como usar esses gradientes para alterar os pesos. Exemplo de SGD simples: peso 2, gradiente +0,4 e taxa 0,1 dão <code>2 − 0,1 × 0,4 = 1,96</code>.</p>
+          <div class="table-wrap"><table><thead><tr><th>Opção</th><th>Ideia</th><th>O que usamos</th></tr></thead><tbody>
+          <tr><td>SGD com momento</td><td>Guarda parte das direções anteriores e soma ao gradiente atual. Essa memória pode sustentar o movimento e reduzir oscilações.</td><td>Momento 0,9: de forma simplificada, memória nova = 0,9 × memória anterior + gradiente.</td></tr>
+          <tr><td>SGD com Nesterov</td><td>É uma variante do momento que considera o avanço sugerido pela memória ao construir a direção de atualização, buscando antecipar a correção.</td><td>Momento 0,9. Na fórmula usada pelo PyTorch, a direção soma o gradiente atual a 0,9 × a memória atualizada.</td></tr>
+          <tr><td>Adam</td><td>Guarda médias móveis do gradiente e do gradiente ao quadrado. Usa a primeira como direção e a segunda para ajustar a escala do passo de cada parâmetro.</td><td>Parâmetros com históricos de magnitudes diferentes recebem ajustes de escala diferentes. O decay usado aqui entra no gradiente.</td></tr>
+          <tr><td>AdamW</td><td>Usa a adaptação do Adam, mas separa a redução dos pesos do cálculo das médias dos gradientes.</td><td>Weight decay = redução dos pesos em cada passo; atua como regularização. Em nosso código, aplicamos 0,01 às matrizes, e 0 aos vieses.</td></tr>
+          <tr><td>Muon</td><td>Acumula momento e ortogonaliza a matriz da direção de atualização, equilibrando suas direções em vez de só escalar cada posição separadamente.</td><td>Matrizes das camadas ocultas, momento 0,95, Nesterov e cinco iterações de Newton–Schulz. A saída e os vieses ficam com AdamW.</td></tr></tbody></table></div>
+          <p>“Pode ajudar” descreve a motivação de cada regra; não garante melhor MAE. É por isso que ajustamos taxas e medimos os resultados. SGD sem momento é a referência adicional: não guarda essa memória.</p>
+          <p class="evidence">Mecanismos conferidos na documentação oficial do PyTorch: <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.SGD.html">SGD/Nesterov</a>, <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html">Adam</a>, <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html">AdamW</a> e <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Muon.html">Muon</a>. A configuração realmente executada está em <a href="../03_codigo/treino.py">treino.py</a>.</p>
+          <h3>Consulta: da loss às atualizações, além do trecho do slide</h3>
+          <pre><code class="language-python code-python"><span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">-</span> <span class="py-p">(</span><span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span><span class="py-p">))</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">loss</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
+<span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">nn</span><span class="py-o">.</span><span class="py-n">utils</span><span class="py-o">.</span><span class="py-n">clip_grad_norm_</span><span class="py-p">(</span><span class="py-n">model</span><span class="py-o">.</span><span class="py-n">parameters</span><span class="py-p">(),</span> <span class="py-mf">5.0</span><span class="py-p">)</span>
+<span class="py-k">for</span> <span class="py-n">opt</span> <span class="py-ow">in</span> <span class="py-n">opts</span><span class="py-p">:</span> <span class="py-n">opt</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre>
+          <div class="table-wrap"><table><thead><tr><th>Trecho</th><th>O que faz</th></tr></thead><tbody>
+          <tr><td><code>model(x)</code></td><td>Recebe um lote com 44 entradas por filme e produz uma saída por filme.</td></tr>
+          <tr><td><code>y - y_mean</code></td><td><code>y</code> são as notas conhecidas; <code>y_mean</code> é a média das notas do treino. A rede aprende a diferença para essa média. Centrar o alvo põe a referência numérica perto de zero; não usa a média da validação.</td></tr>
+          <tr><td><code>.square().mean()</code></td><td>Eleva cada erro ao quadrado e tira a média do lote: MSE. Subtrair a média do alvo é equivalente a somá-la à saída: <code>model(x) − (y − média) = (model(x) + média) − y</code>.</td></tr>
+          <tr><td><code>loss.backward()</code></td><td>Calcula os gradientes da perda em relação aos pesos. Ainda não altera os pesos.</td></tr>
+          <tr><td><code>clip_grad_norm_(..., 5.0)</code></td><td>Se a norma global do gradiente passar de 5, reescala os gradientes para limitar essa norma. Não troca cada valor por 5. Ajuda a conter passos muito grandes; os logs guardam a norma antes do corte.</td></tr>
+          <tr><td><code>for opt in opts: opt.step()</code></td><td>Aplica as atualizações. Nas receitas comuns há um otimizador. Na receita Muon há dois, com parâmetros separados: Muon nas matrizes ocultas e AdamW na saída e nos vieses.</td></tr></tbody></table></div>
+          <p><b>Exemplo didático:</b> se a média do treino fosse 6,0, a nota real fosse 7,0 e a saída da rede fosse 0,8, o alvo centrado seria 1,0. O erro seria −0,2, MSE desse filme 0,04 e previsão final 6,8. O erro absoluto seria 0,2 ponto.</p>
+          <p>O slide mostra só o trecho central. O laço completo também zera os gradientes anteriores, define a taxa do passo pela agenda, escolhe o lote e registra os sinais. Para avaliar, somamos a média de volta e calculamos <code>(previsoes − notas).abs().mean()</code>: MAE.</p></div>
+          <p class="cue-point">Aponte para a etapa “2 · Otimizadores e taxas” do quadro 03. A escolha dos otimizadores que avançam acontece depois de ajustar a taxa de cada um.</p>
+        </div></details></li>
+        <li><details class="talk-cue handoff-cue" data-seconds="5"><summary><span class="cue-time">1:25–1:30 · 5 s</span><strong>Passar a fala: da taxa para os esquemas</strong><span class="cue-reminder">“O Matheus explica como variamos essas taxas e confirmamos os resultados.”</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“O Matheus continua com as agendas e os finalistas.”</p>
+          <p class="cue-point">Pare aqui e passe a fala. Matheus continua na etapa “3 · Agendas” do quadro 03.</p>
+        </div></details></li>
+      </ol>
+    </section>
+
+    <section id="matheus" class="speaker-block">
+      <div class="speaker-heading"><div><p class="eyebrow">Pessoa 2 · segunda metade</p><h2>Matheus: a confirmação e a escolha</h2></div><span class="speaker-duration">1min30</span></div>
+      <p class="section-guide">No slide: etapas 3 e 4 do quadro 03, resultado e diagnóstico do quadro 04, depois rodapé.</p>
+      <ol class="cue-list" start="7">
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">1:30–1:50 · 20 s</span><strong>Etapa 3: quatro agendas para AdamW e Muon</strong><span class="cue-reminder">Constante · cosseno · aquecimento + cosseno · degraus → oito treinos curtos</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Com os dois melhores da busca, AdamW e Muon, mantivemos a taxa ajustada de cada um e testamos quatro agendas: constante, cosseno, aquecimento com cosseno e degraus. Foram oito treinos de 800 passos, com a mesma rede, os mesmos dados e uma semente.”</p>
+          <p class="cue-understand"><strong>Por que essa etapa?</strong> depois de ajustar o valor da taxa, queremos saber se mudar esse valor ao longo do treino ajuda. Mantivemos a taxa de referência de cada otimizador e a mesma semente 17; variamos o esquema. No aquecimento, usamos os primeiros 10% dos passos para aumentar a taxa. No Muon, a mesma forma de esquema foi aplicada à parte Muon e à parte AdamW.</p>
+          <p class="cue-point">Aponte para “3 · Agendas”, no quadro 03. Taxa é o tamanho de referência do passo; agenda é a regra que muda esse tamanho ao longo do treino.</p>
+          <div class="cue-study"><h3>O que cada agenda tenta fazer?</h3>
+          <div class="table-wrap"><table><thead><tr><th>Agenda</th><th>Como funciona aqui</th><th>Ideia a testar</th></tr></thead><tbody>
+          <tr><td>Constante</td><td>Usa a mesma taxa de referência do início ao fim.</td><td>É o controle: mostra o comportamento sem reduzir nem aquecer a taxa. Mantém a capacidade de dar passos maiores, mas pode continuar oscilando no fim.</td></tr>
+          <tr><td>Cosseno</td><td>Começa na taxa escolhida e cai suavemente até 1% dela no último passo.</td><td>Andar mais no começo e refinar com mudanças menores no fim. É uma curva suave; não faz quedas bruscas.</td></tr>
+          <tr><td>Aquecimento + cosseno</td><td>Sobe gradualmente até a taxa escolhida nos primeiros 10% dos passos; depois segue o cosseno até 1%.</td><td>Começar com mudanças menores enquanto o treino e as memórias do otimizador se estabelecem; depois explorar e refinar. Pode suavizar o início, mas isso precisa ser medido.</td></tr>
+          <tr><td>Degraus</td><td>Taxa de referência na primeira metade; 10% dela depois de 50% dos passos; 1% depois de 75%.</td><td>Reservar blocos para progresso com passos maiores e depois refinar com reduções bruscas em momentos definidos.</td></tr></tbody></table></div>
+          <p>Exemplo com taxa de referência 0,1: constante fica em 0,1; cosseno termina em 0,001; aquecimento começa abaixo de 0,1, sobe e termina em 0,001; degraus usa 0,1 → 0,01 → 0,001. São valores do esquema; no Muon o PyTorch ainda tem seu ajuste interno por formato da matriz.</p>
+          <p>Nos 800 passos, o aquecimento dura 80; na confirmação de 2.400, dura 240. A forma relativa da agenda é mantida. Dois otimizadores × quatro agendas = oito treinos curtos. A rede, os filmes, o lote e a semente permanecem iguais; para cada otimizador, mudamos só a agenda.</p></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">1:50–2:05 · 15 s</span><strong>Etapa 4: confirmar três combinações em três sementes</strong><span class="cue-reminder">Muon + aquecimento/cosseno · Muon + cosseno · AdamW + aquecimento/cosseno → nove treinos</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Confirmamos três combinações: Muon com aquecimento e cosseno, Muon só com cosseno e AdamW com aquecimento e cosseno. Cada uma teve 2.400 passos e três sementes, para verificar a variação entre repetições.”</p>
+          <p class="cue-understand"><strong>Por que essa etapa?</strong> a semente controla sorteios, como pesos iniciais e ordem dos lotes. Usamos 17, 29 e 43: três combinações vezes três sementes dão nove treinos. Comparamos as médias e a variação dos MAEs no passo final, sempre na mesma validação. Os 800 passos serviram para selecionar candidatos; os resultados finais são de 2.400 passos.</p>
+          <div class="cue-study"><h3>O que significa “confirmar três combinações”?</h3>
+          <p>Uma combinação é <b>otimizador + agenda</b>, com a taxa já selecionada para aquele otimizador. Escolhemos as três combinações com menor MAE entre os oito testes curtos. Não são três redes diferentes nem três novos grupos de filmes.</p>
+          <div class="table-wrap"><table><thead><tr><th>Combinação candidata</th><th>Sementes</th><th>Passos por treino</th><th>Execuções</th></tr></thead><tbody><tr><td>Muon + aquecimento e cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr><tr><td>Muon + cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr><tr><td>AdamW + aquecimento e cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr></tbody></table></div>
+          <p>Cada execução recomeça o treino com a semente indicada, usando os mesmos 35.470 filmes de 1920–2020 e a mesma validação de 1.272 filmes de 2021–2022. Não é simplesmente continuar o checkpoint de 800 passos. Para cada combinação, calculamos a média dos três MAEs e observamos sua variação. “Confirmação” é o nome dessa etapa do protocolo, não uma garantia de que haverá vencedor.</p></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">2:05–2:30 · 25 s</span><strong>Resultado: menor média com Muon, ganho pequeno e variável</strong><span class="cue-reminder">0,5342 → 0,5245 · ganho 0,0097 ± 0,0151 · melhor em duas de três sementes</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Escolhemos Muon com aquecimento e cosseno: o MAE médio foi 0,5245, contra 0,5342 do SGD. A redução foi de cerca de um centésimo de ponto, menor que a variação entre sementes. Muon foi melhor em duas das três repetições; a menor média não demonstra vantagem consistente.”</p>
+          <p class="cue-understand"><strong>Entenda o ±:</strong> subtraímos o MAE do Muon do MAE do SGD dentro de cada semente. A média dessas três diferenças é 0,0097, e o desvio é 0,0151. Esse desvio mede a variação dos ganhos, não o erro de cada filme. Uma diferença foi negativa, favorecendo SGD. A escolha atual usa a menor média observada entre os finalistas.</p>
+          <div class="cue-study"><h3>O que quer dizer “a diferença variou entre sementes”?</h3>
+          <p>A semente muda a inicialização dos pesos e os sorteios dos lotes. Mesmo com a mesma receita e os mesmos filmes, o treinamento pode terminar com erros diferentes. Comparamos SGD e Muon usando a mesma semente em cada par:</p>
+          <div class="table-wrap"><table><thead><tr><th>Semente</th><th>MAE SGD</th><th>MAE Muon + aquecimento/cosseno</th><th>SGD − Muon</th><th>Menor erro</th></tr></thead><tbody><tr><td>17</td><td>0,5326</td><td>0,5173</td><td>0,0153</td><td>Muon</td></tr><tr><td>29</td><td>0,5419</td><td>0,5207</td><td>0,0212</td><td>Muon</td></tr><tr><td>43</td><td>0,5282</td><td>0,5356</td><td>-0,0074</td><td>SGD</td></tr></tbody></table></div>
+          <p><b>“Não demonstramos vantagem consistente”</b> significa: Muon teve média menor, mas o resultado favorável não se repetiu em todas as sementes e o ganho médio (0,0097) foi menor que a variação dos ganhos (desvio 0,0151). Com só essas três repetições, não sustentamos que Muon seja superior de forma estável.</p>
+          <p>Isso não prova que Muon seja ruim nem que os dois sejam equivalentes. Escolhemos a menor média observada; a evidência de superioridade é limitada. O ± é desvio das diferenças entre as três repetições, não intervalo de confiança nem desvio dos erros dos 1.272 filmes.</p>
+          <h3>Consulta: implementação da receita escolhida, fora do slide</h3>
+          <pre><code class="language-python code-python"><span class="py-n">Muon</span><span class="py-p">(</span><span class="py-n">pesos_ocultos_2d</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.03162</span><span class="py-p">,</span> <span class="py-n">momentum</span><span class="py-o">=</span><span class="py-mf">0.95</span><span class="py-p">)</span>
+<span class="py-n">AdamW</span><span class="py-p">(</span><span class="py-n">saida_e_vieses</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.1</span><span class="py-p">)</span>  <span class="py-c1"># saída + vieses</span></code></pre>
+          <p><code>pesos_ocultos_2d</code> são as três matrizes das camadas ocultas. <code>saida_e_vieses</code> inclui a matriz da camada de saída e os vieses; portanto não é um grupo só de vetores 1D. <code>lr</code> é a taxa de referência de cada parte; <code>momentum=0.95</code> mantém memória da direção na parte Muon. A mesma agenda varia as duas taxas. O trecho abrevia a configuração completa, que também define decay, Nesterov e a ortogonalização do Muon.</p></div>
+          <p class="cue-point">Aponte para a linha verde da tabela e para o ganho no quadro 04. Diga o ± como desvio dos ganhos pareados; não precisa ler todos os resultados.</p>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">2:30–2:50 · 20 s</span><strong>Diagnóstico: a agenda reduziu as mudanças no fim</strong><span class="cue-reminder">Passos 240 → 2.400 · taxa a 1% · razão menor · gradiente final diferente de zero</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Nos sinais do Muon, a taxa terminou em 1% da máxima e a razão de atualização caiu de cerca de 0,019 para 0,000085. Ainda havia gradiente. As mudanças menores no fim são compatíveis com a agenda, sem provar que o gradiente tenha desaparecido.”</p>
+          <p class="cue-understand"><strong>Entenda:</strong> o gradiente indica a direção de ajuste; a razão de atualização mede quanto os parâmetros realmente mudaram em relação ao seu tamanho. Com uma taxa pequena no fim, a mudança pode ficar pequena mesmo com gradiente presente. Essa leitura usa as curvas da semente 17; não prova, sozinha, superioridade do Muon. O painel registra perda, normas dos gradientes e dos parâmetros, razão de atualização e taxa efetiva.</p>
+          <p class="cue-point">Aponte para “Sinal observado”, no quadro 04. É o diagnóstico sustentado por medições que o enunciado exige no slide. As curvas completas estão no painel.</p>
+          <div class="cue-study"><h3>O que é “sinal lido no treino”?</h3>
+          <p>“Sinal” é uma medição registrada durante o treinamento, e “ler” é relacionar essas medições no mesmo passo. Não é uma entrada nova do filme nem um valor previsto. O quadro 04 mostra os números centrais dessa leitura.</p>
+          <ul><li><b>Perda:</b> o tamanho do erro quadrático. Ajuda a perceber queda, platô e picos.</li><li><b>Norma do gradiente:</b> reúne os gradientes num valor que mede seu tamanho antes do clipping. Gradiente ainda diferente de zero mostra que ainda há uma indicação de ajuste.</li><li><b>Norma dos parâmetros:</b> mede o tamanho dos pesos e vieses em conjunto.</li><li><b>Razão de atualização:</b> tamanho da mudança dos parâmetros dividido pelo tamanho anterior deles. Razão 0,01 significa uma mudança com norma de 1% da norma anterior, não que cada peso mudou exatamente 1%.</li><li><b>Taxa usada:</b> confirma como a agenda variou o tamanho de referência do passo. Registramos os sinais no passo 1 e a cada 20 passos, com normas globais e por camada.</li></ul>
+          <div class="table-wrap"><table><thead><tr><th>Muon, semente 17</th><th>Taxa da parte Muon</th><th>Norma do gradiente</th><th>Razão de atualização global</th></tr></thead><tbody><tr><td>Passo 240, fim do aquecimento</td><td>0,031623</td><td>0,4857</td><td>0,018919</td></tr><tr><td>Passo 2.400, fim do treino</td><td>0,000316</td><td>0,2121</td><td>0,000085</td></tr></tbody></table></div>
+          <p><b>Leitura:</b> a taxa terminou em 1% da taxa de referência e a razão de atualização caiu. O gradiente final era 0,2121, não zero. Portanto, pesos mudando pouco nesse fim não bastam para afirmar que o gradiente desapareceu. A agenda estava justamente reduzindo o tamanho das mudanças. Os gradientes também variam; não isolamos aqui uma causa única para toda a queda da atualização.</p>
+          <p>Essa interpretação confirma um comportamento do esquema. Ela não prova que Muon generaliza melhor: essa conclusão depende da comparação do MAE e da variação entre as sementes. <a href="../04_resultados/rodada_duracao_completa/protocolo_final/logs/confirm_muon_warmup_cosine_s17/curvas.csv">Valores registrados na curva da semente 17</a>.</p></div>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="10"><summary><span class="cue-time">2:50–3:00 · 10 s</span><strong>Fechar: o mesmo modelo em dois períodos de avaliação</strong><span class="cue-reminder">2023–2025: 2.028 filmes, MAE 0,5122 · 2026: 385 filmes, MAE 0,6806</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“O mesmo modelo teve MAE 0,5122 em 2023–2025 e 0,6806 em 2026. São avaliações retrospectivas em períodos já consultados.”</p>
+          <p class="cue-understand"><strong>Entenda:</strong> carregamos o mesmo checkpoint Muon + aquecimento/cosseno da semente 17 para prever as notas de 2.028 filmes de 2023–2025 e 385 filmes de janeiro–junho de 2026. Calculamos um MAE em cada período. A receita foi escolhida pela validação de 2021–2022; estas avaliações não refazem o treinamento.</p>
+          <p class="cue-understand"><b>Como ler os resultados:</b> 0,5122 é a média dos erros absolutos nos 2.028 filmes de 2023–2025; 0,6806 é a média nos 385 filmes de 2026. Cada resultado usa um único modelo salvo, não uma média de três sementes. Já 0,5245 é a média de três MAEs na validação de 2021–2022. São conjuntos e cálculos diferentes.</p>
+          <div class="cue-study"><h3>Por que usamos dois períodos de avaliação?</h3>
+          <p><b>Origem da separação:</b> 2023–2025 era o conjunto de teste original. Depois, o primeiro semestre de 2026 foi acrescentado como uma avaliação adicional. O plano de 2026 escolheu o semestre completo para reduzir a presença de lançamentos muito recentes do fim do ano, cujas notas ainda podem estar mudando. Esse motivo está no <a href="../03_codigo/avaliar_2026.py">código da avaliação adicional original</a>.</p>
+          <p>Na revisão atual, avaliamos o mesmo modelo nos dois períodos e mantivemos os resultados separados. Isso deixa visível que ele errou menos em 2023–2025 (0,5122) e mais em 2026 (0,6806). Os filmes são diferentes; a diferença de MAE, sozinha, não revela a causa dessa mudança.</p>
+          <p>Não são dois novos treinos nem uma exigência de ter dois testes. São dois recortes de uma avaliação temporal posterior. Juntos têm 2.413 filmes. Podemos somar as quantidades, mas um MAE conjunto precisaria usar todos os erros ou ponderar cada MAE pelo número de filmes; não seria a média simples dos dois valores.</p>
+          <h3>Por que se dizia “retrospectiva”? Pode chamar só “avaliação”?</h3>
+          <p><b>Sim.</b> “Avaliação” diz a finalidade: medir o erro de um modelo já treinado. “Retrospectiva” descreve o contexto: usamos dados históricos de filmes já lançados, coletados depois das estreias. Os CSVs não guardam versões datadas dos atributos para provar o que era conhecido antes de cada estreia. Separar por ano não transforma isso num teste feito ao vivo antes dos lançamentos.</p>
+          <p><b>Uma limitação adicional, diferente:</b> 2023–2025 e 2026 já haviam sido examinados nas campanhas anteriores. Assim, os resultados desta revisão não são testes novos e cegos, ainda que esses filmes não tenham sido usados para ajustar os pesos. “Já consultado” e “retrospectivo” não são sinônimos: são duas informações sobre nosso processo.</p>
+          <p>No slide usamos o nome simples <b>avaliação</b> e mostramos os dois períodos, quantidades e MAEs. A explicação completa fica aqui para vocês entenderem e responderem ao professor. Não chamamos os resultados de testes novos independentes.</p></div>
+          <p class="cue-point">Aponte para os dois grupos de avaliação no topo e para seus MAEs no rodapé. Encerre com os resultados do mesmo modelo.</p>
+        </div></details></li>
+      </ol>
+    </section>
+
+    <section class="rehearsal-tips"><h2>Como ensaiar</h2><ul><li>Primeira passada: abram os tópicos e entendam a sequência. A fala sugerida é uma base para dizer com suas palavras.</li><li>Segunda passada: fechem os tópicos e usem só os lembretes, com cronômetro. A troca acontece aos 1min30 e o encerramento aos 3 minutos.</li><li>Os parágrafos “Entenda” e “Por que essa etapa?” servem para preparar respostas; ficam fora da fala de três minutos.</li><li>Se passar do tempo, encurtem a explicação das entradas e não leiam todos os números. Mantenham a lógica dos três experimentos e a conclusão sobre a variação entre sementes.</li></ul></section>
+
+    <section id="cobertura"><h2>O que precisa aparecer nos 3 minutos</h2><p>O enunciado, p. 3, exige um slide com receita escolhida, ganho ± desvio e diagnóstico sustentado pelos sinais. Dados, rede e protocolo dão o contexto dessas três conclusões.</p><div class="table-wrap"><table><thead><tr><th>Exigência</th><th>No slide</th><th>Na fala</th></tr></thead><tbody><tr><td>Receita escolhida</td><td>Quadro 04 · Muon + AdamW auxiliar, taxas e agenda</td><td>2:05–2:30 · escolha pela menor média</td></tr><tr><td>Ganho ± desvio e limite da evidência</td><td>Quadro 04 · 0,0097 ± 0,0151</td><td>2:05–2:30 · melhor em 2 de 3 sementes, sem vantagem consistente</td></tr><tr><td>Diagnóstico lido nos sinais</td><td>Quadro 04 · taxa, atualização relativa e gradiente</td><td>2:30–2:50 · mudanças menores no fim acompanham a agenda</td></tr><tr><td>Comparação justa do protocolo</td><td>Quadro 03 · quatro etapas e orçamentos</td><td>0:50–2:05 · taxa ajustada antes de escolher os que avançam</td></tr></tbody></table></div></section>
+
+    <section id="perguntas" class="extra-questions"><h2>Se o professor perguntar</h2><p class="section-guide">Consulta depois da fala; estes tópicos ficam fora dos 3 minutos.</p>
+      <details><summary>Por que a taxa não foi igual para todos?</summary><p>A mesma taxa pode funcionar para um otimizador e prejudicar outro. Cada um teve pelo menos cinco valores testados, com o mesmo esquema e orçamento. Depois, a comparação de esquemas manteve a taxa selecionada para cada opção.</p></details>
+      <details><summary>Qual a receita exata do Muon?</summary><p>Muon nas matrizes das camadas ocultas, taxa 0,031623 e momento 0,95; AdamW na saída e nos vieses, taxa 0,1. Ambos usam aquecimento nos primeiros 10% dos passos e depois cosseno. A rede tem 44 entradas, três camadas de 32 com ReLU e uma saída. Lote: 128 filmes; confirmação: 2.400 passos.</p></details>
+      <details><summary>O que é um passo? E uma semente?</summary><p>Um passo atualiza os pesos com um lote de 128 filmes. Não é uma época completa passando por todos os filmes. A semente fixa os sorteios da execução; mudar a semente muda pesos iniciais e ordem dos lotes. Repetir permite observar a sensibilidade a esses sorteios.</p></details>
+      <details><summary>Muon venceu?</summary><p>Teve a menor média entre os três finalistas. O ganho médio sobre SGD foi 0,0097 ponto, com desvio 0,0151 e uma semente favorecendo SGD. A evidência permite escolher a menor média observada, mas não afirmar uma vantagem consistente.</p></details>
+      <details><summary>Como o código liga treino e atualização?</summary><pre><code class="language-python code-python"><span class="py-n">previsao</span> <span class="py-o">=</span> <span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">+</span> <span class="py-n">media_notas_treino</span>
+<span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">previsao</span> <span class="py-o">-</span> <span class="py-n">y</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">loss</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
+<span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">nn</span><span class="py-o">.</span><span class="py-n">utils</span><span class="py-o">.</span><span class="py-n">clip_grad_norm_</span><span class="py-p">(</span><span class="py-n">model</span><span class="py-o">.</span><span class="py-n">parameters</span><span class="py-p">(),</span> <span class="py-mf">5.0</span><span class="py-p">)</span>
+<span class="py-k">for</span> <span class="py-n">opt</span> <span class="py-ow">in</span> <span class="py-n">opts</span><span class="py-p">:</span>
+    <span class="py-n">opt</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre><p><code>backward()</code> calcula os gradientes. O clipping limita sua norma antes da atualização. <code>step()</code> aplica a regra do otimizador. No Muon, a lista contém Muon e AdamW, cada um com seus parâmetros. Este é o trecho central; o laço completo também zera os gradientes, ajusta a taxa e registra os sinais.</p></details>
+    </section>
+    <footer class="footer"><p>Tempos planejados: 90 s + 90 s = 180 s. A duração real depende do ensaio e da leitura dos números.</p><p>Fontes: <a href="../01_estudo/enunciado.pdf">enunciado, pp. 1–3</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/selecao_taxas.json">busca de taxas</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/candidatos.json">três candidatos</a> · <a href="../04_resultados/rodada_duracao_completa/finalista_muon/resumo.json">escolha e resultados</a> · <a href="../04_resultados/painel.pdf">sinais do treino</a>.</p></footer>
+  </main>
+  <script>
+    document.querySelector('.cue-controls').hidden = false;
+    document.querySelectorAll('[data-cues]').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.talk-cue').forEach(cue => {
+          cue.open = button.dataset.cues === 'open';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

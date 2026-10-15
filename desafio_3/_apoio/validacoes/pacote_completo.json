@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "logs_completos": 67,
+  "execucoes_por_entradas": {
+    "43": 6,
+    "44": 61
+  },
+  "snapshots_e_dados_conferidos_por_hash": true,
+  "reproducoes": [
+    {
+      "execucao": "controle__baseline_s17",
+      "original_config": "C:\\Users\\matheus\\AppData\\Local\\Temp\\d3-pacote-completo-i71lyck0\\desafio3\\logs\\controle\\baseline_s17\\config.json",
+      "codigo_sha256": "ae4aba15df453a7983f2e5cf84efa82b8966fb912b4793e28d6afec7fcfa330d",
+      "dataset_sha256": "bc83de6878c6960726cf84cef73deb4ca5b09d59372b76642b2b5ff5e1ab139f",
+      "curvas_identicas_byte_a_byte": true,
+      "metricas_identicas": true,
+      "inicializacao_identica": true,
+      "lotes_identicos": true,
+      "teste_reavaliado": false
+    },
+    {
+      "execucao": "final__confirm_muon_warmup_cosine_s17",
+      "original_config": "C:\\Users\\matheus\\AppData\\Local\\Temp\\d3-pacote-completo-i71lyck0\\desafio3\\logs\\final\\confirm_muon_warmup_cosine_s17\\config.json",
+      "codigo_sha256": "ae4aba15df453a7983f2e5cf84efa82b8966fb912b4793e28d6afec7fcfa330d",
+      "dataset_sha256": "2849e6415d142028a3f9cc9fbff3c637e2d961e8b5ba465f9c92862f703c19f2",
+      "curvas_identicas_byte_a_byte": true,
+      "metricas_identicas": true,
+      "inicializacao_identica": true,
+      "lotes_identicos": true,
+      "teste_reavaliado": false
+    }
+  ],
+  "teste_reavaliado": false,
+  "pasta_temporaria": "C:\\Users\\matheus\\AppData\\Local\\Temp\\d3-pacote-completo-i71lyck0"
+}

@@ -250,7 +250,24 @@ def export_pdf():
         page.pdf(path=str(DELIVERY / "slide.pdf"), width="1600px", height="900px",
                  print_background=True, margin={"top": "0", "right": "0", "bottom": "0", "left": "0"})
         browser.close()
-    print("Slide PDF exportado; conferir uma página e ausência de cortes.")
+    # O HTML usa a organização do projeto; no PDF, o painel acompanha o slide.
+    import pymupdf
+    pdf_path = DELIVERY / "slide.pdf"
+    with pymupdf.open(pdf_path) as document:
+        links_updated = 0
+        for sheet in document:
+            for link in sheet.get_links():
+                target = link.get("uri", link.get("file", "")).replace("\\", "/")
+                if target.endswith("/painel.pdf") or target == "painel.pdf":
+                    sheet.delete_link(link)
+                    sheet.insert_link({"kind": pymupdf.LINK_URI, "from": link["from"],
+                                       "uri": "painel.pdf"})
+                    links_updated += 1
+        assert links_updated == 1, f"Esperado um link para o painel; encontrados {links_updated}"
+        rendered = document.tobytes(garbage=4, deflate=True)
+    pdf_path.write_bytes(rendered)
+    shutil.copy2(D3 / "04_resultados/painel.pdf", DELIVERY / "painel.pdf")
+    print("Slide PDF exportado com link relativo para painel.pdf; conferir uma página e ausência de cortes.")
 
 
 def package():

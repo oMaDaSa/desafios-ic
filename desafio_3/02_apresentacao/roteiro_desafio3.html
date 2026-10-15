@@ -66,9 +66,13 @@ pre code.code-python { color: #dbeafe; }
 }
 .slide-facts strong { color: var(--blue); font-size: 31px; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .slide-facts span { color: var(--muted); font-size: 14px; }
-.slide-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 14px; flex: 1; min-height: 0; }
+.slide-grid { display: grid; grid-template-columns: .95fr 1.1fr 1.1fr; grid-template-rows: auto auto; gap: 14px; flex: 1; min-height: 0; }
+.slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+.slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+.slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+.slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
 .slide-panel { min-width: 0; border: 1px solid var(--border); border-radius: 13px; background: var(--card); padding: 17px 21px; }
-.slide-panel h2 { color: var(--blue); font-size: 23px; margin: 0 0 13px; display: flex; align-items: baseline; gap: 12px; }
+.slide-panel h2 { color: var(--blue); font-size: 21px; margin: 0 0 13px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 10px; }
 .slide-panel h2>span { color: var(--muted); font: 700 15px var(--mono); }
 .slide-panel h2 small { font-size: 13px; font-weight: 500; margin-left: auto; }
 .slide-flow { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 5px 0 15px; }
@@ -111,10 +115,25 @@ pre code.code-python { color: #dbeafe; }
 .script-content { max-width: 950px; padding: 32px 28px 80px; margin: 0 auto; }
 .script-content section { padding: 17px 0 28px; border-bottom: 1px solid var(--border); }
 .script-content h2 { font-size: 27px; margin: 0 0 8px; }
+.slide-objective { font-size: 18px; line-height: 1.45; margin: 0 0 12px; }
+.slide-inputs { font-size: 16px; margin: 10px 0; color: #b8dfff; }
+.slide-model-note { font-size: 16px; line-height: 1.45; margin: 12px 0 0; }
+.slide-prediction { padding: 9px 12px; border: 1px solid #345475; border-radius: 8px; background: #0e2940; color: #b8dfff; font-weight: 700; font-size: 17px; }
+.slide-example { font-size: 16px; margin: 9px 0 0; color: #b8dfff; }
+.slide-stages { gap: 9px; }
+.slide-stages li { grid-template-columns: 1fr; gap: 3px; font-size: 16px; }
+.slide-stages small { display: block; font-size: 13px; line-height: 1.4; margin-top: 3px; }
+.slide-stages li + li { border-top: 1px solid var(--border); padding-top: 8px; }
+.slide-recipe { font-size: 13px; line-height: 1.4; color: #d8e8e1; margin: 10px 0 0; }
+.slide-gain { font-size: 17px; margin: 9px 0; color: var(--green); }
+.slide-choice .slide-limit { font-size: 14px; }
+.slide-choice .slide-diagnosis { font-size: 13px; }
+.slide-choice .slide-panel-note a { color: var(--blue); font-size: 14px; font-weight: 600; }
 @media(max-width:1100px) {
   .presentation .slide-v2 { min-height: 0; }
   .slide-facts { grid-template-columns: repeat(2, 1fr); }
-  .slide-grid { grid-template-rows: auto auto; }
+  .slide-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+  .slide-panel:nth-child(n) { grid-column: auto; grid-row: auto; }
   .slide-panel { padding: 18px; }
 }
 @media(max-width:760px) {
@@ -128,6 +147,9 @@ pre code.code-python { color: #dbeafe; }
   .slide-footer, .slide-footer>div { display: block; white-space: normal; }
   .slide-footer>div>* { margin-right: 8px; }
   .slide-footer p { margin-top: 8px; }
+  .slide-stages li { grid-template-columns: 1fr; gap: 2px; }
+  .slide-panel h2 { flex-wrap: wrap; }
+  .slide-panel h2 small { margin-left: 0; }
 }
 @media print {
   .presentation { padding: 0; }
@@ -159,6 +181,22 @@ pre code.code-python { color: #dbeafe; }
   .presentation .slide-scores .winner { background: #10342e; border-color: #267563; }
   .presentation .slide-footer { background: #282315; }
   .presentation .slide-v2 pre code { color: #dbeafe; }
+  .presentation .slide-grid { grid-template-columns: .95fr 1.1fr 1.1fr; }
+  .presentation .slide-panel:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .presentation .slide-panel:nth-child(2) { grid-column: 1; grid-row: 2; }
+  .presentation .slide-panel:nth-child(3) { grid-column: 2; grid-row: 1 / 3; }
+  .presentation .slide-panel:nth-child(4) { grid-column: 3; grid-row: 1 / 3; }
+  .presentation .slide-stages { gap: 5px; }
+  .presentation .slide-stages li + li { padding-top: 6px; }
+  .presentation .slide-stages small { color: var(--muted); }
+  .presentation .slide-gain { color: var(--green); }
+  .presentation .slide-prediction { background: #0e2940; color: #b8dfff; }
+  .presentation .slide-objective { font-size: 17px; line-height: 1.35; margin-bottom: 8px; }
+  .presentation .slide-model-note { font-size: 15px; line-height: 1.35; margin-top: 8px; }
+  .presentation .slide-panel-note { font-size: 12px; line-height: 1.4; margin-top: 6px; }
+  .presentation .slide-inputs { font-size: 15px; margin: 7px 0; }
+  .presentation .slide-prediction { font-size: 16px; padding: 7px 10px; }
+  .presentation .slide-example { font-size: 15px; margin-top: 7px; }
 }
 
 </style>
@@ -251,7 +289,7 @@ pre code.code-python { color: #dbeafe; }
   </header>
   <main class="script-content">
     <nav class="speaker-plan" aria-label="Divisão da apresentação">
-      <a href="#vanessa"><span class="speaker-name">Vanessa</span><strong>0:00 → 1:30</strong><span>Problema · entradas · referência · busca de taxas</span></a>
+      <a href="#vanessa"><span class="speaker-name">Vanessa</span><strong>0:00 → 1:30</strong><span>Problema e rede · ajuste à média · referência · otimizadores e taxas</span></a>
       <a href="#matheus"><span class="speaker-name">Matheus</span><strong>1:30 → 3:00</strong><span>Esquemas · confirmação · escolha · sinais · limite</span></a>
     </nav>
     <p class="rehearsal-note">Ordem sugerida: Vanessa abre e Matheus fecha, com uma única troca aos 1min30. Cada pessoa fica responsável por uma sequência completa de ideias.</p>
@@ -262,18 +300,18 @@ pre code.code-python { color: #dbeafe; }
 
     <section id="vanessa" class="speaker-block">
       <div class="speaker-heading"><div><p class="eyebrow">Pessoa 1 · primeira metade</p><h2>Vanessa: o problema e a busca</h2></div><span class="speaker-duration">1min30</span></div>
-      <p class="section-guide">No slide: quadro 01 e a primeira metade do quadro 02.</p>
+      <p class="section-guide">No slide: quadros 01 e 02, depois as etapas 1 e 2 do quadro 03.</p>
       <ol class="cue-list">
         <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">0:00–0:15 · 15 s</span><strong>Objetivo: prever a nota de um filme</strong><span class="cue-reminder">TMDB · MLP · três camadas de 32 · MSE no treino, MAE na avaliação</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Queremos prever a nota média de filmes do TMDB. Usamos uma MLP com três camadas de 32 neurônios. Treinamos com erro quadrático e avaliamos pelo MAE: a distância média entre previsão e nota real.”</p>
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Queremos prever a nota média de filmes do TMDB a partir de metadados. Usamos uma MLP com três camadas ocultas de 32 neurônios, ReLU e uma saída linear. A mesma rede foi mantida em todas as comparações.”</p>
           <p class="cue-understand"><strong>Entenda:</strong> é regressão: a rede produz um número, não uma classe. MSE é o erro ao quadrado usado para ajustar os pesos; MAE comunica o erro em pontos da escala de 0 a 10. A validação compara as opções de treino.</p>
           <div class="cue-study"><h3>Por que treinar com MSE e avaliar com MAE?</h3>
           <ul><li><b>MSE = média de (previsão − nota)².</b> O quadrado faz erros grandes pesarem mais: erro de 2 pontos contribui 4; erro de 1 ponto contribui 1. Sua derivada cresce com o erro, dando mais pressão para corrigir previsões muito distantes. É a função que usamos no <code>backward()</code>.</li><li><b>MAE = média de |previsão − nota|.</b> Mantém a unidade em pontos da nota, por isso é mais fácil de comunicar. Um MAE de 0,5245 significa distância média de aproximadamente meio ponto; não significa que todos os filmes erraram esse valor.</li><li><b>Exemplo didático:</b> para erros de 1 e 2 pontos, MSE = (1² + 2²)/2 = 2,5; MAE = (1 + 2)/2 = 1,5 ponto. Não comparamos numericamente MSE com MAE, pois medem o erro de formas diferentes.</li><li><b>Escolha do nosso trabalho:</b> MSE orienta as atualizações; MAE da validação no último passo seleciona taxas e receitas. Também registramos MSE na validação para acompanhar as curvas. Seria possível treinar com MAE; não fizemos uma comparação de perdas para afirmar que MSE seria melhor.</li></ul></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">0:15–0:40 · 25 s</span><strong>Entradas: cada filme vira 44 números</strong><span class="cue-reminder">Data 3 + gêneros 21 + idioma 19 + duração 1 · preparação só no treino</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Cada filme vira 44 números. A data gera ano normalizado e seno e cosseno do mês. Gêneros viram indicadores de presença; idioma marca uma categoria. A duração recebe logaritmo e normalização. Vocabulários, médias e desvios vêm só do treino.”</p>
+        <li><details class="talk-cue" data-seconds="10"><summary><span class="cue-time">0:15–0:25 · 10 s</span><strong>Dados: 44 entradas por filme</strong><span class="cue-reminder">Data · gêneros · idioma · duração · treino e validação separados por ano</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Data, gêneros, idioma e duração viram 44 entradas. Separamos os filmes por ano: cerca de 35 mil para treinar e 1.272 para validar as escolhas.”</p>
           <p class="cue-understand"><strong>Entenda:</strong> gêneros têm 19 posições conhecidas, mais vazio e desconhecido; vários indicadores podem valer 1. Idioma tem 18 categorias frequentes e “outro”; só uma vale 1. Seno e cosseno representam o ciclo dos meses. A duração usa log(1 + minutos). Ajustar a preparação apenas no treino evita usar informação da validação para construir as entradas.</p>
-          <p class="cue-point">Aponte para os quatro tópicos do quadro 01 e para a soma das entradas. Não é preciso ler cada número da base.</p>
+          <p class="cue-point">Aponte para as entradas do quadro 01 e para treino e validação no topo. As transformações detalhadas ficam na consulta abaixo, fora da fala.</p>
           <div class="cue-study"><h3>Por que seno e cosseno do mês?</h3>
           <p>O mês é cíclico: depois de dezembro vem janeiro. Se usássemos apenas 1 a 12, dezembro e janeiro pareceriam muito distantes (12 − 1 = 11), apesar de serem vizinhos. Representamos o mês como um ponto numa circunferência: <code>seno = sin(2π × mês/12)</code> e <code>cosseno = cos(2π × mês/12)</code>. Assim, dezembro fica próximo de janeiro, e os 12 meses mantêm sua ordem no ciclo.</p>
           <div class="table-wrap"><table><thead><tr><th>Mês</th><th>Seno</th><th>Cosseno</th><th>O que mostra</th></tr></thead><tbody><tr><td>Janeiro (1)</td><td>0,500</td><td>0,866</td><td>Vizinho de dezembro no círculo</td></tr><tr><td>Maio (5)</td><td>0,500</td><td>−0,866</td><td>Mesmo seno de janeiro, cosseno diferente</td></tr><tr><td>Dezembro (12)</td><td>≈ 0</td><td>1,000</td><td>O ciclo volta ao começo</td></tr></tbody></table></div>
@@ -284,7 +322,7 @@ pre code.code-python { color: #dbeafe; }
           <p>Uma coluna única marcaria os dois primeiros casos do mesmo jeito. Separar preserva a diferença e permite sinalizar um gênero novo junto de um gênero conhecido. Não é obrigatório usar duas colunas, nem demonstramos ganho por isso. Como o vocabulário contém todos os gêneros do treino, “desconhecido” fica 0 nesse conjunto: a rede não aprende ali um efeito específico para essa categoria. No idioma, adotamos uma simplificação diferente: raros e não reconhecidos vão para “outro”.</p>
           <h3>Por que log(1 + minutos) e depois normalização?</h3>
           <ul><li><b>Logaritmo:</b> comprime diferenças grandes de duração. O dobro de minutos deixa de representar o dobro do valor de entrada; isso reduz a influência de durações muito longas na escala numérica.</li><li><b>O “1 +”:</b> define a transformação <code>log1p</code>, que também é definida em zero e é calculada com precisão para valores pequenos. Nossos minutos são positivos, então somar 1 não era necessário para evitar log(0) nesta rodada; mantivemos essa transformação convencional. Não significa acrescentar um minuto real ao filme.</li><li><b>Normalização:</b> depois do log, subtraímos a média e dividimos pelo desvio do treino: <code>z = (log(1 + minutos) − média_log_treino) / desvio_log_treino</code>. O resultado fica centrado em zero e numa escala de variação próxima de 1 no treino. Isso facilita lidar com entradas numéricas de escalas diferentes; não garante melhor resultado por si só.</li><li><b>Exemplo com nossas estatísticas:</b> média do log ≈ 4,4417; desvio ≈ 0,5914. Um filme de 90 min vira log(91) ≈ 4,511 e depois z ≈ 0,117. Um de 180 min vira log(181) ≈ 5,198 e depois z ≈ 1,280. São valores calculados pela preparação, não previsões de nota.</li><li><b>Mesma regra nos outros conjuntos:</b> validação e 2026 usam a média e o desvio do treino. Recalcular essas estatísticas nos outros conjuntos mudaria o significado da entrada.</li></ul>
-          <h3>O código do quadro 01: de 44 entradas a uma saída</h3>
+          <h3>Consulta: implementação da rede, fora do slide</h3>
           <pre><code class="language-python code-python"><span class="py-k">for</span> <span class="py-n">layer</span> <span class="py-ow">in</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">hidden</span><span class="py-p">:</span>  <span class="py-c1"># 44 → 32 → 32 → 32, com ReLU</span>
     <span class="py-n">x</span> <span class="py-o">=</span> <span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">relu</span><span class="py-p">(</span><span class="py-n">layer</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">))</span>
 <span class="py-k">return</span> <span class="py-bp">self</span><span class="py-o">.</span><span class="py-n">head</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">squeeze</span><span class="py-p">(</span><span class="py-o">-</span><span class="py-mi">1</span><span class="py-p">)</span>  <span class="py-c1"># 32 → 1</span></code></pre>
@@ -293,12 +331,21 @@ pre code.code-python { color: #dbeafe; }
           <div class="table-wrap"><table><thead><tr><th>Uso</th><th>Estreias</th><th>Filmes</th><th>Função</th></tr></thead><tbody><tr><td>Treino de todas as receitas</td><td>1920–2020</td><td>35.470</td><td>Ajustar pesos e aprender a preparação</td></tr><tr><td>Validação de todas as etapas</td><td>2021–2022</td><td>1.272</td><td>Escolher taxas, agendas e comparar resultados</td></tr><tr><td>Avaliação em 2023–2025</td><td>2023–2025</td><td>2.028</td><td>Medir o MAE do mesmo modelo salvo: 0,5122</td></tr><tr><td>Avaliação em 2026</td><td>Janeiro–junho de 2026</td><td>385</td><td>Medir o MAE do mesmo modelo salvo: 0,6806</td></tr><tr><td><b>Total utilizado</b></td><td>Quatro grupos distintos</td><td><b>39.155</b></td><td>Somente os 35.470 do treino ajustaram os pesos</td></tr></tbody></table></div>
           <p>Busca de taxas, agendas e confirmação não usam grupos diferentes de filmes: usam as mesmas partições de treino e validação. O que muda entre as etapas é a receita avaliada, o número de passos e o número de sementes. Os 2.028 filmes de 2023–2025 e os 385 de 2026 foram usados para avaliar, não para ajustar os pesos. Não há IDs repetidos entre os quatro grupos: o total é 39.155.</p></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">0:40–0:55 · 15 s</span><strong>Referência: SGD sem momento, taxa constante</strong><span class="cue-reminder">Taxa ajustada · 2.400 passos · três sementes · MAE 0,5342</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Usamos como referência o SGD sem momento, com taxa constante ajustada na validação. Em três sementes e 2.400 passos, o MAE médio foi 0,5342. Essa é a base para medir a melhora.”</p>
-          <p class="cue-understand"><strong>Entenda:</strong> testamos cinco taxas constantes por 800 passos na semente 17; 0,0316228 teve o menor MAE. Depois repetimos essa taxa no orçamento completo. Essa referência é diferente do SGD com momento da comparação obrigatória e do palpite fixo pela mediana.</p>
+        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">0:25–0:50 · 25 s</span><strong>A rede aprende um ajuste à média</strong><span class="cue-reminder">Nota = média do treino + ajuste · alvo centrado y − y_mean · loss MSE</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“A saída aprende quanto somar ou subtrair da média das notas do treino, que é 6,19. Com ajuste de mais 0,80, a previsão seria 6,99. Na loss, comparamos esse ajuste com a nota real menos a média, usando MSE. Para comparar os treinos, usamos MAE em pontos de nota.”</p>
+          <p class="cue-point">Aponte para a fórmula e para as duas linhas do quadro 02: <code>alvo = y − y_mean</code>, depois MSE de <code>model(x) − alvo</code>. É o único bloco de código do slide.</p>
+          <div class="cue-study"><h3>Por que isso ainda é uma previsão da nota?</h3><p><code>model(x)</code> devolve um ajuste diferente para cada filme, que pode ser positivo ou negativo. A média <code>y_mean</code> é um único número fixo, calculado nos filmes de treino. Somar a média ao ajuste recupera a nota prevista. A rede continua aprendendo uma função dos metadados; não estamos prevendo a mesma média para todos.</p>
+          <pre><code class="language-python code-python"><span class="py-n">ajuste_previsto</span> <span class="py-o">=</span> <span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span>
+<span class="py-n">ajuste_real</span> <span class="py-o">=</span> <span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span>
+<span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">ajuste_previsto</span> <span class="py-o">-</span> <span class="py-n">ajuste_real</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
+<span class="py-n">previsao</span> <span class="py-o">=</span> <span class="py-n">y_mean</span> <span class="py-o">+</span> <span class="py-n">ajuste_previsto</span></code></pre><p>É a mesma conta do slide, escrita em partes. Algebricamente, <code>ajuste − (nota − média) = (média + ajuste) − nota</code>. Portanto o MSE no ajuste equivale ao MSE entre a nota prevista e a nota real. Centrar o alvo não muda a unidade do erro nem garante uma melhora de desempenho; não fizemos uma comparação para provar isso.</p><p>O exemplo de +0,80 é didático, não uma previsão extraída de um filme. Com a média exata do treino, 6,1860, ele dá 6,9860, arredondado para 6,99. Os valores apresentados no slide são arredondados.</p></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="30"><summary><span class="cue-time">0:55–1:25 · 30 s</span><strong>Experimento 1: ajustar a taxa de cada otimizador</strong><span class="cue-reminder">SGD com momento · Nesterov · Adam · AdamW · Muon → avançam AdamW e Muon</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Na busca, comparamos SGD com momento, Nesterov, Adam, AdamW e Muon. Testamos pelo menos cinco taxas por opção, com aquecimento e cosseno, uma semente e 800 passos. Mantivemos rede, filmes e lote iguais. Cada otimizador ficou com sua melhor taxa na validação; AdamW e Muon avançaram.”</p>
+        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">0:50–1:05 · 15 s</span><strong>Etapa 1: baseline Adam com taxa constante</strong><span class="cue-reminder">Adam · taxa 0,001 · 2.400 passos · três sementes · MAE 0,5319</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“A baseline é Adam com taxa constante de 0,001. Essa receita de partida, definida no plano, teve MAE médio 0,5319 com 2.400 passos e três sementes. É a referência para medir a melhora.”</p>
+          <p class="cue-understand"><b>Entenda:</b> o enunciado pede a receita atual do grupo como baseline, em três sementes. Nosso plano define Adam com taxa 0,001 e agenda constante. Os resultados vêm de <code>baseline_s17</code>, <code>baseline_s29</code> e <code>baseline_s43</code>. A baseline é uma rede treinada; não é o palpite constante pela mediana.</p>
+        </div></details></li>
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">1:05–1:25 · 20 s</span><strong>Etapa 2: comparar cinco otimizadores com taxas ajustadas</strong><span class="cue-reminder">SGD com momento · Nesterov · Adam · AdamW · Muon → avançam AdamW e Muon</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Depois comparamos os cinco otimizadores do quadro 03. Para cada um, testamos pelo menos cinco taxas, com aquecimento e cosseno, uma semente e 800 passos. Só depois desse ajuste comparamos seus melhores resultados: AdamW e Muon avançaram.”</p>
           <p class="cue-understand"><strong>Por que essa etapa?</strong> a taxa controla o tamanho do ajuste dos pesos. Uma taxa ruim pode prejudicar um otimizador; por isso cada um recebe sua própria busca. Os valores foram espaçados por multiplicação, cobrindo taxas pequenas e grandes. Quando o melhor ficou na borda, a grade foi ampliada: Adam teve seis taxas e AdamW, oito. O lote foi de 128 filmes. No Muon, ajustamos primeiro a taxa auxiliar do AdamW e depois buscamos a taxa das matrizes ocultas.</p>
           <div class="cue-study"><h3>Por que alguns otimizadores tiveram mais de cinco taxas?</h3>
           <p>Cinco é o mínimo da busca, não um limite. Se a melhor taxa é a menor ou a maior da lista, ainda não sabemos se o resultado melhora além da borda. O enunciado pede estender a grade. Continuamos até a melhor taxa ficar entre valores menores e maiores também testados.</p>
@@ -312,9 +359,9 @@ pre code.code-python { color: #dbeafe; }
           <tr><td>Adam</td><td>Guarda médias móveis do gradiente e do gradiente ao quadrado. Usa a primeira como direção e a segunda para ajustar a escala do passo de cada parâmetro.</td><td>Parâmetros com históricos de magnitudes diferentes recebem ajustes de escala diferentes. O decay usado aqui entra no gradiente.</td></tr>
           <tr><td>AdamW</td><td>Usa a adaptação do Adam, mas separa a redução dos pesos do cálculo das médias dos gradientes.</td><td>Weight decay = redução dos pesos em cada passo; atua como regularização. Em nosso código, aplicamos 0,01 às matrizes, e 0 aos vieses.</td></tr>
           <tr><td>Muon</td><td>Acumula momento e ortogonaliza a matriz da direção de atualização, equilibrando suas direções em vez de só escalar cada posição separadamente.</td><td>Matrizes das camadas ocultas, momento 0,95, Nesterov e cinco iterações de Newton–Schulz. A saída e os vieses ficam com AdamW.</td></tr></tbody></table></div>
-          <p>“Pode ajudar” descreve a motivação de cada regra; não garante melhor MAE. É por isso que ajustamos taxas e medimos os resultados. SGD sem momento é a referência adicional: não guarda essa memória.</p>
+          <p>“Pode ajudar” descreve a motivação de cada regra; não garante melhor MAE. É por isso que ajustamos taxas e medimos os resultados. A baseline usa Adam constante; os outros otimizadores e as taxas ajustadas pertencem à comparação posterior.</p>
           <p class="evidence">Mecanismos conferidos na documentação oficial do PyTorch: <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.SGD.html">SGD/Nesterov</a>, <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html">Adam</a>, <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html">AdamW</a> e <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Muon.html">Muon</a>. A configuração realmente executada está em <a href="../03_codigo/treino.py">treino.py</a>.</p>
-          <h3>O código do quadro 02: calcular o erro e ajustar os pesos</h3>
+          <h3>Consulta: da loss às atualizações, além do trecho do slide</h3>
           <pre><code class="language-python code-python"><span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">-</span> <span class="py-p">(</span><span class="py-n">y</span> <span class="py-o">-</span> <span class="py-n">y_mean</span><span class="py-p">))</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
 <span class="py-n">loss</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
 <span class="py-n">torch</span><span class="py-o">.</span><span class="py-n">nn</span><span class="py-o">.</span><span class="py-n">utils</span><span class="py-o">.</span><span class="py-n">clip_grad_norm_</span><span class="py-p">(</span><span class="py-n">model</span><span class="py-o">.</span><span class="py-n">parameters</span><span class="py-p">(),</span> <span class="py-mf">5.0</span><span class="py-p">)</span>
@@ -328,23 +375,23 @@ pre code.code-python { color: #dbeafe; }
           <tr><td><code>for opt in opts: opt.step()</code></td><td>Aplica as atualizações. Nas receitas comuns há um otimizador. Na receita Muon há dois, com parâmetros separados: Muon nas matrizes ocultas e AdamW na saída e nos vieses.</td></tr></tbody></table></div>
           <p><b>Exemplo didático:</b> se a média do treino fosse 6,0, a nota real fosse 7,0 e a saída da rede fosse 0,8, o alvo centrado seria 1,0. O erro seria −0,2, MSE desse filme 0,04 e previsão final 6,8. O erro absoluto seria 0,2 ponto.</p>
           <p>O slide mostra só o trecho central. O laço completo também zera os gradientes anteriores, define a taxa do passo pela agenda, escolhe o lote e registra os sinais. Para avaliar, somamos a média de volta e calculamos <code>(previsoes − notas).abs().mean()</code>: MAE.</p></div>
-          <p class="cue-point">Aponte para “Busca”, no quadro 02. Destaque a comparação justa: os dados, a rede e o orçamento da etapa eram os mesmos.</p>
+          <p class="cue-point">Aponte para a etapa “2 · Otimizadores e taxas” do quadro 03. A escolha dos otimizadores que avançam acontece depois de ajustar a taxa de cada um.</p>
         </div></details></li>
         <li><details class="talk-cue handoff-cue" data-seconds="5"><summary><span class="cue-time">1:25–1:30 · 5 s</span><strong>Passar a fala: da taxa para os esquemas</strong><span class="cue-reminder">“O Matheus explica como variamos essas taxas e confirmamos os resultados.”</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“O Matheus explica como variamos essas taxas e confirmamos os resultados.”</p>
-          <p class="cue-point">Pare aqui e passe a fala. Matheus continua no quadro 02, na linha “Esquemas”.</p>
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“O Matheus continua com as agendas e os finalistas.”</p>
+          <p class="cue-point">Pare aqui e passe a fala. Matheus continua na etapa “3 · Agendas” do quadro 03.</p>
         </div></details></li>
       </ol>
     </section>
 
     <section id="matheus" class="speaker-block">
       <div class="speaker-heading"><div><p class="eyebrow">Pessoa 2 · segunda metade</p><h2>Matheus: a confirmação e a escolha</h2></div><span class="speaker-duration">1min30</span></div>
-      <p class="section-guide">No slide: segunda metade do quadro 02, quadros 03 e 04 e rodapé.</p>
-      <ol class="cue-list" start="6">
-        <li><details class="talk-cue" data-seconds="23"><summary><span class="cue-time">1:30–1:53 · 23 s</span><strong>Experimento 2: comparar quatro formas de variar a taxa</strong><span class="cue-reminder">Constante · cosseno · aquecimento + cosseno · degraus → oito treinos curtos</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Com AdamW e Muon, mantivemos a taxa escolhida e comparamos quatro esquemas: constante, cosseno, aquecimento com cosseno e degraus. A constante mantém a taxa; o cosseno reduz aos poucos; o aquecimento sobe antes de reduzir; degraus faz quedas em pontos definidos. Foram oito treinos de 800 passos.”</p>
+      <p class="section-guide">No slide: etapas 3 e 4 do quadro 03, resultado e diagnóstico do quadro 04, depois rodapé.</p>
+      <ol class="cue-list" start="7">
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">1:30–1:50 · 20 s</span><strong>Etapa 3: quatro agendas para AdamW e Muon</strong><span class="cue-reminder">Constante · cosseno · aquecimento + cosseno · degraus → oito treinos curtos</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Com os dois melhores da busca, AdamW e Muon, mantivemos a taxa ajustada de cada um e testamos quatro agendas: constante, cosseno, aquecimento com cosseno e degraus. Foram oito treinos de 800 passos, com a mesma rede, os mesmos dados e uma semente.”</p>
           <p class="cue-understand"><strong>Por que essa etapa?</strong> depois de ajustar o valor da taxa, queremos saber se mudar esse valor ao longo do treino ajuda. Mantivemos a taxa de referência de cada otimizador e a mesma semente 17; variamos o esquema. No aquecimento, usamos os primeiros 10% dos passos para aumentar a taxa. No Muon, a mesma forma de esquema foi aplicada à parte Muon e à parte AdamW.</p>
-          <p class="cue-point">Aponte para “Esquemas”. Taxa é o tamanho de referência do passo; esquema é a regra que muda esse tamanho ao longo do treino.</p>
+          <p class="cue-point">Aponte para “3 · Agendas”, no quadro 03. Taxa é o tamanho de referência do passo; agenda é a regra que muda esse tamanho ao longo do treino.</p>
           <div class="cue-study"><h3>O que cada agenda tenta fazer?</h3>
           <div class="table-wrap"><table><thead><tr><th>Agenda</th><th>Como funciona aqui</th><th>Ideia a testar</th></tr></thead><tbody>
           <tr><td>Constante</td><td>Usa a mesma taxa de referência do início ao fim.</td><td>É o controle: mostra o comportamento sem reduzir nem aquecer a taxa. Mantém a capacidade de dar passos maiores, mas pode continuar oscilando no fim.</td></tr>
@@ -354,7 +401,7 @@ pre code.code-python { color: #dbeafe; }
           <p>Exemplo com taxa de referência 0,1: constante fica em 0,1; cosseno termina em 0,001; aquecimento começa abaixo de 0,1, sobe e termina em 0,001; degraus usa 0,1 → 0,01 → 0,001. São valores do esquema; no Muon o PyTorch ainda tem seu ajuste interno por formato da matriz.</p>
           <p>Nos 800 passos, o aquecimento dura 80; na confirmação de 2.400, dura 240. A forma relativa da agenda é mantida. Dois otimizadores × quatro agendas = oito treinos curtos. A rede, os filmes, o lote e a semente permanecem iguais; para cada otimizador, mudamos só a agenda.</p></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">1:53–2:13 · 20 s</span><strong>Experimento 3: confirmar três combinações em três sementes</strong><span class="cue-reminder">Muon + aquecimento/cosseno · Muon + cosseno · AdamW + aquecimento/cosseno → nove treinos</span></summary><div class="cue-body">
+        <li><details class="talk-cue" data-seconds="15"><summary><span class="cue-time">1:50–2:05 · 15 s</span><strong>Etapa 4: confirmar três combinações em três sementes</strong><span class="cue-reminder">Muon + aquecimento/cosseno · Muon + cosseno · AdamW + aquecimento/cosseno → nove treinos</span></summary><div class="cue-body">
           <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Confirmamos três combinações: Muon com aquecimento e cosseno, Muon só com cosseno e AdamW com aquecimento e cosseno. Cada uma teve 2.400 passos e três sementes, para verificar a variação entre repetições.”</p>
           <p class="cue-understand"><strong>Por que essa etapa?</strong> a semente controla sorteios, como pesos iniciais e ordem dos lotes. Usamos 17, 29 e 43: três combinações vezes três sementes dão nove treinos. Comparamos as médias e a variação dos MAEs no passo final, sempre na mesma validação. Os 800 passos serviram para selecionar candidatos; os resultados finais são de 2.400 passos.</p>
           <div class="cue-study"><h3>O que significa “confirmar três combinações”?</h3>
@@ -362,33 +409,27 @@ pre code.code-python { color: #dbeafe; }
           <div class="table-wrap"><table><thead><tr><th>Combinação candidata</th><th>Sementes</th><th>Passos por treino</th><th>Execuções</th></tr></thead><tbody><tr><td>Muon + aquecimento e cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr><tr><td>Muon + cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr><tr><td>AdamW + aquecimento e cosseno</td><td>17, 29, 43</td><td>2.400</td><td>3</td></tr></tbody></table></div>
           <p>Cada execução recomeça o treino com a semente indicada, usando os mesmos 35.470 filmes de 1920–2020 e a mesma validação de 1.272 filmes de 2021–2022. Não é simplesmente continuar o checkpoint de 800 passos. Para cada combinação, calculamos a média dos três MAEs e observamos sua variação. “Confirmação” é o nome dessa etapa do protocolo, não uma garantia de que haverá vencedor.</p></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">2:13–2:38 · 25 s</span><strong>Resultado: menor média com Muon, ganho pequeno e variável</strong><span class="cue-reminder">0,5342 → 0,5245 · ganho 0,0097 ± 0,0151 · melhor em duas de três sementes</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Escolhemos Muon com aquecimento e cosseno: o MAE médio foi 0,5245, contra 0,5342 do SGD. A redução foi de cerca de um centésimo de ponto, menor que a variação entre sementes. Muon foi melhor em duas das três repetições; a menor média não demonstra vantagem consistente.”</p>
-          <p class="cue-understand"><strong>Entenda o ±:</strong> subtraímos o MAE do Muon do MAE do SGD dentro de cada semente. A média dessas três diferenças é 0,0097, e o desvio é 0,0151. Esse desvio mede a variação dos ganhos, não o erro de cada filme. Uma diferença foi negativa, favorecendo SGD. A escolha atual usa a menor média observada entre os finalistas.</p>
-          <div class="cue-study"><h3>O que quer dizer “a diferença variou entre sementes”?</h3>
-          <p>A semente muda a inicialização dos pesos e os sorteios dos lotes. Mesmo com a mesma receita e os mesmos filmes, o treinamento pode terminar com erros diferentes. Comparamos SGD e Muon usando a mesma semente em cada par:</p>
-          <div class="table-wrap"><table><thead><tr><th>Semente</th><th>MAE SGD</th><th>MAE Muon + aquecimento/cosseno</th><th>SGD − Muon</th><th>Menor erro</th></tr></thead><tbody><tr><td>17</td><td>0,5326</td><td>0,5173</td><td>0,0153</td><td>Muon</td></tr><tr><td>29</td><td>0,5419</td><td>0,5207</td><td>0,0212</td><td>Muon</td></tr><tr><td>43</td><td>0,5282</td><td>0,5356</td><td>-0,0074</td><td>SGD</td></tr></tbody></table></div>
-          <p><b>“Não demonstramos vantagem consistente”</b> significa: Muon teve média menor, mas o resultado favorável não se repetiu em todas as sementes e o ganho médio (0,0097) foi menor que a variação dos ganhos (desvio 0,0151). Com só essas três repetições, não sustentamos que Muon seja superior de forma estável.</p>
-          <p>Isso não prova que Muon seja ruim nem que os dois sejam equivalentes. Escolhemos a menor média observada; a evidência de superioridade é limitada. O ± é desvio das diferenças entre as três repetições, não intervalo de confiança nem desvio dos erros dos 1.272 filmes.</p>
-          <h3>O código do quadro 04: dois otimizadores numa receita</h3>
-          <pre><code class="language-python code-python"><span class="py-n">Muon</span><span class="py-p">(</span><span class="py-n">pesos_ocultos_2d</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.03162</span><span class="py-p">,</span> <span class="py-n">momentum</span><span class="py-o">=</span><span class="py-mf">0.95</span><span class="py-p">)</span>
-<span class="py-n">AdamW</span><span class="py-p">(</span><span class="py-n">saida_e_vieses</span><span class="py-p">,</span> <span class="py-n">lr</span><span class="py-o">=</span><span class="py-mf">0.1</span><span class="py-p">)</span>  <span class="py-c1"># saída + vieses</span></code></pre>
-          <p><code>pesos_ocultos_2d</code> são as três matrizes das camadas ocultas. <code>saida_e_vieses</code> inclui a matriz da camada de saída e os vieses; portanto não é um grupo só de vetores 1D. <code>lr</code> é a taxa de referência de cada parte; <code>momentum=0.95</code> mantém memória da direção na parte Muon. A mesma agenda varia as duas taxas. O trecho abrevia a configuração completa, que também define decay, Nesterov e a ortogonalização do Muon.</p></div>
-          <p class="cue-point">Aponte para a linha verde no quadro 03 e para a redução no quadro 04. Não precisa ler todos os resultados da tabela nem todas as casas decimais do ganho.</p>
+        <li><details class="talk-cue" data-seconds="25"><summary><span class="cue-time">2:05–2:30 · 25 s</span><strong>Resultado: menor média dos finalistas e melhora nas três sementes</strong><span class="cue-reminder">0,5319 → 0,5245 · redução 0,0074 ± 0,0045 · três ganhos positivos</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Escolhemos Muon com aquecimento e cosseno, com a menor média dos finalistas: 0,5245, contra 0,5319 da baseline Adam. A redução do MAE foi 0,0074, com desvio 0,0045. O Muon errou menos nas três sementes. O ganho médio supera esse desvio, com evidência ainda limitada a três repetições.”</p>
+          <p class="cue-point">Aponte para a baseline e a linha verde da tabela, depois para a redução do MAE no quadro 04.</p>
+          <div class="cue-study"><h3>O que significa comparar ganho e variação?</h3><p>Para cada semente, calculamos MAE da baseline menos MAE do Muon. O resultado é positivo quando Muon erra menos. O ± descreve o desvio amostral dessas três diferenças, não o erro por filme nem um intervalo de confiança.</p>
+          <div class="table-wrap"><table><thead><tr><th>Semente</th><th>MAE Adam baseline</th><th>MAE Muon</th><th>Redução</th></tr></thead><tbody><tr><td>17</td><td>0,5231</td><td>0,5173</td><td>0,0058</td></tr><tr><td>29</td><td>0,5331</td><td>0,5207</td><td>0,0124</td></tr><tr><td>43</td><td>0,5394</td><td>0,5356</td><td>0,0039</td></tr></tbody></table></div>
+          <p>As três reduções são positivas. A média 0,0074 é maior que o desvio 0,0045, conforme a comparação descritiva adotada no protocolo. Isso sustenta a melhora observada sobre esta baseline; não estabelece um teste estatístico formal nem superioridade sobre todas as outras receitas.</p>
+          <h3>Receita completa</h3><p>Muon nas matrizes ocultas, taxa 0,031623, momento 0,95, Nesterov e cinco iterações de Newton–Schulz; AdamW na saída e nos vieses, taxa 0,1. Ambos usam a mesma agenda: aquecimento nos primeiros 10% dos passos e cosseno até 1% da taxa máxima. A configuração completa está nos logs.</p></div>
         </div></details></li>
-        <li><details class="talk-cue" data-seconds="12"><summary><span class="cue-time">2:38–2:50 · 12 s</span><strong>Como ler o treino: taxa menor, mudanças menores nos pesos</strong><span class="cue-reminder">Registros a cada 20 passos · atualização pequena no fim ≠ gradiente desaparecido</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“No fim do treino, a agenda reduziu a taxa e os pesos passaram a mudar menos. Ainda havia gradiente: a mudança pequena acompanhava a taxa menor.”</p>
+        <li><details class="talk-cue" data-seconds="20"><summary><span class="cue-time">2:30–2:50 · 20 s</span><strong>Diagnóstico: a agenda reduziu as mudanças no fim</strong><span class="cue-reminder">Passos 240 → 2.400 · taxa a 1% · razão menor · gradiente final diferente de zero</span></summary><div class="cue-body">
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Nos sinais do Muon, a taxa terminou em 1% da máxima e a razão de atualização caiu de cerca de 0,019 para 0,000085. Ainda havia gradiente. As mudanças menores no fim são compatíveis com a agenda, sem provar que o gradiente tenha desaparecido.”</p>
           <p class="cue-understand"><strong>Entenda:</strong> o gradiente indica a direção de ajuste; a razão de atualização mede quanto os parâmetros realmente mudaram em relação ao seu tamanho. Com uma taxa pequena no fim, a mudança pode ficar pequena mesmo com gradiente presente. Essa leitura usa as curvas da semente 17; não prova, sozinha, superioridade do Muon. O painel registra perda, normas dos gradientes e dos parâmetros, razão de atualização e taxa efetiva.</p>
-          <p class="cue-point">Aponte para a observação abaixo da tabela no quadro 03. Os gráficos completos estão no painel, caso o professor peça.</p>
+          <p class="cue-point">O diagnóstico foi retirado do texto do slide. As curvas que sustentam esta fala estão nas páginas 4 e 6 do painel, acessível pelo link do quadro 04.</p>
           <div class="cue-study"><h3>O que é “sinal lido no treino”?</h3>
-          <p>“Sinal” é uma medição registrada durante o treinamento, e “ler” é relacionar essas medições no mesmo passo. Não é uma entrada nova do filme nem um valor previsto. No slide, trocamos essa expressão por uma descrição direta do que as curvas mostraram.</p>
+          <p>“Sinal” é uma medição registrada durante o treinamento, e “ler” é relacionar essas medições no mesmo passo. Não é uma entrada nova do filme nem um valor previsto. O painel mostra os números e as curvas dessa leitura.</p>
           <ul><li><b>Perda:</b> o tamanho do erro quadrático. Ajuda a perceber queda, platô e picos.</li><li><b>Norma do gradiente:</b> reúne os gradientes num valor que mede seu tamanho antes do clipping. Gradiente ainda diferente de zero mostra que ainda há uma indicação de ajuste.</li><li><b>Norma dos parâmetros:</b> mede o tamanho dos pesos e vieses em conjunto.</li><li><b>Razão de atualização:</b> tamanho da mudança dos parâmetros dividido pelo tamanho anterior deles. Razão 0,01 significa uma mudança com norma de 1% da norma anterior, não que cada peso mudou exatamente 1%.</li><li><b>Taxa usada:</b> confirma como a agenda variou o tamanho de referência do passo. Registramos os sinais no passo 1 e a cada 20 passos, com normas globais e por camada.</li></ul>
           <div class="table-wrap"><table><thead><tr><th>Muon, semente 17</th><th>Taxa da parte Muon</th><th>Norma do gradiente</th><th>Razão de atualização global</th></tr></thead><tbody><tr><td>Passo 240, fim do aquecimento</td><td>0,031623</td><td>0,4857</td><td>0,018919</td></tr><tr><td>Passo 2.400, fim do treino</td><td>0,000316</td><td>0,2121</td><td>0,000085</td></tr></tbody></table></div>
           <p><b>Leitura:</b> a taxa terminou em 1% da taxa de referência e a razão de atualização caiu. O gradiente final era 0,2121, não zero. Portanto, pesos mudando pouco nesse fim não bastam para afirmar que o gradiente desapareceu. A agenda estava justamente reduzindo o tamanho das mudanças. Os gradientes também variam; não isolamos aqui uma causa única para toda a queda da atualização.</p>
           <p>Essa interpretação confirma um comportamento do esquema. Ela não prova que Muon generaliza melhor: essa conclusão depende da comparação do MAE e da variação entre as sementes. <a href="../04_resultados/rodada_duracao_completa/protocolo_final/logs/confirm_muon_warmup_cosine_s17/curvas.csv">Valores registrados na curva da semente 17</a>.</p></div>
         </div></details></li>
         <li><details class="talk-cue" data-seconds="10"><summary><span class="cue-time">2:50–3:00 · 10 s</span><strong>Fechar: o mesmo modelo em dois períodos de avaliação</strong><span class="cue-reminder">2023–2025: 2.028 filmes, MAE 0,5122 · 2026: 385 filmes, MAE 0,6806</span></summary><div class="cue-body">
-          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“Nas avaliações, o mesmo Muon teve MAE 0,5122 em 2023–2025 e 0,6806 em 2026.”</p>
+          <p class="cue-label">Fala sugerida</p><p class="cue-speech">“O mesmo modelo teve MAE 0,5122 em 2023–2025 e 0,6806 em 2026. São avaliações retrospectivas em períodos já consultados.”</p>
           <p class="cue-understand"><strong>Entenda:</strong> carregamos o mesmo checkpoint Muon + aquecimento/cosseno da semente 17 para prever as notas de 2.028 filmes de 2023–2025 e 385 filmes de janeiro–junho de 2026. Calculamos um MAE em cada período. A receita foi escolhida pela validação de 2021–2022; estas avaliações não refazem o treinamento.</p>
           <p class="cue-understand"><b>Como ler os resultados:</b> 0,5122 é a média dos erros absolutos nos 2.028 filmes de 2023–2025; 0,6806 é a média nos 385 filmes de 2026. Cada resultado usa um único modelo salvo, não uma média de três sementes. Já 0,5245 é a média de três MAEs na validação de 2021–2022. São conjuntos e cálculos diferentes.</p>
           <div class="cue-study"><h3>Por que usamos dois períodos de avaliação?</h3>
@@ -406,11 +447,13 @@ pre code.code-python { color: #dbeafe; }
 
     <section class="rehearsal-tips"><h2>Como ensaiar</h2><ul><li>Primeira passada: abram os tópicos e entendam a sequência. A fala sugerida é uma base para dizer com suas palavras.</li><li>Segunda passada: fechem os tópicos e usem só os lembretes, com cronômetro. A troca acontece aos 1min30 e o encerramento aos 3 minutos.</li><li>Os parágrafos “Entenda” e “Por que essa etapa?” servem para preparar respostas; ficam fora da fala de três minutos.</li><li>Se passar do tempo, encurtem a explicação das entradas e não leiam todos os números. Mantenham a lógica dos três experimentos e a conclusão sobre a variação entre sementes.</li></ul></section>
 
+    <section id="cobertura"><h2>O que precisa aparecer nos 3 minutos</h2><p>O enunciado, p. 3, exige um slide com receita escolhida, ganho ± desvio e diagnóstico sustentado pelos sinais. Dados, rede e protocolo dão o contexto dessas três conclusões.</p><div class="table-wrap"><table><thead><tr><th>Exigência</th><th>No slide</th><th>Na fala</th></tr></thead><tbody><tr><td>Receita escolhida</td><td>Quadro 04 · Muon + AdamW auxiliar, taxas e agenda</td><td>2:05–2:30 · escolha pela menor média</td></tr><tr><td>Ganho ± desvio e limite da evidência</td><td>Quadro 04 · 0,0074 ± 0,0045</td><td>2:05–2:30 · melhor nas três sementes; ganho médio maior que o desvio dos ganhos</td></tr><tr><td>Diagnóstico lido nos sinais</td><td>Painel vinculado no quadro 04 · texto retirado do slide</td><td>2:30–2:50 · mudanças menores no fim acompanham a agenda</td></tr><tr><td>Comparação justa do protocolo</td><td>Quadro 03 · quatro etapas e orçamentos</td><td>0:50–2:05 · taxa ajustada antes de escolher os que avançam</td></tr></tbody></table></div></section>
+
     <section id="perguntas" class="extra-questions"><h2>Se o professor perguntar</h2><p class="section-guide">Consulta depois da fala; estes tópicos ficam fora dos 3 minutos.</p>
       <details><summary>Por que a taxa não foi igual para todos?</summary><p>A mesma taxa pode funcionar para um otimizador e prejudicar outro. Cada um teve pelo menos cinco valores testados, com o mesmo esquema e orçamento. Depois, a comparação de esquemas manteve a taxa selecionada para cada opção.</p></details>
       <details><summary>Qual a receita exata do Muon?</summary><p>Muon nas matrizes das camadas ocultas, taxa 0,031623 e momento 0,95; AdamW na saída e nos vieses, taxa 0,1. Ambos usam aquecimento nos primeiros 10% dos passos e depois cosseno. A rede tem 44 entradas, três camadas de 32 com ReLU e uma saída. Lote: 128 filmes; confirmação: 2.400 passos.</p></details>
       <details><summary>O que é um passo? E uma semente?</summary><p>Um passo atualiza os pesos com um lote de 128 filmes. Não é uma época completa passando por todos os filmes. A semente fixa os sorteios da execução; mudar a semente muda pesos iniciais e ordem dos lotes. Repetir permite observar a sensibilidade a esses sorteios.</p></details>
-      <details><summary>Muon venceu?</summary><p>Teve a menor média entre os três finalistas. O ganho médio sobre SGD foi 0,0097 ponto, com desvio 0,0151 e uma semente favorecendo SGD. A evidência permite escolher a menor média observada, mas não afirmar uma vantagem consistente.</p></details>
+      <details><summary>Muon melhorou a baseline?</summary><p>Sim, nas três sementes observadas. A redução média do MAE foi 0,0074 ponto, com desvio 0,0045. A média supera esse desvio, mas três repetições não permitem generalizar a superioridade para outros problemas nem provar vantagem sobre todos os finalistas.</p></details>
       <details><summary>Como o código liga treino e atualização?</summary><pre><code class="language-python code-python"><span class="py-n">previsao</span> <span class="py-o">=</span> <span class="py-n">model</span><span class="py-p">(</span><span class="py-n">x</span><span class="py-p">)</span> <span class="py-o">+</span> <span class="py-n">media_notas_treino</span>
 <span class="py-n">loss</span> <span class="py-o">=</span> <span class="py-p">(</span><span class="py-n">previsao</span> <span class="py-o">-</span> <span class="py-n">y</span><span class="py-p">)</span><span class="py-o">.</span><span class="py-n">square</span><span class="py-p">()</span><span class="py-o">.</span><span class="py-n">mean</span><span class="py-p">()</span>
 <span class="py-n">loss</span><span class="py-o">.</span><span class="py-n">backward</span><span class="py-p">()</span>
@@ -418,7 +461,7 @@ pre code.code-python { color: #dbeafe; }
 <span class="py-k">for</span> <span class="py-n">opt</span> <span class="py-ow">in</span> <span class="py-n">opts</span><span class="py-p">:</span>
     <span class="py-n">opt</span><span class="py-o">.</span><span class="py-n">step</span><span class="py-p">()</span></code></pre><p><code>backward()</code> calcula os gradientes. O clipping limita sua norma antes da atualização. <code>step()</code> aplica a regra do otimizador. No Muon, a lista contém Muon e AdamW, cada um com seus parâmetros. Este é o trecho central; o laço completo também zera os gradientes, ajusta a taxa e registra os sinais.</p></details>
     </section>
-    <footer class="footer"><p>Tempos planejados: 90 s + 90 s = 180 s. A duração real depende do ensaio e da leitura dos números.</p><p>Fontes: <a href="../01_estudo/enunciado.pdf">enunciado, pp. 1–3</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/selecao_taxas.json">busca de taxas</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/candidatos.json">três candidatos</a> · <a href="../04_resultados/rodada_duracao_completa/finalista_muon/resumo.json">escolha e resultados</a> · <a href="../04_resultados/painel.pdf">sinais do treino</a>.</p></footer>
+    <footer class="footer"><p>Tempos planejados: 90 s + 90 s = 180 s. A duração real depende do ensaio e da leitura dos números.</p><p>Fontes: <a href="../01_estudo/enunciado.pdf">enunciado, pp. 1–3</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/selecao_taxas.json">busca de taxas</a> · <a href="../04_resultados/rodada_duracao_completa/protocolo_final/candidatos.json">três candidatos</a> · <a href="../04_resultados/rodada_duracao_completa/resumo_apresentacao.json">escolha e resultados</a> · <a href="../04_resultados/painel.pdf">sinais do treino</a>.</p></footer>
   </main>
   <script>
     document.querySelector('.cue-controls').hidden = false;

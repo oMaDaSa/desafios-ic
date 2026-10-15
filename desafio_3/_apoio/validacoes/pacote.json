@@ -1,16 +1,13 @@
 {
   "arquivo": "05_entrega/desafio3.zip",
-  "arquivos": 6,
-  "itens": [
-    "apresentacao.pdf",
-    "base_treino.csv",
-    "execucoes.csv",
-    "painel.pdf",
-    "sinais.csv",
-    "treinar_modelo.py"
+  "arquivos": 304,
+  "execucoes_com_logs": 67,
+  "entradas": [
+    43,
+    44
   ],
-  "bytes": 967412,
-  "sha256": "89cce6c4b2f20d9c8c8a7b682f27de92dfd71578ceb7681aef740415eed1e118",
+  "bytes": 5769653,
+  "sha256": "b1768207f774f16e51bd5107b33a8d248e727f01c12f38881b0ddc1e592fbc9d",
   "zip_crc": true,
   "conteudo_conferido_byte_a_byte": true
 }

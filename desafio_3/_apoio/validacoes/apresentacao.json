@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "pdf_pages": 1,
+  "single_code_block": true,
+  "print_fits_1600_900": true,
+  "pdf_panel_link": "painel.pdf",
+  "pdf_panel_clicked_in_edge": true,
+  "speakers": [
+    {
+      "name": "vanessa",
+      "seconds": 90,
+      "words": 190
+    },
+    {
+      "name": "matheus",
+      "seconds": 90,
+      "words": 184
+    }
+  ],
+  "links_checked": 18,
+  "layouts": [
+    {
+      "file": "apresentacao_desafio3.html",
+      "width": 1600,
+      "content": 1600
+    },
+    {
+      "file": "apresentacao_desafio3.html",
+      "width": 390,
+      "content": 390
+    },
+    {
+      "file": "roteiro_desafio3.html",
+      "width": 1600,
+      "content": 1600
+    },
+    {
+      "file": "roteiro_desafio3.html",
+      "width": 390,
+      "content": 390
+    }
+  ],
+  "offline_without_javascript": true,
+  "zip_slide_identical": true,
+  "review_images": "C:\\Users\\matheus\\AppData\\Local\\Temp\\d3-apresentacao-revisao-9s5j0ebt",
+  "training_executed": false
+}

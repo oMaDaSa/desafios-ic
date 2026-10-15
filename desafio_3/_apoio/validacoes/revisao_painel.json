@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "runs_checked": 49,
+  "pdf_pages": 6,
+  "pdf_text_within_pages": true,
+  "links_checked": 22,
+  "offline_without_javascript": true,
+  "layouts": [
+    {
+      "width": 1440,
+      "details_open": false,
+      "content": 1440,
+      "images": true
+    },
+    {
+      "width": 1440,
+      "details_open": true,
+      "content": 1440,
+      "images": true
+    },
+    {
+      "width": 390,
+      "details_open": false,
+      "content": 390,
+      "images": true
+    },
+    {
+      "width": 390,
+      "details_open": true,
+      "content": 390,
+      "images": true
+    }
+  ],
+  "zip_panel_identical": true,
+  "zip_signal_rows": 283,
+  "zip_all_67_executions_preserved": true,
+  "review_images": "C:\\Users\\matheus\\AppData\\Local\\Temp\\d3-painel-revisao-yzxw47l1",
+  "training_executed": false
+}
