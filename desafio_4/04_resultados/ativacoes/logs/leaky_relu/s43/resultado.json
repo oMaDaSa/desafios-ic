@@ -1,0 +1,20 @@
+{
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 98,
+  "parametros": 5313,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.569065511226654,
+  "mse_validacao": 0.5435183048248291,
+  "situacao": "complete",
+  "tempo_segundos": 12.528053799993359,
+  "execucao": "leaky_relu/s43",
+  "ativacao": "leaky_relu",
+  "comando": "python comparar_ativacoes.py --execucao leaky_relu/s43 --saida reproducoes/leaky_relu_s43"
+}

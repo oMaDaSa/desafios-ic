@@ -1,0 +1,24 @@
+{
+  "plano": {
+    "hipotese": "A média das previsões dos três checkpoints existentes do D3 pode reduzir a variação entre sementes.",
+    "receita": "Média aritmética com pesos iguais dos Muon + AdamW, aquecimento/cosseno, sementes 17, 29 e 43 do D3. Usar as entradas históricas dos mesmos filmes e a média de treino gravada em cada checkpoint.",
+    "regra": "Mudar a referência só se a média dos modelos baixar pelo menos 0,005 ponto de MAE na validação frente ao checkpoint s17 usado no teste da entrega anterior. Sempre reportar também a média dos MAEs individuais para contexto. Só se a regra passar, avaliar nos mesmos testes retrospectivos.",
+    "custo": "A média requer três inferências. Nenhum treinamento novo ou ajuste de pesos da média é feito."
+  },
+  "mae_por_semente": {
+    "17": 0.5173004865646362,
+    "29": 0.5207033753395081,
+    "43": 0.5355966687202454
+  },
+  "mae_medio_individual": 0.5245335102081299,
+  "mae_media_previsoes": 0.5181302428245544,
+  "ganho_vs_s17": -0.0008297562599182129,
+  "escolhida": false,
+  "hashes_checkpoints": {
+    "17": "6ceef3469cc1709c73598907113f4a680fba36480e1edd9f823e71eb7a0ee901",
+    "29": "a386262b3ce7a7e6ea0deb8243c43b0f87dda02d660367ebb81a2b48d1f7c116",
+    "43": "160648004ebce59de7bc3d660661108c6e629a7ccd38e41589040373e58aee5c"
+  },
+  "hash_dados": "55d35dee5d24bc12ea51ee5fde5469ca51a8ee98f2184568fe379974c7f22185",
+  "hash_codigo": "43b217f2f9a404ea3c641eb70a7e89fafed349765f8502f4cbd935f6f3c8a23e"
+}

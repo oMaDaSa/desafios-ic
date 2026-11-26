@@ -1,0 +1,54 @@
+{
+  "aleatorio": {
+    "execucao": "aleatorio/muon_sem_pessoas/s17",
+    "filmes": 12604,
+    "mediana_treino": 6.574,
+    "mae": 0.96971595287323,
+    "mse": 1.7483667135238647,
+    "rmse": 1.322258187164619,
+    "mae_mediana": 1.1386475563049316,
+    "diagnosticos": {
+      "1_a_9_votos": {
+        "filmes": 6766,
+        "mae": 1.2691947221755981,
+        "mse": 2.682708501815796
+      },
+      "10_ou_mais_votos": {
+        "filmes": 5838,
+        "mae": 0.6226325035095215,
+        "mse": 0.6655033826828003
+      },
+      "2026_primeiro_semestre": {
+        "filmes": 69,
+        "mae": 0.9527109265327454,
+        "mse": 1.9680147171020508
+      }
+    }
+  },
+  "temporal": {
+    "execucao": "temporal/muon_com_pessoas/s17",
+    "filmes": 2938,
+    "mediana_treino": 6.571,
+    "mae": 0.7964299321174622,
+    "mse": 1.347019076347351,
+    "rmse": 1.160611509656591,
+    "mae_mediana": 0.8449802398681641,
+    "diagnosticos": {
+      "1_a_9_votos": {
+        "filmes": 509,
+        "mae": 1.7346969842910767,
+        "mse": 4.954901218414307
+      },
+      "10_ou_mais_votos": {
+        "filmes": 2429,
+        "mae": 0.5998149514198303,
+        "mse": 0.5909827947616577
+      },
+      "2026_primeiro_semestre": {
+        "filmes": 536,
+        "mae": 0.9613025784492493,
+        "mse": 1.747808814048767
+      }
+    }
+  }
+}

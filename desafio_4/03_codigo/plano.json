@@ -1,0 +1,28 @@
+{
+  "objetivo": "Estimar vote_average de filmes do catálogo TMDB com metadados",
+  "hipoteses": [
+    "Direção e elenco frequentes podem baixar o MAE frente à mesma receita sem nomes de pessoas.",
+    "A receita Muon do D3 pode manter a vantagem sobre Adam na nova base.",
+    "Um recorte de estreias recentes pode ter erro diferente da amostra aleatória do catálogo."
+  ],
+  "data_limite": "2026-06-30",
+  "minimo_votos": 1,
+  "semente_divisao": 42,
+  "ultimo_ano_treino_temporal": 2020,
+  "ultimo_ano_validacao_temporal": 2022,
+  "sementes_treino": [17, 29, 43],
+  "semente_teste": 17,
+  "passos": 2400,
+  "lote": 128,
+  "log_cada": 100,
+  "tolerancia_mae": 0.005,
+  "ordem_simplicidade": [
+    "adam_sem_pessoas",
+    "adam_com_pessoas",
+    "muon_sem_pessoas",
+    "muon_com_pessoas"
+  ],
+  "ajuste": "Minimizar MAE médio de validação nos três checkpoints do último passo. Entre as receitas até 0,005 ponto acima da menor média, escolher a primeira na ordem de simplicidade. Seleção independente por protocolo. Fixar a semente 17 para o teste final de cada protocolo.",
+  "controle": "Mesmos filmes, sementes, tamanho de lote e passos dentro de cada protocolo. As receitas de otimizador e agenda vieram do D3. As produtoras ficam nos dois conjuntos. Acrescentar nomes altera o número de entradas e parâmetros. As médias dos protocolos não isolam o efeito do tipo de divisão.",
+  "base": "Junho de 2026 preserva o horizonte histórico do D3 e é o corte da mesma coorte para as duas divisões. Um voto mantém o limiar usado por Vanessa. O teste estratificado estima erro no catálogo elegível. O corte temporal é uma verificação retrospectiva em períodos já estudados."
+}

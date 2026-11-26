@@ -1,0 +1,83 @@
+{
+  "plano": {
+    "hipotese": "O erro alto pode vir do alvo com poucos votos, do treino com MSE, da capacidade da MLP ou da falta de sinais anteriores à estreia.",
+    "particoes": "Reutilizar exatamente os IDs, os alvos e os dados preparados da rodada anterior. Avaliar modelos em todos os mesmos filmes e nos mesmos subconjuntos por votos. Os dois testes já foram consultados antes desta rodada.",
+    "controles": "Muon + AdamW e aquecimento/cosseno do modelo anterior, lote 128 e a mesma geração de ordem por semente quando a partição de treino é a mesma. Manter filmes e colunas fixos salvo no fator explicitamente testado.",
+    "triagem": {
+      "passos": 1200,
+      "sementes": [
+        17,
+        29
+      ],
+      "variantes": [
+        "base",
+        "huber",
+        "mae",
+        "duas32",
+        "tres64",
+        "sem_orcamento",
+        "votos10_treino",
+        "titulo"
+      ],
+      "regra": "Escolher as duas melhores alternativas pelo MAE médio em toda a validação aleatória, com no máximo um representante por fator. Confirmar também votos10_treino para comparar na faixa 10+."
+    },
+    "confirmacao": {
+      "passos": 2400,
+      "sementes": [
+        17,
+        29,
+        43
+      ],
+      "ganho_minimo": 0.005,
+      "regra": "Confirmar base e alternativas individualmente. Combinar as duas alternativas de melhor triagem quando ambas superarem a base em MAE médio nesta confirmação. Adotar uma receita para todo o catálogo se economizar pelo menos 0,005 em média e melhorar em pelo menos duas das três sementes. Escolher o menor MAE médio entre as elegíveis. Se a base ficar a até 0,005 da menor média ou se nenhuma alternativa cumprir o critério, usar a base. Preferir alterar menos fatores se uma receita mais simples ficar a até 0,005 da melhor elegível.",
+      "creditos": "Acrescentar direção e elenco à receita escolhida. Reportar a diferença nas mesmas sementes, independentemente do sinal. Manter a receita sem nomes como principal para isolar as alterações desta rodada.",
+      "verificacao_temporal": "Repetir a base e a receita escolhida, sem busca de novas configurações. Avaliar o modelo anterior e o novo no mesmo teste cronológico, com base nas respectivas versões de referência explicitadas."
+    },
+    "avaliacao": {
+      "semente": 17,
+      "regra": "Congelar a configuração com a validação antes de calcular o teste retrospectivo. Reportar MAE geral, por faixa de votos, mediana de referência e RMSE. Na comparação de votos10_treino, publicar o desempenho de ambos na mesma faixa 10+, a cobertura e o erro em todos os filmes."
+    },
+    "sinais": {
+      "base": "MLP 32–32–32, MSE, sem nomes de pessoas.",
+      "huber": "Huber com delta 1 para reduzir a influência quadrática de erros grandes.",
+      "mae": "Perda absoluta para alinhar o treinamento ao MAE da avaliação.",
+      "duas32": "Duas ocultas de 32 para testar profundidade com a mesma largura.",
+      "tres64": "Três ocultas de 64 para testar largura com a mesma profundidade.",
+      "sem_orcamento": "Excluir valor e indicador de ausência, pois orçamento falta em cerca de 85%.",
+      "votos10_treino": "Filtrar votos somente no treino e conservar a validação inteira. Comparar ainda com a base nos mesmos filmes com 10+ votos.",
+      "titulo": "Até 256 indicadores binários de palavras do título original, com ao menos 25 filmes de treino por palavra. Tokenizar letras Unicode, casefold, sem usar notas na construção do vocabulário."
+    }
+  },
+  "python": "3.14.7",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "codigo_sha256": {
+    "explorar_mae.py": "735954cd97cdf3070df60cdf98c0d5e33bbfd9e87a5ce6c21ef6864d81d67ba5",
+    "treino.py": "de74c68bb63fef5826434ee8f75a151ecc9cf63c51d527e27305007303ebc3dd",
+    "preparar_dados.py": "27fef3b6d3d3d6c037f23f76e7b9006ff187aa27f7d1c8d3406ecce4444e2ffe",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "plano_mae.json": "4fa7b49d9436a1f307efde6649f72b0bf7a42384885c3e99314c67dc9150ef3c"
+  },
+  "dados_sha256": {
+    "dados/aleatorio/particoes.csv": "ec14c7f919ded02ba62504c5dc65e3d77b377ce3a209239b1a4b41e26ada1e93",
+    "dados/aleatorio/preprocessamento.json": "4c0beff6703d64e81b06f05cdae78282e88953f4756b8050661f40d091fa1b0a",
+    "dados/aleatorio/test.npz": "e483555365361d2a7f6ae7f961f4d40c5907bf90a6a5016eda46656620701df4",
+    "dados/aleatorio/train.npz": "f3ad7196862f68f7a2b87907d59121d8e9161d4d015f6a8e49dccacb881ecf1c",
+    "dados/aleatorio/val.npz": "268d8c72bc80e41334236786aee8693cce0f971b0a846d3d566d575baeeac38a",
+    "dados/temporal/particoes.csv": "09f09048740f5fd4ee21275edbe7d19e1973ecba7706a9c3fa6de706d2190d13",
+    "dados/temporal/preprocessamento.json": "09404ea014e2d9463b00cb63d2c8a13a2e79e596043b26cdd91972b998f138df",
+    "dados/temporal/test.npz": "451c4112b260b81da62fb017e74242d3292bc8817a140f657ff6aecfbd435cb7",
+    "dados/temporal/train.npz": "ed78960556d58a9c8a1727cb2c978c91f0efbbf195f689763c36c3df8e21c18d",
+    "dados/temporal/val.npz": "d26da14661e6f2cb1d8758b9755640b3859f3500238d19acba82141f29f3c005",
+    "titulos/aleatorio/test.npz": "996d01da84d52daef1a949d956e820c44afa687f6208aaca2d48e933fca4b7d3",
+    "titulos/aleatorio/train.npz": "2fbd32dd9ad0c83289bebdac06e7e375a8d611659d74d647b9fd456ef5512994",
+    "titulos/aleatorio/val.npz": "dbf44ee258b5bcff03caacb40fe765cbfdcfd15705abcc6f672ebb30ea94044d",
+    "titulos/aleatorio/vocabulario.json": "a0c709d7b0417e8d4de8737933c388a34d65115456ef28cab6290be042061ee4",
+    "titulos/temporal/test.npz": "b5dc2ffaf86bb222d5748e514689ea202e695201343daf1b3676e8667c43d476",
+    "titulos/temporal/train.npz": "77bab4d753e4f663f404c97acbdfe1431e9fd963d4892dfab9ce96b2de8fc50c",
+    "titulos/temporal/val.npz": "e42d01d9c668aa4b0e2874135264b27f8b9b6c00f48ca0ac7c0c3ee03b1cfeee",
+    "titulos/temporal/vocabulario.json": "07b7f1b5406d33fb999c5cbfba6d4a758932e65f24b6c83a09b7f8d4763a9f07"
+  }
+}

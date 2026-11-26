@@ -1,0 +1,22 @@
+{
+  "execucao": "aleatorio/muon_com_pessoas/s29",
+  "protocolo": "aleatorio",
+  "receita": "muon_com_pessoas",
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 29,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 248,
+  "parametros": 10113,
+  "media_treino": 6.642823063023208,
+  "mae_validacao": 0.9608259797096252,
+  "mse_validacao": 1.7513991594314575,
+  "situacao": "complete",
+  "tempo_segundos": 19.001157299993793,
+  "curvas": "logs/aleatorio/muon_com_pessoas/s29/curvas.csv",
+  "comando": "python experimentar.py --preparados ../04_resultados/dados --execucao aleatorio/muon_com_pessoas/s29 --saida reproducoes/aleatorio_muon_com_pessoas_s29"
+}

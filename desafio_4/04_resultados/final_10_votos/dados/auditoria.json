@@ -1,0 +1,38 @@
+{
+  "arquivos_lidos": 107,
+  "linhas_lidas": 107000,
+  "linhas_sem_id_data_ou_nota_valida": 65726,
+  "linhas_elegiveis_depois_do_corte": 136,
+  "duplicatas_removidas": 1908,
+  "filmes_elegiveis": 39230,
+  "filmes_com_1_a_9_votos": 0,
+  "aleatorio": {
+    "train": {
+      "mantidos": 27548,
+      "antes": 58817
+    },
+    "val": {
+      "mantidos": 5844,
+      "antes": 12602
+    },
+    "test": {
+      "mantidos": 5838,
+      "antes": 12604
+    }
+  },
+  "temporal": {
+    "train": {
+      "mantidos": 35527,
+      "antes": 79548
+    },
+    "val": {
+      "mantidos": 1274,
+      "antes": 1537
+    },
+    "test": {
+      "mantidos": 2429,
+      "antes": 2938
+    }
+  },
+  "minimo_votos": 10
+}

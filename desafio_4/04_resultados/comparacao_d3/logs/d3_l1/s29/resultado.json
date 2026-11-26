@@ -1,0 +1,23 @@
+{
+  "execucao": "d3_l1/s29",
+  "variante": "d3_l1",
+  "perda": "mae",
+  "n_treino": 35470,
+  "n_validacao": 1272,
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 29,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 44,
+  "parametros": 3585,
+  "media_treino": 6.186003442804747,
+  "mae_validacao": 0.5328712463378906,
+  "mse_validacao": 0.48020312190055847,
+  "situacao": "complete",
+  "tempo_segundos": 12.106339899997693,
+  "comando": "python comparar_d3.py --execucao d3_l1/s29 --saida reproducoes/d3_d3_l1_s29"
+}

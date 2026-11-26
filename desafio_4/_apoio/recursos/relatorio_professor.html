@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Relatório · Previsão de notas no TMDB</title>
+<style>
+@page{size:A4;margin:15mm 17mm}
+*{box-sizing:border-box}
+body{margin:0;color:#163049;background:#fff;font:11.5pt/1.42 system-ui,sans-serif}
+header{border-bottom:2pt solid #17629b;padding-bottom:10px;margin-bottom:17px}
+h1,h2,p{margin:0}
+h1{font-size:28pt;letter-spacing:-.04em;line-height:1.12;margin:6px 0}
+h2{font-size:13pt;margin:13px 0 4px}
+.label,.meta,footer{color:#4a6179}
+.label{font-weight:700;font-size:10pt}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:13px 0}
+.result div{background:#edf5fb;border:1px solid #c9dbea;padding:9px 11px;border-radius:6px}
+.result strong{display:block;font-size:24pt;line-height:1.14;color:#17629b}
+table{width:100%;border-collapse:collapse;margin:9px 0;font-size:10.5pt}
+td,th{border-bottom:1px solid #cedae6;padding:5px 8px;text-align:left}
+thead{background:#edf5fb}
+footer{margin-top:14px;border-top:1px solid #cedae6;padding-top:6px;font-size:9.5pt}
+</style>
+</head>
+<body>
+<header>
+  <p class="label">GBC073 · Inteligência Computacional</p>
+  <h1>Previsão de notas no TMDB</h1>
+  <p class="meta">Matheus Dantas e Vanessa Dias</p>
+</header>
+<h2>Problema e dados</h2>
+<p>Estimamos a nota média do TMDB usando metadados do filme. O recorte inclui 39.230 filmes com pelo menos dez votos na coleta. Após manter um registro por ID, preservamos a divisão aleatória estratificada original e aplicamos o corte a treino, validação e teste. Restaram 27.548, 5.844 e 5.838 filmes, respectivamente. Estatísticas e vocabulários foram calculados só no treino. Votos, popularidade e bilheteria ficaram fora das entradas.</p>
+<h2>Modelo e treinamento</h2>
+<p>A MLP escolhida tem 98 entradas de data, gênero, idioma, duração, orçamento e produtoras. São três camadas ocultas de 32 unidades ReLU e uma saída linear, somando 5.313 parâmetros. A rede aprende o desvio da nota em relação à média do treino. Usamos MSE, 2.400 passos de 128 exemplos e aquecimento de 240 passos seguido de cosseno. Muon atualiza as matrizes ocultas com taxa nominal máxima de 0,03162. AdamW atualiza a saída e os vieses com taxa máxima de 0,1.</p>
+<h2>Decisões na validação</h2>
+<table>
+  <thead><tr><th>Comparação</th><th>MAE médio em três sementes</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Direção e elenco</th><td>Sem nomes {{sem}} · com nomes {{com}}</td></tr>
+    <tr><th scope="row">Ativação com Kaiming fixo</th><td>ReLU {{relu}} · Leaky ReLU {{leaky}} · tanh {{tanh}}</td></tr>
+  </tbody>
+</table>
+<p>O ganho médio dos créditos ficou abaixo de 0,005 ponto e acrescentava 4.288 pesos. A ReLU teve a menor média entre as ativações testadas. Usamos a versão sem nomes e o último checkpoint da semente 17, fixada no plano.</p>
+<h2>Teste retrospectivo</h2>
+<div class="result">
+  <div><strong>{{mae}}</strong>MAE do modelo escolhido</div>
+  <div><strong>{{mediana}}</strong>MAE ao prever sempre a mediana do treino</div>
+</div>
+<p>Os dois erros acima usam os mesmos 5.838 filmes. As notas e os metadados vêm de uma coleta retrospectiva. O resultado descreve o recorte de filmes com pelo menos dez votos. A disponibilidade de cada atributo na data da estreia é desconhecida.</p>
+<footer>O painel detalha a comparação e os sinais de treino. O README indica os comandos para reprodução com as partições incluídas.</footer>
+</body>
+</html>

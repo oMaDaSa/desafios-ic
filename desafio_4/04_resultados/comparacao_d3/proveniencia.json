@@ -1,0 +1,31 @@
+{
+  "plano": {
+    "pergunta": "O MAE mudou por causa dos filmes avaliados ou da receita do trabalho final? Alguma alteração bate a referência do D3 nas mesmas partições?",
+    "comparacao_congelados": "Comparar o checkpoint s17 de Muon com créditos escolhido no trabalho final cronológico e o Muon s17 do D3 nos mesmos 2.028 filmes de 2023–2025 e 385 de 2026. Incluir o checkpoint geral sem créditos para contexto, e os erros dos 509 filmes com 1–9 votos do teste cronológico completo. Não comparar MAE de validação com MAE de teste.",
+    "comparacao_controlada": "Usar os mesmos 35.470 IDs de treino e 1.272 IDs de validação do D3, na ordem original, com pelo menos 10 votos e duração positiva. Reutilizar as três referências MSE arquivadas do D3. Aprender o preparo D4 só nos IDs de treino. Comparar a perda absoluta sobre as 44 entradas do D3, o conjunto D4 sem pessoas e o conjunto D4 com pessoas. Preservar profundidade, largura, otimizadores, taxas, 2.400 passos, lote 128 e sementes 17, 29, 43. O D4 calcula o centro a partir das notas float32, com diferença inferior a 0,000001 em relação ao centro histórico.",
+    "variantes": [
+      "d3_l1",
+      "d4_sem_pessoas",
+      "d4_com_pessoas"
+    ],
+    "selecao": "Exigir redução de MAE médio de pelo menos 0,005 ponto frente ao D3 e melhora em pelo menos duas sementes. Escolher a menor média entre as alternativas elegíveis e avaliar somente o checkpoint s17 escolhido nos testes retrospectivos do D3. Se nenhuma alternativa se qualificar, manter a referência e publicar o diagnóstico dos checkpoints já congelados.",
+    "teste": "Mesmos rótulos e IDs de cada janela. As datas e as notas já foram consultadas e permitem apenas uma comparação retrospectiva. As duas janelas serão reportadas separadas e em média ponderada pelo número de filmes."
+  },
+  "torch": "2.14.0+cpu",
+  "codigo_sha256": {
+    "comparar_d3.py": "8d332b9f69c7652b8e53c5269e70df9d05f4d219c7af75d8702da8d580d4f4e4",
+    "plano_comparar_d3.json": "78d246cf3f8cfd88e6684c6bd56b1cad67d6c059b8d4bfcfdef452f65e6bd5aa",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "treino.py": "de74c68bb63fef5826434ee8f75a151ecc9cf63c51d527e27305007303ebc3dd",
+    "explorar_mae.py": "735954cd97cdf3070df60cdf98c0d5e33bbfd9e87a5ce6c21ef6864d81d67ba5",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e",
+    "preparar_dados.py": "27fef3b6d3d3d6c037f23f76e7b9006ff187aa27f7d1c8d3406ecce4444e2ffe"
+  },
+  "dados_sha256": {
+    "desenvolvimento.npz": "55d35dee5d24bc12ea51ee5fde5469ca51a8ee98f2184568fe379974c7f22185",
+    "preparo.json": "4147284a4a02d4f9b7e79dbd58938438d900912a3d670734e428693d7755bc25",
+    "teste_d3.npy": "7b66d8e3b8c3f86c4db71fc8e45025212d6bbc477de62effa2213b8892e9850d",
+    "teste_d4.npz": "79856e90903340f963c462b076d4f8f5dbe2cab124ea51a4ea9498ab1240a886",
+    "testes_d3.csv": "40f0874c191a03581c0d733e701b7a70fd49011baaac4ad57c4e0c0e579931d4"
+  }
+}

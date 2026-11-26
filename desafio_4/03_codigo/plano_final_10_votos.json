@@ -1,0 +1,8 @@
+{
+  "decisao": "Usar apenas filmes com pelo menos 10 votos como população principal do trabalho final, em continuidade com o D3.",
+  "minimo_votos": 10,
+  "particoes": "Preservar a atribuição original de cada ID elegível no aleatório e no cronológico. Aplicar o corte a treino, validação e teste, antes de ajustar medianas, escalas e vocabulários. Preservar a imputação de duração e orçamento do trabalho final.",
+  "controle": "Mesma MLP de três ocultas de 32, MSE, Muon + AdamW, aquecimento/cosseno, 2.400 passos, lote 128 e sementes 17/29/43 no aleatório. Comparar com e sem nomes de direção e elenco, mantendo os demais atributos.",
+  "selecao": "Se o ganho médio com direção e elenco for de até 0,005 ponto na validação aleatória, escolher a versão sem os nomes. Escolher somente pela validação e usar a semente 17 no teste. Para a verificação cronológica, retreinar a receita escolhida apenas na semente 17, sem nova seleção.",
+  "avaliacao": "Reportar MAE, RMSE e mediana do treino. Avaliar no teste retrospectivo com 10+ votos. Mostrar também a interseção com os IDs exatos do D3 no teste cronológico, com as mesmas notas de referência. A contagem de votos só define elegibilidade observada na coleta e fica fora da entrada."
+}

@@ -1,0 +1,22 @@
+{
+  "execucao": "temporal/adam_com_pessoas/s43",
+  "protocolo": "temporal",
+  "receita": "adam_com_pessoas",
+  "otimizador": "adam",
+  "schedule": "constant",
+  "lr": 0.001,
+  "aux_lr": null,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 252,
+  "parametros": 10241,
+  "media_treino": 6.651039902449955,
+  "mae_validacao": 0.8391448259353638,
+  "mse_validacao": 1.479360818862915,
+  "situacao": "complete",
+  "tempo_segundos": 4.1233949000015855,
+  "curvas": "logs/temporal/adam_com_pessoas/s43/curvas.csv",
+  "comando": "python experimentar.py --preparados ../04_resultados/dados --execucao temporal/adam_com_pessoas/s43 --saida reproducoes/temporal_adam_com_pessoas_s43"
+}

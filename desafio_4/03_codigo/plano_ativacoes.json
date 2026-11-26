@@ -1,0 +1,5 @@
+{
+  "pergunta": "O que muda ao trocar apenas a função de ativação nas ocultas da MLP final?",
+  "controles": "Mesmos filmes 10+, 98 entradas, 3 ocultas de 32, saída linear, Kaiming normal da ReLU em todas as ocultas, MSE, Muon + AdamW, 2.400 passos e lote 128. Reaproveitar a referência ReLU das sementes 17, 29 e 43 e treinar Leaky ReLU com inclinação negativa 0,01 e tanh nas mesmas sementes.",
+  "criterio": "Comparar MAE de validação no último passo. Ganho de 0,005 ponto e melhora em pelo menos duas sementes indicariam candidata para confirmação. A análise é uma ablação da função com inicialização fixa. O teste retrospectivo e o checkpoint da entrega permanecem os já escolhidos."
+}

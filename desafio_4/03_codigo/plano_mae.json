@@ -1,0 +1,33 @@
+{
+  "hipotese": "O erro alto pode vir do alvo com poucos votos, do treino com MSE, da capacidade da MLP ou da falta de sinais anteriores à estreia.",
+  "particoes": "Reutilizar exatamente os IDs, os alvos e os dados preparados da rodada anterior. Avaliar modelos em todos os mesmos filmes e nos mesmos subconjuntos por votos. Os dois testes já foram consultados antes desta rodada.",
+  "controles": "Muon + AdamW e aquecimento/cosseno do modelo anterior, lote 128 e a mesma geração de ordem por semente quando a partição de treino é a mesma. Manter filmes e colunas fixos salvo no fator explicitamente testado.",
+  "triagem": {
+    "passos": 1200,
+    "sementes": [17, 29],
+    "variantes": ["base", "huber", "mae", "duas32", "tres64", "sem_orcamento", "votos10_treino", "titulo"],
+    "regra": "Escolher as duas melhores alternativas pelo MAE médio em toda a validação aleatória, com no máximo um representante por fator. Confirmar também votos10_treino para comparar na faixa 10+."
+  },
+  "confirmacao": {
+    "passos": 2400,
+    "sementes": [17, 29, 43],
+    "ganho_minimo": 0.005,
+    "regra": "Confirmar base e alternativas individualmente. Combinar as duas alternativas de melhor triagem quando ambas superarem a base em MAE médio nesta confirmação. Adotar uma receita para todo o catálogo se economizar pelo menos 0,005 em média e melhorar em pelo menos duas das três sementes. Escolher o menor MAE médio entre as elegíveis. Se a base ficar a até 0,005 da menor média ou se nenhuma alternativa cumprir o critério, usar a base. Preferir alterar menos fatores se uma receita mais simples ficar a até 0,005 da melhor elegível.",
+    "creditos": "Acrescentar direção e elenco à receita escolhida. Reportar a diferença nas mesmas sementes, independentemente do sinal. Manter a receita sem nomes como principal para isolar as alterações desta rodada.",
+    "verificacao_temporal": "Repetir a base e a receita escolhida, sem busca de novas configurações. Avaliar o modelo anterior e o novo no mesmo teste cronológico, com base nas respectivas versões de referência explicitadas."
+  },
+  "avaliacao": {
+    "semente": 17,
+    "regra": "Congelar a configuração com a validação antes de calcular o teste retrospectivo. Reportar MAE geral, por faixa de votos, mediana de referência e RMSE. Na comparação de votos10_treino, publicar o desempenho de ambos na mesma faixa 10+, a cobertura e o erro em todos os filmes."
+  },
+  "sinais": {
+    "base": "MLP 32–32–32, MSE, sem nomes de pessoas.",
+    "huber": "Huber com delta 1 para reduzir a influência quadrática de erros grandes.",
+    "mae": "Perda absoluta para alinhar o treinamento ao MAE da avaliação.",
+    "duas32": "Duas ocultas de 32 para testar profundidade com a mesma largura.",
+    "tres64": "Três ocultas de 64 para testar largura com a mesma profundidade.",
+    "sem_orcamento": "Excluir valor e indicador de ausência, pois orçamento falta em cerca de 85%.",
+    "votos10_treino": "Filtrar votos somente no treino e conservar a validação inteira. Comparar ainda com a base nos mesmos filmes com 10+ votos.",
+    "titulo": "Até 256 indicadores binários de palavras do título original, com ao menos 25 filmes de treino por palavra. Tokenizar letras Unicode, casefold, sem usar notas na construção do vocabulário."
+  }
+}

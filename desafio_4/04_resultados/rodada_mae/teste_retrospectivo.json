@@ -1,0 +1,85 @@
+{
+  "aleatorio": {
+    "comparacao": {
+      "base": {
+        "execucao": "confirmacao/aleatorio/base/s17",
+        "todos": {
+          "filmes": 12604,
+          "mae": 0.96971595287323,
+          "rmse": 1.3222582340240479
+        },
+        "1_a_9": {
+          "filmes": 6766,
+          "mae": 1.2691947221755981,
+          "rmse": 1.6378976106643677
+        },
+        "10_mais": {
+          "filmes": 5838,
+          "mae": 0.6226325035095215,
+          "rmse": 0.8157839179039001
+        },
+        "2026": {
+          "filmes": 69,
+          "mae": 0.9527109265327454,
+          "rmse": 1.4028594493865967
+        }
+      },
+      "votos10_treino": {
+        "execucao": "confirmacao/aleatorio/votos10_treino/s17",
+        "todos": {
+          "filmes": 12604,
+          "mae": 1.1205718517303467,
+          "rmse": 1.5646535158157349
+        },
+        "1_a_9": {
+          "filmes": 6766,
+          "mae": 1.58219575881958,
+          "rmse": 2.017017364501953
+        },
+        "10_mais": {
+          "filmes": 5838,
+          "mae": 0.5855687856674194,
+          "rmse": 0.7552313208580017
+        },
+        "2026": {
+          "filmes": 69,
+          "mae": 0.9338364601135254,
+          "rmse": 1.2771567106246948
+        }
+      }
+    },
+    "mediana_treino_original": 6.574,
+    "mae_mediana_original": 1.1386475563049316,
+    "mae_entrega_anterior": 0.96971595287323
+  },
+  "temporal": {
+    "comparacao": {
+      "base": {
+        "execucao": "confirmacao/temporal/base/s17",
+        "todos": {
+          "filmes": 2938,
+          "mae": 0.8240030407905579,
+          "rmse": 1.183916449546814
+        },
+        "1_a_9": {
+          "filmes": 509,
+          "mae": 1.7353285551071167,
+          "rmse": 2.240431070327759
+        },
+        "10_mais": {
+          "filmes": 2429,
+          "mae": 0.6330336332321167,
+          "rmse": 0.8022019267082214
+        },
+        "2026": {
+          "filmes": 536,
+          "mae": 0.9841528534889221,
+          "rmse": 1.3459630012512207
+        }
+      }
+    },
+    "mediana_treino_original": 6.571,
+    "mae_mediana_original": 0.8449802398681641,
+    "mae_entrega_anterior": 0.7964299321174622
+  }
+}

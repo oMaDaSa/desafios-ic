@@ -1,0 +1,18 @@
+{
+  "plano": {
+    "pergunta": "O que muda ao trocar apenas a função de ativação nas ocultas da MLP final?",
+    "controles": "Mesmos filmes 10+, 98 entradas, 3 ocultas de 32, saída linear, Kaiming normal da ReLU em todas as ocultas, MSE, Muon + AdamW, 2.400 passos e lote 128. Reaproveitar a referência ReLU das sementes 17, 29 e 43 e treinar Leaky ReLU com inclinação negativa 0,01 e tanh nas mesmas sementes.",
+    "criterio": "Comparar MAE de validação no último passo. Ganho de 0,005 ponto e melhora em pelo menos duas sementes indicariam candidata para confirmação. A análise é uma ablação da função com inicialização fixa. O teste retrospectivo e o checkpoint da entrega permanecem os já escolhidos."
+  },
+  "torch": "2.14.0+cpu",
+  "codigo_sha256": {
+    "comparar_ativacoes.py": "34ee11f9b4699680264afb0854d6052ffeea95f8bb39952a33b66fa4bfbe07a1",
+    "treino.py": "f262d757e4568d0d3b110e01840b044ff0ff864a66b0a857c96af376a1f46348",
+    "plano_ativacoes.json": "159a622aafd786edc5f8584c77ce0616ff2b3acfce4ec6c54c50e7fced8362e0",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745"
+  },
+  "dados_sha256": {
+    "train.npz": "aeb983db06c3a80287e2aa78f1eaa16194a2c556d074b0e18c4bb8722287f89c",
+    "val.npz": "bcd05fc36318006c84fddb8d19332f82fc03353d9dab69166d6facc7d987cab9"
+  }
+}

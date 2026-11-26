@@ -1,0 +1,8 @@
+{
+  "pergunta": "O MAE mudou por causa dos filmes avaliados ou da receita do trabalho final? Alguma alteração bate a referência do D3 nas mesmas partições?",
+  "comparacao_congelados": "Comparar o checkpoint s17 de Muon com créditos escolhido no trabalho final cronológico e o Muon s17 do D3 nos mesmos 2.028 filmes de 2023–2025 e 385 de 2026. Incluir o checkpoint geral sem créditos para contexto, e os erros dos 509 filmes com 1–9 votos do teste cronológico completo. Não comparar MAE de validação com MAE de teste.",
+  "comparacao_controlada": "Usar os mesmos 35.470 IDs de treino e 1.272 IDs de validação do D3, na ordem original, com pelo menos 10 votos e duração positiva. Reutilizar as três referências MSE arquivadas do D3. Aprender o preparo D4 só nos IDs de treino. Comparar a perda absoluta sobre as 44 entradas do D3, o conjunto D4 sem pessoas e o conjunto D4 com pessoas. Preservar profundidade, largura, otimizadores, taxas, 2.400 passos, lote 128 e sementes 17, 29, 43. O D4 calcula o centro a partir das notas float32, com diferença inferior a 0,000001 em relação ao centro histórico.",
+  "variantes": ["d3_l1", "d4_sem_pessoas", "d4_com_pessoas"],
+  "selecao": "Exigir redução de MAE médio de pelo menos 0,005 ponto frente ao D3 e melhora em pelo menos duas sementes. Escolher a menor média entre as alternativas elegíveis e avaliar somente o checkpoint s17 escolhido nos testes retrospectivos do D3. Se nenhuma alternativa se qualificar, manter a referência e publicar o diagnóstico dos checkpoints já congelados.",
+  "teste": "Mesmos rótulos e IDs de cada janela. As datas e as notas já foram consultadas e permitem apenas uma comparação retrospectiva. As duas janelas serão reportadas separadas e em média ponderada pelo número de filmes."
+}

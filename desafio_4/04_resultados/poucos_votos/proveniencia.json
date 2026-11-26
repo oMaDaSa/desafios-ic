@@ -1,0 +1,60 @@
+{
+  "plano": {
+    "objetivo": "Verificar se duas intervenções suaves no treino reduzem o MAE das notas brutas sem cortar filmes da avaliação.",
+    "controle": "Mesmas partições aleatórias, 114 entradas, MLP 32–32–32, MSE, Muon + AdamW, 2.400 passos, lotes de 128 e sementes 17, 29 e 43. A referência vem dos treinos completos da rodada de MAE.",
+    "variantes": {
+      "peso2_10mais": "Duplicar somente no treino cada filme com pelo menos 10 votos. Isso aumenta sua frequência nos lotes e mantém presentes os filmes pouco votados.",
+      "suavizacao5": "No treino, usar (n × nota + 5 × média de referência)/(n+5). A média de referência é a média por filme entre os títulos com 10+ votos no treino. A validação conserva a nota observada."
+    },
+    "selecao": "Escolher pela média do MAE geral em toda a validação. Uma substituição exige redução de 0,005 ponto e ganho em pelo menos duas das três sementes, como na rodada anterior. Abrir o teste retrospectivo só se uma alternativa cumprir os dois critérios, para avaliar o checkpoint de semente 17.",
+    "relato": "Mostrar MAEs geral, 1 a 9 votos e 10+ votos sobre os mesmos filmes. Votos entram somente nas intervenções de treino e na definição das faixas da avaliação. A variabilidade da nota observada não é estimativa isolada de ruído."
+  },
+  "treino": {
+    "objetivo": "Estimar vote_average de filmes do catálogo TMDB com metadados",
+    "hipoteses": [
+      "Direção e elenco frequentes podem baixar o MAE frente à mesma receita sem nomes de pessoas.",
+      "A receita Muon do D3 pode manter a vantagem sobre Adam na nova base.",
+      "Um recorte de estreias recentes pode ter erro diferente da amostra aleatória do catálogo."
+    ],
+    "data_limite": "2026-06-30",
+    "minimo_votos": 1,
+    "semente_divisao": 42,
+    "ultimo_ano_treino_temporal": 2020,
+    "ultimo_ano_validacao_temporal": 2022,
+    "sementes_treino": [
+      17,
+      29,
+      43
+    ],
+    "semente_teste": 17,
+    "passos": 2400,
+    "lote": 128,
+    "log_cada": 100,
+    "tolerancia_mae": 0.005,
+    "ordem_simplicidade": [
+      "adam_sem_pessoas",
+      "adam_com_pessoas",
+      "muon_sem_pessoas",
+      "muon_com_pessoas"
+    ],
+    "ajuste": "Minimizar MAE médio de validação nos três checkpoints do último passo. Entre as receitas até 0,005 ponto acima da menor média, escolher a primeira na ordem de simplicidade. Seleção independente por protocolo. Fixar a semente 17 para o teste final de cada protocolo.",
+    "controle": "Mesmos filmes, sementes, tamanho de lote e passos dentro de cada protocolo. As receitas de otimizador e agenda vieram do D3. As produtoras ficam nos dois conjuntos. Acrescentar nomes altera o número de entradas e parâmetros. As médias dos protocolos não isolam o efeito do tipo de divisão.",
+    "base": "Junho de 2026 preserva o horizonte histórico do D3 e é o corte da mesma coorte para as duas divisões. Um voto mantém o limiar usado por Vanessa. O teste estratificado estima erro no catálogo elegível. O corte temporal é uma verificação retrospectiva em períodos já estudados."
+  },
+  "torch": "2.14.0+cpu",
+  "codigo_sha256": {
+    "mitigar_poucos_votos.py": "83b0e3ead6fd159f550677e20a9cc2e6f95b3af4c681d14eb262ac0cc1aff61a",
+    "plano_poucos_votos.json": "f4077b3a5ebc7bd8944a1f79c910bcf5cb84567c3ee264dc859297fbef196adf",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "treino.py": "de74c68bb63fef5826434ee8f75a151ecc9cf63c51d527e27305007303ebc3dd",
+    "explorar_mae.py": "735954cd97cdf3070df60cdf98c0d5e33bbfd9e87a5ce6c21ef6864d81d67ba5",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e"
+  },
+  "dados_sha256": {
+    "particoes.csv": "ec14c7f919ded02ba62504c5dc65e3d77b377ce3a209239b1a4b41e26ada1e93",
+    "preprocessamento.json": "4c0beff6703d64e81b06f05cdae78282e88953f4756b8050661f40d091fa1b0a",
+    "test.npz": "e483555365361d2a7f6ae7f961f4d40c5907bf90a6a5016eda46656620701df4",
+    "train.npz": "f3ad7196862f68f7a2b87907d59121d8e9161d4d015f6a8e49dccacb881ecf1c",
+    "val.npz": "268d8c72bc80e41334236786aee8693cce0f971b0a846d3d566d575baeeac38a"
+  }
+}

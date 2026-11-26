@@ -1,0 +1,6 @@
+{
+  "hipotese": "A média das previsões dos três checkpoints existentes do D3 pode reduzir a variação entre sementes.",
+  "receita": "Média aritmética com pesos iguais dos Muon + AdamW, aquecimento/cosseno, sementes 17, 29 e 43 do D3. Usar as entradas históricas dos mesmos filmes e a média de treino gravada em cada checkpoint.",
+  "regra": "Mudar a referência só se a média dos modelos baixar pelo menos 0,005 ponto de MAE na validação frente ao checkpoint s17 usado no teste da entrega anterior. Sempre reportar também a média dos MAEs individuais para contexto. Só se a regra passar, avaliar nos mesmos testes retrospectivos.",
+  "custo": "A média requer três inferências. Nenhum treinamento novo ou ajuste de pesos da média é feito."
+}

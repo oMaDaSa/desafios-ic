@@ -1,0 +1,104 @@
+{
+  "aleatorio": {
+    "comparacao": {
+      "adam_sem_pessoas": {
+        "mae_medio": 0.9828880627950033,
+        "desvio_amostral": 0.0012743224725751115,
+        "por_semente": {
+          "17": 0.9843430519104004,
+          "29": 0.9823507070541382,
+          "43": 0.9819704294204712
+        },
+        "entradas": 114,
+        "parametros": 5825
+      },
+      "adam_com_pessoas": {
+        "mae_medio": 0.9799164732297262,
+        "desvio_amostral": 0.0031347489504122378,
+        "por_semente": {
+          "17": 0.9798821806907654,
+          "29": 0.9767990112304688,
+          "43": 0.9830682277679443
+        },
+        "entradas": 248,
+        "parametros": 10113
+      },
+      "muon_sem_pessoas": {
+        "mae_medio": 0.9644662737846375,
+        "desvio_amostral": 0.0010434852277746692,
+        "por_semente": {
+          "17": 0.9636616706848145,
+          "29": 0.9640918374061584,
+          "43": 0.9656453132629395
+        },
+        "entradas": 114,
+        "parametros": 5825
+      },
+      "muon_com_pessoas": {
+        "mae_medio": 0.9631993571917216,
+        "desvio_amostral": 0.003506557795771798,
+        "por_semente": {
+          "17": 0.967227041721344,
+          "29": 0.9608259797096252,
+          "43": 0.9615450501441956
+        },
+        "entradas": 248,
+        "parametros": 10113
+      }
+    },
+    "menor_mae": "muon_com_pessoas",
+    "escolhida": "muon_sem_pessoas",
+    "semente_teste": 17
+  },
+  "temporal": {
+    "comparacao": {
+      "adam_sem_pessoas": {
+        "mae_medio": 0.86787215868632,
+        "desvio_amostral": 0.04654135855598861,
+        "por_semente": {
+          "17": 0.9215746521949768,
+          "29": 0.8427900075912476,
+          "43": 0.8392518162727356
+        },
+        "entradas": 118,
+        "parametros": 5953
+      },
+      "adam_com_pessoas": {
+        "mae_medio": 0.8671329816182455,
+        "desvio_amostral": 0.04600713971526337,
+        "por_semente": {
+          "17": 0.9202314615249634,
+          "29": 0.8420226573944092,
+          "43": 0.8391448259353638
+        },
+        "entradas": 252,
+        "parametros": 10241
+      },
+      "muon_sem_pessoas": {
+        "mae_medio": 0.7780041098594666,
+        "desvio_amostral": 0.011358279613942772,
+        "por_semente": {
+          "17": 0.7908642292022705,
+          "29": 0.769343912601471,
+          "43": 0.7738041877746582
+        },
+        "entradas": 118,
+        "parametros": 5953
+      },
+      "muon_com_pessoas": {
+        "mae_medio": 0.7718705534934998,
+        "desvio_amostral": 0.002135041902709329,
+        "por_semente": {
+          "17": 0.7743256688117981,
+          "29": 0.7704488039016724,
+          "43": 0.7708371877670288
+        },
+        "entradas": 252,
+        "parametros": 10241
+      }
+    },
+    "menor_mae": "muon_com_pessoas",
+    "escolhida": "muon_com_pessoas",
+    "semente_teste": 17
+  }
+}

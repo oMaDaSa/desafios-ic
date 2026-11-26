@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro da dupla · Trabalho final TMDB</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1120;color:#f2f7ff;font:17px/1.6 system-ui,sans-serif}
+main{max-width:840px;margin:auto;padding:30px clamp(18px,5vw,48px) 60px}
+h1,h2{line-height:1.18}h1{font-size:clamp(34px,6vw,52px);margin:8px 0 12px}
+h2{font-size:24px;margin:0 0 9px}p{margin:0 0 12px}p:last-child{margin-bottom:0}
+article{padding:16px 21px;margin-top:15px;border:1px solid #2b415d;border-radius:10px;background:#131f32}
+.label,a{color:#78d5ff}.label{font-size:15px;font-weight:720}
+@media print{body,article{background:white;color:black}.label,a{color:#165b91}article{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+  <p class="label">GBC073 · Matheus Dantas e Vanessa Dias</p>
+  <h1>Roteiro da apresentação</h1>
+  <p>Divisão sugerida de fala para cerca de quatro minutos. Usem os números do slide como apoio. O painel tem os gráficos de apoio. <a href="apresentacao_trabalho_final.html">Abrir slides</a> · <a href="painel.pdf">Abrir painel</a></p>
+  <article>
+    <p class="label">Slide 1 · Matheus · 40 s</p>
+    <h2>Problema e partições</h2>
+    <p>“Queremos prever a nota média no TMDB a partir dos metadados do filme. A entrega segue o mínimo de dez votos do D3, porque cada avaliação individual pesa muito quando há poucos votos. Restaram 39.230 filmes. Mantivemos cada filme no seu conjunto original. Medianas, escalas e vocabulários foram calculados só depois do corte, no treino.”</p>
+  </article>
+  <article>
+    <p class="label">Slide 2 · Matheus · 40 s</p>
+    <h2>Arquitetura e créditos</h2>
+    <p>“A rede fica com 98 atributos, três camadas de 32 unidades ReLU e uma saída linear. São 5.313 parâmetros. Com direção e elenco, são 134 indicadores a mais. Cada entrada se conecta aos 32 neurônios da primeira camada. Assim, acrescentar os créditos custa 4.288 pesos e leva a rede a 9.601 parâmetros.”</p>
+  </article>
+  <article>
+    <p class="label">Slide 3 · Matheus · 45 s</p>
+    <h2>Treinamento</h2>
+    <p>“A rede aprende o desvio em relação à média das notas do treino. Somamos essa média à previsão e usamos o MAE para avaliar. A perda do treinamento é MSE. As receitas usam 2.400 passos, lotes de 128 e três sementes. Muon atualiza as matrizes ocultas e AdamW atualiza a saída e os vieses. As taxas máximas são 0,0316 e 0,1, com aquecimento de 240 passos e queda em cosseno.”</p>
+  </article>
+  <article>
+    <p class="label">Slide 4 · Vanessa · 65 s</p>
+    <h2>O que funcionou</h2>
+    <p>“Comparamos as duas versões nos mesmos 5.844 filmes da validação. Com direção e elenco, o MAE foi de 0,5684 para 0,5670. O ganho de 0,0014 ficou abaixo do nosso critério de 0,005, com uma das três sementes pior. Escolhemos a rede de 98 entradas. Os testes com outras perdas, larguras e títulos da rodada anterior estão no guia.”</p>
+    <p>Se perguntarem pela ReLU, a Leaky ReLU e a tanh ficaram perto dela na média de três sementes. Mantivemos a inicialização fixa e trocamos só a função das ocultas.</p>
+  </article>
+  <article>
+    <p class="label">Slide 5 · Vanessa · 50 s</p>
+    <h2>Teste e alcance</h2>
+    <p>“No teste aleatório, nosso MAE foi 0,5845 nos 5.838 filmes. A mediana do treino como palpite fixo deu 0,7283. Nos mesmos filmes, a MLP treinada no catálogo amplo deu 0,6226. O recorte aplicado desde o preparo reduziu esse erro em 0,0382 ponto, cerca de 6%. O resultado vale para filmes que chegaram a dez votos na coleta. A avaliação é retrospectiva.”</p>
+    <p>Se perguntarem pelo D3, use a checagem cronológica nos mesmos 2.413 filmes. O D3 marcou 0,5390 e a receita atual marcou 0,5599. O valor principal de 0,5845 vem do teste aleatório, em outros filmes.</p>
+  </article>
+  <article>
+    <p class="label">Demonstração opcional · após os slides</p>
+    <h2>Montar um filme</h2>
+    <p>Na apresentação HTML, abra o construtor. Sorteie um filme, clique em Prever nota e troque um gênero ou deixe o orçamento em branco. Preveja de novo. Explique que a interface usa as 98 entradas preparadas e os pesos da rede avaliada. <a href="apresentacao_trabalho_final.html#construtor">Abrir demonstração</a>.</p>
+  </article>
+</main></body></html>

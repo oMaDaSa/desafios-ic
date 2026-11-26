@@ -1,0 +1,20 @@
+{
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 29,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 98,
+  "parametros": 5313,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.5697958469390869,
+  "mse_validacao": 0.5447227954864502,
+  "situacao": "complete",
+  "tempo_segundos": 12.649129700002959,
+  "execucao": "tanh/s29",
+  "ativacao": "tanh",
+  "comando": "python comparar_ativacoes.py --execucao tanh/s29 --saida reproducoes/tanh_s29"
+}

@@ -1,0 +1,54 @@
+{
+  "execucao": "triagem/aleatorio/base/s29",
+  "fase": "triagem",
+  "protocolo": "aleatorio",
+  "variante": "base",
+  "ocultas": [
+    32,
+    32,
+    32
+  ],
+  "perda": "mse",
+  "n_treino": 58817,
+  "curvas": "logs/triagem/aleatorio/base/s29/curvas.csv",
+  "comando": "python explorar_mae.py --execucao triagem/aleatorio/base/s29 --saida reproducoes/triagem_aleatorio_base_s29",
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 29,
+  "passos_previstos": 1200,
+  "passos_concluidos": 1200,
+  "lote": 128,
+  "entradas": 114,
+  "parametros": 5825,
+  "media_treino": 6.642823063023208,
+  "mae_validacao": 0.967957615852356,
+  "mse_validacao": 1.7712334394454956,
+  "situacao": "complete",
+  "tempo_segundos": 6.7858966999920085,
+  "mae_treino": 0.9584438800811768,
+  "validacao": {
+    "todos": {
+      "filmes": 12602,
+      "mae": 0.967957615852356,
+      "rmse": 1.3308769464492798
+    },
+    "1_a_9": {
+      "filmes": 6758,
+      "mae": 1.273406982421875,
+      "rmse": 1.6588194370269775
+    },
+    "10_mais": {
+      "filmes": 5844,
+      "mae": 0.614736020565033,
+      "rmse": 0.7984004616737366
+    },
+    "2026": {
+      "filmes": 87,
+      "mae": 0.8022552132606506,
+      "rmse": 1.0881471633911133
+    }
+  },
+  "mae_val_10_mais": 0.614736020565033
+}

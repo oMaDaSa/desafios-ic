@@ -1,0 +1,22 @@
+{
+  "execucao": "temporal/muon_com_pessoas/s43",
+  "protocolo": "temporal",
+  "receita": "muon_com_pessoas",
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 252,
+  "parametros": 10241,
+  "media_treino": 6.651039902449955,
+  "mae_validacao": 0.7708371877670288,
+  "mse_validacao": 1.3481268882751465,
+  "situacao": "complete",
+  "tempo_segundos": 18.81541459998698,
+  "curvas": "logs/temporal/muon_com_pessoas/s43/curvas.csv",
+  "comando": "python experimentar.py --preparados ../04_resultados/dados --execucao temporal/muon_com_pessoas/s43 --saida reproducoes/temporal_muon_com_pessoas_s43"
+}

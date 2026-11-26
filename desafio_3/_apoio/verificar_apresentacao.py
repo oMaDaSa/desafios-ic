@@ -86,7 +86,7 @@ def verify():
         link_rect = panel_links[0]["from"]
         pdf_width = page.rect.width
         text = page.get_text()
-        for expected in ("6,19", "6,99", "0,5319", "0,5245", "0,0074", "0,0045", "0,5122", "0,6806", "MSE", "ReLU"):
+        for expected in ("6,19", "6,99", "0,5319", "0,5245", "0,0074", "0,0045", "0,5122", "0,6806", "MSE", "ReLU", "Diagnóstico:"):
             assert expected in text, expected
         for removed in ("usando seus metadados", "Saída linear", "Um filme por ID", "Preparação aprendida", "Sinal observado", "SGD sem momento", "0,5342"):
             assert removed not in text, removed

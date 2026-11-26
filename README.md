@@ -9,6 +9,7 @@ Esta pasta reúne materiais de estudo e entregas da disciplina GBC073, mais uma 
 | [`desafio_1/`](desafio_1/) | Mapa de características para um Perceptron, implementado em PyTorch | [`desafio1.py`](desafio_1/desafio1.py) e [`DOCUMENTACAO.md`](desafio_1/DOCUMENTACAO.md) |
 | [`desafio_2/`](desafio_2/) | Ativação e inicialização de MLPs profundos, harness, submissão e experimentos | [`harness_desafio2.py`](desafio_2/harness_desafio2.py), [`submissão`](desafio_2/desafio2/desafio2_matheus_dantas_e_vanessa_dias.py) e [`jornada`](desafio_2/jornada_experimentos_e_resultados.md) |
 | [`desafio_3/`](desafio_3/) | Regressão TMDB: tratamentos de dados, cinco receitas de otimizador, quatro agendas e três sementes | [`guia completo`](desafio_3/01_estudo/guia_desafio3.html), [`apresentação`](desafio_3/02_apresentacao/apresentacao_desafio3.html) e [`organização e entrega`](desafio_3/README.md) |
+| [`desafio_4/`](desafio_4/) | Trabalho final TMDB: preparação da Vanessa, comparação com e sem nomes de pessoas, avaliação aleatória e cronológica | [Materiais, código e entrega](desafio_4/README.md) |
 | [`tmdb/`](tmdb/) | Extração e enriquecimento anual de filmes via API do TMDB | [`extract_movies.py`](tmdb/extract_movies.py), [`enrich_movies_credits.py`](tmdb/enrich_movies_credits.py) |
 | [`filmes_old/`](filmes_old/) | Conjunto anterior de CSVs por ano | Dados históricos locais |
 

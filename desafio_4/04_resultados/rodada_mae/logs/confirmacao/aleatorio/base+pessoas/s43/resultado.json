@@ -1,0 +1,54 @@
+{
+  "execucao": "confirmacao/aleatorio/base+pessoas/s43",
+  "fase": "confirmacao",
+  "protocolo": "aleatorio",
+  "variante": "base+pessoas",
+  "ocultas": [
+    32,
+    32,
+    32
+  ],
+  "perda": "mse",
+  "n_treino": 58817,
+  "curvas": "logs/confirmacao/aleatorio/base+pessoas/s43/curvas.csv",
+  "comando": "python explorar_mae.py --execucao confirmacao/aleatorio/base+pessoas/s43 --saida reproducoes/confirmacao_aleatorio_base+pessoas_s43",
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 248,
+  "parametros": 10113,
+  "media_treino": 6.642823063023208,
+  "mae_validacao": 0.9615450501441956,
+  "mse_validacao": 1.7472094297409058,
+  "situacao": "complete",
+  "tempo_segundos": 17.83882810000796,
+  "mae_treino": 0.9387626051902771,
+  "validacao": {
+    "todos": {
+      "filmes": 12602,
+      "mae": 0.9615450501441956,
+      "rmse": 1.3218204975128174
+    },
+    "1_a_9": {
+      "filmes": 6758,
+      "mae": 1.2679204940795898,
+      "rmse": 1.649909496307373
+    },
+    "10_mais": {
+      "filmes": 5844,
+      "mae": 0.6072525382041931,
+      "rmse": 0.7872288227081299
+    },
+    "2026": {
+      "filmes": 87,
+      "mae": 0.8170731663703918,
+      "rmse": 1.0595643520355225
+    }
+  },
+  "mae_val_10_mais": 0.6072525382041931
+}

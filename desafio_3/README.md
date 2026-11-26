@@ -16,7 +16,7 @@ A apresentação segue problema e modelo → ajuste à média → baseline → o
 
 A rede usa 44 entradas, três camadas ocultas de 32 neurônios com ReLU e uma saída. O alvo é a nota menos a média do treino; para prever a nota, somamos essa média ao ajuste da rede. Treinamos com MSE e comparamos usando MAE nos mesmos 1.272 filmes de validação. Só entram filmes com duração positiva, sem substituição de ausentes. Treino: 35.470 filmes até 2020; validação: 2021–2022.
 
-O painel tem seis páginas: taxas, MAE das quatro agendas, confirmação em três sementes, sinais da baseline e do Muon, uma tentativa descartada de AdamW, com quatro sinais alinhados e conclusão curta, e razão de atualização por camada. As normas completas continuam nos logs. O texto do diagnóstico foi retirado do slide; sua evidência e explicação estão no painel e no roteiro. O enunciado também pede diagnóstico no slide; esse item fica atendido apenas no material complementar nesta versão enxuta.
+O painel tem seis páginas: taxas, MAE das quatro agendas, confirmação em três sementes, sinais da baseline e do Muon, uma tentativa descartada de AdamW, com quatro sinais alinhados e conclusão curta, e razão de atualização por camada. As normas completas continuam nos logs. O quadro 04 do slide inclui um diagnóstico curto: no fim do cosseno, taxa e razão de atualização caíram, com gradiente ainda não nulo. Sua evidência e explicação estão no painel e no roteiro.
 
 O Muon da semente 17 teve MAE **0,5122** em 2.028 filmes de 2023–2025 e **0,6806** em 385 filmes de janeiro–junho de 2026. São avaliações retrospectivas em períodos já consultados, sem novo teste independente. Os resultados antigos e logs originais permanecem preservados.
 

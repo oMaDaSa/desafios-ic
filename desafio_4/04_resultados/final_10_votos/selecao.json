@@ -1,0 +1,29 @@
+{
+  "comparacao": {
+    "muon_sem_pessoas": {
+      "mae_medio": 0.5684204697608948,
+      "desvio_amostral": 0.0036930336449740395,
+      "por_semente": {
+        "17": 0.5650265216827393,
+        "29": 0.5678815245628357,
+        "43": 0.5723533630371094
+      },
+      "entradas": 98,
+      "parametros": 5313
+    },
+    "muon_com_pessoas": {
+      "mae_medio": 0.5670486887296041,
+      "desvio_amostral": 0.002294023618913659,
+      "por_semente": {
+        "17": 0.564409613609314,
+        "29": 0.5685657262802124,
+        "43": 0.5681707262992859
+      },
+      "entradas": 232,
+      "parametros": 9601
+    }
+  },
+  "menor_mae": "muon_com_pessoas",
+  "escolhida": "muon_sem_pessoas",
+  "semente_teste": 17
+}

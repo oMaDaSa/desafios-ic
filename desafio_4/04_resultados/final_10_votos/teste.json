@@ -1,0 +1,61 @@
+{
+  "aleatorio": {
+    "execucao": "aleatorio/muon_sem_pessoas/s17",
+    "filmes": 5838,
+    "mediana_treino": 6.3,
+    "mae": 0.5844703912734985,
+    "mse": 0.5702998042106628,
+    "rmse": 0.7551819676148676,
+    "mae_mediana": 0.7282557487487793,
+    "diagnosticos": {
+      "10_ou_mais_votos": {
+        "filmes": 5838,
+        "mae": 0.5844703912734985,
+        "mse": 0.5702998042106628
+      },
+      "2026_primeiro_semestre": {
+        "filmes": 49,
+        "mae": 0.6378077268600464,
+        "mse": 0.6562181711196899
+      }
+    }
+  },
+  "temporal": {
+    "execucao": "temporal/muon_sem_pessoas/s17",
+    "filmes": 2429,
+    "mediana_treino": 6.273,
+    "mae": 0.56037837266922,
+    "mse": 0.5155926942825317,
+    "rmse": 0.7180478356506144,
+    "mae_mediana": 0.6940017342567444,
+    "diagnosticos": {
+      "10_ou_mais_votos": {
+        "filmes": 2429,
+        "mae": 0.56037837266922,
+        "mse": 0.5155926942825317
+      },
+      "2026_primeiro_semestre": {
+        "filmes": 395,
+        "mae": 0.7197195887565613,
+        "mse": 0.8207417726516724
+      }
+    }
+  },
+  "mesmos_filmes_d3": {
+    "combinado": {
+      "filmes": 2413,
+      "d3": 0.5390472428512225,
+      "final_10": 0.559906848754124
+    },
+    "2023_2025": {
+      "filmes": 2028,
+      "d3": 0.5121832991617358,
+      "final_10": 0.5292814616423386
+    },
+    "2026": {
+      "filmes": 385,
+      "d3": 0.6805539384415584,
+      "final_10": 0.7212270696962034
+    }
+  }
+}

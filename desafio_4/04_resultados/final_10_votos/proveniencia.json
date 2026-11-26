@@ -1,0 +1,62 @@
+{
+  "plano": {
+    "decisao": "Usar apenas filmes com pelo menos 10 votos como população principal do trabalho final, em continuidade com o D3.",
+    "minimo_votos": 10,
+    "particoes": "Preservar a atribuição original de cada ID elegível no aleatório e no cronológico. Aplicar o corte a treino, validação e teste, antes de ajustar medianas, escalas e vocabulários. Preservar a imputação de duração e orçamento do trabalho final.",
+    "controle": "Mesma MLP de três ocultas de 32, MSE, Muon + AdamW, aquecimento/cosseno, 2.400 passos, lote 128 e sementes 17/29/43 no aleatório. Comparar com e sem nomes de direção e elenco, mantendo os demais atributos.",
+    "selecao": "Se o ganho médio com direção e elenco for de até 0,005 ponto na validação aleatória, escolher a versão sem os nomes. Escolher somente pela validação e usar a semente 17 no teste. Para a verificação cronológica, retreinar a receita escolhida apenas na semente 17, sem nova seleção.",
+    "avaliacao": "Reportar MAE, RMSE e mediana do treino. Avaliar no teste retrospectivo com 10+ votos. Mostrar também a interseção com os IDs exatos do D3 no teste cronológico, com as mesmas notas de referência. A contagem de votos só define elegibilidade observada na coleta e fica fora da entrada."
+  },
+  "treino": {
+    "objetivo": "Estimar vote_average de filmes do catálogo TMDB com metadados",
+    "hipoteses": [
+      "Direção e elenco frequentes podem baixar o MAE frente à mesma receita sem nomes de pessoas.",
+      "A receita Muon do D3 pode manter a vantagem sobre Adam na nova base.",
+      "Um recorte de estreias recentes pode ter erro diferente da amostra aleatória do catálogo."
+    ],
+    "data_limite": "2026-06-30",
+    "minimo_votos": 10,
+    "semente_divisao": 42,
+    "ultimo_ano_treino_temporal": 2020,
+    "ultimo_ano_validacao_temporal": 2022,
+    "sementes_treino": [
+      17,
+      29,
+      43
+    ],
+    "semente_teste": 17,
+    "passos": 2400,
+    "lote": 128,
+    "log_cada": 100,
+    "tolerancia_mae": 0.005,
+    "ordem_simplicidade": [
+      "muon_sem_pessoas",
+      "muon_com_pessoas"
+    ],
+    "ajuste": "Minimizar MAE médio de validação nos três checkpoints do último passo. Entre as receitas até 0,005 ponto acima da menor média, escolher a primeira na ordem de simplicidade. Seleção independente por protocolo. Fixar a semente 17 para o teste final de cada protocolo.",
+    "controle": "Mesmos filmes, sementes, tamanho de lote e passos dentro de cada protocolo. As receitas de otimizador e agenda vieram do D3. As produtoras ficam nos dois conjuntos. Acrescentar nomes altera o número de entradas e parâmetros. As médias dos protocolos não isolam o efeito do tipo de divisão.",
+    "base": "Junho de 2026 preserva o horizonte histórico do D3 e é o corte da mesma coorte para as duas divisões. Um voto mantém o limiar usado por Vanessa. O teste estratificado estima erro no catálogo elegível. O corte temporal é uma verificação retrospectiva em períodos já estudados."
+  },
+  "torch": "2.14.0+cpu",
+  "codigo_sha256": {
+    "final_10_votos.py": "0c851f6ad3e2efbefca8ef2bb5b6954e2f4f8539e90cfd5d578236b5a26aeebb",
+    "plano_final_10_votos.json": "f08a94aa84b2302449530efc8fa9441f73028c7e7ec3bc10519b0b67cb9638dd",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e",
+    "preparar_dados.py": "27fef3b6d3d3d6c037f23f76e7b9006ff187aa27f7d1c8d3406ecce4444e2ffe",
+    "treino.py": "de74c68bb63fef5826434ee8f75a151ecc9cf63c51d527e27305007303ebc3dd"
+  },
+  "dados_sha256": {
+    "aleatorio/particoes.csv": "4fb1411da2eb819fb93189d0d05f1cc9b99798c3738568835ee5b87f65c2d384",
+    "aleatorio/preprocessamento.json": "5d6465d14f6ff103566d50028b8b392cb65e210264631bbcd2b1a09ed28da1cc",
+    "aleatorio/test.npz": "b3fa82892fbfca4d9492717db3336c223c6c2a93c3148396341aa2ecef64a8b1",
+    "aleatorio/train.npz": "aeb983db06c3a80287e2aa78f1eaa16194a2c556d074b0e18c4bb8722287f89c",
+    "aleatorio/val.npz": "bcd05fc36318006c84fddb8d19332f82fc03353d9dab69166d6facc7d987cab9",
+    "auditoria.json": "d8c1983c3eebfa166537f87bbdad5459a3d9cb9c7dc493f4da590828adea9322",
+    "temporal/particoes.csv": "80d32e4684f8ab49309911298077ebbd4168324b6c3bb8192a24dbb308d53ff7",
+    "temporal/preprocessamento.json": "e2e45de168be8c6b34b4fb20cfb28686c2f2e61405c1db6f387418824c6b9a3c",
+    "temporal/test.npz": "ed027ac26f19ddd03330f1cfb6c04f25fbf6419e5302d73479cbeff5c57de6f2",
+    "temporal/train.npz": "d0fe687e5002c37319efcfc3277167d0d46832fe9478ab641178e3b59459fd20",
+    "temporal/val.npz": "b9a0f0e79e74fe975fe62708e1d039544c514c4c6cc95c4bdd58c1e01e04e559"
+  }
+}

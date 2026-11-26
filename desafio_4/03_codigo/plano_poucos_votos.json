@@ -1,0 +1,10 @@
+{
+  "objetivo": "Verificar se duas intervenções suaves no treino reduzem o MAE das notas brutas sem cortar filmes da avaliação.",
+  "controle": "Mesmas partições aleatórias, 114 entradas, MLP 32–32–32, MSE, Muon + AdamW, 2.400 passos, lotes de 128 e sementes 17, 29 e 43. A referência vem dos treinos completos da rodada de MAE.",
+  "variantes": {
+    "peso2_10mais": "Duplicar somente no treino cada filme com pelo menos 10 votos. Isso aumenta sua frequência nos lotes e mantém presentes os filmes pouco votados.",
+    "suavizacao5": "No treino, usar (n × nota + 5 × média de referência)/(n+5). A média de referência é a média por filme entre os títulos com 10+ votos no treino. A validação conserva a nota observada."
+  },
+  "selecao": "Escolher pela média do MAE geral em toda a validação. Uma substituição exige redução de 0,005 ponto e ganho em pelo menos duas das três sementes, como na rodada anterior. Abrir o teste retrospectivo só se uma alternativa cumprir os dois critérios, para avaliar o checkpoint de semente 17.",
+  "relato": "Mostrar MAEs geral, 1 a 9 votos e 10+ votos sobre os mesmos filmes. Votos entram somente nas intervenções de treino e na definição das faixas da avaliação. A variabilidade da nota observada não é estimativa isolada de ruído."
+}

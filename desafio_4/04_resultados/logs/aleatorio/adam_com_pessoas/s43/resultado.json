@@ -1,0 +1,22 @@
+{
+  "execucao": "aleatorio/adam_com_pessoas/s43",
+  "protocolo": "aleatorio",
+  "receita": "adam_com_pessoas",
+  "otimizador": "adam",
+  "schedule": "constant",
+  "lr": 0.001,
+  "aux_lr": null,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 248,
+  "parametros": 10113,
+  "media_treino": 6.642823063023208,
+  "mae_validacao": 0.9830682277679443,
+  "mse_validacao": 1.797463059425354,
+  "situacao": "complete",
+  "tempo_segundos": 3.964071000023978,
+  "curvas": "logs/aleatorio/adam_com_pessoas/s43/curvas.csv",
+  "comando": "python experimentar.py --preparados ../04_resultados/dados --execucao aleatorio/adam_com_pessoas/s43 --saida reproducoes/aleatorio_adam_com_pessoas_s43"
+}

@@ -1,0 +1,45 @@
+{
+  "execucao": "suavizacao5/s43",
+  "variante": "suavizacao5",
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 43,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 114,
+  "parametros": 5825,
+  "media_treino": 6.286977130160348,
+  "mae_validacao": 1.0615758895874023,
+  "mse_validacao": 2.1483712196350098,
+  "situacao": "complete",
+  "tempo_segundos": 14.848761700006435,
+  "media_prior": 6.222358703613281,
+  "filmes_treino": 58817,
+  "linhas_treino": 58817,
+  "validacao": {
+    "todos": {
+      "filmes": 12602,
+      "mae": 1.0615758895874023,
+      "rmse": 1.4657323360443115
+    },
+    "1_a_9": {
+      "filmes": 6758,
+      "mae": 1.4720277786254883,
+      "rmse": 1.8740581274032593
+    },
+    "10_mais": {
+      "filmes": 5844,
+      "mae": 0.5869295001029968,
+      "rmse": 0.7558856010437012
+    },
+    "2026": {
+      "filmes": 87,
+      "mae": 0.8401893377304077,
+      "rmse": 1.0753692388534546
+    }
+  },
+  "comando": "python mitigar_poucos_votos.py --execucao suavizacao5/s43 --saida reproducoes/votos_suavizacao5_s43"
+}
