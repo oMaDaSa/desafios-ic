@@ -1,0 +1,33 @@
+{
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 17,
+  "passos_previstos": 1200,
+  "passos_concluidos": 1200,
+  "lote": 128,
+  "entradas": 98,
+  "parametros": 12801,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.5774126052856445,
+  "mse_validacao": 0.5551847815513611,
+  "situacao": "complete",
+  "tempo_segundos": 24.65703670000221,
+  "execucao": "triagem/aleatorio/rasa128/s17",
+  "variante": "rasa128",
+  "protocolo": "aleatorio",
+  "fase": "triagem",
+  "minimo": 10,
+  "ocultas": [
+    128
+  ],
+  "perda": "mse",
+  "creditos": null,
+  "familia": "arquitetura",
+  "filmes_treino": 27548,
+  "mediana_treino": 6.300000190734863,
+  "comando": "python refinar_mlp.py --execucao triagem/aleatorio/rasa128/s17 --saida reproducoes/triagem_aleatorio_rasa128_s17",
+  "mae_populacao": 0.5774126249616233,
+  "filmes_populacao_val": 5844
+}

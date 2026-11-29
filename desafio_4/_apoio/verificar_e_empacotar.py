@@ -23,6 +23,7 @@ import pymupdf
 from playwright.sync_api import sync_playwright
 from verificar_construtor import assert_browser_matches, test_cases
 from exportar_construtor import export
+from exportar_graficos import export as export_charts
 from montar_entrega import package, publish_team, render_evidence
 
 
@@ -221,7 +222,55 @@ class Links(HTMLParser):
             self.hrefs.append(attrs["href"])
 
 
+def verify_plot_cells(slide):
+    overflowing = slide.locator(".mae-plot:visible :is(.plot-label, .plot-value)").evaluate_all("""
+        cells => cells.filter(cell => {
+            const range = document.createRange();
+            range.selectNodeContents(cell);
+            const text = range.getBoundingClientRect();
+            const bounds = cell.getBoundingClientRect();
+            return text.left < bounds.left - 1 || text.right > bounds.right + 1;
+        }).map(cell => cell.textContent)
+    """)
+    assert not overflowing, (slide.get_attribute("aria-labelledby"), overflowing)
+
+
+def verify_interactive_plot(page, topic, preview, width):
+    if topic == "treino":
+        curve = page.locator("#curve-step")
+        label = page.locator("#curve-readout")
+        assert "0,5650" in label.inner_text()
+        curve.press("Home")
+        assert label.inner_text() == "Passo 1 · MAE 0,7269"
+        assert page.locator(".slide:visible").get_by_role("heading", name="Como a rede aprendeu").count() == 1
+        if width in (1280, 390):
+            page.screenshot(path=str(preview / f"curva-interativa-{width}.png"), full_page=True)
+        curve.press("End")
+        assert "0,5650" in label.inner_text()
+        chart = page.locator(".curve-plot")
+        chart.click(position={"x": 20, "y": 20})
+        assert label.inner_text() == "Passo 1 · MAE 0,7269"
+        curve.press("End")
+    elif topic == "teste":
+        slide = page.locator(".slide:visible")
+        panels = (("Por nota real", "faixas", "1,3370"), ("Teste geral", "geral", "0,5845"))
+        for option, panel, expected in panels:
+            slide.get_by_text(option, exact=True).click()
+            visible = slide.locator(".chart-panel:visible")
+            assert visible.count() == 1 and visible.get_attribute("data-panel") == panel
+            assert expected in visible.inner_text()
+            assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth")
+            verify_plot_cells(slide)
+            if width in (1280, 390):
+                page.screenshot(path=str(preview / f"grafico-{panel}-{width}.png"), full_page=True)
+        page.locator("#test-geral").press("ArrowRight")
+        assert page.locator(".slide:visible .chart-panel:visible").get_attribute("data-panel") == "faixas"
+        page.locator(".slide:visible .chart-options label").first.click()
+    page.locator("#next").focus()
+
+
 def render_and_verify(preview, slide_pdf=None):
+    chart_counts = (0, 1, 0, 1, 3, 0, 0, 0, 0)
     documents = [
         PRESENTATION / "apresentacao_trabalho_final.html",
         PRESENTATION / "roteiro.html",
@@ -249,7 +298,7 @@ def render_and_verify(preview, slide_pdf=None):
         errors, requests = [], []
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.on("request", lambda request: requests.append(request.url) if request.url.startswith("http") else None)
-        for width, height in ((1920, 1080), (1280, 720), (390, 844), (320, 640)):
+        for width, height in ((1920, 1080), (1740, 1040), (1280, 720), (390, 844), (320, 640)):
             page.set_viewport_size({"width": width, "height": height})
             for path in documents:
                 page.goto(path.as_uri())
@@ -259,10 +308,22 @@ def render_and_verify(preview, slide_pdf=None):
                     assert page.locator(".slide:visible").evaluate("(el) => getComputedStyle(el).backgroundColor") == "rgba(0, 0, 0, 0)"
                     if width == 1920:
                         page.screenshot(path=str(preview / "slide-html-1920.png"))
-                    for index in range(6):
-                        assert page.locator(".slide:visible").count() == 1
-                        assert page.evaluate("document.documentElement.scrollWidth") <= width
-                        if index < 5:
+                    for index, expected_charts in enumerate((*chart_counts, 0)):
+                        slide = page.locator(".slide:visible")
+                        assert slide.count() == 1
+                        assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth")
+                        verify_plot_cells(slide)
+                        if width >= 1280 and index < len(chart_counts):
+                            assert page.evaluate("document.documentElement.scrollHeight") <= height, (width, index + 1)
+                        charts = slide.locator(".inline-chart img:visible")
+                        assert charts.count() == expected_charts
+                        assert charts.evaluate_all("(images) => images.every(img => img.complete && img.naturalWidth > 0)")
+                        topic = slide.get_attribute("aria-labelledby")
+                        if topic in ("treino", "teste"):
+                            verify_interactive_plot(page, topic, preview, width)
+                        if 0 < index < len(chart_counts) and width in (1280, 390):
+                            page.screenshot(path=str(preview / f"slide-integrado-{index + 1}-{width}.png"), full_page=True)
+                        if index < len(chart_counts):
                             page.keyboard.press("ArrowRight")
                     assert page.locator("#next").is_disabled()
                     assert page.locator("#construtor").is_visible()
@@ -270,7 +331,7 @@ def render_and_verify(preview, slide_pdf=None):
                     page.get_by_role("button", name="Sortear filme").click()
                     assert page.locator("#nota").inner_text() == "—"
                     page.locator('input[name="orcamento"]').fill("")
-                    page.locator('select[name="mes"]').select_option("4")
+                    page.locator('input[name="estreia"]').fill("2018-04-15")
                     page.get_by_role("button", name=re.compile("Selecionar gêneros")).click()
                     dialog = page.get_by_role("dialog")
                     assert dialog.is_visible() and page.locator("#generos").is_visible()
@@ -303,20 +364,39 @@ def render_and_verify(preview, slide_pdf=None):
         assert page.locator("#construtor").is_visible()
         static = browser.new_page(java_script_enabled=False)
         static.goto(documents[0].as_uri())
-        assert static.locator(".slide:visible").count() == 6
+        assert static.locator(".slide:visible").count() == len(chart_counts) + 1
+        assert static.locator('#curve-readout').inner_text() == "Passo 2.400 · MAE 0,5650"
+        for heading, expected in (("escolha-otimizador", "0,5245"), ("atualizacao", "0,03162"), ("votos", "0,5039"),
+                                  ("tamanho-rede", "0,5714"), ("creditos", "9.601")):
+            experiment = static.locator(f'.slide[aria-labelledby="{heading}"]')
+            assert expected in experiment.inner_text() and not experiment.locator('button, input').count()
+        assert "0,5845" in static.locator('.chart-panel[data-default]').inner_text()
+        assert static.locator(".inline-chart img:visible").count() == sum(chart_counts)
         static.close()
         page.goto(documents[0].as_uri())
         target_pdf = slide_pdf or PRESENTATION / "slide.pdf"
-        page.pdf(path=str(target_pdf), print_background=True, prefer_css_page_size=True)
+        core_pdf = page.pdf(print_background=True, prefer_css_page_size=True)
+        slide_titles = page.locator(".slide:not(.demo) h1, .slide:not(.demo) h2").all_text_contents()
         browser.close()
-    with pymupdf.open(target_pdf) as pdf:
-        assert len(pdf) == 5
-        assert "Construtor" not in pdf[-1].get_text() and "0,5703" in pdf[3].get_text()
+    with pymupdf.open(stream=core_pdf, filetype="pdf") as pdf:
+        assert len(pdf) == len(slide_titles) == len(chart_counts)
+        assert "Construtor" not in pdf[-1].get_text()
+        for page_index, expected in (
+            (2, ("0,5245", "0,5283", "0,5319", "0,9829", "0,9645")),
+            (3, ("0,03162", "0,000316", "0,1", "0,001", "Newton–Schulz")),
+            (4, ("0,5650", "MSE")), (5, ("0,5684", "0,6386", "0,7126", "0,5039")), (6, ("0,5714",)),
+            (7, ("0,5670", "9.601", "17,0")), (8, ("0,5845", "19,7%")),
+        ):
+            assert all(value in pdf[page_index].get_text() for value in expected), page_index + 1
+        assert tuple(sum(image["width"] / image["height"] > 2.5 for image in p.get_image_info())
+                     for p in pdf) == chart_counts
+        pdf.set_toc([[1, " ".join(title.split()), i] for i, title in enumerate(slide_titles, 1)])
         for index, page in enumerate(pdf, 1):
             for x0, y0, x1, y1, *_ in page.get_text("blocks"):
                 assert 0 <= x0 < x1 <= page.rect.width and 0 <= y0 < y1 <= page.rect.height
             assert len(page.get_text()) > 90
             page.get_pixmap(matrix=pymupdf.Matrix(.85, .85), alpha=False).save(preview / f"slide-{index}.png")
+        pdf.save(target_pdf, garbage=3, deflate=True)
 
 
 if __name__ == "__main__":
@@ -334,6 +414,7 @@ if __name__ == "__main__":
     verify_activations()
     export()
     render_evidence(args.preview)
+    export_charts()
     render_and_verify(args.preview)
     publish_team()
     print(package())

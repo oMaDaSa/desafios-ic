@@ -16,14 +16,14 @@ a{color:#78d5ff}small{color:#b8cade}
 </head>
 <body><main>
 <h1>Roteiro do painel</h1>
-<p>Use o painel para responder perguntas ou para mostrar um gráfico após o quinto slide. <a href="painel.pdf">Abrir o painel</a> · <a href="apresentacao_trabalho_final.html">Voltar aos slides</a>.</p>
+<p>Os gráficos aparecem nos slides de arquitetura, treino, experimentos e teste, junto da fala correspondente. <a href="apresentacao_trabalho_final.html">Abrir apresentação</a> · <a href="painel.pdf">PDF do painel técnico</a>.</p>
 <article><h2>1 · Resultado no teste</h2>
-<p>“A rede errou 0,5845 ponto em média. Prever sempre a mediana de 6,3 deu 0,7283. São os mesmos 5.838 filmes com pelo menos dez votos. O teste é retrospectivo.”</p></article>
+<p>“A rede errou 0,5845 ponto em média. A mediana de 6,3 deu 0,7283. São os mesmos 5.838 filmes com pelo menos dez votos. O teste é retrospectivo.”</p></article>
 <article><h2>2 · Créditos e ativações</h2>
-<p>“Cada linha liga resultados da mesma semente. Com os créditos, o ganho médio foi 0,0014 ponto, abaixo do limite de 0,005. Entre as ativações, a ReLU ficou ligeiramente à frente, com a inicialização fixa.”</p></article>
+<p>“Cada linha liga resultados da mesma semente. O ganho com os nomes foi de 0,0014 ponto. A ReLU teve o menor erro médio entre as ativações.”</p></article>
 <article><h2>3 · Curvas e taxas</h2>
-<p>“À esquerda está o MAE de validação ao longo do treino. À direita estão as duas taxas nominais. Muon atua nas matrizes ocultas, e AdamW na saída e nos vieses. O aquecimento dura 240 passos. A queda em cosseno termina em 1% da taxa máxima.”</p></article>
+<p>“À esquerda está o MAE de validação ao longo do treino. À direita estão as taxas de aprendizado. Muon atua nas matrizes ocultas, e AdamW na saída e nos vieses. O aquecimento dura 240 passos. A queda em cosseno termina em 1% da taxa máxima.”</p></article>
 <article><h2>4 · Gradiente e atualização</h2>
-<p>“A norma antes do clipping ficou abaixo de 5 nos 25 registros da semente 17. A atualização relativa por camada é a norma da mudança dividida pela norma dos parâmetros antes do passo. No fim, essa razão é pequena, e a norma global do gradiente vale 0,337.”</p>
-<small>Os logs registram amostras ao longo do treino. A contagem de clipping desta página vale para esses passos registrados.</small></article>
+<p>“A curva da esquerda mostra a norma global do gradiente. A da direita mostra a atualização relativa de cada camada, que é a norma da mudança dividida pela norma dos parâmetros antes do passo. No fim, a atualização é pequena, e a norma global do gradiente vale 0,337.”</p>
+<small>Os logs registram os sinais no passo 1 e a cada 100 passos.</small></article>
 </main></body></html>

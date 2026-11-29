@@ -36,36 +36,81 @@ small{color:var(--muted)}
   <p class="label">GBC073 · Trabalho final · Matheus Dantas e Vanessa Dias</p>
   <h1>Previsão de notas no TMDB</h1>
   <p>Estimamos a nota média de usuários do TMDB para filmes com pelo menos 10 votos na coleta, usando metadados que podem estar disponíveis antes da estreia.</p>
-  <nav aria-label="Seções do relatório"><a href="#atual">Protocolo atual</a><a href="#teste-atual">Resultado</a><a href="#historico">Experimentos anteriores</a></nav>
+  <nav aria-label="Seções do relatório"><a href="#atual">Dados e protocolo</a><a href="#teste-atual">Resultado</a><a href="#creditos-aprendidos">Votos e créditos</a><a href="#refino">Experimentos anteriores</a></nav>
 </header>
 
 <section id="atual">
   <h2>Por que a entrega usa pelo menos 10 votos</h2>
-  <p>O corte retoma a regra de votos do D3. Com poucos votos, cada avaliação individual altera bastante o alvo. Na validação do catálogo amplo, os filmes de 1 a 9 votos tinham desvio padrão de 1,81 ponto na nota, frente a 0,93 nos filmes com mais votos. Adotamos a faixa de 10+ como população do trabalho final e registramos seus 39.230 filmes, 46,7% da coorte anterior.</p>
+  <p>Com poucos votos, cada avaliação individual altera bastante o alvo. Na validação do catálogo amplo, os filmes de 1 a 9 votos tinham desvio padrão de 1,81 ponto na nota, frente a 0,93 nos filmes com mais votos. Adotamos a faixa de 10+ como população do trabalho final e registramos seus 39.230 filmes, 46,7% da coorte anterior.</p>
   <p>Para preservar a comparação, cada filme elegível permaneceu no grupo que já tinha. O conjunto aleatório ficou com 27.548 filmes de treino, 5.844 de validação e 5.838 de teste. No cronológico, são 35.527 no treino até 2020, 1.274 na validação de 2021–2022 e 2.429 no teste de 2023 a junho de 2026. Só depois do corte calculamos a média do alvo, escalas, valores para preencher ausentes e vocabulários no treino de cada protocolo.</p>
-  <p>A MLP tem três camadas de 32 unidades ReLU e uma saída linear. Testamos 98 entradas sem nomes de pessoas e 232 com nomes. As versões têm 5.313 e 9.601 parâmetros. Cada variante usou MSE, alvo centrado, 2.400 passos, lote de 128 e inicialização de Kaiming nas ocultas. Muon atualiza as matrizes ocultas com taxa máxima 0,03162. AdamW atualiza a saída e os vieses com taxa máxima 0,1. As taxas aquecem por 240 passos e decaem em cosseno. O clipping limita a norma do gradiente a 5.</p>
+  <p>A MLP da entrega tem 98 entradas, três camadas de 32 unidades ReLU e uma saída linear, com 5.313 parâmetros. Usamos MSE sobre o alvo centrado, com 2.400 passos e lotes de 128. Muon atualiza as matrizes ocultas com taxa máxima 0,03162. AdamW atualiza a saída e os vieses com taxa máxima 0,1. As taxas aquecem por 240 passos e decaem em cosseno.</p>
   <p>Os metadados incluem data, gênero, idioma, duração, orçamento e produtoras. A contagem de votos só serve para definir a elegibilidade observada na coleta. Na previsão anterior à estreia, a futura contagem ainda é desconhecida. <a href="../03_codigo/plano_final_10_votos.json">Plano atual</a> · <a href="../04_resultados/final_10_votos/dados/auditoria.json">Cobertura e auditoria</a>.</p>
+</section>
+
+<details id="refino">
+  <summary>Experimentos com votos, arquitetura e perda</summary>
+  <h3 id="origem-09697">De onde veio o erro de 0,9697</h3>
+  <p>A primeira MLP foi avaliada nos 12.604 filmes com pelo menos um voto. Ela teve MAE de 0,9697 no total, 1,2692 nos 6.766 filmes de 1 a 9 votos e 0,6226 nos 5.838 filmes de 10+ votos. A faixa de 1 a 9 votos representava 54% dos filmes e respondia por 70% da soma dos erros absolutos. Dos 2.921 filmes com um voto, 719 tinham nota 10 e 14 tinham nota 0.</p>
+  <p>Nos mesmos 5.838 filmes de teste com 10+ votos, a rede treinada no catálogo amplo fez 0,6226, e a treinada com o corte de 10 votos fez 0,5845. <a href="../04_resultados/rodada_mae/teste_retrospectivo.json">Teste da MLP ampla</a> · <a href="../04_resultados/final_10_votos/teste.json">Teste da rede escolhida</a>.</p>
+
+  <h3>Cortes de 4, 6 e 10 votos</h3>
+  <p>Treinar com mais filmes pode ajudar quando esses exemplos trazem informação útil. Comparamos os cortes de mais de 3 e mais de 5 votos com o de 10+. Cada receita reaprendeu o pré-processamento no seu treino. A última coluna usa os mesmos 5.844 filmes para medir o efeito da receita de treino. A penúltima mostra o erro esperado na população de cada corte.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th scope="col">Mínimo de votos</th><th scope="col">Treino</th><th scope="col">Validação do corte</th><th scope="col">MAE no corte</th><th scope="col">MAE nos mesmos 10+</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">4</th><td>37.295</td><td>7.909</td><td>0,6371</td><td>0,5756</td></tr>
+      <tr><th scope="row">6</th><td>32.819</td><td>6.953</td><td>0,6025</td><td>0,5708</td></tr>
+      <tr><th scope="row">10</th><td>27.548</td><td>5.844</td><td>0,5684</td><td>0,5684</td></tr>
+    </tbody>
+  </table></div>
+  <p>O corte de 4 votos cobre mais filmes e melhora o erro na faixa de 4 a 5 votos, de 0,9125 para 0,8695. No conjunto de 10+ que escolhemos para o trabalho, ambas as ampliações de treino pioraram nas três sementes. O corte também muda a população avaliada. Uma nota com maior dispersão costuma ser mais difícil de estimar pelos mesmos metadados.</p>
+
+  <h3>Profundidade, largura e perda</h3>
+  <p>Na triagem de 1.200 passos, testamos uma oculta com 32 ou 128 unidades e seis ocultas de 32. As duas redes rasas e a profunda ficaram atrás da referência de três ocultas de 32. A variante de três ocultas de 64 foi a melhor arquitetura alternativa na triagem. Aos 2.400 passos, com 14.721 parâmetros, teve MAE 0,5714 contra 0,5684 da referência. Isso mede a arquitetura sob a receita de treino que fixamos. Estimar efeitos de capacidade independentemente da taxa de aprendizado exigiria ajustar a taxa em cada arquitetura.</p>
+
+</details>
+
+<section id="creditos-aprendidos">
+  <h2>Mais votos no treino e nomes nos créditos</h2>
+  <p>Nos mesmos 5.844 filmes de validação de 10+ votos, os cortes de 10, 20, 50 e 100 votos no treino deram MAE de 0,5684, 0,5788, 0,6386 e 0,7126, respectivamente. Nos mesmos 2.622 filmes de validação de 100+, os quatro MAEs foram 0,5461, 0,5254, 0,5039 e 0,5043. Treinar com 10+ ficou melhor para a população principal. Treinar com 50+ foi a melhor opção nessa comparação restrita aos filmes mais votados.</p>
+  <p>Direção e elenco entram como indicadores de nomes. As redes de metadados, direção, elenco e ambos obtiveram 0,5684, 0,5702, 0,5683 e 0,5670 nos mesmos 5.844 filmes. A versão com ambos passou de 98 para 232 entradas e de 5.313 para 9.601 parâmetros. O tempo mediano de treino passou de 13,4 para 17,0 segundos, com uma thread na mesma CPU. Os tempos incluem as medições periódicas da validação e excluem o preparo dos dados. <a href="../04_resultados/votos_e_creditos/validacao.json">Resultados por configuração</a> · <a href="../04_resultados/votos_e_creditos/experimentos.csv">Execuções e tempos por semente</a>.</p>
 </section>
 
 <section id="teste-atual">
   <h2>Resultado da entrega</h2>
-  <p>Em três sementes nos mesmos filmes da validação, a MLP sem direção e elenco teve MAE médio de <b>0,5684</b>. Com os nomes, foi <b>0,5670</b>. O ganho de 0,0014 ficou abaixo do limite de 0,005 definido antes dos treinos. Escolhemos a rede de 98 entradas sem nomes, com semente 17 para o teste.</p>
+  <p>A rede de 98 entradas obteve MAE de <strong>0,5845</strong> em 5.838 filmes do teste aleatório de 10+ votos. Prever sempre 6,3, a mediana do treino, dá 0,7283. Nesses mesmos títulos, a MLP treinada com o catálogo a partir de um voto marcou 0,6226.</p>
   <details><summary>ReLU, Leaky ReLU e tanh na rede final</summary>
-    <p>No D2, o grupo já explorou ReLU, Leaky ReLU e tanh em outras redes e bases. Nesta rodada, a rede de 98 entradas foi mantida e trocamos apenas a não linearidade das ocultas. A ReLU zera valores negativos. A Leaky ReLU os multiplica por 0,01. A tanh limita a saída oculta entre −1 e 1. As três mantiveram a mesma inicialização Kaiming, as mesmas partições e os mesmos 2.400 passos para isolar a troca de função.</p>
-    <p>Em três sementes, os MAEs médios de validação foram <b>0,5684</b> para ReLU, <b>0,5703</b> para Leaky ReLU e <b>0,5695</b> para tanh. A ReLU ficou à frente por uma margem pequena. Este resultado vale com a inicialização fixa e as configurações testadas. O checkpoint da entrega permanece o mesmo. <a href="../04_resultados/ativacoes/validacao.json">Valores por semente</a> · <a href="../03_codigo/plano_ativacoes.json">Protocolo</a>.</p>
+    <p>Comparamos as três funções nas camadas ocultas da mesma rede de 98 entradas. A ReLU zera valores negativos. A Leaky ReLU os multiplica por 0,01. A tanh limita a saída oculta entre −1 e 1. Todas as variantes usaram as mesmas partições e 2.400 passos.</p>
+    <p>Em três sementes, os MAEs médios de validação foram <b>0,5684</b> para ReLU, <b>0,5703</b> para Leaky ReLU e <b>0,5695</b> para tanh. A ReLU ficou à frente por uma margem pequena, com a inicialização fixa na rede de referência. <a href="../04_resultados/ativacoes/validacao.json">Valores por semente</a> · <a href="../03_codigo/plano_ativacoes.json">Protocolo</a>.</p>
   </details>
   <div class="tablewrap"><table>
-    <thead><tr><th scope="col">Teste</th><th scope="col">Filmes</th><th scope="col">Mediana do treino</th><th scope="col">MLP</th></tr></thead>
+    <thead><tr><th scope="col">Teste de filmes com 10+ votos</th><th scope="col">Filmes</th><th scope="col">Mediana do treino</th><th scope="col">MLP de 98 entradas</th></tr></thead>
     <tbody>
       <tr><th scope="row">Aleatório, principal</th><td>5.838</td><td>0,7283</td><td><b>0,5845</b></td></tr>
-      <tr><th scope="row">Cronológico, complementar</th><td>2.429</td><td>0,6940</td><td>0,5604</td></tr>
+      <tr><th scope="row">Cronológico, 2023 a jun. de 2026</th><td>2.429</td><td>0,6940</td><td>0,5604</td></tr>
     </tbody>
   </table></div>
-  <p>Nos mesmos 5.838 filmes do teste principal, o modelo treinado no catálogo amplo teve MAE de <b>0,6226</b>. Aplicar o corte desde o preparo e refazer o treino reduziu o erro em <b>0,0382 ponto</b>, cerca de <b>6,1%</b>. Essa comparação mede a receita de dados inteira, incluindo os vocabulários e as escalas recalculadas.</p>
-  <p>Nos 2.413 IDs exatos do teste cronológico do D3, a receita atual marcou 0,5599 e o D3 marcou 0,5390, com os mesmos rótulos. O teste aleatório principal usa outros filmes. O recorte atual exige 10 votos e mantém a imputação de duração, enquanto o D3 exigia duração positiva.</p>
-  <p>O teste é retrospectivo e a faixa já foi consultada em rodadas anteriores. A mediana do treino é avaliada nos mesmos filmes como palpite constante. <a href="../04_resultados/final_10_votos/selecao.json">Validação por semente</a> · <a href="../04_resultados/final_10_votos/teste.json">Evidências de teste</a>.</p>
-  <p>O construtor carrega no navegador os pesos do checkpoint avaliado e o pré-processamento do treino. Escolha gênero, idioma, data, duração, orçamento e produtoras. Campos numéricos em branco recebem a imputação do modelo, com indicador de ausência. <a href="../02_apresentacao/apresentacao_trabalho_final.html#construtor">Abrir o construtor de filmes</a>.</p>
-  <p>As 98 entradas são 3 da data, 21 de gênero, 18 de idioma, 52 de produtoras, 2 de duração e 2 de orçamento. Gênero e produtoras aceitam múltiplas seleções. Idiomas, gêneros e produtoras também têm indicadores para categoria desconhecida e dado ausente. Os 5.313 parâmetros são os pesos e vieses aprendidos no treino.</p>
+  <h3>Quão grande é um erro de 0,58?</h3>
+  <p>No teste principal, <strong>63,0%</strong> das notas reais caíram entre 6 e 8. O MAE nessa faixa foi 0,4828. Foi 0,7316 abaixo de 6 e 1,3370 acima de 8, onde havia 93 filmes. No total, <strong>16,8%</strong> erraram por pelo menos um ponto. O desvio padrão das previsões foi 0,60, contra 0,94 das notas reais. A rede concentra as previsões mais perto do centro e perde precisão nas notas altas. <a href="../04_resultados/refino_mlp/predicoes_aleatorio.csv">Previsão de cada filme</a>.</p>
+  <p>O construtor usa os pesos avaliados e o preparo do treino. Preencha os metadados e tente mudar um gênero para observar a resposta da rede. Campos numéricos em branco recebem a imputação do modelo. <a href="../02_apresentacao/apresentacao_trabalho_final.html#construtor">Abrir o construtor de filmes</a>.</p>
+</section>
+
+<details id="mais-treino">
+  <summary>Mais filmes no treino, com teste fixo</summary>
+  <p>Com a receita já escolhida, juntamos os 5.844 filmes da validação aos 27.548 de treino. Fixamos as 98 entradas e o preparo original para comparar o tamanho do treino. As quatro receitas usam os mesmos 5.838 filmes do teste retrospectivo. Também testamos 2.909 passos, que dão ao treino ampliado aproximadamente o mesmo número de passagens pelos dados que 2.400 passos no treino original.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th scope="col">Filmes no treino</th><th scope="col">2.400 passos</th><th scope="col">2.909 passos</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">27.548</th><td>0,5838</td><td>0,5889</td></tr>
+      <tr><th scope="row">33.392</th><td>0,5827</td><td>0,5842</td></tr>
+    </tbody>
+  </table></div>
+  <p>Os valores são MAEs médios em três sementes. O 0,5845 da entrega usa o checkpoint predefinido da semente 17. Com 2.400 passos, o ganho médio de 0,0011 ponto ao ampliar o treino teve intervalo pareado de 95% de −0,0016 a +0,0039. O teste fixo permite medir esse efeito sem perder filmes para avaliar. A versão apresentada segue a divisão original. <a href="../04_resultados/mais_treino/teste_retrospectivo.json">Resultados por semente</a> · <a href="../03_codigo/plano_mais_treino.json">Plano</a>.</p>
+</details>
+
+<section id="custo-acrescimos">
+  <h2>Nota observada em prazo fixo</h2>
+  <p>Os CSVs próprios guardam nota e contagem agregadas. Para medir quanto o prazo pode mudar o alvo, cruzamos o piloto MovieLens Latest Small via ID TMDB. Havia 4.656 filmes com a janela de 365 dias coberta pelo arquivo. Desses, 150 tinham dez ou mais avaliações no primeiro ano. Entre os 62 filmes que já tinham cinco avaliações aos 90 dias, trocar a janela de 90 para 365 dias mudou a nota em 0,51 ponto em média absoluta, na escala 0–10. Esse piloto usa avaliações do MovieLens. Reconstruir o alvo do TMDB em um prazo comum exige snapshots datados do próprio TMDB. <a href="../04_resultados/piloto_janela.json">Contagens do piloto</a> · <a href="https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html">GroupLens</a>.</p>
 </section>
 
 <details>
@@ -73,11 +118,10 @@ small{color:var(--muted)}
   <p><b>Como chegamos a 5.313 parâmetros?</b> Cada camada densa tem um peso por ligação e um viés por unidade de saída. Somamos <code>(98 × 32 + 32) + 2 × (32 × 32 + 32) + (32 × 1 + 1)</code>. São 5.216 pesos e 97 vieses.</p>
   <p><b>Por que o treino usa MSE e a avaliação usa MAE?</b> O treino penaliza os erros ao quadrado, dando mais peso aos erros maiores. O MAE é a média da distância absoluta entre previsão e nota. Ele é medido em pontos de nota.</p>
   <p><b>O corte usa informação futura?</b> Ele define quais notas observadas entram no estudo. O modelo recebe só os metadados. A avaliação descreve filmes que atingiram dez votos na coleta. Os CSVs têm um recorte retrospectivo e a futura contagem de votos ainda é desconhecida antes da estreia.</p>
-  <p><b>Como explicar a comparação com o D3?</b> Cite os mesmos 2.413 filmes cronológicos. O D3 teve MAE 0,5390 e a entrega atual, 0,5599. O teste principal desta entrega usa outra divisão e teve 0,5845.</p>
 </details>
 
 <details id="historico">
-<summary>Experimentos anteriores e comparação com o D3</summary>
+<summary>Experimentos no catálogo amplo</summary>
 
 <section id="dados">
   <h2>Dados e avaliação</h2>
@@ -90,12 +134,12 @@ small{color:var(--muted)}
     </tbody>
   </table></div>
   <p>A rodada inicial reproduziu a ideia da Vanessa. Dividimos a nota em cinco faixas por quantis, embaralhamos cada faixa com a semente 42 e distribuímos os filmes em cerca de 70%/15%/15%. Isso manteve notas baixas e altas representadas nos três conjuntos. O ano continuou como entrada. O recorte cronológico usou treino até 2020, validação em 2021–2022 e teste de 2023 a junho de 2026, com as transformações reaprendidas no seu próprio treino.</p>
-  <p>O <code>vote_average</code> é o alvo. ID, contagem de votos, receita e popularidade atual ficam fora do vetor. A contagem de votos serve para elegibilidade, deduplicação e análise do erro. Treino, validação e teste têm IDs disjuntos <b>dentro de cada protocolo</b>. As duas divisões reaproveitam a mesma coleção. A turma já consultou períodos cronológicos em experiências do D3.</p>
+  <p>O <code>vote_average</code> é o alvo. ID, contagem de votos, receita e popularidade atual ficam fora do vetor. A contagem de votos serve para elegibilidade, deduplicação e análise do erro. Treino, validação e teste têm IDs disjuntos <b>dentro de cada protocolo</b>. As duas divisões reaproveitam a mesma coleção.</p>
   <div class="note"><p>Na validação aleatória, 6.758 filmes têm entre 1 e 9 votos. As notas desse grupo têm desvio padrão de <b>1,81</b> e concentram os <b>703</b> casos com nota exatamente 0 ou 10. Nos 5.844 filmes com dez ou mais votos, o desvio é <b>0,93</b>. Com poucos votos, cada voto pesa mais na média. As faixas também diferem em média da nota e podem diferir em época e gênero.</p></div>
-  <p>O Desafio 3 partiu de dez votos. A rodada inicial do trabalho final incluiu filmes com pelo menos um e usou outras partições. Para acompanhar a evolução da rede, comparamos as variantes nos mesmos filmes de cada rodada.</p>
+  <p>A rodada inicial incluiu filmes com pelo menos um voto e usou outras partições. Para acompanhar a evolução da rede, comparamos as variantes nos mesmos filmes de cada rodada.</p>
   <details><summary>O que foi aproveitado da Vanessa?</summary>
     <p>O commit <code>b88d7e1</code> acrescentou a preparação, uma base de 84.255 filmes e 248 atributos, o mapa de categorias e o script que treina nessa base. Preservamos a estratificação, o processamento e a MLP. Acrescentamos uma data-limite explícita, uma variante sem nomes de pessoas e uma campanha com pesos, curvas, validação e teste. Na importação, os 107 CSVs do repositório de entrega eram idênticos, byte a byte, aos de <code>ic/tmdb/</code>.</p>
-    <p>Os 67 treinos no índice da pasta que ela entregou usavam as bases de 43 e 44 entradas do D3. O arquivo <code>tema.txt</code> do repositório chama o alvo de IMDb. A coluna que treinamos vem do TMDB e <code>imdb_id</code> é um identificador de outro catálogo.</p>
+    <p>O arquivo <code>tema.txt</code> do repositório chama o alvo de IMDb. A coluna que treinamos vem do TMDB e <code>imdb_id</code> é um identificador de outro catálogo.</p>
   </details>
 </section>
 
@@ -114,22 +158,22 @@ small{color:var(--muted)}
 
 <section id="treino">
   <h2>Como treinamos</h2>
-  <p>Usamos inicialização normal de Kaiming nas ocultas, pesos da saída com média zero e desvio 0,01, e vieses zerados. A rede aprende o desvio em relação à média das notas do treino. Para uma nota 7,20 e média 6,64, o alvo centrado seria 0,56. Na previsão, somamos a média de volta. O MSE é a média dos erros ao quadrado. O MAE é a média dos erros absolutos, na unidade original da nota.</p>
+  <p>A rede aprende o desvio em relação à média das notas do treino. Para uma nota 7,20 e média 6,64, o alvo centrado seria 0,56. Na previsão, somamos a média de volta. O MSE é a média dos erros ao quadrado. O MAE é a média dos erros absolutos, na unidade original da nota.</p>
   <pre><code>loss = (model(x[indices]) - (y[indices] - target_mean)).square().mean()
 loss.backward()
-torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
 # Atualizar os parâmetros de cada otimizador.
 nota_prevista = model(x) + target_mean</code></pre>
-  <p>A confirmação usa 2.400 atualizações, lotes de 128, as sementes 17, 29 e 43 e o checkpoint do último passo. A triagem usa 1.200 passos nas sementes 17 e 29. A ordem dos filmes é igual para uma mesma partição e semente. O clipping reduz a norma global do gradiente a no máximo 5 quando ela ultrapassa esse valor. Adam e Muon reaproveitam duas receitas do Desafio 3.</p>
+  <p>A confirmação usa 2.400 atualizações, lotes de 128, as sementes 17, 29 e 43 e o checkpoint do último passo. A triagem usa 1.200 passos nas sementes 17 e 29. A ordem dos filmes é igual para uma mesma partição e semente.</p>
+  <p>Na busca de otimização, ajustamos a taxa de cinco otimizadores e testamos quatro agendas para Muon e AdamW. Na confirmação, Muon com aquecimento e cosseno teve MAE de 0,5245, ante 0,5283 com cosseno e 0,5319 com a referência Adam de taxa constante. Na validação aleatória do catálogo de 1+ voto, as receitas Adam e Muon + AdamW tiveram MAE de 0,9829 e 0,9645, respectivamente, com as mesmas 114 entradas. Essa comparação inclui as taxas e agendas de cada receita. Mantivemos Muon + AdamW no modelo de 98 entradas. <a href="../../desafio_3/04_resultados/rodada_duracao_completa/resumo_apresentacao.json">Confirmação dos otimizadores</a> · <a href="../../desafio_3/04_resultados/experimentos.csv">Execuções de taxas e agendas</a> · <a href="../04_resultados/selecao_validacao.json">Comparação no catálogo amplo</a>.</p>
   <ul>
     <li><b>Adam</b> atualiza a rede inteira com taxa constante 0,001. As médias móveis do gradiente e do gradiente ao quadrado usam β₁ = 0,9 e β₂ = 0,999. O ε é 10⁻⁸.</li>
-    <li><b>Muon + AdamW</b> usa Muon nas matrizes ocultas, com taxa nominal máxima 0,03162, e AdamW na saída e nos vieses, com taxa máxima 0,1. A taxa de cada grupo sobe nos 240 primeiros passos e cai em cosseno até 1% do seu pico nominal.</li>
+    <li><b>Muon + AdamW</b> usa Muon nas matrizes ocultas, com taxa máxima 0,03162, e AdamW na saída e nos vieses, com taxa máxima 0,1. A taxa de cada grupo sobe nos 240 primeiros passos e cai em cosseno até 1% do seu pico.</li>
   </ul>
   <details><summary>Detalhes de Muon, AdamW e regularização</summary>
     <p>Muon usa momento 0,95, Nesterov e cinco iterações de Newton–Schulz para transformar aproximadamente a matriz de atualização. A opção <code>original</code> ajusta internamente a taxa pela forma da matriz. AdamW mantém β₁ = 0,9, β₂ = 0,999 e ε = 10⁻⁸, com a penalização aplicada diretamente ao peso. As matrizes de todas as receitas recebem <code>weight_decay=0.01</code> e os vieses recebem zero. No Adam clássico, essa penalização entra no gradiente. A experiência compara as duas receitas completas, incluindo agendas, taxas e forma de regularizar. [<a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Muon.html">Muon na documentação</a> · <a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html">Adam na documentação</a>]</p>
   </details>
-  <details><summary>Por que testar Huber e erro absoluto?</summary>
-    <p>No MSE, errar quatro pontos custa 16 unidades e errar um ponto custa uma. Essa diferença dá bastante peso às notas extremas. Huber com δ = 1 é quadrática perto de zero e cresce linearmente depois de um ponto. O erro absoluto cresce linearmente em toda a escala e coincide com a métrica que queremos minimizar. Usamos as mesmas taxas e arquitetura ao trocar a perda. <a href="https://docs.pytorch.org/docs/stable/generated/torch.nn.modules.loss.HuberLoss.html">Huber no PyTorch</a> · <a href="https://docs.pytorch.org/docs/stable/generated/torch.nn.L1Loss.html">L1 no PyTorch</a>.</p>
+  <details><summary>Por que testar erro absoluto?</summary>
+    <p>No MSE, errar quatro pontos custa 16 unidades e errar um ponto custa uma. O erro absoluto cresce linearmente e corresponde à métrica usada na avaliação. Mantivemos as taxas e a arquitetura ao trocar a função de perda.</p>
   </details>
 </section>
 
@@ -158,32 +202,6 @@ nota_prevista = model(x) + target_mean</code></pre>
   </table></div>
   <p>A redução de <b>0,0371 ponto</b> na faixa de 10+ votos equivale a cerca de 6% nos mesmos 5.838 filmes. Essa faixa representa 46,3% do teste. No catálogo inteiro, a referência continua com 0,9697, frente a 1,1386 ao prever sempre a mediana do treino. Os filmes de 1 a 9 votos representam 53,7% dos exemplos e 70,3% da soma dos erros absolutos da referência. O volume de votos só define a faixa depois da coleta.</p>
   <p>No teste cronológico, a rede geral sem nomes teve MAE 0,8240. A receita com nomes da rodada inicial marcou 0,7964 nos mesmos 2.938 filmes. O efeito dos créditos pode variar com a partição. Os dois testes já tinham sido consultados, e o catálogo foi coletado por popularidade sem registrar a disponibilidade de cada atributo antes da estreia. Esses números descrevem a avaliação retrospectiva. <a href="../04_resultados/rodada_mae/teste_retrospectivo.json">Métricas de teste e RMSE</a>.</p>
-  <h3>Por que o Desafio 3 tinha MAE menor?</h3>
-  <p>O <b>0,5245 do D3</b> era a média de validação de três sementes em 1.272 filmes de 2021–2022, com pelo menos 10 votos e duração positiva. O <b>0,9697 do trabalho final</b> é de um teste aleatório de 12.604 filmes a partir de um voto. A comparação abaixo usa o mesmo conjunto de teste e as mesmas notas em cada linha.</p>
-  <div class="tablewrap"><table>
-    <thead><tr><th scope="col">Teste retrospectivo</th><th scope="col">Filmes</th><th scope="col">D3 · 44 entradas</th><th scope="col">Trabalho final · cronológico com créditos</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">2023–2025</th><td>2.028</td><td><b>0,5122</b></td><td>0,5663</td></tr>
-      <tr><th scope="row">Jan.–jun. de 2026</th><td>385</td><td><b>0,6806</b></td><td>0,7652</td></tr>
-      <tr><th scope="row">Total</th><td>2.413</td><td><b>0,5390</b></td><td>0,5981</td></tr>
-    </tbody>
-  </table></div>
-  <p>Com o mesmo checkpoint do trabalho final, o MAE cronológico passou de <b>0,7964</b> em todos os 2.938 filmes para <b>0,5998</b> ao excluir 509 filmes com menos de dez votos. Limitando a avaliação aos IDs exatos do D3, chegou a <b>0,5981</b>. A mudança de quem entra no teste explica boa parte da diferença. Nos mesmos filmes, o D3 ainda errou 0,0590 ponto a menos.</p>
-  <details><summary>O que conseguimos ao repetir o treino com os mesmos filmes do D3?</summary>
-    <p>Os checkpoints originais viram conjuntos diferentes. O treino cronológico do trabalho final tinha 79.548 filmes, dos quais 44.021 com menos de dez votos, e média de nota 6,651. O D3 usou 35.470 filmes com média 6,186. As duas receitas tiveram 2.400 passos de 128 exemplos, cerca de 3,9 passagens pelo treino mais amplo e 8,7 pelo menor. Essas diferenças mudam o que a rede aprende. A comparação dos checkpoints não mede isoladamente cada causa.</p>
-    <p>Fizemos nove treinos para fixar filme, semente, ordem dos lotes e otimizadores. Usamos os 35.470 IDs de treino e os 1.272 de validação do D3. Ajustamos as entradas novas só no treino. Os MAEs médios de validação foram:</p>
-    <div class="tablewrap"><table>
-      <thead><tr><th scope="col">Receita</th><th scope="col">Entradas</th><th scope="col">MAE médio</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">D3 · MSE</th><td>44</td><td>0,5245</td></tr>
-        <tr><th scope="row">D3 · L1</th><td>44</td><td>0,5315</td></tr>
-        <tr><th scope="row">Trabalho final · sem direção e elenco</th><td>100</td><td>0,5210</td></tr>
-        <tr><th scope="row">Trabalho final · com direção e elenco</th><td>234</td><td>0,5240</td></tr>
-      </tbody>
-    </table></div>
-    <p>A variante sem nomes melhorou duas das três sementes, com ganho médio de 0,0035, abaixo dos 0,005 definidos antes do treino. As entradas adicionais incluem orçamento e produtoras. O efeito dos dois campos ficou combinado nesse teste. A média das previsões dos três checkpoints do D3 chegou a 0,5181, perto dos 0,5173 do checkpoint s17 usado no teste. A avaliação dessas novas alternativas parou na validação, conforme o plano. O D3 segue como referência nesse recorte.</p>
-    <p>Os arquivos registram cada semente e cada previsão. As janelas foram consultadas anteriormente. <a href="../04_resultados/comparacao_d3/selecao.json">Validação controlada</a> · <a href="../04_resultados/comparacao_d3/teste_retrospectivo.json">Teste pareado</a> · <a href="../04_resultados/comparacao_d3/media_checkpoints/validacao.json">Média de checkpoints</a>.</p>
-  </details>
   <details><summary>Podemos reduzir o efeito dos filmes com poucos votos?</summary>
     <p>Fizemos seis treinos adicionais nas mesmas partições e com as mesmas três sementes. Em uma variante, duplicamos no treino cada filme com dez ou mais votos. Na outra, suavizamos as notas de treino em direção à média de 6,22 dos filmes mais votados, com força equivalente a cinco votos. A validação inteira continuou usando as notas observadas.</p>
     <div class="tablewrap"><table>
@@ -202,7 +220,6 @@ nota_prevista = model(x) + target_mean</code></pre>
       <thead><tr><th scope="col">Mudança</th><th scope="col">MAE geral</th><th scope="col">MAE na faixa 10+</th><th scope="col">Parâmetros</th></tr></thead>
       <tbody>
         <tr><th scope="row">Referência com MSE</th><td>0,9690</td><td>0,6175</td><td>5.825</td></tr>
-        <tr><th scope="row">Huber δ = 1</th><td>0,9676</td><td>0,6077</td><td>5.825</td></tr>
         <tr><th scope="row">Perda absoluta</th><td>0,9665</td><td>0,6028</td><td>5.825</td></tr>
         <tr><th scope="row">Duas ocultas de 32</th><td>0,9703</td><td>0,6172</td><td>4.769</td></tr>
         <tr><th scope="row">Três ocultas de 64</th><td>0,9681</td><td>0,6139</td><td>15.745</td></tr>

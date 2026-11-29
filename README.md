@@ -9,11 +9,13 @@ Esta pasta reúne materiais de estudo e entregas da disciplina GBC073, mais uma 
 | [`desafio_1/`](desafio_1/) | Mapa de características para um Perceptron, implementado em PyTorch | [`desafio1.py`](desafio_1/desafio1.py) e [`DOCUMENTACAO.md`](desafio_1/DOCUMENTACAO.md) |
 | [`desafio_2/`](desafio_2/) | Ativação e inicialização de MLPs profundos, harness, submissão e experimentos | [`harness_desafio2.py`](desafio_2/harness_desafio2.py), [`submissão`](desafio_2/desafio2/desafio2_matheus_dantas_e_vanessa_dias.py) e [`jornada`](desafio_2/jornada_experimentos_e_resultados.md) |
 | [`desafio_3/`](desafio_3/) | Regressão TMDB: tratamentos de dados, cinco receitas de otimizador, quatro agendas e três sementes | [`guia completo`](desafio_3/01_estudo/guia_desafio3.html), [`apresentação`](desafio_3/02_apresentacao/apresentacao_desafio3.html) e [`organização e entrega`](desafio_3/README.md) |
-| [`desafio_4/`](desafio_4/) | Trabalho final TMDB: preparação da Vanessa, comparação com e sem nomes de pessoas, avaliação aleatória e cronológica | [Materiais, código e entrega](desafio_4/README.md) |
+| [`desafio_4/`](desafio_4/) | Trabalho final TMDB: arquitetura, cortes de votos e nomes de direção e elenco | [Materiais, código e entrega](desafio_4/README.md) |
 | [`tmdb/`](tmdb/) | Extração e enriquecimento anual de filmes via API do TMDB | [`extract_movies.py`](tmdb/extract_movies.py), [`enrich_movies_credits.py`](tmdb/enrich_movies_credits.py) |
 | [`filmes_old/`](filmes_old/) | Conjunto anterior de CSVs por ano | Dados históricos locais |
 
 ## Executar os desafios
+
+O trabalho final usa uma MLP de 98 entradas e três ocultas de 32. O MAE foi 0,5845 em 5.838 filmes com 10+ votos. O [guia](desafio_4/01_estudo/guia_trabalho_final.html#creditos-aprendidos) compara os cortes de votos e o custo de acrescentar nomes de direção e elenco. O [ZIP](desafio_4/05_entrega/trabalho_final_tmdb.zip) inclui os tensores necessários para reproduzir o resultado.
 
 O Desafio 3 usa apenas filmes com duração positiva, sem substituir valores ausentes: 35.470 no treino e 1.272 na validação. São 44 entradas, com uma para duração. A baseline do protocolo é Adam com taxa constante 0,001, com MAE médio 0,5319; entre os três finalistas, Muon com aquecimento + cosseno teve a menor média, 0,5245, em três sementes. A rodada atual tem 67 execuções registradas, incluindo controles adicionais preservados; as campanhas anteriores permanecem preservadas. O checkpoint Muon da semente 17 teve MAE retrospectivo 0,5122 nos 2.028 filmes elegíveis de 2023–2025 e 0,6806 nos 385 de 2026. Ambos os períodos já tinham sido consultados; essas avaliações não são testes independentes. O [histórico do projeto TMDB](historico_projeto_tmdb.html) e o [mapa do D3](desafio_3/README.md) explicam as campanhas, a instrumentação e os arquivos. O commit de entrega ao repositório do grupo permanece pendente.
 

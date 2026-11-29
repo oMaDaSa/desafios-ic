@@ -1,0 +1,20 @@
+{
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 43,
+  "passos_previstos": 2909,
+  "passos_concluidos": 2909,
+  "lote": 128,
+  "entradas": 98,
+  "parametros": 5313,
+  "media_treino": 6.222358177319068,
+  "situacao": "complete",
+  "tempo_segundos": 16.570789899999,
+  "mae_monitor_treino": 0.575730562210083,
+  "mse_monitor_treino": 0.5204539895057678,
+  "variante": "mais_passos",
+  "filmes_treino": 27548,
+  "passagens_equivalentes": 13.516480325250471
+}

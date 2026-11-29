@@ -1,0 +1,142 @@
+{
+  "plano": {
+    "pergunta": "Melhorar a estimativa no catálogo de 10+ votos e medir o custo em erro de ampliar a cobertura para 4+ e 6+.",
+    "hipoteses": {
+      "arquitetura": "Medir se capacidade ou profundidade limita a MLP de três ocultas de 32.",
+      "perda": "Huber pode reduzir a influência das notas distantes sem abandonar o sinal dos erros pequenos.",
+      "creditos": "Comparar indicadores de diretores com duas estatísticas do seu histórico. Testar histórico de produtoras para aproveitar nomes fora do vocabulário.",
+      "recorte": "Treinar com mínimo de 4, 6 ou 10 votos. Medir as próprias populações e comparar todos na mesma validação de 10+ e nas faixas disjuntas."
+    },
+    "controles": "Mesmas partições por ID do D4. Transformações reajustadas somente no treino de cada recorte. ReLU, Muon + AdamW, aquecimento e cosseno e lotes de 128. Ordem de lotes igual por semente nos mesmos filmes. Contagem atual de votos só para recortes. Sem acesso ao NPZ de teste durante a seleção.",
+    "triagem": {
+      "passos": 1200,
+      "sementes": [
+        17,
+        29
+      ],
+      "regra": "Medir o MAE médio na mesma validação aleatória de 10+ votos. Levar a menor média de cada família à confirmação, junto com a referência e os dois recortes. As alternativas são comparadas uma por vez."
+    },
+    "confirmacao": {
+      "passos": 2400,
+      "sementes": [
+        17,
+        29,
+        43
+      ],
+      "ganho_minimo": 0.005,
+      "regra": "Manter o universo principal de 10+. Entre receitas com redução média de pelo menos 0,005 no MAE aleatório e melhora em duas das três sementes, encaminhar a melhor para a checagem temporal. Na ausência de ganho suficiente, checar a melhor alternativa para diagnóstico. Para adoção, exigir também MAE médio temporal até 0,005 acima da referência. Congelar a escolha antes de reavaliar no teste histórico."
+    },
+    "historico": {
+      "peso_prior": 10,
+      "minimo_votos_filme_anterior": 10,
+      "regra": "Para cada pessoa ou produtora, contar filmes anteriores do treino e somar suas notas. Suavizar a média com dez filmes fictícios na média geral dos filmes anteriores do treino. Usar a média dos desvios suavizados entre os créditos e o log da maior contagem. Tratar estreantes como desvio e contagem zero. Atualizar após processar todos os filmes que estrearam no mesmo dia."
+    },
+    "variantes": {
+      "referencia": {},
+      "rasa32": {
+        "familia": "arquitetura",
+        "ocultas": [
+          32
+        ]
+      },
+      "rasa128": {
+        "familia": "arquitetura",
+        "ocultas": [
+          128
+        ]
+      },
+      "larga64": {
+        "familia": "arquitetura",
+        "ocultas": [
+          64,
+          64,
+          64
+        ]
+      },
+      "profunda32": {
+        "familia": "arquitetura",
+        "ocultas": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "huber": {
+        "familia": "perda",
+        "perda": "huber"
+      },
+      "diretor_binario": {
+        "familia": "creditos",
+        "creditos": "diretor_binario"
+      },
+      "historico_diretor": {
+        "familia": "creditos",
+        "creditos": "director"
+      },
+      "historico_produtora": {
+        "familia": "creditos",
+        "creditos": "production_companies"
+      },
+      "min4": {
+        "minimo": 4
+      },
+      "min6": {
+        "minimo": 6
+      }
+    },
+    "teste": "Semente 17 predefinida, referências e candidata congeladas. Reavaliar no mesmo teste aleatório e cronológico já consultados. Reportar MAE, RMSE, fração com erro de pelo menos 1 ponto, baseline da mediana e dispersão real e prevista. Calcular IC pareado por reamostragem de filmes somente para descrever a variação amostral do teste aleatório retrospectivo."
+  },
+  "treino": {
+    "objetivo": "Estimar vote_average de filmes do catálogo TMDB com metadados",
+    "hipoteses": [
+      "Direção e elenco frequentes podem baixar o MAE frente à mesma receita sem nomes de pessoas.",
+      "A receita Muon do D3 pode manter a vantagem sobre Adam na nova base.",
+      "Um recorte de estreias recentes pode ter erro diferente da amostra aleatória do catálogo."
+    ],
+    "data_limite": "2026-06-30",
+    "minimo_votos": 1,
+    "semente_divisao": 42,
+    "ultimo_ano_treino_temporal": 2020,
+    "ultimo_ano_validacao_temporal": 2022,
+    "sementes_treino": [
+      17,
+      29,
+      43
+    ],
+    "semente_teste": 17,
+    "passos": 2400,
+    "lote": 128,
+    "log_cada": 100,
+    "tolerancia_mae": 0.005,
+    "ordem_simplicidade": [
+      "adam_sem_pessoas",
+      "adam_com_pessoas",
+      "muon_sem_pessoas",
+      "muon_com_pessoas"
+    ],
+    "ajuste": "Minimizar MAE médio de validação nos três checkpoints do último passo. Entre as receitas até 0,005 ponto acima da menor média, escolher a primeira na ordem de simplicidade. Seleção independente por protocolo. Fixar a semente 17 para o teste final de cada protocolo.",
+    "controle": "Mesmos filmes, sementes, tamanho de lote e passos dentro de cada protocolo. As receitas de otimizador e agenda vieram do D3. As produtoras ficam nos dois conjuntos. Acrescentar nomes altera o número de entradas e parâmetros. As médias dos protocolos não isolam o efeito do tipo de divisão.",
+    "base": "Junho de 2026 preserva o horizonte histórico do D3 e é o corte da mesma coorte para as duas divisões. Um voto mantém o limiar usado por Vanessa. O teste estratificado estima erro no catálogo elegível. O corte temporal é uma verificação retrospectiva em períodos já estudados."
+  },
+  "python": "3.14.7",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "sha256_codigo": {
+    "refinar_mlp.py": "62561c317de7e8f21a418913fcb2fea38ef3aa9339a6f7bd86213cfbcd9fc275",
+    "plano_refino_mlp.json": "a8d193f7511bd8f3184fd18d7674ab1be547353701a6fe2dd74858dc1d50b2f4",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e",
+    "treino.py": "f262d757e4568d0d3b110e01840b044ff0ff864a66b0a857c96af376a1f46348",
+    "preparar_dados.py": "27fef3b6d3d3d6c037f23f76e7b9006ff187aa27f7d1c8d3406ecce4444e2ffe",
+    "final_10_votos.py": "725716bc8ebd2a4764e011bd3544ea817eac76320f9981f25c065ce8c7fa8d1d"
+  },
+  "sha256_base": "222b7e414b205082b558797d25666cec9d506755b459ae74bf4918f95e5f0149",
+  "sha256_particoes": {
+    "aleatorio": "ec14c7f919ded02ba62504c5dc65e3d77b377ce3a209239b1a4b41e26ada1e93",
+    "temporal": "09f09048740f5fd4ee21275edbe7d19e1973ecba7706a9c3fa6de706d2190d13"
+  }
+}

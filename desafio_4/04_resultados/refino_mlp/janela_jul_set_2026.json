@@ -1,0 +1,55 @@
+{
+  "janela": [
+    "2026-07-01",
+    "2026-09-30"
+  ],
+  "minimo_votos": 10,
+  "semente": 17,
+  "regra": "IDs ausentes de todo o D4 anterior. Sem ajuste adicional. Mesma coleta sem data de snapshot por filme.",
+  "sha256_selecao": "4e24d3da2eb775880bd7a9d7bcf135e686528186b895ca7f5f1bc72a8951dc84",
+  "sha256_checkpoints": {
+    "referencia": "b4398f8613242798e003da8bdc911fab1c0e461b3927de65bdff1e213cb2f791",
+    "historico_diretor": "5cc92a52d5965716aaee1de9b38b65632add58ff2dc7e5acc0d7f36b01b0fadf"
+  },
+  "modelos": {
+    "referencia": {
+      "filmes": 136,
+      "mae": 0.7571702003479004,
+      "rmse": 0.9717922210693359,
+      "mae_mediana": 0.887330949306488,
+      "fracao_erro_1_ou_mais": 0.3088235294117647,
+      "fracao_notas_6_a_8": 0.6985294117647058,
+      "desvio_notas": 1.0024683475494385,
+      "desvio_previsoes": 0.5133266448974609,
+      "p10_p50_p90": [
+        5.635999917984009,
+        6.786999940872192,
+        8.008000373840332
+      ],
+      "vies_medio": -0.2554507851600647
+    },
+    "historico_diretor": {
+      "filmes": 136,
+      "mae": 0.7459923028945923,
+      "rmse": 0.9671549201011658,
+      "mae_mediana": 0.887330949306488,
+      "fracao_erro_1_ou_mais": 0.3088235294117647,
+      "fracao_notas_6_a_8": 0.6985294117647058,
+      "desvio_notas": 1.0024683475494385,
+      "desvio_previsoes": 0.4953765273094177,
+      "p10_p50_p90": [
+        5.635999917984009,
+        6.786999940872192,
+        8.008000373840332
+      ],
+      "vies_medio": -0.21412111818790436
+    }
+  },
+  "ganho_pareado": {
+    "ganho_medio": 0.011177939362823963,
+    "ic_95_percentil": [
+      -0.01829895549453795,
+      0.04125179601833226
+    ]
+  }
+}

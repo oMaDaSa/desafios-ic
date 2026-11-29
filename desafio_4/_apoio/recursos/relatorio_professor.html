@@ -31,22 +31,19 @@ footer{margin-top:14px;border-top:1px solid #cedae6;padding-top:6px;font-size:9.
 <h2>Problema e dados</h2>
 <p>Estimamos a nota média do TMDB usando metadados do filme. O recorte inclui 39.230 filmes com pelo menos dez votos na coleta. Após manter um registro por ID, preservamos a divisão aleatória estratificada original e aplicamos o corte a treino, validação e teste. Restaram 27.548, 5.844 e 5.838 filmes, respectivamente. Estatísticas e vocabulários foram calculados só no treino. Votos, popularidade e bilheteria ficaram fora das entradas.</p>
 <h2>Modelo e treinamento</h2>
-<p>A MLP escolhida tem 98 entradas de data, gênero, idioma, duração, orçamento e produtoras. São três camadas ocultas de 32 unidades ReLU e uma saída linear, somando 5.313 parâmetros. A rede aprende o desvio da nota em relação à média do treino. Usamos MSE, 2.400 passos de 128 exemplos e aquecimento de 240 passos seguido de cosseno. Muon atualiza as matrizes ocultas com taxa nominal máxima de 0,03162. AdamW atualiza a saída e os vieses com taxa máxima de 0,1.</p>
+<p>A MLP escolhida tem 98 entradas de data, gênero, idioma, duração, orçamento e produtoras. São três camadas ocultas de 32 unidades ReLU e uma saída linear, somando 5.313 parâmetros. A rede aprende o desvio da nota em relação à média do treino. Usamos MSE, 2.400 passos de 128 exemplos e aquecimento de 240 passos seguido de cosseno. Muon atualiza as matrizes ocultas com LR máximo de 0,03162. AdamW atualiza a saída e os vieses com LR máximo de 0,1.</p>
 <h2>Decisões na validação</h2>
 <table>
-  <thead><tr><th>Comparação</th><th>MAE médio em três sementes</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Direção e elenco</th><td>Sem nomes {{sem}} · com nomes {{com}}</td></tr>
-    <tr><th scope="row">Ativação com Kaiming fixo</th><td>ReLU {{relu}} · Leaky ReLU {{leaky}} · tanh {{tanh}}</td></tr>
-  </tbody>
+  <thead><tr><th>Votos no treino</th><th>4+</th><th>6+</th><th>10+</th><th>20+</th><th>50+</th><th>100+</th></tr></thead>
+  <tbody><tr><th scope="row">MAE de validação</th><td>{{min4}}</td><td>{{min6}}</td><td><strong>{{min10}}</strong></td><td>{{min20}}</td><td>{{min50}}</td><td>{{min100}}</td></tr></tbody>
 </table>
-<p>O ganho médio dos créditos ficou abaixo de 0,005 ponto e acrescentava 4.288 pesos. A ReLU teve a menor média entre as ativações testadas. Usamos a versão sem nomes e o último checkpoint da semente 17, fixada no plano.</p>
+<p>As médias usam três sementes e os mesmos 5.844 filmes com 10+ votos. Acrescentar nomes de direção e elenco deu MAE de {{creditos}}, com acréscimo de 4.288 parâmetros. Escolhemos a MLP de metadados e avaliamos o checkpoint final da semente 17.</p>
 <h2>Teste retrospectivo</h2>
 <div class="result">
   <div><strong>{{mae}}</strong>MAE do modelo escolhido</div>
   <div><strong>{{mediana}}</strong>MAE ao prever sempre a mediana do treino</div>
 </div>
-<p>Os dois erros acima usam os mesmos 5.838 filmes. As notas e os metadados vêm de uma coleta retrospectiva. O resultado descreve o recorte de filmes com pelo menos dez votos. A disponibilidade de cada atributo na data da estreia é desconhecida.</p>
+<p>Nos mesmos 5.838 filmes, a MLP treinada com o catálogo de 1+ voto errou {{amplo}}. A avaliação descreve filmes com pelo menos dez votos na coleta retrospectiva. A disponibilidade de cada atributo na data da estreia é desconhecida.</p>
 <footer>O painel detalha a comparação e os sinais de treino. O README indica os comandos para reprodução com as partições incluídas.</footer>
 </body>
 </html>

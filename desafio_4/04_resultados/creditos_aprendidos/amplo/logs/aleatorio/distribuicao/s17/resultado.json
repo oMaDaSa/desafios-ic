@@ -1,0 +1,22 @@
+{
+  "execucao": "aleatorio/distribuicao/s17",
+  "protocolo": "aleatorio",
+  "variante": "distribuicao",
+  "semente": 17,
+  "situacao": "complete",
+  "passos_concluidos": 2400,
+  "passos_previstos": 2400,
+  "lote": 128,
+  "tempo_segundos": 19.199340200000734,
+  "media_treino": 6.642823063023208,
+  "entradas": 114,
+  "parametros": 6485,
+  "mae_validacao": 0.96155846118927,
+  "mse_validacao": 1.7801334857940674,
+  "configuracao": {
+    "historicos": [],
+    "distribuicao": true
+  },
+  "mediana_treino": 6.573999881744385,
+  "comando": "python aprender_creditos.py --grupo amplo --execucao aleatorio/distribuicao/s17 --saida reproducoes/amplo_distribuicao_s17"
+}

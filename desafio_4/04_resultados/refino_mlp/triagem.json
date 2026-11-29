@@ -1,0 +1,138 @@
+{
+  "variantes": {
+    "referencia": {
+      "media": 0.5683798789978027,
+      "desvio_amostral": 0.0016003158379586464,
+      "por_semente": {
+        "17": 0.5672482848167419,
+        "29": 0.5695114731788635
+      },
+      "mae_populacao": 0.5683798739748569,
+      "parametros": 5313,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.0,
+      "sementes_com_ganho": 0
+    },
+    "rasa32": {
+      "media": 0.575465589761734,
+      "desvio_amostral": 0.0012463244573156474,
+      "por_semente": {
+        "17": 0.5745843052864075,
+        "29": 0.5763468742370605
+      },
+      "mae_populacao": 0.5754655731845442,
+      "parametros": 3201,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": -0.007085710763931274,
+      "sementes_com_ganho": 0
+    },
+    "rasa128": {
+      "media": 0.5761199295520782,
+      "desvio_amostral": 0.0018281195541600286,
+      "por_semente": {
+        "17": 0.5774126052856445,
+        "29": 0.574827253818512
+      },
+      "mae_populacao": 0.5761199644798289,
+      "parametros": 12801,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": -0.007740050554275513,
+      "sementes_com_ganho": 0
+    },
+    "larga64": {
+      "media": 0.5668161809444427,
+      "desvio_amostral": 0.004611328842425427,
+      "por_semente": {
+        "17": 0.5635554790496826,
+        "29": 0.5700768828392029
+      },
+      "mae_populacao": 0.5668161815609694,
+      "parametros": 14721,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.0015636980533599854,
+      "sementes_com_ganho": 1
+    },
+    "profunda32": {
+      "media": 0.5722758173942566,
+      "desvio_amostral": 0.0024854839503844427,
+      "por_semente": {
+        "17": 0.5705183148384094,
+        "29": 0.5740333199501038
+      },
+      "mae_populacao": 0.572275787752675,
+      "parametros": 8481,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": -0.0038959383964538574,
+      "sementes_com_ganho": 0
+    },
+    "huber": {
+      "media": 0.5668896436691284,
+      "desvio_amostral": 0.0015542071856877284,
+      "por_semente": {
+        "17": 0.5679886341094971,
+        "29": 0.5657906532287598
+      },
+      "mae_populacao": 0.5668896537688723,
+      "parametros": 5313,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.0014902353286743164,
+      "sementes_com_ganho": 1
+    },
+    "diretor_binario": {
+      "media": 0.570079118013382,
+      "desvio_amostral": 0.003980306226520322,
+      "por_semente": {
+        "17": 0.5728936195373535,
+        "29": 0.5672646164894104
+      },
+      "mae_populacao": 0.5700791344019258,
+      "parametros": 6977,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": -0.0016992390155792236,
+      "sementes_com_ganho": 1
+    },
+    "historico_diretor": {
+      "media": 0.5560733675956726,
+      "desvio_amostral": 0.0004749949827177757,
+      "por_semente": {
+        "17": 0.5557374954223633,
+        "29": 0.5564092397689819
+      },
+      "mae_populacao": 0.5560733745364111,
+      "parametros": 5377,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.012306511402130127,
+      "sementes_com_ganho": 2
+    },
+    "historico_produtora": {
+      "media": 0.562798261642456,
+      "desvio_amostral": 0.0015644067230273647,
+      "por_semente": {
+        "17": 0.5639044642448425,
+        "29": 0.5616920590400696
+      },
+      "mae_populacao": 0.5627982488719672,
+      "parametros": 5377,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.00558161735534668,
+      "sementes_com_ganho": 2
+    }
+  },
+  "confirmar": [
+    "referencia",
+    "min4",
+    "min6",
+    "larga64",
+    "historico_diretor",
+    "huber"
+  ]
+}

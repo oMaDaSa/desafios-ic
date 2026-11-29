@@ -1,0 +1,6 @@
+{
+  "hipotese": "País de produção, IDs de diretores e histórico de roteiristas podem fornecer sinal além dos campos do TMDB.",
+  "juncao": "Cruzar pelo ID TMDB de filme (P4947). Descartar IDs ligados a mais de um item Wikidata. Extrair direção (P57), roteiristas (P58) e país de origem (P495). Não usar notas externas.",
+  "controles": "Mesmos IDs de 10+ do D4, mesma MLP 32–32–32, ReLU, MSE, Muon + AdamW, lote 128 e 2400 passos. Usar os checkpoints da referência de refino_mlp com as mesmas sementes. Calcular os históricos apenas com notas de filmes estritamente anteriores do treino, suavizadas pelo mesmo plano. O país é multirrótulo, limitado a 24 valores com pelo menos 100 filmes de treino.",
+  "avaliacao": "Em três sementes, escolher pela média no MAE aleatório e detalhar a cobertura. Comparar a melhor variante, congelada, na validação cronológica e nos testes retrospectivos, com a semente 17 predefinida para os testes. Uma redução aleatória >= 0,005 em média e em pelo menos duas sementes, sem piora cronológica média acima de 0,005, justifica investigar uma receita enriquecida. A comparação tem caráter de ablação externa, pois a coleta é posterior e a cobertura varia."
+}

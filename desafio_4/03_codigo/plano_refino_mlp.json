@@ -1,0 +1,40 @@
+{
+  "pergunta": "Melhorar a estimativa no catálogo de 10+ votos e medir o custo em erro de ampliar a cobertura para 4+ e 6+.",
+  "hipoteses": {
+    "arquitetura": "Medir se capacidade ou profundidade limita a MLP de três ocultas de 32.",
+    "perda": "Huber pode reduzir a influência das notas distantes sem abandonar o sinal dos erros pequenos.",
+    "creditos": "Comparar indicadores de diretores com duas estatísticas do seu histórico. Testar histórico de produtoras para aproveitar nomes fora do vocabulário.",
+    "recorte": "Treinar com mínimo de 4, 6 ou 10 votos. Medir as próprias populações e comparar todos na mesma validação de 10+ e nas faixas disjuntas."
+  },
+  "controles": "Mesmas partições por ID do D4. Transformações reajustadas somente no treino de cada recorte. ReLU, Muon + AdamW, aquecimento e cosseno e lotes de 128. Ordem de lotes igual por semente nos mesmos filmes. Contagem atual de votos só para recortes. Sem acesso ao NPZ de teste durante a seleção.",
+  "triagem": {
+    "passos": 1200,
+    "sementes": [17, 29],
+    "regra": "Medir o MAE médio na mesma validação aleatória de 10+ votos. Levar a menor média de cada família à confirmação, junto com a referência e os dois recortes. As alternativas são comparadas uma por vez."
+  },
+  "confirmacao": {
+    "passos": 2400,
+    "sementes": [17, 29, 43],
+    "ganho_minimo": 0.005,
+    "regra": "Manter o universo principal de 10+. Entre receitas com redução média de pelo menos 0,005 no MAE aleatório e melhora em duas das três sementes, encaminhar a melhor para a checagem temporal. Na ausência de ganho suficiente, checar a melhor alternativa para diagnóstico. Para adoção, exigir também MAE médio temporal até 0,005 acima da referência. Congelar a escolha antes de reavaliar no teste histórico."
+  },
+  "historico": {
+    "peso_prior": 10,
+    "minimo_votos_filme_anterior": 10,
+    "regra": "Para cada pessoa ou produtora, contar filmes anteriores do treino e somar suas notas. Suavizar a média com dez filmes fictícios na média geral dos filmes anteriores do treino. Usar a média dos desvios suavizados entre os créditos e o log da maior contagem. Tratar estreantes como desvio e contagem zero. Atualizar após processar todos os filmes que estrearam no mesmo dia."
+  },
+  "variantes": {
+    "referencia": {},
+    "rasa32": {"familia": "arquitetura", "ocultas": [32]},
+    "rasa128": {"familia": "arquitetura", "ocultas": [128]},
+    "larga64": {"familia": "arquitetura", "ocultas": [64, 64, 64]},
+    "profunda32": {"familia": "arquitetura", "ocultas": [32, 32, 32, 32, 32, 32]},
+    "huber": {"familia": "perda", "perda": "huber"},
+    "diretor_binario": {"familia": "creditos", "creditos": "diretor_binario"},
+    "historico_diretor": {"familia": "creditos", "creditos": "director"},
+    "historico_produtora": {"familia": "creditos", "creditos": "production_companies"},
+    "min4": {"minimo": 4},
+    "min6": {"minimo": 6}
+  },
+  "teste": "Semente 17 predefinida, referências e candidata congeladas. Reavaliar no mesmo teste aleatório e cronológico já consultados. Reportar MAE, RMSE, fração com erro de pelo menos 1 ponto, baseline da mediana e dispersão real e prevista. Calcular IC pareado por reamostragem de filmes somente para descrever a variação amostral do teste aleatório retrospectivo."
+}

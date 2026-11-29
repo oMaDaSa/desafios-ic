@@ -1,0 +1,27 @@
+{
+  "plano": {
+    "pergunta": "A MLP da entrega ganha ao usar mais filmes de 10+ votos no treino?",
+    "particoes": "Manter os mesmos 5.838 IDs de teste em todas as receitas. Comparar 27.548 filmes de treino com 33.392 (train + val) usando a arquitetura, perda, otimizadores e transformações de atributos já fixados. O teste já foi consultado no D4 e a comparação é retrospectiva.",
+    "controle": "Comparar ambos os tamanhos de treino em 2.400 passos e também no número de passos proporcional ao tamanho ampliado. A segunda comparação separa o efeito de aumentar os dados do efeito de fazer mais atualizações. O checkpoint do último passo foi fixado. A amostra de 2.048 filmes antigos de treino usada nos logs serve apenas para diagnóstico.",
+    "sementes": [
+      17,
+      29,
+      43
+    ],
+    "teste": "Reportar MAE por semente e média, sempre pareando pelos mesmos IDs. Reamostrar os filmes sobre o ganho médio das três sementes para obter um intervalo descritivo de 95%. Não usar esse teste para escolher um novo checkpoint da entrega."
+  },
+  "torch": "2.14.0+cpu",
+  "sha256_codigo": {
+    "avaliar_mais_treino.py": "3a0b398ac26f4fbe0edb95370a5bb73aa0c1d0ccff202ff812c33decae0b90a6",
+    "plano_mais_treino.json": "9edce599b1010616a554a2e75336a870da7e7627930dcbe0bbea82bab42b1cee",
+    "plano.json": "0c829a729a935d7c273f27689b629b979aa099e7ef73143974991426a82be745",
+    "treino.py": "f262d757e4568d0d3b110e01840b044ff0ff864a66b0a857c96af376a1f46348",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e",
+    "refinar_mlp.py": "62561c317de7e8f21a418913fcb2fea38ef3aa9339a6f7bd86213cfbcd9fc275"
+  },
+  "sha256_dados": {
+    "train.npz": "aeb983db06c3a80287e2aa78f1eaa16194a2c556d074b0e18c4bb8722287f89c",
+    "val.npz": "bcd05fc36318006c84fddb8d19332f82fc03353d9dab69166d6facc7d987cab9",
+    "particoes.csv": "4fb1411da2eb819fb93189d0d05f1cc9b99798c3738568835ee5b87f65c2d384"
+  }
+}

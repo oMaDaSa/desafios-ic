@@ -117,13 +117,8 @@ function choice(options) {
 
 const fields = movieForm.elements;
 const languageNames = new Intl.DisplayNames(['pt-BR'], {type: 'language'});
-const monthNames = new Intl.DateTimeFormat('pt-BR', {month: 'long', timeZone: 'UTC'});
 const languages = Object.values(movieModel.categories.idioma);
 const studios = Object.values(movieModel.categories.produtora);
-for (let n = 1; n <= 12; n += 1) {
-  fields.mes.add(new Option(monthNames.format(Date.UTC(2020, n - 1, 1)), n));
-}
-fields.mes.value = '10';
 fields.idioma.add(new Option('Não informado', ''));
 for (const code of languages) {
   const locale = code === 'cn' ? 'yue' : code;
@@ -167,9 +162,11 @@ document.querySelector('#limpar-categoria').addEventListener('click', () => {
 });
 document.querySelector('#fechar-categoria').addEventListener('click', () => picker.close());
 document.querySelector('#sortear').addEventListener('click', () => {
-  const minYear = Number(fields.ano.min);
-  fields.ano.value = minYear + Math.floor(Math.random() * (Number(fields.ano.max) - minYear + 1));
-  fields.mes.value = 1 + Math.floor(Math.random() * 12);
+  const minYear = Number(fields.estreia.min.slice(0, 4));
+  const maxYear = Number(fields.estreia.max.slice(0, 4));
+  const year = minYear + Math.floor(Math.random() * (maxYear - minYear + 1));
+  const month = String(1 + Math.floor(Math.random() * 12)).padStart(2, '0');
+  fields.estreia.value = `${year}-${month}-01`;
   fields.idioma.value = choice(languages);
   fields.duracao.value = 75 + Math.floor(Math.random() * 71);
   fields.orcamento.value = choice(['', '1000000', '8000000', '25000000', '60000000']);
@@ -184,8 +181,9 @@ movieForm.addEventListener('submit', event => {
   event.preventDefault();
   const data = new FormData(movieForm);
   const number = field => Number(data.get(field));
+  const [ano, mes] = data.get('estreia').split('-').map(Number);
   const value = predictMovie({
-    ano: number('ano'), mes: number('mes'), idioma: data.get('idioma'),
+    ano, mes, idioma: data.get('idioma'),
     duracao: number('duracao'), orcamento: number('orcamento'),
     generos: data.getAll('generos'), produtoras: data.getAll('produtoras'),
   });

@@ -1,0 +1,34 @@
+{
+  "fonte": "https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html",
+  "sha256_zip": "696d65a3dfceac7c45750ad32df2c259311949efec81f0f144fdfb91ebc9e436",
+  "filmes_tmdb_10+": 39230,
+  "filmes_com_juncao_unica": 8127,
+  "filmes_janela_completa": 4656,
+  "datas_arquivo": [
+    "1996-03-29",
+    "2018-09-24"
+  ],
+  "cobertura": {
+    "90": {
+      "1+": 999,
+      "5+": 62,
+      "10+": 5,
+      "20+": 0
+    },
+    "365": {
+      "1+": 2408,
+      "5+": 485,
+      "10+": 150,
+      "20+": 19
+    }
+  },
+  "90_vs_365_entre_filmes_com_5_ou_mais_aos_90": {
+    "filmes": 62,
+    "media_diferenca_absoluta_escala_0_a_10": 0.5054282550523502,
+    "p50_p90": [
+      0.4053571428571434,
+      1.0
+    ],
+    "fracao_muda_0_5_ou_mais": 0.41935483870967744
+  }
+}

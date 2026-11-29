@@ -1,0 +1,65 @@
+{
+  "plano": {
+    "hipotese": "País de produção, IDs de diretores e histórico de roteiristas podem fornecer sinal além dos campos do TMDB.",
+    "juncao": "Cruzar pelo ID TMDB de filme (P4947). Descartar IDs ligados a mais de um item Wikidata. Extrair direção (P57), roteiristas (P58) e país de origem (P495). Não usar notas externas.",
+    "controles": "Mesmos IDs de 10+ do D4, mesma MLP 32–32–32, ReLU, MSE, Muon + AdamW, lote 128 e 2400 passos. Usar os checkpoints da referência de refino_mlp com as mesmas sementes. Calcular os históricos apenas com notas de filmes estritamente anteriores do treino, suavizadas pelo mesmo plano. O país é multirrótulo, limitado a 24 valores com pelo menos 100 filmes de treino.",
+    "avaliacao": "Em três sementes, escolher pela média no MAE aleatório e detalhar a cobertura. Comparar a melhor variante, congelada, na validação cronológica e nos testes retrospectivos, com a semente 17 predefinida para os testes. Uma redução aleatória >= 0,005 em média e em pelo menos duas sementes, sem piora cronológica média acima de 0,005, justifica investigar uma receita enriquecida. A comparação tem caráter de ablação externa, pois a coleta é posterior e a cobertura varia."
+  },
+  "coleta": {
+    "fonte": "https://query.wikidata.org/sparql",
+    "licenca": "CC0 (dados estruturados)",
+    "inicio_utc": "2026-11-28T00:37:02.875567+00:00",
+    "fim_utc": "2026-11-28T00:40:18.654230+00:00",
+    "ids_consultados": 39230,
+    "propriedades": [
+      "P57",
+      "P58",
+      "P495"
+    ],
+    "tamanho_maximo_lote": 450,
+    "linhas": 131851,
+    "sha256_coleta": "43f8d7112fb1c823faa74a4ee5dccce566f92f6c05fbe3a07fe38452cb282b71",
+    "sha256_fonte_ids": "4fb1411da2eb819fb93189d0d05f1cc9b99798c3738568835ee5b87f65c2d384"
+  },
+  "associacoes_unicas": 38182,
+  "ids_ambiguos_excluidos": [
+    28,
+    677,
+    4153,
+    10617,
+    13635,
+    14258,
+    26672,
+    34490,
+    43434,
+    48646,
+    50933,
+    51120,
+    58435,
+    61492,
+    65703,
+    66180,
+    66560,
+    117691,
+    225409,
+    284286,
+    300386,
+    320601,
+    377670,
+    617882,
+    634649,
+    665251,
+    932086,
+    1209288,
+    1209290,
+    1223178
+  ],
+  "sha256_codigo": {
+    "comparar_wikidata.py": "d39d3b82c0cc95bad450dacd819b03ad547c39e670941ff828f4f7a1b40c226b",
+    "plano_wikidata.json": "1926a4e4cfbf82ad03784ffa128700eb7bad4e38940ccc81a9730ba8c736e049",
+    "baixar_wikidata.py": "ea74daf0006a9ac25d862ef4fa41e55f044325ec0758176a4b84ece8e1468b0c",
+    "refinar_mlp.py": "62561c317de7e8f21a418913fcb2fea38ef3aa9339a6f7bd86213cfbcd9fc275",
+    "plano_refino_mlp.json": "a8d193f7511bd8f3184fd18d7674ab1be547353701a6fe2dd74858dc1d50b2f4"
+  },
+  "sha256_proveniencia_referencia": "11e949b11a64cbba8a99ecc50ab6aa0484012c29190bf909675fc93987d4a6f3"
+}

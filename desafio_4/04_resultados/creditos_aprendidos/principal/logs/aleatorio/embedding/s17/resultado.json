@@ -1,0 +1,22 @@
+{
+  "execucao": "aleatorio/embedding/s17",
+  "protocolo": "aleatorio",
+  "variante": "embedding",
+  "semente": 17,
+  "situacao": "complete",
+  "passos_concluidos": 2400,
+  "passos_previstos": 2400,
+  "lote": 128,
+  "tempo_segundos": 19.17901790000178,
+  "media_treino": 6.222358177319068,
+  "entradas": 98,
+  "parametros": 17081,
+  "mae_validacao": 0.5717777609825134,
+  "mse_validacao": 0.5428913831710815,
+  "configuracao": {
+    "embedding": true,
+    "historicos": []
+  },
+  "mediana_treino": 6.300000190734863,
+  "comando": "python aprender_creditos.py --grupo principal --execucao aleatorio/embedding/s17 --saida reproducoes/principal_embedding_s17"
+}

@@ -1,0 +1,108 @@
+{
+  "candidata": "historico_e_roteiro",
+  "semente_teste": 17,
+  "aleatorio": {
+    "referencia": {
+      "media": 0.5579796234766642,
+      "por_semente": {
+        "17": 0.5550922751426697,
+        "29": 0.5598812699317932,
+        "43": 0.5589653253555298
+      }
+    },
+    "embedding": {
+      "media": 0.569643477598826,
+      "por_semente": {
+        "17": 0.5717777609825134,
+        "29": 0.5676289796829224,
+        "43": 0.5695236921310425
+      },
+      "ganho_medio": -0.011663854122161865,
+      "sementes_com_ganho": 0,
+      "parametros": 17081
+    },
+    "historico_e_embedding": {
+      "media": 0.5665825605392456,
+      "por_semente": {
+        "17": 0.5660039186477661,
+        "29": 0.5679659843444824,
+        "43": 0.5657777786254883
+      },
+      "ganho_medio": -0.00860293706258138,
+      "sementes_com_ganho": 0,
+      "parametros": 17145
+    },
+    "historico_e_produtora": {
+      "media": 0.5537795225779215,
+      "por_semente": {
+        "17": 0.5500671863555908,
+        "29": 0.5558731555938721,
+        "43": 0.5553982257843018
+      },
+      "ganho_medio": 0.004200100898742676,
+      "sementes_com_ganho": 3,
+      "parametros": 5441
+    },
+    "historico_e_roteiro": {
+      "media": 0.5536076625188192,
+      "por_semente": {
+        "17": 0.5510936379432678,
+        "29": 0.5560142397880554,
+        "43": 0.5537151098251343
+      },
+      "ganho_medio": 0.004371960957845052,
+      "sementes_com_ganho": 3,
+      "parametros": 5441
+    }
+  },
+  "temporal": {
+    "referencia": {
+      "media": 0.5154454906781515,
+      "por_semente": {
+        "17": 0.5181318521499634,
+        "29": 0.5134868621826172,
+        "43": 0.5147177577018738
+      }
+    },
+    "historico_e_roteiro": {
+      "media": 0.5115055243174235,
+      "por_semente": {
+        "17": 0.5171350836753845,
+        "29": 0.5070704817771912,
+        "43": 0.5103110074996948
+      },
+      "ganho_medio": 0.003939966360727946,
+      "sementes_com_ganho": 3,
+      "parametros": 5505
+    }
+  },
+  "cobertura_embedding": {
+    "aleatorio": {
+      "train": {
+        "raro": 14188,
+        "treinavel": 13347,
+        "ausente": 13
+      },
+      "val": {
+        "treinavel": 2555,
+        "raro": 2032,
+        "inedito": 1254,
+        "ausente": 3
+      }
+    },
+    "temporal": {
+      "train": {
+        "treinavel": 20617,
+        "raro": 14895,
+        "ausente": 15
+      },
+      "val": {
+        "inedito": 583,
+        "raro": 456,
+        "treinavel": 232,
+        "ausente": 3
+      }
+    }
+  },
+  "escolhida": "referencia"
+}

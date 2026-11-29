@@ -1,0 +1,31 @@
+{
+  "perguntas": {
+    "principal": "Um vetor de direção aprendido por backpropagation substitui ou complementa o histórico suavizado? Acrescentar histórico de produtoras ou roteiro melhora o histórico do diretor?",
+    "amplo": "Na tarefa de prever a nota observada para filmes com 1+ voto, vale resumir créditos históricos ou modelar a distribuição das notas e prever sua mediana?"
+  },
+  "controles": "Partições por ID do D4, MLP 32–32–32, ReLU, Muon e AdamW com as taxas do D4, 2.400 passos, mesmos lotes por semente, checkpoint do último passo. Ajuste do vocabulário e das estatísticas no treino. Os votos servem para definir grupos, nunca como entrada.",
+  "sementes": [17, 29, 43],
+  "ganho_minimo": 0.005,
+  "adocao": "Escolher a menor média na validação aleatória de cada população. Para substituir a entrega de 10+, exigir uma redução de pelo menos 0,005 em média com melhora em duas das três sementes e verificar a melhor candidata na validação cronológica, tolerando piora máxima de 0,005. A tarefa de 1+ é complementar. Reavaliar apenas candidatos congelados e as referências com a semente 17 no teste aleatório já consultado.",
+  "embedding": {
+    "dimensoes": 8,
+    "minimo_filmes_no_treino": 5,
+    "taxa_adamw": 0.01,
+    "regra": "Uma linha treinável por nome frequente. Calcular a média dos vetores dos diretores conhecidos do filme. Diretores raros ou inéditos usam o índice zero, cujo vetor fica fixo em zero e não entra na média."
+  },
+  "distribuicao": {
+    "centros": 21,
+    "intervalo": 0.5,
+    "regra": "Distribuir a massa do rótulo entre os dois centros vizinhos por interpolação linear e treinar com entropia cruzada. Na inferência, interpolar a mediana no intervalo da classe que cruza massa acumulada de 0,5. Restringir o suporte de 0 a 10."
+  },
+  "principal": {
+    "embedding": {"embedding": true, "historicos": []},
+    "historico_e_embedding": {"embedding": true, "historicos": ["director"]},
+    "historico_e_produtora": {"historicos": ["director", "production_companies"]},
+    "historico_e_roteiro": {"historicos": ["director", "P58"]}
+  },
+  "amplo": {
+    "historico_amplo": {"historicos": ["director", "production_companies"]},
+    "distribuicao": {"historicos": [], "distribuicao": true}
+  }
+}

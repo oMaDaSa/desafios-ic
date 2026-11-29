@@ -1,0 +1,28 @@
+{
+  "execucao": "aleatorio/historico_e_roteiro/s43",
+  "protocolo": "aleatorio",
+  "variante": "historico_e_roteiro",
+  "semente": 43,
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 102,
+  "parametros": 5441,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.5537151098251343,
+  "mse_validacao": 0.5130852460861206,
+  "situacao": "complete",
+  "tempo_segundos": 16.19757590000154,
+  "configuracao": {
+    "historicos": [
+      "director",
+      "P58"
+    ]
+  },
+  "mediana_treino": 6.300000190734863,
+  "comando": "python aprender_creditos.py --grupo principal --execucao aleatorio/historico_e_roteiro/s43 --saida reproducoes/principal_historico_e_roteiro_s43"
+}

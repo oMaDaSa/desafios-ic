@@ -10,43 +10,77 @@ h1,h2{line-height:1.18}h1{font-size:clamp(34px,6vw,52px);margin:8px 0 12px}
 h2{font-size:24px;margin:0 0 9px}p{margin:0 0 12px}p:last-child{margin-bottom:0}
 article{padding:16px 21px;margin-top:15px;border:1px solid #2b415d;border-radius:10px;background:#131f32}
 .label,a{color:#78d5ff}.label{font-size:15px;font-weight:720}
-@media print{body,article{background:white;color:black}.label,a{color:#165b91}article{break-inside:avoid}}
+.cue{color:#b5c6da;font-size:15px}
+@media print{body,article{background:white;color:black}.label,a{color:#165b91}.cue{color:#4d5c6d}article{break-inside:avoid}}
 </style>
 </head>
 <body><main>
   <p class="label">GBC073 · Matheus Dantas e Vanessa Dias</p>
   <h1>Roteiro da apresentação</h1>
-  <p>Divisão sugerida de fala para cerca de quatro minutos. Usem os números do slide como apoio. O painel tem os gráficos de apoio. <a href="apresentacao_trabalho_final.html">Abrir slides</a> · <a href="painel.pdf">Abrir painel</a></p>
+  <p><strong>Tempo estimado de 6min40s</strong>, incluindo as pausas para apontar os gráficos. Matheus apresenta os slides 1 a 4 e Vanessa continua do 5 ao 9. O painel tem os gráficos de apoio. <a href="apresentacao_trabalho_final.html">Abrir slides</a> · <a href="painel.pdf">Abrir painel</a></p>
   <article>
     <p class="label">Slide 1 · Matheus · 40 s</p>
     <h2>Problema e partições</h2>
-    <p>“Queremos prever a nota média no TMDB a partir dos metadados do filme. A entrega segue o mínimo de dez votos do D3, porque cada avaliação individual pesa muito quando há poucos votos. Restaram 39.230 filmes. Mantivemos cada filme no seu conjunto original. Medianas, escalas e vocabulários foram calculados só depois do corte, no treino.”</p>
+    <p class="fala">A gente quis saber até que ponto características como gênero e idioma ajudam a prever a nota de um filme no TMDB. Com poucos votos, uma avaliação nova muda bastante a média. Uma nota seis vira média oito quando entra uma segunda nota dez.</p>
+    <p class="fala">Por isso, usamos filmes que já tinham pelo menos dez votos na coleta. São 39.230 filmes. O treino ensina a rede, a validação ajuda a escolher a configuração e o teste mede o resultado. A contagem de votos só define quais filmes entram.</p>
   </article>
   <article>
-    <p class="label">Slide 2 · Matheus · 40 s</p>
-    <h2>Arquitetura e créditos</h2>
-    <p>“A rede fica com 98 atributos, três camadas de 32 unidades ReLU e uma saída linear. São 5.313 parâmetros. Com direção e elenco, são 134 indicadores a mais. Cada entrada se conecta aos 32 neurônios da primeira camada. Assim, acrescentar os créditos custa 4.288 pesos e leva a rede a 9.601 parâmetros.”</p>
+    <p class="label">Slide 2 · Matheus · 30 s</p>
+    <h2>Arquitetura e ativações</h2>
+    <p class="fala">Os metadados do filme entram na rede como 98 números. A MLP tem três camadas ocultas de 32 unidades e uma saída linear. Comparamos ReLU, Leaky ReLU e tanh nas camadas ocultas. As médias ficaram próximas. A ReLU teve o menor MAE de validação, 0,5684.</p>
+    <p class="cue">Aponte primeiro o caminho das 98 entradas até a saída. Depois, aponte a média no gráfico de ativações.</p>
   </article>
   <article>
     <p class="label">Slide 3 · Matheus · 45 s</p>
-    <h2>Treinamento</h2>
-    <p>“A rede aprende o desvio em relação à média das notas do treino. Somamos essa média à previsão e usamos o MAE para avaliar. A perda do treinamento é MSE. As receitas usam 2.400 passos, lotes de 128 e três sementes. Muon atualiza as matrizes ocultas e AdamW atualiza a saída e os vieses. As taxas máximas são 0,0316 e 0,1, com aquecimento de 240 passos e queda em cosseno.”</p>
+    <h2>Escolha da receita de treino</h2>
+    <p class="fala">Começamos com Adam a uma taxa constante de 0,001. Depois ajustamos a taxa de cinco otimizadores. Muon e AdamW avançaram para a comparação de quatro agendas. Na confirmação, Muon com aquecimento e cosseno teve o menor erro, 0,5245. Só com cosseno, ficou em 0,5283.</p>
+    <p class="fala">Quando ampliamos o catálogo, comparamos Adam e a receita escolhida nos mesmos filmes. A receita do Muon voltou a ter menos erro e foi a que mantivemos.</p>
+    <p class="cue">A triagem usou 800 passos por execução. A confirmação usou 2.400 passos e três sementes. A checagem no catálogo amplo usou 114 entradas e compara as duas receitas completas, incluindo as taxas e as agendas.</p>
   </article>
   <article>
-    <p class="label">Slide 4 · Vanessa · 65 s</p>
-    <h2>O que funcionou</h2>
-    <p>“Comparamos as duas versões nos mesmos 5.844 filmes da validação. Com direção e elenco, o MAE foi de 0,5684 para 0,5670. O ganho de 0,0014 ficou abaixo do nosso critério de 0,005, com uma das três sementes pior. Escolhemos a rede de 98 entradas. Os testes com outras perdas, larguras e títulos da rodada anterior estão no guia.”</p>
-    <p>Se perguntarem pela ReLU, a Leaky ReLU e a tanh ficaram perto dela na média de três sementes. Mantivemos a inicialização fixa e trocamos só a função das ocultas.</p>
+    <p class="label">Slide 4 · Matheus · 50 s</p>
+    <h2>Quais parâmetros cada otimizador atualiza</h2>
+    <p class="fala">No modelo final, separamos os parâmetros em dois grupos. O Muon cuida das três matrizes ocultas. Ele guarda parte da direção dos passos anteriores e ajusta a direção da matriz com Newton–Schulz. O AdamW cuida da saída e de todos os vieses. Ele adapta o passo de cada parâmetro usando o histórico dos gradientes.</p>
+    <p class="fala">As taxas sobem durante os primeiros 240 passos. No pico, a do Muon é 0,03162 e a do AdamW é 0,1. Depois caem suavemente até um centésimo desse valor. A rede calcula o gradiente a cada lote de 128 filmes. A Vanessa vai mostrar como os pesos mudaram ao longo do treino.</p>
+    <p class="cue">LR significa taxa de aprendizado. O gráfico mostra os valores que passamos aos otimizadores em cada passo. O Muon ainda ajusta a taxa internamente de acordo com o formato de cada matriz. O weight decay de 0,01 reduz os pesos das matrizes a cada passo. Os vieses têm decay zero.</p>
   </article>
   <article>
     <p class="label">Slide 5 · Vanessa · 50 s</p>
-    <h2>Teste e alcance</h2>
-    <p>“No teste aleatório, nosso MAE foi 0,5845 nos 5.838 filmes. A mediana do treino como palpite fixo deu 0,7283. Nos mesmos filmes, a MLP treinada no catálogo amplo deu 0,6226. O recorte aplicado desde o preparo reduziu esse erro em 0,0382 ponto, cerca de 6%. O resultado vale para filmes que chegaram a dez votos na coleta. A avaliação é retrospectiva.”</p>
-    <p>Se perguntarem pelo D3, use a checagem cronológica nos mesmos 2.413 filmes. O D3 marcou 0,5390 e a receita atual marcou 0,5599. O valor principal de 0,5845 vem do teste aleatório, em outros filmes.</p>
+    <h2>Perda e sinais do treino</h2>
+    <p class="fala">A rede aprende o ajuste em relação à média do treino. Para prever a nota, somamos a média de volta. O MSE eleva o erro ao quadrado durante o treino. Para comparar os modelos, usamos o MAE, que mede o erro em pontos de nota.</p>
+    <p class="fala">Na semente 17, o erro caiu de 0,7269 para 0,5650. No fim do treino, ainda havia gradiente, e as mudanças relativas dos pesos eram menores. Isso é compatível com a queda das taxas que o Matheus mostrou.</p>
+    <p class="cue">Clique no início e no fim da curva. No gráfico inferior direito, a atualização relativa é o tamanho da mudança dividido pelo tamanho anterior dos parâmetros da camada. O eixo vertical é logarítmico.</p>
   </article>
   <article>
-    <p class="label">Demonstração opcional · após os slides</p>
+    <p class="label">Slide 6 · Vanessa · 50 s</p>
+    <h2>Corte de votos no treino</h2>
+    <p class="fala">Testamos cortes de 4, 6, 10, 20, 50 e 100 votos no treino. Para comparar, medimos o erro nos mesmos 5.844 filmes de validação com pelo menos dez votos. A figura da esquerda mostra quem teve o menor erro nesse público. À direita, repetimos a comparação em um grupo fixo de 2.622 filmes com pelo menos cem votos.</p>
+    <p class="fala">Para cobrir o grupo inteiro, 10 votos no treino deu o menor erro. Para os filmes com cem votos ou mais, o melhor foi treinar a partir de 50. A escolha muda com o público que queremos prever.</p>
+    <p class="cue">O número de filmes muda no treino. Dentro de cada gráfico ou tabela, todos os modelos são avaliados nos mesmos filmes. Os tempos incluem as medições periódicas da validação e excluem o preparo dos dados.</p>
+  </article>
+  <article>
+    <p class="label">Slide 7 · Vanessa · 40 s</p>
+    <h2>Largura e profundidade da rede</h2>
+    <p class="fala">Aqui, o primeiro número indica camadas ocultas e o segundo, unidades por camada. Na triagem, as redes de uma camada e de seis camadas ficaram atrás. A de três camadas com 64 unidades teve o melhor resultado inicial. A gente repetiu a comparação com três sementes e 2.400 passos. A ordem se inverteu. A rede com 32 unidades por camada teve erro de 0,5684 e cerca de um terço dos parâmetros. Ficamos com ela.</p>
+    <p class="cue">Passe do gráfico de triagem para o quadro de treino completo.</p>
+  </article>
+  <article>
+    <p class="label">Slide 8 · Vanessa · 50 s</p>
+    <h2>Direção e elenco</h2>
+    <p class="fala">Queríamos ver se a rede aprendia algo útil com os nomes de quem dirigiu ou atuou no filme. Para cada nome frequente, criamos uma coluna que vale um se o nome aparece no filme. A primeira camada aprende 32 pesos para cada coluna nova.</p>
+    <p class="fala">Nos mesmos filmes, usar direção e elenco juntos baixou o MAE de 0,5684 para 0,5670. Para esse ganho, a rede passou de 5.313 para 9.601 parâmetros. O tempo mediano subiu de 13,4 para 17 segundos. Ficamos com a rede só de metadados.</p>
+    <p class="cue">O vocabulário é montado apenas no treino. Há também indicadores de crédito ausente e fora do vocabulário. A largura e a profundidade das ocultas são as mesmas, então o aumento de parâmetros vem da primeira matriz.</p>
+  </article>
+  <article>
+    <p class="label">Slide 9 · Vanessa · 45 s</p>
+    <h2>Teste e alcance</h2>
+    <p class="fala">No teste de 5.838 filmes, prever sempre a mediana deu erro de 0,7283. A MLP treinada no catálogo amplo fez 0,6226. A MLP de 98 entradas treinada com o corte de dez votos chegou a 0,5845. São quase 20% a menos que o palpite pela mediana, nos mesmos filmes.</p>
+    <p class="fala">Por faixa de nota, o erro ficou perto de 0,48 entre seis e oito. Acima de oito, chegou a 1,34. No teste inteiro, cerca de um em cada seis filmes teve erro de pelo menos um ponto. A MLP melhora o palpite geral e ainda tem dificuldade com as notas nos extremos.</p>
+    <p class="cue">Mostre o gráfico geral primeiro. Abra <strong>Por nota real</strong> ao falar das notas acima de oito.</p>
+  </article>
+  <article>
+    <p class="label">Demonstração opcional · 30 a 40 s extras</p>
     <h2>Montar um filme</h2>
-    <p>Na apresentação HTML, abra o construtor. Sorteie um filme, clique em Prever nota e troque um gênero ou deixe o orçamento em branco. Preveja de novo. Explique que a interface usa as 98 entradas preparadas e os pesos da rede avaliada. <a href="apresentacao_trabalho_final.html#construtor">Abrir demonstração</a>.</p>
+    <p>Na apresentação HTML, sorteie um filme, clique em Prever nota e troque um gênero. Explique como a escolha ativa outra entrada da mesma rede avaliada. <a href="apresentacao_trabalho_final.html#construtor">Abrir demonstração</a>.</p>
   </article>
 </main></body></html>

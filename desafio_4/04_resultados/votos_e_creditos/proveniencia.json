@@ -1,0 +1,40 @@
+{
+  "pergunta": "Aumentar o corte de votos ou incluir nomes de direção e elenco reduz o MAE?",
+  "controles": "Mesmo split aleatório, validação fixa 10+, MSE, MLP 32–32–32, Muon + AdamW, 2400 passos e lote 128.",
+  "criterio": "Comparar o MAE de todas as variantes nos mesmos filmes de validação. O recorte fixo de 100+ é complementar.",
+  "medida_tempo": "Mediana dos tempos do laço de treino em três sementes, incluindo as medições periódicas da validação. Uma thread de CPU. Exclui preparo e escrita dos arquivos.",
+  "maquina": "Windows-11-10.0.26200-SP0",
+  "torch": "2.14.0+cpu",
+  "threads": 1,
+  "cortes": [
+    10,
+    20,
+    50,
+    100
+  ],
+  "creditos": {
+    "direcao": [
+      "direcao_"
+    ],
+    "elenco": [
+      "elenco_"
+    ],
+    "direcao_e_elenco": [
+      "direcao_",
+      "elenco_"
+    ]
+  },
+  "sementes": [
+    17,
+    29,
+    43
+  ],
+  "sha256_codigo": {
+    "avaliar_votos_creditos.py": "b8ce93c9fb50d9fbd5a72c0a5b95cd8e5a88fb570ebc260643c7619cfa87a6a4",
+    "treino.py": "f262d757e4568d0d3b110e01840b044ff0ff864a66b0a857c96af376a1f46348",
+    "refinar_mlp.py": "62561c317de7e8f21a418913fcb2fea38ef3aa9339a6f7bd86213cfbcd9fc275",
+    "preparar_dados.py": "27fef3b6d3d3d6c037f23f76e7b9006ff187aa27f7d1c8d3406ecce4444e2ffe",
+    "experimentar.py": "5463e0ddf9f710dbcf5cdb3977b3b11225fa319c6c3aa86df4ddd4f7d65b681e"
+  },
+  "sha256_particao": "4fb1411da2eb819fb93189d0d05f1cc9b99798c3738568835ee5b87f65c2d384"
+}

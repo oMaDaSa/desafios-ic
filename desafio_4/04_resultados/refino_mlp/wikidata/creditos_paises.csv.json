@@ -1,0 +1,16 @@
+{
+  "fonte": "https://query.wikidata.org/sparql",
+  "licenca": "CC0 (dados estruturados)",
+  "inicio_utc": "2026-11-28T00:37:02.875567+00:00",
+  "fim_utc": "2026-11-28T00:40:18.654230+00:00",
+  "ids_consultados": 39230,
+  "propriedades": [
+    "P57",
+    "P58",
+    "P495"
+  ],
+  "tamanho_maximo_lote": 450,
+  "linhas": 131851,
+  "sha256_coleta": "43f8d7112fb1c823faa74a4ee5dccce566f92f6c05fbe3a07fe38452cb282b71",
+  "sha256_fonte_ids": "4fb1411da2eb819fb93189d0d05f1cc9b99798c3738568835ee5b87f65c2d384"
+}

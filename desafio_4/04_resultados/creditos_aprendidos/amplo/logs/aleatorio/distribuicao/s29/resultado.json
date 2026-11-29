@@ -1,0 +1,22 @@
+{
+  "execucao": "aleatorio/distribuicao/s29",
+  "protocolo": "aleatorio",
+  "variante": "distribuicao",
+  "semente": 29,
+  "situacao": "complete",
+  "passos_concluidos": 2400,
+  "passos_previstos": 2400,
+  "lote": 128,
+  "tempo_segundos": 19.318767000000662,
+  "media_treino": 6.642823063023208,
+  "entradas": 114,
+  "parametros": 6485,
+  "mae_validacao": 0.959838330745697,
+  "mse_validacao": 1.7717684507369995,
+  "configuracao": {
+    "historicos": [],
+    "distribuicao": true
+  },
+  "mediana_treino": 6.573999881744385,
+  "comando": "python aprender_creditos.py --grupo amplo --execucao aleatorio/distribuicao/s29 --saida reproducoes/amplo_distribuicao_s29"
+}

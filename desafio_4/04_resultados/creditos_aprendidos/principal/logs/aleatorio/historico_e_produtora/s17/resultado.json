@@ -1,0 +1,28 @@
+{
+  "execucao": "aleatorio/historico_e_produtora/s17",
+  "protocolo": "aleatorio",
+  "variante": "historico_e_produtora",
+  "semente": 17,
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 102,
+  "parametros": 5441,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.5500671863555908,
+  "mse_validacao": 0.5100651979446411,
+  "situacao": "complete",
+  "tempo_segundos": 17.23106430000189,
+  "configuracao": {
+    "historicos": [
+      "director",
+      "production_companies"
+    ]
+  },
+  "mediana_treino": 6.300000190734863,
+  "comando": "python aprender_creditos.py --grupo principal --execucao aleatorio/historico_e_produtora/s17 --saida reproducoes/principal_historico_e_produtora_s17"
+}

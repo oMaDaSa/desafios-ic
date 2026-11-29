@@ -1,0 +1,7 @@
+{
+  "pergunta": "A MLP da entrega ganha ao usar mais filmes de 10+ votos no treino?",
+  "particoes": "Manter os mesmos 5.838 IDs de teste em todas as receitas. Comparar 27.548 filmes de treino com 33.392 (train + val) usando a arquitetura, perda, otimizadores e transformações de atributos já fixados. O teste já foi consultado no D4 e a comparação é retrospectiva.",
+  "controle": "Comparar ambos os tamanhos de treino em 2.400 passos e também no número de passos proporcional ao tamanho ampliado. A segunda comparação separa o efeito de aumentar os dados do efeito de fazer mais atualizações. O checkpoint do último passo foi fixado. A amostra de 2.048 filmes antigos de treino usada nos logs serve apenas para diagnóstico.",
+  "sementes": [17, 29, 43],
+  "teste": "Reportar MAE por semente e média, sempre pareando pelos mesmos IDs. Reamostrar os filmes sobre o ganho médio das três sementes para obter um intervalo descritivo de 95%. Não usar esse teste para escolher um novo checkpoint da entrega."
+}

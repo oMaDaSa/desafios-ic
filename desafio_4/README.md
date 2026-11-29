@@ -12,15 +12,17 @@
 
 A [Aula 14, p. 11](../aulas/aula14/aula14.pdf#page=11), pede problema real, dados, modelo, perda, otimização, avaliação, código reproduzível e relatório curto. A apresentação segue a orientação da conversa de manter poucos elementos por slide e explicar as escolhas na fala. A equipe pode usar os slides HTML offline. As setas do teclado alternam os slides.
 
-O trabalho continua o D3 com o preparo da Vanessa. **A entrega atual usa apenas filmes com pelo menos 10 votos na coleta do TMDB.** São 39.230 filmes, com 27.548 no treino, 5.844 na validação e 5.838 no teste aleatório. Preservamos a partição original de cada filme elegível e reajustamos as transformações só no treino filtrado. O recorte cronológico continua como verificação complementar.
+**A entrega usa filmes com pelo menos 10 votos na coleta do TMDB.** São 39.230 filmes, com 27.548 no treino, 5.844 na validação e 5.838 no teste aleatório. Preservamos a partição original de cada filme elegível e reajustamos as transformações só no treino filtrado. O recorte cronológico é uma verificação complementar.
 
-O **MAE principal é 0,5845 ponto** no teste aleatório de 5.838 filmes com 10+ votos, frente a 0,7283 da mediana do treino. A rede escolhida tem 98 entradas, 5.313 parâmetros, três ocultas de 32, MSE e Muon + AdamW. Direção e elenco melhoraram apenas 0,0014 ponto na validação em média. [Resultado principal e checagem cronológica](04_resultados/final_10_votos/teste.json).
+**A MLP de 98 entradas teve MAE de 0,5845 ponto** nos 5.838 filmes do teste aleatório. Prever a mediana do treino dá 0,7283. A rede usa três ocultas de 32, ReLU, MSE e Muon + AdamW. A apresentação compara os cortes de 4, 6, 10, 20, 50 e 100 votos nos mesmos filmes de validação. [Teste da entrega](04_resultados/final_10_votos/teste.json).
 
-Na rede final, a ReLU teve MAE médio de validação **0,5684**, frente a **0,5703** da Leaky ReLU e **0,5695** da tanh. A inicialização Kaiming foi fixa nesta comparação. O construtor é a interação após o quinto slide e usa o checkpoint original de ReLU. [Resultados por semente](04_resultados/ativacoes/validacao.json).
+Acrescentar nomes de direção e elenco baixou o MAE de validação de 0,5684 para 0,5670 e elevou o número de parâmetros de 5.313 para 9.601. O piloto com MovieLens mediu a diferença entre notas observadas em dois prazos. [Comparações de votos e créditos](01_estudo/guia_trabalho_final.html#creditos-aprendidos) · [Índice das evidências](04_resultados/README.md).
 
-O ZIP de envio traz o relatório curto, o painel e o necessário para reproduzir o protocolo aleatório, incluindo créditos e ativações. Slides, construtor e roteiros ficam na mesma pasta, ao lado do ZIP. Os arquivos das rodadas anteriores ficam no workspace.
+O ZIP traz código, métricas, pesos e tensores para reproduzir o treinamento e o teste principal. O construtor offline usa o checkpoint de 98 entradas. Slides e roteiros ficam na mesma pasta que o ZIP.
 
 ## Histórico
+
+Na referência de 98 entradas, direção e elenco como indicadores reduziram o MAE em 0,0014 na validação. A ReLU marcou 0,5684, a Leaky ReLU, 0,5703, e a tanh, 0,5695. [Créditos](04_resultados/final_10_votos/selecao.json) · [Ativações](04_resultados/ativacoes/validacao.json).
 
 Na rodada de redução de MAE, **34 treinos** compararam qualidade do alvo, dados, capacidade e função de perda no catálogo a partir de um voto. A versão ampla usava 114 entradas e registrou MAE de 0,9697 no teste. Direção e elenco reduziram seu MAE de validação em 0,0013 ponto.
 
@@ -28,6 +30,4 @@ Na primeira avaliação da faixa de 10+ votos, filtrar apenas o treino baixou o 
 
 Seis treinos complementares testaram peso dobrado para os títulos com 10+ votos e suavização da nota de treino. Na validação geral, o peso dobrado mudou o MAE de 0,9645 para 0,9624, abaixo do ganho mínimo do plano. A suavização elevou o MAE a 1,0582. [Resultados por semente](04_resultados/poucos_votos/validacao.json).
 
-Nos mesmos 2.413 filmes do teste cronológico histórico, o D3 marcou **0,5390** e a versão cronológica do trabalho final com créditos, **0,5981**. Nos nove treinos com as mesmas partições do D3, a melhor variante do trabalho final obteve **0,5210** na validação frente a **0,5245** do D3. O ganho de 0,0035 ficou abaixo do critério de troca. [Comparação nos mesmos filmes](04_resultados/comparacao_d3/teste_retrospectivo.json).
-
-O [material novo de Vanessa](<../trabalho_final/desafios-InteligenciaComputacional/trabalho%20final/README.md>) foi incorporado em `03_codigo/`, com a [versão original arquivada](_apoio/historico/vanessa-b88d7e1.zip). Os [67 experimentos anteriores](<../trabalho_final/desafios-InteligenciaComputacional/trabalho%20final/experimentos.csv>) correspondem ao D3.
+O [preparo original](<../trabalho_final/desafios-InteligenciaComputacional/trabalho%20final/README.md>) está incorporado em `03_codigo/`, com a [versão original arquivada](_apoio/historico/vanessa-b88d7e1.zip).

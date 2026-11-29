@@ -1,8 +1,66 @@
 # Código e reprodução
 
-## Entrega atual · pelo menos 10 votos
+## Cortes de votos, direção e elenco
 
-[final_10_votos.py](final_10_votos.py) aplica o [plano atual](plano_final_10_votos.json). O preparo conserva a identificação das partições, exclui os filmes com menos de dez votos e só então ajusta medianas, escalas e vocabulários. A comparação com e sem direção e elenco usa três sementes na validação aleatória.
+[avaliar_votos_creditos.py](avaliar_votos_creditos.py) compara os cortes de 10, 20, 50 e 100 votos e as versões com direção, elenco e ambos. Usa o mesmo treino da rede de referência e mede erro e tempo em três sementes. [Índice de métricas](../04_resultados/votos_e_creditos/experimentos.csv).
+
+```powershell
+python avaliar_votos_creditos.py --saida reproducoes/votos_e_creditos
+```
+
+## Tamanho do treino com teste fixo
+
+[avaliar_mais_treino.py](avaliar_mais_treino.py) reaproveita os pesos de referência e compara o treino original com o treino acrescido dos filmes de validação. O [plano](plano_mais_treino.json) fixa dois orçamentos de passos e os mesmos IDs de teste para todas as receitas.
+
+```powershell
+python avaliar_mais_treino.py --saida reproducoes/mais_treino
+python avaliar_mais_treino.py --teste --saida reproducoes/mais_treino
+```
+
+## Janela de avaliação
+
+[piloto_janela_notas.py](piloto_janela_notas.py) compara a nota média após 90 e 365 dias nos filmes elegíveis. O script confere o SHA-256 do [ZIP MovieLens Latest Small](https://files.grouplens.org/datasets/movielens/ml-latest-small.zip).
+
+```powershell
+python piloto_janela_notas.py CAMINHO_DO_ZIP_MOVIELENS --saida reproducoes/janela.json
+```
+
+## Créditos aprendidos e catálogo amplo
+
+[aprender_creditos.py](aprender_creditos.py) testa um embedding de direção, combina históricos de créditos e treina uma MLP para estimar a distribuição das notas no catálogo de 1+ voto. O [plano](plano_creditos_aprendidos.json) define a cobertura, o orçamento e o critério de troca.
+
+```powershell
+python aprender_creditos.py --grupo principal --saida reproducoes/creditos_10
+python aprender_creditos.py --grupo principal --teste --saida reproducoes/creditos_10
+python aprender_creditos.py --grupo amplo --saida reproducoes/creditos_1
+python aprender_creditos.py --grupo amplo --teste --saida reproducoes/creditos_1
+```
+
+Os comandos usam as partições, os checkpoints de referência e o arquivo Wikidata arquivados no workspace. `--execucao aleatorio/embedding/s17` com `--grupo principal` reproduz um treino específico sem abrir o teste.
+
+## Refinamento da MLP
+
+[refinar_mlp.py](refinar_mlp.py) compara arquiteturas, perda Huber, representação de direção e produtoras e cortes de 4, 6 e 10 votos. `Cohorts` preserva os IDs do D4 e ajusta as transformações no treino de cada recorte. `history` calcula as duas entradas de histórico e só atualiza o acumulador com filmes anteriores do treino. O [plano](plano_refino_mlp.json) fixa o orçamento, as sementes e a regra de escolha.
+
+```powershell
+python refinar_mlp.py --saida reproducoes/refino
+python refinar_mlp.py --teste --saida reproducoes/refino
+python refinar_mlp.py --execucao confirmacao/aleatorio/historico_diretor/s17 --saida reproducoes/historico_s17
+python avaliar_2026_refino.py --rodada reproducoes/refino
+```
+
+[comparar_wikidata.py](comparar_wikidata.py) lê a coleta arquivada, junta por ID TMDB e compara país de origem e históricos de direção e roteiro. [baixar_wikidata.py](baixar_wikidata.py) registra como a coleta pública foi feita. Para reproduzir os mesmos números, use o arquivo arquivado já apontado pelo comando.
+
+```powershell
+python comparar_wikidata.py --saida reproducoes/wikidata --referencia reproducoes/refino
+python comparar_wikidata.py --teste --saida reproducoes/wikidata --referencia reproducoes/refino
+```
+
+No [ZIP histórico do modelo com direção](../_apoio/historico/trabalho_final_tmdb_historico_direcao.zip), `reproduzir_refino.py` treina e avalia aquela versão com as partições preparadas em `dados/refino/`.
+
+## Modelo da entrega · pelo menos 10 votos
+
+[final_10_votos.py](final_10_votos.py) aplica o [plano da referência](plano_final_10_votos.json). O preparo conserva a identificação das partições, exclui os filmes com menos de dez votos e só então ajusta medianas, escalas e vocabulários. A comparação com e sem direção e elenco usa três sementes na validação aleatória.
 
 Os comandos abaixo são para a árvore do projeto, em `03_codigo/`. O README do ZIP tem os comandos do pacote de envio, com os dados do protocolo aleatório. A rodada foi executada em Python 3.14.7 e PyTorch 2.14.0+cpu. Cada comando de treino usa uma pasta de saída nova.
 

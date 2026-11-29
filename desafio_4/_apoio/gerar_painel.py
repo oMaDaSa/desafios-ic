@@ -6,7 +6,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
-from matplotlib.ticker import FuncFormatter
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 import numpy as np
 import pandas as pd
 
@@ -85,7 +85,7 @@ def draw_validation(pdf, selection, activations):
     fig = page(
         "Quais mudanças valeram a pena?",
         "MAE no último passo · mesmas partições · cada linha liga a mesma semente",
-        "Créditos: redução média de 0,0014, abaixo do limiar de 0,005. A inicialização Kaiming foi fixa no teste de ativações.\n"
+        "Créditos: redução média de 0,0014, abaixo do limiar de 0,005.\n"
         "Fontes: resultados/selecao.json e resultados/ativacoes.json", 2,
     )
     comparison = selection["comparacao"]
@@ -115,11 +115,16 @@ def draw_validation(pdf, selection, activations):
     plt.close(fig)
 
 
-def draw_training(pdf, curves, config):
+def learning_schedule(config):
     warm = int(config["passos_previstos"] * .1)
     steps = np.arange(1, config["passos_previstos"] + 1)
     phase = np.maximum(steps - warm, 0) / (steps[-1] - warm)
     lr = np.where(steps <= warm, steps / warm, .01 + .99 * (.5 * (1 + np.cos(np.pi * phase))))
+    return steps, warm, lr
+
+
+def draw_training(pdf, curves, config):
+    steps, warm, lr = learning_schedule(config)
     for frame in curves:
         sampled = lr[frame.step.to_numpy() - 1]
         np.testing.assert_allclose(frame.lr, sampled * config["lr"], atol=1e-10, rtol=0)
@@ -127,11 +132,11 @@ def draw_training(pdf, curves, config):
     fig = page(
         "Como o erro e as taxas mudaram?",
         "MLP sem direção e elenco · MSE no treino · MAE na validação · 2.400 passos, lote 128",
-        "A taxa nominal sobe por 240 passos e cai até 1% do máximo. O último checkpoint foi usado na avaliação.\n"
+        "A taxa de aprendizado sobe por 240 passos e cai até 1% do máximo. O último checkpoint foi usado na avaliação.\n"
         "Fonte: resultados/curvas/", 3,
     )
     val = axis(fig, [.09, .23, .38, .52], "MAE de validação", "MAE (pontos)")
-    agenda = axis(fig, [.58, .23, .35, .52], "Taxas nominais", "Taxa de aprendizado")
+    agenda = axis(fig, [.58, .23, .35, .52], "Taxas de aprendizado", "LR")
     for seed, frame, color in zip(SEEDS, curves, COLORS):
         val.plot(frame.step, frame.val_mae, color=color, marker="o", ms=3, lw=1.5, label=f"Semente {seed}")
     agenda.plot(steps, lr * config["lr"], label="Muon · matrizes ocultas", color=BLUE, lw=2)
@@ -149,20 +154,19 @@ def draw_training(pdf, curves, config):
 
 
 def draw_signals(pdf, curve):
-    observed = len(curve)
-    clipped = int(curve["grad_global"].gt(5).sum())
     last_grad = curve["grad_global"].iloc[-1]
     fig = page(
         "Quanto a rede atualizou seus parâmetros?",
         "Sinais observados na semente 17 · passo 1 e a cada 100 passos",
         f"O gradiente global ficou em {number(last_grad, 3)} no último passo e a atualização relativa caiu no fim do cosseno.\n"
-        f"Limiar de clipping ultrapassado em {clipped} de {observed} registros. Fonte: resultados/curvas/s17.csv.", 4,
+        "Fonte: resultados/curvas/s17.csv.", 4,
     )
-    grad = axis(fig, [.09, .24, .38, .51], "Gradiente antes do clipping", "Norma global L2")
+    grad = axis(fig, [.09, .24, .38, .51], "Gradiente global", "Norma L2")
     shift = axis(fig, [.58, .24, .35, .51], "Atualização por camada", "Percentual da norma dos parâmetros")
-    grad.plot(curve.step, curve.grad_global, color=BLUE, marker="o", ms=4, label="Norma observada")
-    grad.axhline(5, ls="--", lw=1.4, color="#aa6040", label="Limiar 5")
-    grad.set_ylim(0, 5.6)
+    grad.plot(curve.step, curve.grad_global, color=BLUE, marker="o", ms=4)
+    grad.set_ylim(bottom=0)
+    grad.yaxis.set_major_locator(MaxNLocator(nbins=4))
+    grad.yaxis.set_major_formatter(FuncFormatter(lambda value, _: number(value, 1)))
     for field, label, color in zip(
         ("rho_hidden1", "rho_hidden2", "rho_hidden3", "rho_head"),
         ("Oculta 1", "Oculta 2", "Oculta 3", "Saída"),
@@ -174,7 +178,7 @@ def draw_signals(pdf, curve):
         ax.set_xlabel("Passo")
         ax.set_xlim(0, 2400)
         ax.set_xticks([0, 600, 1200, 1800, 2400])
-        ax.legend(loc="upper right", ncol=2, frameon=False, fontsize=9)
+    shift.legend(loc="upper right", ncol=2, frameon=False, fontsize=9)
     pdf.savefig(fig)
     plt.close(fig)
 

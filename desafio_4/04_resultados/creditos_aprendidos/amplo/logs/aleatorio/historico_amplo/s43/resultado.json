@@ -1,0 +1,28 @@
+{
+  "execucao": "aleatorio/historico_amplo/s43",
+  "protocolo": "aleatorio",
+  "variante": "historico_amplo",
+  "semente": 43,
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 118,
+  "parametros": 5953,
+  "media_treino": 6.642823063023208,
+  "mae_validacao": 0.956275224685669,
+  "mse_validacao": 1.743100643157959,
+  "situacao": "complete",
+  "tempo_segundos": 19.945423400000436,
+  "configuracao": {
+    "historicos": [
+      "director",
+      "production_companies"
+    ]
+  },
+  "mediana_treino": 6.573999881744385,
+  "comando": "python aprender_creditos.py --grupo amplo --execucao aleatorio/historico_amplo/s43 --saida reproducoes/amplo_historico_amplo_s43"
+}

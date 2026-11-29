@@ -2,11 +2,33 @@
 
 O [painel técnico](painel.pdf) tem quatro páginas com teste, validação, curvas e sinais do treino da entrega. A dupla tem um [roteiro para abrir com o painel](../05_entrega/roteiro_painel.html).
 
+## Tamanho do treino com teste fixo
+
+[Resultado por semente](mais_treino/teste_retrospectivo.json) · [Treinos](mais_treino/experimentos.csv) · [Previsões por filme](mais_treino/predicoes_teste.csv) · [Plano e hashes](mais_treino/proveniencia.json).
+
+## Nota observada em prazo fixo
+
+[Piloto de 90 e 365 dias no MovieLens](piloto_janela.json).
+
+## Cortes de votos, direção e elenco
+
+[Validação por configuração e recorte](votos_e_creditos/validacao.json) · [21 treinos com tempos](votos_e_creditos/experimentos.csv) · [Controles e proveniência](votos_e_creditos/proveniencia.json).
+
+As pastas `logs/` guardam as curvas e os checkpoints por semente. Os MAEs de cada coluna do resumo usam os mesmos filmes para todas as versões.
+
+## Refinamento da MLP
+
+[Triagem](refino_mlp/triagem.json) · [Confirmação e checagem cronológica](refino_mlp/selecao.json) · [Teste retrospectivo](refino_mlp/teste_retrospectivo.json) · [Janela adicional de 2026](refino_mlp/janela_jul_set_2026.json) · [Treinos e comandos](refino_mlp/experimentos.csv) · [Proveniência](refino_mlp/proveniencia.json).
+
+A comparação usa os mesmos IDs por partição. A coluna `mae_validacao` mede a coorte comum de 10+ votos. `mae_populacao` usa o corte de votos da variante. Os arquivos `faixas_validacao.json` nos logs e as previsões por ID do teste permitem conferir os dois efeitos.
+
+[Wikidata: validação e cobertura](refino_mlp/wikidata/modelos/selecao.json) · [Teste da variante selecionada](refino_mlp/wikidata/modelos/teste_retrospectivo.json) · [Execuções](refino_mlp/wikidata/modelos/experimentos.csv) · [Coleta arquivada](refino_mlp/wikidata/creditos_paises.csv.gz) · [Proveniência da coleta](refino_mlp/wikidata/creditos_paises.csv.json).
+
 ## Ativações na rede de 98 entradas
 
 [Validação por semente](ativacoes/validacao.json) · [Seis treinos novos](ativacoes/experimentos.csv) · [Proveniência](ativacoes/proveniencia.json). A referência ReLU vem dos três treinos do recorte final de 10+ votos.
 
-## Entrega atual · pelo menos 10 votos
+## Modelo de referência · pelo menos 10 votos
 
 [Teste final](final_10_votos/teste.json) · [Escolha pela validação](final_10_votos/selecao.json) · [Sete treinos](final_10_votos/experimentos.csv) · [Auditoria e cobertura](final_10_votos/dados/auditoria.json) · [Proveniência](final_10_votos/proveniencia.json)
 

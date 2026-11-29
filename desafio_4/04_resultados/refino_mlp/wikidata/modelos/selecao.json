@@ -1,0 +1,132 @@
+{
+  "candidata": "diretor_wikidata",
+  "aleatorio": {
+    "referencia": {
+      "media": 0.5684204697608948,
+      "desvio_amostral": 0.0036930336449740395,
+      "por_semente": {
+        "17": 0.5650265216827393,
+        "29": 0.5678815245628357,
+        "43": 0.5723533630371094
+      },
+      "mae_populacao": 0.5684204677735837,
+      "parametros": 5313,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.0,
+      "sementes_com_ganho": 0
+    },
+    "pais": {
+      "media": 0.5688955386479696,
+      "desvio_amostral": 0.001374738503791769,
+      "por_semente": {
+        "17": 0.5684983134269714,
+        "29": 0.5704251527786255,
+        "43": 0.5677631497383118
+      },
+      "mae_populacao": 0.5688955586165999,
+      "parametros": 6145,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": -0.0004750688870747884,
+      "sementes_com_ganho": 1
+    },
+    "diretor_wikidata": {
+      "media": 0.5589123368263245,
+      "desvio_amostral": 0.0025806912531017956,
+      "por_semente": {
+        "17": 0.5611518621444702,
+        "29": 0.5560901165008545,
+        "43": 0.5594950318336487
+      },
+      "mae_populacao": 0.55891232367615,
+      "parametros": 5377,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.009508132934570312,
+      "sementes_com_ganho": 3
+    },
+    "roteirista_wikidata": {
+      "media": 0.562419573465983,
+      "desvio_amostral": 0.002897666123158227,
+      "por_semente": {
+        "17": 0.5590784549713135,
+        "29": 0.5642455816268921,
+        "43": 0.5639346837997437
+      },
+      "mae_populacao": 0.5624195692326526,
+      "parametros": 5377,
+      "filmes_treino": 27548,
+      "filmes_populacao_val": 5844,
+      "ganho_medio": 0.006000896294911702,
+      "sementes_com_ganho": 3
+    }
+  },
+  "temporal": {
+    "referencia": {
+      "media": 0.526681919892629,
+      "desvio_amostral": 0.007526658113407152,
+      "por_semente": {
+        "17": 0.535305917263031,
+        "29": 0.5233029723167419,
+        "43": 0.521436870098114
+      },
+      "mae_populacao": 0.5266819054250752,
+      "parametros": 5377,
+      "filmes_treino": 35527,
+      "filmes_populacao_val": 1274,
+      "ganho_medio": 0.0,
+      "sementes_com_ganho": 0
+    },
+    "diretor_wikidata": {
+      "media": 0.5222597320874532,
+      "desvio_amostral": 0.0028483599519971694,
+      "por_semente": {
+        "17": 0.519361674785614,
+        "29": 0.5250556468963623,
+        "43": 0.5223618745803833
+      },
+      "mae_populacao": 0.5222597207139762,
+      "parametros": 5441,
+      "filmes_treino": 35527,
+      "filmes_populacao_val": 1274,
+      "ganho_medio": 0.004422187805175781,
+      "sementes_com_ganho": 1
+    }
+  },
+  "cobertura_validacao": {
+    "aleatorio": {
+      "train": {
+        "filmes": 27548,
+        "film": 26822,
+        "P57": 26108,
+        "P58": 19782,
+        "P495": 26733
+      },
+      "val": {
+        "filmes": 5844,
+        "film": 5695,
+        "P57": 5560,
+        "P58": 4258,
+        "P495": 5687
+      }
+    },
+    "temporal": {
+      "train": {
+        "filmes": 35527,
+        "film": 34706,
+        "P57": 34152,
+        "P58": 26165,
+        "P495": 34646
+      },
+      "val": {
+        "filmes": 1274,
+        "film": 1220,
+        "P57": 1101,
+        "P58": 722,
+        "P495": 1209
+      }
+    }
+  },
+  "semente_teste": 17
+}

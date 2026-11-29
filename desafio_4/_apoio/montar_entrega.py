@@ -27,7 +27,8 @@ O resultado principal é o MAE de **0,5845**, no teste aleatório de 5.838 filme
 com pelo menos dez votos na coleta. Os arquivos em `dados/aleatorio/`
 guardam as partições e o preparo usados neste resultado. O diretório
 `resultados/` guarda as métricas, as três curvas exibidas no painel e o checkpoint
-da rede escolhida.
+da rede escolhida. `resultados/votos_e_creditos/` reúne as comparações de validação
+e os tempos dos cortes de votos e das variantes com nomes de direção e elenco.
 
 ## Reproduzir
 
@@ -37,26 +38,31 @@ Python 3.14.7 e PyTorch 2.14.0+cpu.
 ```powershell
 python -m pip install -r 03_codigo/requirements.txt
 python 03_codigo/final_10_votos.py --dados dados --somente-aleatorio --saida reproducao
+```
+
+Esse treino reproduz a seleção e o teste da MLP de 98 entradas. O [plano do
+recorte final](03_codigo/plano_final_10_votos.json) descreve o corte e a escolha.
+
+## Figura de ativações do painel
+
+```powershell
 python 03_codigo/comparar_ativacoes.py --dados dados/aleatorio --referencia reproducao/selecao.json --saida reproducao_ativacoes
 ```
 
-O primeiro comando de treino reproduz a comparação com e sem direção/elenco,
-a escolha pela validação e o teste da rede escolhida. O segundo reproduz a
-comparação de ativações usando os resultados ReLU do primeiro como referência.
-O [plano do recorte final](03_codigo/plano_final_10_votos.json) descreve o corte
-e a regra de seleção.
+Esse comando usa os resultados ReLU do primeiro treino como referência.
 """
 
 
 def generate_report():
-    comparison = read(FINAL / "selecao.json")["comparacao"]
-    activations = read(RESULTS / "ativacoes" / "validacao.json")
+    cuts = read(RESULTS / "refino_mlp" / "selecao.json")["aleatorio"]
+    new_runs = read(RESULTS / "votos_e_creditos" / "validacao.json")
+    broad = read(RESULTS / "rodada_mae" / "teste_retrospectivo.json")["aleatorio"]["comparacao"]["base"]
     test = read(FINAL / "teste.json")["aleatorio"]
     values = {
-        "sem": comparison["muon_sem_pessoas"]["mae_medio"],
-        "com": comparison["muon_com_pessoas"]["mae_medio"],
-        "relu": activations["relu"]["media"], "leaky": activations["leaky_relu"]["media"],
-        "tanh": activations["tanh"]["media"], "mae": test["mae"], "mediana": test["mae_mediana"],
+        "min4": cuts["min4"]["media"], "min6": cuts["min6"]["media"], "min10": cuts["referencia"]["media"],
+        **{f"min{cutoff}": new_runs[cutoff]["validacao"]["10"]["mae"] for cutoff in ("20", "50", "100")},
+        "creditos": new_runs["direcao_e_elenco"]["validacao"]["10"]["mae"],
+        "amplo": broad["10_mais"]["mae"], "mae": test["mae"], "mediana": test["mae_mediana"],
     }
     html = TEMPLATE.read_text(encoding="utf-8")
     for name, value in values.items():
@@ -75,7 +81,7 @@ def render_evidence(preview):
     generate()
     generate_report()
     for source, count, expected in (
-        (REPORT, 1, ("0,5845", "0,7283", "0,5684", "0,5703", "0,5695")),
+        (REPORT, 1, ("0,5845", "0,7283", "0,5684", "0,5756", "0,5708", "0,5788", "0,6386", "0,7126", "0,5670", "0,6226")),
         (PANEL, 4, ("0,5845", "0,7283", "0,5684", "0,5703", "0,5695", "0,337")),
     ):
         with pymupdf.open(source) as pdf:
@@ -119,6 +125,8 @@ def package():
             "particoes.csv", "preprocessamento.json", "train.npz", "val.npz", "test.npz")},
         "resultados/selecao.json": FINAL / "selecao.json",
         "resultados/ativacoes.json": RESULTS / "ativacoes" / "validacao.json",
+        **{f"resultados/votos_e_creditos/{name}": RESULTS / "votos_e_creditos" / name
+           for name in ("validacao.json", "experimentos.csv", "proveniencia.json")},
         "resultados/modelo.pt": chosen / "s17" / "modelo.pt",
         **{f"resultados/curvas/s{seed}.csv": chosen / f"s{seed}" / "curvas.csv" for seed in (17, 29, 43)},
     }

@@ -1,0 +1,23 @@
+{
+  "otimizador": "muon",
+  "schedule": "warmup_cosine",
+  "lr": 0.03162277660168379,
+  "aux_lr": 0.1,
+  "semente": 29,
+  "passos_previstos": 2400,
+  "passos_concluidos": 2400,
+  "lote": 128,
+  "entradas": 232,
+  "parametros": 9601,
+  "media_treino": 6.222358177319068,
+  "mae_validacao": 0.5685657262802124,
+  "mse_validacao": 0.54319167137146,
+  "situacao": "complete",
+  "tempo_segundos": 16.813338799998746,
+  "variante": "direcao_e_elenco",
+  "filmes_treino": 27548,
+  "mae_10": 0.5685657544573393,
+  "mae_20": 0.5408507422864759,
+  "mae_50": 0.542374092396874,
+  "mae_100": 0.543173699743415
+}
